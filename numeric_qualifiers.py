@@ -4,7 +4,7 @@ from collections import defaultdict
 from dataclasses import dataclass
 from decimal import Decimal, ROUND_HALF_UP
 
-NUMERIC_EVIDENCE_VERSION = 'numeric-evidence-1'
+NUMERIC_EVIDENCE_VERSION = 'numeric-evidence-2'
 
 PATTERN=re.compile(r'(?<![A-Za-z\d.])(?P<bound>approximately|around|about|more than|over|at least|greater than|less than|under|below|at most|up to|超过|高于|至少|不足|低于|至多|约|大约)?\s*'
     r'(?P<number>\d[\d,]*(?:\.\d+)?)\s*(?:[名位个]\s*)?(?P<unit>employees|workers|staff|people|percent|%|million|billion|trillion|万人|亿元|万元|员工)(?![A-Za-z])',re.I)
@@ -69,6 +69,34 @@ NUMBER_WORDS = {word: str(number) for number, word in enumerate(
     'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split())}
 WORD_PATTERN = re.compile(r'\b(?:'+'|'.join(NUMBER_WORDS)+r')\b(?=\s*(?:'+SCALE+'|'+UNIT+r'|[- ](?:years?|months?|days?)\b))', re.I)
 
+# Unit-less numbers inside calendar dates and filing/rule identifiers are labels,
+# not quantities. They were the main false rejection (e.g. a publication date
+# taken from metadata, "Form 8-K", "Item 2.02"). Currency, percent, share and
+# headcount claims are never exempt.
+MONTH = (r'(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|'
+         r'Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)')
+YEAR = r'(?:19|20)\d{2}'
+LABEL_SPANS = re.compile('|'.join([
+    rf'\b{MONTH}\.?\s+\d{{1,2}}(?:st|nd|rd|th)?(?:\s*,?\s*{YEAR})?',
+    rf'\b\d{{1,2}}(?:st|nd|rd|th)?\s+(?:of\s+)?{MONTH}\.?(?:\s*,?\s*{YEAR})?',
+    rf'\b{MONTH}\.?\s*,?\s+{YEAR}',
+    rf'(?<!\d){YEAR}-\d{{1,2}}-\d{{1,2}}(?!\d)',
+    rf'(?<!\d)\d{{1,2}}/\d{{1,2}}/(?:{YEAR}|\d{{2}})(?!\d)',
+    rf'(?:{YEAR}\s*年\s*)?\d{{1,2}}\s*月(?:\s*\d{{1,2}}\s*[日号])?',
+    rf'{YEAR}\s*年(?:度)?',
+    r'\b(?:Form\s+)?(?:8-K|10-K|10-Q|10-KT|20-F|40-F|6-K|11-K|S-[1348]|F-[134]|8-A12[BG]|DEF\s*14A|'
+    r'SC\s*13[DGE]|13[DGF]|424B\d|N-CSR|N-Q)(?:/A)?\b',
+    r'\bItems?\s+\d{1,2}(?:\.\d{2})?(?:\s*(?:,|and|&)\s*\d{1,2}(?:\.\d{2})?)*',
+    r'\bRule\s+\d{1,3}[a-z]?\d*(?:-\d+)?(?:\([a-z0-9]\))*',
+    r'\bSections?\s+\d{1,3}(?:\([a-z0-9]+\))*',
+    r'\bExhibits?\s+\d{1,3}(?:\.\d{1,3})?',
+    r'\b(?:File|Commission File|Registration)\s+(?:No\.|Number)\s*[\d-]+',
+]), re.I)
+
+
+def _label_spans(text):
+    return [match.span() for match in LABEL_SPANS.finditer(text)]
+
 
 @dataclass(frozen=True)
 class NumericalClaim:
@@ -83,6 +111,7 @@ class NumericalClaim:
     direction: int | None
     entity: str | None
     bound: str
+    label_only: bool = False
 
 
 def _nearest(patterns, text, start, end, entity_context=False):
@@ -111,6 +140,7 @@ def numerical_claims(text, entities=()):
         if isinstance(name, str) and len(name.strip()) >= 2:
             entity_patterns.append((name.casefold(), re.compile(re.escape(name), re.I)))
     result = []
+    labels = _label_spans(text)
     for match in QUANTITY.finditer(text):
         raw = match['number'].replace(',', '').replace('−', '-')
         # Hyphens in a date or numeric range are separators, not negative signs.
@@ -188,7 +218,9 @@ def numerical_claims(text, entities=()):
         result.append(NumericalClaim(value, kind, quantum, match.start(), match.end(),
             metric, period, quarter, direction,
             _nearest(entity_patterns, text, match.start(), match.end(),entity_context=True),
-            bound))
+            bound, kind == 'number' and not match['scale'] and (
+                re.fullmatch(YEAR, match['number']) is not None or
+                any(left <= match.start('number') and match.end('number') <= right for left, right in labels))))
     return result
 
 
@@ -201,6 +233,9 @@ def validate_numeric_evidence(summary, source, entities=()):
     """
     originals = numerical_claims(source, entities)
     for claim in numerical_claims(summary, entities):
+        # Dates, bare years and filing identifiers are not quantities (see LABEL_SPANS).
+        if claim.label_only:
+            continue
         candidates = [item for item in originals if item.kind == claim.kind and
                       (item.value == claim.value or (claim.bound=='approximate' and item.bound in {'exact','approximate'} and
                        (item.value/claim.quantum).to_integral_value(rounding=ROUND_HALF_UP)*claim.quantum == claim.value))]

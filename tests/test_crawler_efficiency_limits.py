@@ -22,7 +22,7 @@ class EfficiencyLimitTests(unittest.TestCase):
         self.temp=tempfile.TemporaryDirectory(dir=parent);self.root=Path(self.temp.name);self.cfg=config()
     def tearDown(self):self.temp.cleanup()
     def test_mixed_chinese_numeric_text_cannot_bypass_character_cap(self):
-        for text,lang in [('公司营收增长。'+'1234567890 '*100,'zh'),('Company results '+'X'*1850,'en')]:
+        for text,lang in [('公司营收增长。'+'1234567890 '*160,'zh'),('Company results '+'X'*2750,'en')]:
             with self.assertRaisesRegex(ValueError,'主要内容偏长'):validate_summary_quality(text,lang)
     def test_ordinary_financial_numbers_and_conditions_are_preserved(self):
         text='浦发银行2026年第三季度营收同比增长12.5%，拟每10股派2元，仍需股东大会批准。'
@@ -90,7 +90,7 @@ class EfficiencyLimitTests(unittest.TestCase):
         prepared={'status':'ready','page':page,'publication':{'time':'2026-11-02','date_quote':'Published November 2, 2026','date_kind':'published'},
             'context':m.read_context(page,self.cfg.monitoring,'Published November 2, 2026'),'chunks':[source]}
         def expand(final,*args):
-            final.update(content='Example Bank (EXB) '+'Operating '*202,securities=[dict(name='Example Bank',ticker='EXB',exchange='NYSE',quote='Example Bank (NYSE: EXB)')]);return final
+            final.update(content='Example Bank (EXB) '+'Operating '*330,securities=[dict(name='Example Bank',ticker='EXB',exchange='NYSE',quote='Example Bank (NYSE: EXB)')]);return final
         with patch('qwen_agent.preserve_securities',side_effect=expand):result=m.summarize(page,self.cfg.monitoring,prepared)
         validate_summary_quality(result['content'],'en');self.assertIn('EXB',result['content']);self.assertIn('最终正文整理',m.purposes)
     def test_valid_policy_quote_survives_unsupported_optional_argument(self):

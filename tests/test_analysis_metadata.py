@@ -52,7 +52,7 @@ class AnalysisTests(unittest.TestCase):
         self.assertEqual(row['股票实体'], [{'名称': 'Apple Inc.', '股票代码': 'AAPL', '交易所': 'NASDAQ'}])
         self.assertEqual(row['涉及行业'], [{'名称': 'semiconductor chips', '依据': 'explicit'}])
         self.assertEqual(row['影响范围'], ['company', 'industry'])
-        self.assertNotIn('quote', json.dumps(row))
+        self.assertEqual(row['market_information']['industries'][0]['quote'], TOPIC['quote'])
         audit = json.loads(next((self.root/'.runtime/simple/audit').glob('*.json')).read_text(encoding='utf-8'))
         self.assertEqual(audit['industries'][0]['quote'], TOPIC['quote'])
 

@@ -120,6 +120,7 @@ class CollectionEfficiencyTests(unittest.TestCase):
         previous=next(iter(crawler.state['pending']))
         operation=json.loads(crawler.dataset.outbox.read_text(encoding='utf-8'))
         second=dict(operation['row'],source_id='second',url='https://example.com/second')
+        second.pop('market_information',None)  # Separate legacy fixture, not an incorrectly rebound inline record.
         evidence=dict(operation['audit_update'],source_id='second',url=second['url'],record_hash=digest(second))
         crawler.dataset.save('CN',second,'Banking',audit_update=evidence)
         self.assertEqual(len(crawler.dataset.rows),2);self.assertTrue(verified_record(self.root,crawler.dataset.rows[previous][1]))

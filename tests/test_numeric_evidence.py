@@ -67,6 +67,24 @@ class NumericEvidenceTests(unittest.TestCase):
         self.check('On 2022-05-25, Bank 600000 reported revenue growth of 15%.',
                    'On 2022-05-25, Bank 600000 reported revenue growth of 15%.')
 
+    def test_dates_and_filing_labels_are_not_quantities(self):
+        source = 'Apple Inc. reported revenue of $15 million, up 8%.'
+        for summary in ['On March 31, 2020, Apple filed a Form 8-K under Item 2.02: revenue was $15 million, up 8%.',
+                        'Apple said on 2020-03-31 that revenue was $15 million.',
+                        'On 31 March 2020 Apple reported revenue of $15 million under Rule 10b5-1 and Section 13(a).',
+                        '苹果公司2020年3月31日披露，revenue was $15 million.',
+                        'Apple filed a 10-Q and Exhibit 99.1 showing revenue of $15 million.']:
+            with self.subTest(summary=summary):
+                self.check(summary, source)
+
+    def test_label_exemption_never_covers_amounts_or_plain_counts(self):
+        source = 'Apple Inc. reported revenue of $15 million on March 31, 2020.'
+        for summary in ['On March 31, 2020, Apple reported revenue of $31 million.',
+                        'Apple opened 1,950 stores.',
+                        'Apple sold 47 units.']:
+            with self.subTest(summary=summary), self.assertRaises(ValueError):
+                self.check(summary, source)
+
     def test_comparison_year_does_not_taint_the_next_sentence(self):
         self.check('In 2026 revenue was $12 million, up 8%. Battery costs rose 5%.',
                    'In 2026 revenue was $12 million, up 8% from the same period in 2025. Battery costs rose 5%.')
@@ -113,9 +131,9 @@ class NumericEvidenceTests(unittest.TestCase):
                 self.assertEqual(good['saved'],1);self.assertEqual(pages.fetched,1)
                 path=next((root/'data/CN').glob('*.json'))
                 row=json.loads(path.read_text(encoding='utf-8'))
-                self.assertEqual(row['时间'],'2026-11-02');self.assertEqual(len(row),11)
+                self.assertEqual(row['时间'],'2026-11-02');self.assertEqual(len(row),12)
                 audit=json.loads((root/'.runtime/simple/audit'/(row['source_id']+'.json')).read_text(encoding='utf-8'))
-                self.assertEqual(audit['numeric_evidence_version'],'numeric-evidence-1')
+                self.assertEqual(audit['numeric_evidence_version'],'numeric-evidence-2')
                 self.assertEqual(audit['raw_cleanup_status'],'deleted')
             finally:crawler.close()
 

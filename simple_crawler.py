@@ -27,7 +27,8 @@ from record_time import with_time_information
 from date_evidence import trusted_publication_day,VALIDATION_VERSION
 from run_summary import build_summary, error_reason, log_summary, SaveCounter, REASONS
 from collection_progress import CollectionProgress
-from collection_scheduling import fair_pending,bucket,retry_unchanged,set_retry_guard
+from collection_scheduling import fair_pending,bucket,retry_unchanged,set_retry_guard,retry_condition
+from throughput_policy import ArticleWorkBudget,article_budget,work_order,prioritized_work_order
 from analysis_metadata import public_analysis
 from interface_schema import DataInterfaceConfig,MarketInformationConfig,RawContentConfig
 from crawler_control import RunControl,PauseRequested,AlreadyPaused
@@ -85,6 +86,20 @@ class Collection(Strict):
     max_queries_per_cycle: int = Field(default=2, ge=1, le=200)
     max_candidates_per_query: int = Field(default=10, ge=1, le=20)
     max_documents_per_cycle: int = Field(default=5, ge=1, le=30)
+    screen_in_read_max_chunks: int = Field(default=1, ge=1, le=3)
+    max_read_chunks_per_article: int = Field(default=0, ge=0, le=1000)
+    max_model_calls_per_article: int = Field(default=0, ge=0, le=100)
+    short_articles_per_long: int = Field(default=0, ge=0, le=20)
+    discovery_interval_batches: int = Field(default=0, ge=0, le=100)
+    # Scheduling only: years served first (e.g. the active StockMixer axis).
+    # Not part of collection_scope_digest, so queued candidates keep their scope.
+    priority_years: list[int] = Field(default_factory=list)
+
+    @field_validator("priority_years")
+    @classmethod
+    def check_priority_years(cls,value):
+        if any(not 1990<=year<=2100 for year in value):raise ValueError("priority_years须为1990至2100的年份")
+        return sorted(set(value))
 
     @field_validator("start_date","end_date",mode="before")
     @classmethod
@@ -145,6 +160,7 @@ class Search(Strict):
     strategy: str = "focused"
     date_window_days: int = Field(default=31, ge=0, le=366)
     rotate_sources: bool = True
+    domains_per_query: int = Field(default=1, ge=1, le=10)
     complete_history: bool = False
     undated_fallback: bool = True
     history_refinement_passes: int = Field(default=2, ge=1, le=4)
@@ -159,11 +175,17 @@ class Model(Strict):
     base_url: str = "http://localhost:11434"
     model: str = "qwen3:8b"
     num_ctx: int = Field(default=4096, ge=4096, le=8192)
-    num_predict: int = Field(default=1000, ge=500, le=1600)
+    num_predict: int = Field(default=1000, ge=500, le=3072)
     timeout_seconds: int = Field(default=180, ge=10)
     max_calls_per_cycle: int = Field(default=30, ge=1, le=100)
     service_max_attempts: int = Field(default=3, ge=1, le=5)
     service_retry_base_seconds: float = Field(default=1, ge=0, le=10)
+    service_auto_recover: bool = True
+    service_recovery_interval_seconds: int = Field(default=30, ge=1, le=300)
+    service_recovery_max_attempts: int = Field(default=60, ge=1, le=1440)
+    keep_alive_seconds: int = Field(default=300, ge=0, le=86400)
+    compact_schema_annotations: bool = False
+    max_repair_predict: int = Field(default=0, ge=0, le=3072)
 
 class Fetch(Strict):
     proxy_url: str | None = None
@@ -285,6 +307,10 @@ def control_config_digest(cfg):
     # committed queries. Keep existing paused descriptors compatible.
     if value['search'].get('history_refinement_passes')==2:
         value['search'].pop('history_refinement_passes')
+    # Recovery defaults affect orchestration only; preserve old pause descriptors.
+    for key,default in {'service_auto_recover':True,'service_recovery_interval_seconds':30,
+                        'service_recovery_max_attempts':60}.items():
+        if value['ollama'].get(key)==default:value['ollama'].pop(key,None)
     return digest(value)
 
 
@@ -296,7 +322,7 @@ class Crawler:
         self.state_path = root / ".runtime/simple/state.json"
         self.state = json.loads(self.state_path.read_text(encoding="utf-8")) if self.state_path.exists() else {"records": {}, "pending": {}, "plans": {}}
         self.state.setdefault("deferred", {})
-        self.dataset = Dataset(root, cfg.output_dir)
+        self.dataset = Dataset(root, cfg.output_dir,compact_journal=cfg.data_interface.compact_transaction_journal)
         from structured_export import ProjectionScheduler
         self.projection=ProjectionScheduler(root,cfg.output_dir,cfg.data_interface)
         from raw_cleanup import cleanup_transients
@@ -376,12 +402,18 @@ class Crawler:
         candidate.setdefault("collection_scope",self.scope)
         self._publication_days.pop(identity,None)
         previous=self.state["pending"].get(identity,{})
+        if previous.get('collection_scope')==candidate.get('collection_scope'):
+            # Rediscovery is not new source evidence and must not erase a retry hold.
+            for key in ('page_path','failure_attempts','failure_class','retry_guard','retry_history','estimated_read_chunks','service_failures','reprocess'):
+                if key in previous:candidate[key]=deepcopy(previous[key])
         if "first_seen_at" in previous:
             first_seen=previous["first_seen_at"]
         elif identity in self.dataset.rows:
             first_seen=self.dataset.rows[identity][1].get("时间信息",{}).get("first_seen_at")
         else:first_seen=now()
-        candidate.setdefault("first_seen_at",first_seen)
+        from record_time import utc_timestamp
+        observed=[utc_timestamp(v) for v in (first_seen,candidate.get('first_seen_at')) if v is not None]
+        candidate['first_seen_at']=min(observed) if observed else None
         self.state["pending"][identity] = candidate
 
     def pending_scope(self,identity,candidate):
@@ -502,11 +534,12 @@ class Crawler:
         report.update(source_paused_ids=[],source_paused_hosts={},source_policy_probes=0)
         report.update(retry_paused_ids=[],retry_paused_reasons={},retry_reactivated=self.restore_changed_failures())
         usage_before=dict(getattr(self.model,'usage',{}))
+        purpose_before=deepcopy(getattr(self.model,'usage_by_purpose',{}))
         def outcome(identity, status, reason_code=None, record_id=None):
             item = {"source_id": identity, "outcome": status, "reason_code": reason_code}
             if record_id is not None: item["record_id"] = record_id
             report["item_results"].append(item)
-            if self.control and reason_code!='call_budget' and status!='source_paused':
+            if self.control and reason_code not in {'call_budget','model_service_error'} and status!='source_paused':
                 self.control.completed(identity)
             if status in {"rejected", "skipped", "deferred_stopped"}:
                 detail = self.state["records"].get(identity, {}).get("reason", "") if status in {"rejected", "deferred_stopped"} else ""
@@ -519,7 +552,7 @@ class Crawler:
                     if result and result['raw_cleanup_status']=='failed':log('原文清理错误','拒绝记录缓存清理失败，已记审计待重试')
                 except (OSError,ValueError,KeyError):log('原文清理错误','拒绝记录缓存归属未核实或删除失败，留待TTL检查')
             if self._progress:
-                self._progress.finish_item(identity, terminal=reason_code != "call_budget", sample=status not in {"skipped","source_paused"},
+                self._progress.finish_item(identity, terminal=reason_code not in {"call_budget","model_service_error"}, sample=status not in {"skipped","source_paused"},
                     deferred=status in {"deferred","source_paused"} and reason_code != "call_budget")
                 self._progress.emit()
         self.model.calls = 0
@@ -575,7 +608,7 @@ class Crawler:
                     try:
                         self.search_discover(report, start, end)
                     except ModelServiceError as error:
-                        report['service_pause']=True
+                        report.update(service_pause=True,service_retryable=error.retryable,service_item=None)
                         report['errors'].append({'phase':'planning','url':None,'reason':str(error),'reason_code':'model_service_error'})
                         discovery=report.setdefault('discovery',{})
                         progress=self.state.get('discovery',{}).get(discovery.get('scope'),{})
@@ -623,7 +656,11 @@ class Crawler:
             'long_documents':sum(bucket(c)[3]=='long' for c in eligible.values())}
         if batch_number in {None,1}:
             log('队列调度',f"年份/来源/长短文公平轮转 | 可调度{len(eligible)}条 | 长文{report['queue_scheduling']['long_documents']}条；长文保留份额，不挤占全部短新闻处理")
-        for identity, candidate, turn in fair_pending(eligible,scheduling.get('last_bucket')):
+        if batch_number in {None,1} and self.cfg.collection.priority_years:
+            preferred=sum(bucket(c)[0] in {str(y) for y in self.cfg.collection.priority_years} for c in eligible.values())
+            log('队列优先',f"优先年份{self.cfg.collection.priority_years[0]}-{self.cfg.collection.priority_years[-1]} | {preferred}条先处理；窗口与已排队候选不变")
+        for identity, candidate, turn in prioritized_work_order(eligible,scheduling,self.cfg.collection.short_articles_per_long,
+                                                                self.cfg.collection.priority_years):
             self.pause_checkpoint()
             if report.get('service_pause'):
                 break
@@ -769,12 +806,16 @@ class Crawler:
                         outcome(identity,'rejected' if rejected else 'deferred',prepared_article['reason_code'])
                         log('前置检查',('跳过本轮' if rejected else '保留待复核')+' | '+prepared_article['reason']+' | 正文提炼0次')
                         self.persist();continue
+                    candidate['estimated_read_chunks']=len(prepared_article['chunks'])
+                    chunk_limit=self.cfg.collection.max_read_chunks_per_article
+                    if chunk_limit and len(prepared_article['chunks'])>chunk_limit:
+                        raise ArticleWorkBudget(f"正文需{len(prepared_article['chunks'])}片段，超过单篇预算{chunk_limit}；保留链接和缓存，优先其他新闻，不截断后保存")
                     report['preflight_passed']+=1
                     log('前置检查',f"通过 | 来源日期={prepared_article['publication']['time']} | 预计正文{len(prepared_article['chunks'])}片段 | 日期检查调用{self.model.calls-calls_before}次")
                     if delayed_screen:
-                        if len(prepared_article['chunks'])==1:
+                        if len(prepared_article['chunks'])<=self.cfg.collection.screen_in_read_max_chunks:
                             report['screen_calls_avoided']+=1
-                            log('相关性初筛','单片短文由同次正文提炼判断useful，省略独立模型调用；日期和事实校验继续执行')
+                            log('相关性初筛',f"正文{len(prepared_article['chunks'])}片段由提炼判断useful，省略独立筛选调用；日期和事实校验继续执行")
                         else:
                             stage='screen'
                             decision=self.screen_candidate(candidate,start,end,prepared_article['publication'],prepared_article['page'])
@@ -785,7 +826,8 @@ class Crawler:
                                 outcome(identity,'rejected','screen_rejected');self.persist();continue
                     candidate['estimated_read_chunks']=len(prepared_article['chunks'])
                 stage = "summarize"
-                note = self.model.summarize(page, self.cfg.monitoring,prepared=prepared_article) if prepared_article is not None else self.model.summarize(page,self.cfg.monitoring)
+                with article_budget(self.model,self.cfg.collection.max_model_calls_per_article):
+                    note = self.model.summarize(page, self.cfg.monitoring,prepared=prepared_article) if prepared_article is not None else self.model.summarize(page,self.cfg.monitoring)
                 note['impact_scope']=[x for x in note.get('impact_scope',[]) if x in self.cfg.market_information.allowed_scopes]
                 if not note["useful"]:
                     self.state["records"][identity] = {"status": "rejected", "reason": note["reason"], "scope": self.scope, "at": now()}
@@ -814,6 +856,9 @@ class Crawler:
                            "关键词": list(dict.fromkeys(note["keywords"])), "主要内容": note["content"].strip()}
                     row.update(public_analysis(note))
                     row = with_time_information(row,candidate,page)
+                    if self.cfg.market_information.inline_json_details:
+                        from news_details import attach_details
+                        row=attach_details(row,note,page,self.model)
                     prepared=prepare_record_audit(self.root,row,note,page,candidate,self.model,note['market'])
                     saved_path = self.dataset.save(note["market"], row, note["industry"],audit_update=prepared)
                     try:
@@ -833,9 +878,20 @@ class Crawler:
                     report["saved"] += 1
                     outcome(identity, "saved", record_id=row["source_id"])
                     added, selected_count = save_counter.record(row["source_id"])
+                    report['new_json']=report.get('new_json',0)+int(added)
+                    report['updated_json']=report.get('updated_json',0)+int(not added)
                     log("新增JSON" if added else "更新JSON", f"本次新增累计{selected_count}条（+{1 if added else 0}） | "
                         f"{saved_path.relative_to(self.root)} | {len(row['主要内容'])}字" + ("" if added else " | 已有记录更新，不重复计数"))
                 self.persist()
+            except ArticleWorkBudget as error:
+                candidate['retry_guard']=dict(retry_condition(self.root,candidate,self.cfg,self.model,'work_budget'),at=now(),reason_code='article_work_budget')
+                self.state['records'][identity]={'status':'pending','reason':str(error)[:200],'at':now(),'work_budget_deferred':True}
+                report['work_budget_deferred']=report.get('work_budget_deferred',0)+1
+                outcome(identity,'deferred','article_work_budget')
+                if self._progress:self._progress.finish_item(identity,deferred=True,sample=False)
+                log('单篇预算',str(error)+'；不累计文章失败次数，继续其他候选')
+                self.persist()
+                continue
             except ModelBudget as error:
                 if stage=='preflight':report['preflight_deferred']+=1
                 report["budget_pause"] = True
@@ -847,17 +903,17 @@ class Crawler:
                 self.persist()
                 break
             except ModelServiceError as error:
-                # An unavailable shared model is not evidence that this article
-                # is invalid. Stop this run instead of exhausting the whole queue.
+                # Shared service failures do not invalidate an article.
+                # Outer recovery waits without exhausting the whole queue.
                 if stage=='preflight':report['preflight_deferred']+=1
                 candidate['service_failures']=candidate.get('service_failures',0)+1
                 self.state['pending'][identity]=candidate
                 self.state['records'][identity]={'status':'pending','reason':str(error),'at':now()}
-                report['service_pause']=True
+                report.update(service_pause=True,service_retryable=error.retryable,service_item=identity)
                 report['errors'].append({'url':candidate['url'],'reason':str(error),'phase':stage,'reason_code':'model_service_error'})
                 outcome(identity,'deferred','model_service_error')
                 self.persist()
-                log('Ollama暂停',str(error)+'；本轮停止模型处理，已完成结果保留')
+                log('Ollama批次暂缓',str(error)+'；本批停止，外层按配置等待恢复，已完成结果保留')
                 break
             except (ValueError, KeyError, httpx.HTTPError, FetchError, OSError) as error:
                 if stage=='fetch':self.capture_access()
@@ -905,6 +961,8 @@ class Crawler:
         if report['retry_paused_ids']:
             log('条件等待汇总',f"{len(report['retry_paused_ids'])}条证据/相关处理条件未变，暂缓重复提炼或超长下载；不消耗文档和模型额度；可用--force --resume明确重试")
         report['model_usage']={k:round(v-usage_before.get(k,0),3) for k,v in getattr(self.model,'usage',{}).items()}
+        report['model_usage_by_purpose']={name:{k:round(v-purpose_before.get(name,{}).get(k,0),3) for k,v in usage.items()}
+            for name,usage in getattr(self.model,'usage_by_purpose',{}).items()}
         if report['source_paused_ids']:
             log('来源暂缓',f"保留{len(report['source_paused_ids'])}条，其中首次访问确认{report['source_policy_probes']}条，其余不占文档/Qwen额度；均不累计文章失败 | {report['source_paused_hosts']}")
         from raw_cleanup import cleanup_transients
@@ -941,6 +999,33 @@ class Crawler:
                 self._progress = None
                 self._save_counter = None
 
+    def recover_model_service(self, batch, recovery):
+        """Wait cooperatively. Healthy /tags permits real work; it does not prove inference works."""
+        cfg=self.cfg.ollama
+        if not cfg.service_auto_recover or not batch.get('service_retryable',True):
+            return False
+        while recovery['consecutive'] < cfg.service_recovery_max_attempts:
+            self.pause_checkpoint()
+            recovery['consecutive']+=1;recovery['checks']+=1
+            if self._progress:self._progress.set_activity('等待Ollama恢复（任务未完成）')
+            log('Ollama等待',f"{cfg.service_recovery_interval_seconds}秒后检查 | "
+                f"连续恢复轮次{recovery['consecutive']}/{cfg.service_recovery_max_attempts}；候选与缓存保留，可安全暂停")
+            self.persist()
+            if self.control:self.control.wait(cfg.service_recovery_interval_seconds)
+            else:
+                for _ in range(cfg.service_recovery_interval_seconds):
+                    self.pause_checkpoint();time.sleep(1)
+            self.pause_checkpoint()
+            try:self.model.check()
+            except ModelServiceError as error:
+                log('Ollama仍不可用',str(error))
+                if not error.retryable:return False
+            else:
+                log('Ollama恢复检查','模型列表通过；下一批重试实际任务，连续故障次数暂不清零')
+                return True
+        log('Ollama恢复上限','连续恢复次数达到配置上限；任务未完成，保留队列和缓存，退出码2')
+        return False
+
     def _collect(self, resume=False, reprocess=False, force=False, one_batch=False):
         """Drain the active scope; optionally continue a finite historical search plan."""
         baseline_ids = set(self.dataset.rows)
@@ -951,6 +1036,8 @@ class Crawler:
         totals = {key:0 for key in ["searched", "found", "considered", "downloaded", "raw_deleted", "saved", "skipped", "model_calls", "model_cache_hits",'screen_calls_avoided','transaction_recovered','preflight_checked','preflight_passed','preflight_rejected','preflight_deferred','deferred_stopped','source_policy_probes','retry_reactivated']}
         started = now()
         first = True;discover_again=False;last_discovery=None;last_direct=None;last_search=None
+        recovery={'consecutive':0,'checks':0,'resumptions':0}
+        exit_reason='queue_drained_or_review_pending' 
         while first or discover_again or any(identity not in seen for identity in self.active_pending()):
             self.pause_checkpoint()
             number = len(batches) + 1
@@ -963,6 +1050,9 @@ class Crawler:
             if "direct_discovery" in batch:last_direct=batch["direct_discovery"]
             if "search_discovery" in batch:last_search=batch["search_discovery"]
             batches.append(batch)
+            from efficiency_metrics import record_batch
+            try:record_batch(self.root,batch,number,getattr(self.control,'run_id',None))
+            except OSError:log('效率日志暂缓','统计文件暂未写入；采集与证据保存继续')
             for key in totals:
                 totals[key] += batch[key]
             attempted = set(batch["attempted_ids"])
@@ -970,7 +1060,21 @@ class Crawler:
             seen.update(batch.get('source_paused_ids',[]))
             seen.update(batch.get('retry_paused_ids',[]))
             if batch.get('service_pause'):
+                identity=batch.get('service_item')
+                if identity:seen.discard(identity)
+                if not one_batch and self.recover_model_service(batch,recovery):
+                    recovery['resumptions']+=1
+                    planning=identity is None
+                    if planning:
+                        channel=self._discovery_channels.get('search',{})
+                        if channel.get('pause_reason')=='model_service_unavailable':
+                            self._discovery_channels.pop('search',None)
+                            if self.control:self.control.progress['channels']=deepcopy(self._discovery_channels)
+                    first=False;discover_again=planning
+                    continue
+                exit_reason='model_service_unavailable'
                 break
+            recovery['consecutive']=0
             if not one_batch and batch["budget_kind"] == "calls":
                 identity = batch["budget_item"]
                 used = continuations.get(identity, 0)
@@ -989,15 +1093,21 @@ class Crawler:
             if self.control:self.control.progress['continuations']=dict(continuations)
             first = False
             if one_batch:
+                exit_reason='one_batch_requested'
                 break
             # A malfunctioning worker must not cause an endless outer loop.
             if not attempted and batch["pending"] and any(identity not in seen for identity in self.active_pending()):
                 log("停止", "本批没有处理进展，已保留队列")
+                exit_reason='no_progress'
                 break
             if (not resume and not reprocess and self.cfg.search.complete_history and last_discovery
                     and not last_discovery.get("complete",True) and not last_discovery.get("paused")
-                    and not any(i not in seen for i in self.active_pending())):
+                    and (not any(i not in seen for i in self.active_pending())
+                         or (self.cfg.collection.discovery_interval_batches
+                             and number % self.cfg.collection.discovery_interval_batches == 0))):
                 discover_again=True
+                if any(i not in seen for i in self.active_pending()):
+                    log('发现轮询','队列尚未耗尽，按配置先发现新候选；完成或暂停的渠道不重放')
         remaining = set(self.active_pending())
         projection=self.projection.flush(force=True)
         deferred = len(remaining & seen)
@@ -1013,7 +1123,9 @@ class Crawler:
             batches=len(batches), pending=len(remaining), deferred=deferred, unprocessed=unprocessed,
             total_records=len(self.dataset.rows), errors=[error for batch in batches for error in batch["errors"]],
             budget_pause=any(batch["budget_pause"] for batch in batches), budget_continuations=continuations,
-            service_pause=any(batch.get('service_pause',False) for batch in batches),
+            service_pause=bool(batches[-1].get('service_pause',False)),
+            service_interruptions=sum(bool(b.get('service_pause')) for b in batches),
+            service_recovery=dict(recovery),exit_reason=exit_reason,
             attempted_ids=list(dict.fromkeys(identity for batch in batches for identity in batch["attempted_ids"])),
             batch_reports=batches, one_batch=one_batch)
         report.update(inactive_pending=len(self.state["pending"])-len(remaining),discovery_incomplete=discovery_incomplete,
@@ -1099,7 +1211,9 @@ def controlled_collection(cfg,args):
     with session as control:
         if control:
             for key,value in control.options.items():setattr(args,key,value)
+        log('初始化','正在读取历史JSON、队列和缓存；完成后开始采集，已有数据保留')
         crawler=Crawler(cfg)
+        log('初始化',f'已载入{len(crawler.dataset.rows)}篇去重记录，历史队列{len(crawler.state["pending"])}条')
         if control:crawler.attach_control(control)
         try:
             if args.retry_deferred:
@@ -1124,8 +1238,12 @@ def controlled_collection(cfg,args):
                 print(json.dumps(crawler.model.check(),ensure_ascii=False));return 0
             while True:
                 control.check()
-                crawler.collect(args.resume,args.reprocess_saved,args.force,one_batch=args.once)
+                report=crawler.collect(args.resume,args.reprocess_saved,args.force,one_batch=args.once)
                 control.check()
+                if report.get('service_pause'):
+                    control.status='failed'
+                    log('任务未完成','模型服务尚未恢复；断点和缓存已保留，修复服务后运行main.py，退出码2')
+                    return 2
                 if cfg.collection.mode!='realtime' or args.once or args.resume or args.reprocess_saved:return 0
                 control.reset_round()
                 log('等待',f'{cfg.collection.poll_interval_seconds}秒后开始下一轮，可运行pause_crawler.py暂停')

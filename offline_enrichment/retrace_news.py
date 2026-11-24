@@ -52,6 +52,9 @@ Do not revise publication dates, title, summary or tickers. No other entities, n
 Arrays can be empty. At most three industry mentions, three industry impacts and one market scope. Different taxonomies can describe the same sector; prefer the offered dataset-reference taxonomy when applicable.
 Example: one bank's earnings or logo announcement -> market_scope=[], scope_evidence=[], industry_impacts=[];
 its banking industry can still be a mention. The bank is not the whole US market.
+Judge scope and dictionary selection by the meaning of this document, not a keyword checklist.
+An industry demand statement need not say industry; national statistics need not repeat U.S.
+Explain the affected group and causal transmission. Company-only events remain company-only.
 Keep evidence and mechanisms concise. JSON only. /no_think'''
 
 
@@ -63,7 +66,11 @@ def validate_config(cfg):
     allowed={'markets','expected_unique_articles','output','dictionary_directory','active_standards','candidate_limit',
         'ollama_url','model','num_ctx','num_predict','timeout_seconds','service_attempts','semantic_repair_attempts',
         'min_confidence','refetch_originals','chunk_characters','checkpoint_every','export_every'}
-    if set(cfg)!=allowed:raise ValueError('unknown_or_missing_retrace_config_fields')
+    if set(cfg)-{'grounding_policy','semantic_anchor_count'}!=allowed:raise ValueError('unknown_or_missing_retrace_config_fields')
+    from semantic_grounding import check_policy
+    check_policy(cfg.get('grounding_policy','lexical_v1'))
+    anchors=cfg.get('semantic_anchor_count',0)
+    if type(anchors) is not int or not 0<=anchors<=11:raise ValueError('invalid_semantic_anchor_count')
     if not cfg['markets'] or not set(cfg['markets']) <= {'US','GLOBAL'}:raise ValueError('invalid_input_markets')
     for key,low,high in [('expected_unique_articles',1,1000000),('candidate_limit',1,32),('num_ctx',2048,65536),
             ('num_predict',256,4096),('timeout_seconds',1,600),('service_attempts',1,3),('semantic_repair_attempts',0,1),
@@ -75,7 +82,7 @@ def validate_config(cfg):
     return cfg
 
 
-def schema(keys=None,source=None):
+def schema(keys=None,source=None,policy='lexical_v1'):
     mention = {'type':'object','properties':{
         'industry_key':{'type':'string'},'name':{'type':'string','maxLength':100},
         'basis':{'enum':['explicit','inferred']},'quote':{'type':'string','maxLength':180}},
@@ -105,14 +112,14 @@ def schema(keys=None,source=None):
         props['industries']['maxItems']=0;props['industry_impacts']['maxItems']=0
     article={'type':'object','properties':props,'required':list(props),'additionalProperties':False}
     if source is not None:
-        constrain_market_schema(article,source,claim)
+        constrain_market_schema(article,source,claim,policy)
         choices=quote_candidates(source,180)
         if choices:
             props['impact_scope_evidence']['items']['properties']['quote']={'enum':choices}
             mention['properties']['quote']={'enum':choices}
             impact['properties']['quote']={'enum':choices}
             from market_scope import industry_scope_candidate
-            scope_choices=[q for q in choices if industry_scope_candidate(q)]
+            scope_choices=choices if policy=='semantic_evidence_v2' else [q for q in choices if industry_scope_candidate(q)]
             if scope_choices:
                 impact['properties']['industry_scope_quote']={'enum':scope_choices}
             else:
@@ -201,7 +208,7 @@ def source_for(root, row, audit, cfg, sources):
     return row['主要内容'],trace,None
 
 
-def validate_result(value, row, source, offered, dictionary, basis, threshold):
+def validate_result(value, row, source, offered, dictionary, basis, threshold,policy='lexical_v1'):
     keys={'source_id','impact_scope','impact_scope_evidence','market_scope','scope_evidence','industries','industry_impacts'}
     if not isinstance(value,dict) or set(value)!=keys or value['source_id']!=row['source_id']:
         raise ValueError('article_response_identity_or_fields_invalid')
@@ -211,8 +218,8 @@ def validate_result(value, row, source, offered, dictionary, basis, threshold):
     for item in value['industries']:
         if (not isinstance(item,dict) or item.get('industry_key') not in allowed
                 or not item.get('quote') or normalized(item['quote']) not in normalized(source)
-                or not dictionary.selection_valid(item['industry_key'],item.get('name'))
-                or not dictionary.evidence_matches(item['industry_key'],item['quote'])):
+                or (policy!='semantic_evidence_v2' and (not dictionary.selection_valid(item['industry_key'],item.get('name'))
+                or not dictionary.evidence_matches(item['industry_key'],item['quote'])))):
             flags.append('industry_mention_unverified');continue
         industries.append(item)
         if item['basis']=='explicit' and normalized(item['name']).casefold() not in normalized(item['quote']).casefold():
@@ -232,9 +239,9 @@ def validate_result(value, row, source, offered, dictionary, basis, threshold):
         claims.append(item)
     note=dict(value,content=row['主要内容'],securities=[],events=[],industries=industries,
         industry_impacts=impacts,scope_evidence=claims,relation_quality_flags=flags)
-    note=ground_relations(note,source)
-    note=dictionary.ground(note,source,offered,threshold)
-    note=ground_market(note,source,basis,threshold)
+    note=ground_relations(note,source,policy=policy,minimum=threshold)
+    note=dictionary.ground(note,source,offered,threshold,policy) if policy!='lexical_v1' else dictionary.ground(note,source,offered,threshold)
+    note=ground_market(note,source,basis,threshold,policy)
     for item in note['industries']:
         item.update(evidence_basis=basis,original_evidence_verified=basis.startswith('original_article'),
             original_evidence_quote=item['quote'] if basis.startswith('original_article') else None,
@@ -245,7 +252,8 @@ def validate_result(value, row, source, offered, dictionary, basis, threshold):
             summary_evidence_quote=item['quote'] if normalized(item['quote']) in normalized(row['主要内容']) else None)
         # Industry-wide quote is necessary, not just a company business classification.
         from offline_enrichment.industry_batch import scope_evidence
-        ok=scope_evidence(item.get('industry_scope_quote') or '') and (item.get('confidence') or 0)>=threshold
+        from semantic_grounding import scope_claim
+        ok=(bool(scope_claim(note,'industry',source,threshold)) if policy=='semantic_evidence_v2' else scope_evidence(item.get('industry_scope_quote') or '')) and (item.get('confidence') or 0)>=threshold
         item['industry_scope_status']='automated_evidence_gate_passed_not_human_reviewed' if ok else 'not_approved'
         item['propagation_approved']=ok
     from classification_projection import ground_classification
@@ -288,7 +296,7 @@ class LocalQwen:
         for attempt in range(self.cfg['service_attempts']):
             try:
                 response=self.client.post('/api/chat',json={'model':self.cfg['model'],'stream':False,'think':False,
-                    'keep_alive':'10m','format':schema([r['key'] for r in payload['articles'][0]['industry_dictionary_candidates']],payload['articles'][0]['TEXT']),'messages':[{'role':'system','content':PROMPT},
+                    'keep_alive':'10m','format':schema([r['key'] for r in payload['articles'][0]['industry_dictionary_candidates']],payload['articles'][0]['TEXT'],self.cfg.get('grounding_policy','lexical_v1')),'messages':[{'role':'system','content':PROMPT},
                     {'role':'user','content':json.dumps(payload,ensure_ascii=False)}],
                     'options':{'temperature':0,'seed':42,'num_ctx':self.cfg['num_ctx'],'num_predict':self.cfg['num_predict']}})
                 response.raise_for_status();body=response.json()
@@ -321,12 +329,17 @@ def publish(root,out,jobs,cfg,revision):
             audit['title_origin']='retrace_verified_source_heading'
         row['时间信息']=dict(row.get('时间信息',{}),feature_available_at=result['feature_available_at'],
             availability_basis='retrospective_retrace_current_inference_not_historical_PIT')
+        if cfg.get('grounding_policy')=='semantic_evidence_v2':
+            from news_details import attach_audit_details
+            row=attach_audit_details(row,audit)
         audit.update(record_hash=digest(row),feature_available_at=result['feature_available_at'],commit_verified_at=result['feature_available_at'])
         proof=load(out/'evidence'/(sid+'.json'))
         proof.update(derived_from_record_hash=proof['record_hash'],record_hash=digest(row),title=row.get('title'))
         adapted_proof=out/'adapted/evidence'/(sid+'.json');dump(adapted_proof,proof)
         audit['evidence_pack']={'path':'adapted/evidence/'+sid+'.json','sha256':sha(adapted_proof),'schema_version':VERSION}
         dump(out/'adapted/data/US'/(sid+'.json'),row);dump(out/'adapted/audit'/(sid+'.json'),audit)
+        if cfg.get('grounding_policy')=='semantic_evidence_v2' and audit.get('canonical_market')=='GLOBAL':
+            dump(out/'adapted/data/GLOBAL'/(sid+'.json'),row)
         records.append(('US',row,audit))
     tables=project(records);pa,pq=arrow();directory=out/'structured';directory.mkdir(exist_ok=True)
     for name,sc in schemas().items():
@@ -434,11 +447,12 @@ def main():
                 result={'source_id':sid,'status':'completed','source_record_hash':digest(row),'source_trace':trace,
                     'fingerprint':fingerprint,'old_audit':audit_pin,'model_digest':model.revision,'model':cfg['model'],
                     'prompt_version':digest(PROMPT.encode('utf-8')),'code_version':code_version(),'responses':[]}
-                notes=[];offset=0
+                notes=[];offset=0;candidate_keys=set()
                 try:
                     while offset<len(source):
                         end=source_cut(source,offset,min(len(source),offset+cfg['chunk_characters']))
-                        chunk=source[offset:end];offered=dictionary.candidates(chunk,cfg['candidate_limit'],cfg['active_standards'],headline=row.get('title') or '')
+                        chunk=source[offset:end];offered=dictionary.candidates(chunk,cfg['candidate_limit'],cfg['active_standards'],headline=row.get('title') or '',semantic_anchor_count=cfg.get('semantic_anchor_count',0) if cfg.get('grounding_policy')=='semantic_evidence_v2' else 0)
+                        candidate_keys.update(r['key'] for r in offered)
                         payload={'articles':[{'source_id':sid,'TEXT':chunk,'industry_dictionary_candidates':offered}]}
                         while tokens(PROMPT+json.dumps(payload,ensure_ascii=False))+cfg['num_predict']+500>cfg['num_ctx']:
                             if end-offset<300:raise ValueError('fixed_metadata_exceeds_context')
@@ -446,12 +460,12 @@ def main():
                             chunk=source[offset:end];payload['articles'][0]['TEXT']=chunk
                         values,meta=model.infer(payload);meta['selection']=deepcopy(values);result['responses'].append(meta)
                         if len(values)!=1:raise ValueError('batch_article_count_mismatch')
-                        note=validate_result(values[0],row,chunk,offered,dictionary,basis,cfg['min_confidence'])
+                        note=validate_result(values[0],row,chunk,offered,dictionary,basis,cfg['min_confidence'],cfg.get('grounding_policy','lexical_v1'))
                         if note['relation_quality_flags'] and cfg.get('semantic_repair_attempts',0):
                             repair=dict(payload,repair_instruction='Some optional claims failed source grounding. Copy only literal substrings of TEXT. Never equate a company with its whole market or industry. Omit every unsupported claim; arrays may be empty.')
                             values,meta=model.infer(repair);meta['selection']=deepcopy(values);result['responses'].append(meta)
                             if len(values)!=1:raise ValueError('repair_article_count_mismatch')
-                            note=validate_result(values[0],row,chunk,offered,dictionary,basis,cfg['min_confidence'])
+                            note=validate_result(values[0],row,chunk,offered,dictionary,basis,cfg['min_confidence'],cfg.get('grounding_policy','lexical_v1'))
                         notes.append(note)
                         offset=end
                     merged=merge_notes(notes)
@@ -461,13 +475,15 @@ def main():
                 inferred=max((r['llm_inferred_at'] for r in result['responses']),default=None)
                 audit=dict(old,**merged)
                 audit.update(source_id=sid,url=row['url'],record_hash=digest(row),model=cfg['model'],model_digest=model.revision,
+                    canonical_market='GLOBAL' if any(i['market']=='GLOBAL' for i in job['inputs']) else 'US',
                     prompt_version=result['prompt_version'],code_version=result['code_version'],llm_inferred_at=inferred,
                     market_scope_version=VERSION,analysis_basis=basis,retrace_source_record_hash=digest(row),
                     source_body_hash=digest(source.encode('utf-8')),content_hash=digest(normalized(source).encode('utf-8')),
                     raw_sha256=trace.get('raw_sha256') if page else None,
                     source_verification='original_body_or_publication_revalidated' if page else 'stored_summary_only_original_unavailable',
                     industry_dictionary={'schema_version':dictionary.manifest['schema_version'],'sha256':dictionary.sha256,
-                        'version':dictionary.manifest['version'],'selection_method':'qwen_source_retrace'},
+                        'version':dictionary.manifest['version'],'selection_method':'qwen_source_retrace',
+                        'candidate_keys':sorted(candidate_keys),'grounding_policy':cfg.get('grounding_policy','lexical_v1')},
                     schema_version='1.1',extraction_logic_version='source-retrace-replacement-2',
                     classification_contract='dictionary-scope-replacement-1',
                     extracted_at=now())

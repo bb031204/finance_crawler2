@@ -65,14 +65,21 @@ def evidence_signature(root,candidate,previous=None):
 
 def retry_condition(root,candidate,cfg,model,kind,previous=None):
     previous=previous or {}
+    # Orchestration settings must not unlock old deterministic failures.
+    model_settings=cfg.ollama.model_dump()
+    for key in ('service_auto_recover','service_recovery_interval_seconds','service_recovery_max_attempts'):
+        model_settings.pop(key,None)
     evidence=evidence_signature(root,candidate,previous.get('evidence'))
-    if kind=='oversize':
+    if kind=='work_budget':
+        policy=[cfg.collection.max_read_chunks_per_article,cfg.collection.max_model_calls_per_article,
+                model_settings,getattr(model,'prompt_version',None),getattr(model,'extraction_fingerprint',None)]
+    elif kind=='oversize':
         policy=[cfg.fetch.max_text_chars,source_parser_version(),
                 cfg.search.sec_edgar.include_exhibits,cfg.search.sec_edgar.max_exhibits_per_filing]
     else:
         from market_relations import extraction_fingerprint
         policy=[getattr(model,'extraction_fingerprint',None) or extraction_fingerprint(),
-                getattr(model,'prompt_version',None),cfg.ollama.model_dump(),
+                getattr(model,'prompt_version',None),model_settings,
                 getattr(model,'model_digest',None) or previous.get('model_digest'),cfg.monitoring.model_dump()]
     value=dict(kind=kind,evidence=evidence,model_digest=getattr(model,'model_digest',None) or previous.get('model_digest'))
     value['fingerprint']=digest([candidate['url'],kind,evidence,policy])

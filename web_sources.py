@@ -3,7 +3,7 @@ import json
 import os
 import re
 from datetime import datetime, timedelta, timezone, date
-from urllib.parse import urlsplit, urljoin, quote
+from urllib.parse import urlsplit, urljoin, quote, parse_qs
 from lxml import html as lh, etree
 import httpx
 from finance_agent.core import digest, now
@@ -120,6 +120,7 @@ def usable_page_cache(page,url,sec=None):
     if not isinstance(page,dict) or not isinstance(page.get('text'),str) or not page['text'].strip():return False
     linked=canonical(page.get('url',''))==canonical(url) or page.get('request_url')==canonical(url)
     if not linked:return False
+    if eia_article_url(url) and page.get('publisher_binding')!='eia_today_in_energy_v1':return False
     # Older versioned caches may contain unrelated cards matched by a title prefix.
     if page.get('article_binding_version') is not None and page.get('article_binding_version',0)<4:return False
     if page.get('sec_filing_date') and page.get('document_url'):
@@ -128,9 +129,32 @@ def usable_page_cache(page,url,sec=None):
     return not any(unrelated_payload_path(line.partition('=')[0]) for line in page.get('date_context','').splitlines())
 
 
+def eia_article_url(url):
+    part=urlsplit(url)
+    return ((part.hostname or '').lower() in {'eia.gov','www.eia.gov'}
+            and part.path=='/todayinenergy/detail.php'
+            and len(parse_qs(part.query).get('id',[]))==1
+            and parse_qs(part.query)['id'][0].isdigit())
+
+
 def read_html(raw, url, use_crawl4ai=True, content_type=""):
     text = re.sub(r"^\s*<\?xml[^>]*\?>", "", decode_html(raw, content_type), count=1, flags=re.I)
     tree = lh.fromstring(text)
+    publisher_binding=None;publisher_date=None
+    if eia_article_url(url):
+        # This publisher places a logo h1 ahead of its actual article heading.
+        # Bind the date only to the single detail container, not sidebar dates.
+        articles=tree.xpath("//*[contains(concat(' ',normalize-space(@class),' '),' tie-article ')][h1]")
+        if len(articles)==1:
+            article=articles[0]
+            dates=article.xpath("./span[contains(concat(' ',normalize-space(@class),' '),' date ')]")
+            if len(dates)==1:
+                value=' '.join(dates[0].itertext()).strip()
+                if re.fullmatch(r'[A-Za-z]+\s+\d{1,2},?\s+\d{4}',value):
+                    publisher_date=value
+            article.set('itemprop','articleBody')
+            publisher_binding='eia_today_in_energy_v1'
+            text=lh.tostring(tree,encoding='unicode')
     hidden_headers=0
     host=(urlsplit(url).hostname or '').lower()
     if (host=='sec.gov' or host.endswith('.sec.gov')) and '/Archives/edgar/' in urlsplit(url).path:
@@ -156,6 +180,7 @@ def read_html(raw, url, use_crawl4ai=True, content_type=""):
     embedded = []
     descriptions = []
     clues = []
+    if publisher_date:clues.append('datePublished='+publisher_date)
     for meta in tree.xpath("//meta[@content]"):
         name = meta.get("name") or meta.get("property") or meta.get("itemprop") or ""
         if re.search(r"date|time|publish", name, re.I):
@@ -197,7 +222,7 @@ def read_html(raw, url, use_crawl4ai=True, content_type=""):
     for match in list(re.finditer(r"\d{4}[-/年]\d{1,2}[-/月]\d{1,2}日?(?:[ T]\d{1,2}:\d{2}(?::\d{2})?)?", original_visible[:1800]))[:3]:
         clues.append(original_visible[max(0, match.start()-30):match.end()+30])
     cleaning = "lxml"
-    if use_crawl4ai:
+    if use_crawl4ai and not publisher_binding:
         try:
             from crawl4ai.content_scraping_strategy import LXMLWebScrapingStrategy
             result = LXMLWebScrapingStrategy().scrap(url, text, word_count_threshold=1,
@@ -232,7 +257,8 @@ def read_html(raw, url, use_crawl4ai=True, content_type=""):
     date_context = "\n".join(dict.fromkeys(clues))[:1050]
     return {"title": title, "source_title":source_title,'title_origin':title_origin,"text": combined, "date_context": date_context, "cleaning": cleaning,
         'removed_inline_xbrl_headers':hidden_headers,
-        'article_binding_version':4,'article_binding':'matched_payload' if primary else 'visible_only'}
+        'article_binding_version':4,'article_binding':'matched_payload' if primary else 'visible_only',
+        **({'publisher_binding':publisher_binding} if publisher_binding else {})}
 
 
 class Sources:
@@ -363,23 +389,43 @@ class Sources:
                 if item.get("url") and self.allowed(item["url"], market) and (not scope or any((urlsplit(item["url"]).hostname or "")==d or (urlsplit(item["url"]).hostname or "").endswith("."+d) for d in scope))]
 
     def rss(self, market, limit):
-        results = []
+        groups = []
+        failures = 0
         for feed in self.cfg.search.rss_feeds:
             if not self.allowed(feed, market):
                 continue
-            raw, _ = self.http.get(feed, allowed=self.domains(market) or None, excluded=self.cfg.search.exclude_domains)
-            tree = etree.fromstring(raw, parser=etree.XMLParser(resolve_entities=False, no_network=True))
+            if callable(getattr(self,'pause_check',None)):self.pause_check()
+            try:
+                raw, _ = self.http.get(feed, allowed=self.domains(market) or None, excluded=self.cfg.search.exclude_domains)
+                tree = etree.fromstring(raw, parser=etree.XMLParser(resolve_entities=False, no_network=True))
+            except (FetchError, httpx.HTTPError, etree.XMLSyntaxError, ValueError) as error:
+                failures += 1
+                log('RSS来源暂缓',f"{urlsplit(feed).hostname} | {type(error).__name__} | 继续其他订阅")
+                continue
+            rows=[]
             for item in tree.xpath("//*[local-name()='item' or local-name()='entry']"):
                 def text(name):
                     return "".join(item.xpath("./*[local-name()='"+name+"']//text()")).strip()
-                links = item.xpath("./*[local-name()='link']/@href")
+                links = item.xpath("./*[local-name()='link'][not(@rel) or @rel='alternate']/@href")
                 url = links[0] if links else text("link")
+                url = urljoin(feed,url) if url else ''
                 if url and self.allowed(url, market):
-                    results.append({"url": self.candidate_url(url), "title": text("title"),
+                    rows.append({"url": self.candidate_url(url), "title": text("title"),
                                     "snippet": (text("description") or text("summary"))[:900], "origin_market": market})
-            if len(results) >= limit:
-                break
-        return results[:limit]
+                if len(rows)>=limit:break
+            groups.append(rows)
+        if failures and not groups:raise ValueError('所有允许的RSS来源本次读取失败，保留断点后重试')
+        # A busy first feed must not starve the other sources. Article dates
+        # remain hints until the normal source-publication validation passes.
+        results=[];seen=set()
+        for index in range(max(map(len,groups),default=0)):
+            for rows in groups:
+                if index>=len(rows):continue
+                row=rows[index]
+                if row['url'] in seen:continue
+                seen.add(row['url']);results.append(row)
+                if len(results)>=limit:return results
+        return results
 
     def page_from_bytes(self, raw, url, origin_market, content_type="text/html", title="",title_is_source=True):
         listing_title=title.strip() if isinstance(title,str) else ''

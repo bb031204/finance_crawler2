@@ -30,12 +30,30 @@ def trim_routine_sentences(text):
 
 
 
-def validate_summary_quality(text,language):
+# The prompt still targets 200-350 Chinese characters / 120-190 English words.
+# Those are soft targets: a factual summary somewhat over them is accepted
+# (downstream FinBERT reads up to 512 tokens). Only a hard ceiling triggers a
+# repair, because two failed attempts discard the whole article.
+SOFT_LIMITS={'zh':(380,900),'en':(200,1800)}
+HARD_LIMITS={'zh':(600,1500),'en':(320,2700)}
+
+
+def summary_length(text,language):
+    """Return (units, visible_chars); units are Han characters (zh) or words (en)."""
     visible=len(re.sub(r'\s+','',text))
-    if language=='zh':
-        too_long=len(re.findall(r'[\u4e00-\u9fff]',text))>380 or visible>900
-    else:
-        too_long=len(re.findall(r"\b[\w]+(?:[-'][\w]+)*\b",text))>200 or visible>1800
+    units=len(re.findall(r'[\u4e00-\u9fff]',text)) if language=='zh' else len(re.findall(r"\b[\w]+(?:[-'][\w]+)*\b",text))
+    return units,visible
+
+
+def over_soft_length(text,language):
+    units,visible=summary_length(text,language);limit,chars=SOFT_LIMITS['zh' if language=='zh' else 'en']
+    return units>limit or visible>chars
+
+
+def validate_summary_quality(text,language):
+    units,visible=summary_length(text,language)
+    limit,chars=HARD_LIMITS['zh' if language=='zh' else 'en']
+    too_long=units>limit or visible>chars
     match=EMPTY_EVALUATION.search(text)
     issues=[]
     if match:issues.append('含营销或空泛评价“'+match[0]+'”')

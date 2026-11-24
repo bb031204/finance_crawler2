@@ -10,7 +10,7 @@ import httpx
 from test_simple_crawler import config,FakeQwen,FakeSources,candidate
 from simple_crawler import Crawler
 from finance_agent.core import dump,digest,now
-from record_files import Dataset,source_id,FIELDS
+from record_files import Dataset,source_id,FIELDS,TITLE_FIELDS
 from record_time import with_time_information
 from record_quality import prepare_record_audit,finalize_record
 from analysis_metadata import public_analysis
@@ -118,7 +118,7 @@ class MarketInterfaceTests(unittest.TestCase):
     def test_commit_sets_verified_availability_and_version(self):
         ds,_,_,row,_,_,_=self.commit('GLOBAL')
         audit=json.loads((self.root/'.runtime/simple/audit'/(row['source_id']+'.json')).read_text())
-        self.assertEqual(set(row),FIELDS);self.assertEqual(audit['record_hash'],digest(row))
+        self.assertEqual(set(row),TITLE_FIELDS);self.assertEqual(audit['record_hash'],digest(row))
         self.assertGreaterEqual(row['时间信息']['feature_available_at'],audit['extracted_at'])
         self.assertEqual(row['时间信息']['feature_available_at'],audit['commit_verified_at'])
         self.assertTrue(audit['extraction_version']);self.assertEqual(len(ds.replicas[row['source_id']]),3)

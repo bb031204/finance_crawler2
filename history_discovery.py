@@ -8,6 +8,7 @@ from finance_agent.core import digest,now
 from finance_agent.progress import log,short
 from qwen_agent import COVERAGE_PROMPT,ModelBudget,ModelServiceError,LEGACY_COVERAGE_PROMPT,PLANNING_SCOPE_VERSION
 from record_files import source_id
+from search_rotation import rotating_domains
 
 VERSION="year_balanced_v2"
 
@@ -46,7 +47,7 @@ def historical_jobs(cfg,start,end):
     def refinement_key(job):
         domains=cfg.search.market_domains.get(job['market'],[]) if cfg.search.website_mode=='restricted' else []
         allowed=[d for d in domains if not any(d==x or d.endswith('.'+x) for x in cfg.search.exclude_domains)]
-        target=[allowed[job['source_turn']%len(allowed)]] if allowed and cfg.search.rotate_sources else allowed
+        target=rotating_domains(allowed,job['source_turn'],cfg.search.domains_per_query,cfg.search.rotate_sources)
         return (job['market'],tuple(job['range']),job['direction'],tuple(target))
     requested={refinement_key(job) for job in base}
     for turn in range(1,cfg.search.history_refinement_passes):
@@ -114,7 +115,7 @@ def broad_historical_discover(crawler,report,start,end):
         allowed=[d for d in crawler.sources.domains(market) if not any(d==x or d.endswith("."+x) for x in cfg.search.exclude_domains)]
         domains=allowed
         if job["phase"]=="window" and allowed and cfg.search.rotate_sources:
-            domains=[allowed[job["source_turn"]%len(allowed)]]
+            domains=rotating_domains(allowed,job['source_turn'],cfg.search.domains_per_query)
         group=(directions.index(direction)//2)*2;plan_key=str(group)
         http_attempt=False
         try:
@@ -130,6 +131,8 @@ def broad_historical_discover(crawler,report,start,end):
                     if not hasattr(crawler.model,"plan"):raise
                     progress["plans"][plan_key]=[]
                     log("规划回退","组合规划未通过，按当前行业/市场单独重规划："+short(error,100))
+            from retrieval_guard import repair_cached_pair
+            progress['plans'][plan_key]=repair_cached_pair(progress['plans'][plan_key],direction,market,cfg.monitoring,progress,index)
             choices=[r["query"] for r in progress["plans"][plan_key] if r["market"]==market and r["direction"]==direction][:2]
             if not choices and hasattr(crawler.model,"plan"):
                 single=cfg.monitoring.model_copy(update={"markets":[market],"directions":[direction]})
@@ -180,6 +183,16 @@ def broad_historical_discover(crawler,report,start,end):
             raise
         except (ValueError,httpx.HTTPError,ModelBudget) as error:
             message=short(error,220);old=progress["failed"].get(key,{})
+            if any(code in message for code in ['HTTP 432','HTTP 433']):
+                # Account limits do not prove that a historical query is invalid.
+                progress['failed'][key]={'attempts':old.get('attempts',0),'stage':stage,'reason':message,
+                    'blocked_by':'search_quota_exceeded','at':now()}
+                progress['active']={'index':index,'stage':stage}
+                info.update(paused=True,pause_reason='search_quota_exceeded')
+                report['errors'].append({'phase':'discovery','url':None,'year':job['year'],'reason':message})
+                if http_attempt:stats['failures']=stats.get('failures',0)+1
+                log('搜索额度暂停',message+'；Tavily套餐/按量用量上限，需确认账户额度或合法密钥；保留当前查询，SEC等其他渠道继续')
+                crawler.persist();break
             progress["failed"][key]={"attempts":old.get("attempts",0)+1,"stage":stage,"reason":message,"at":now()}
             report["errors"].append({"phase":"discovery","url":None,"year":job["year"],"reason":message})
             errors_in_row+=1;retried.add(key);progress["active"]=None

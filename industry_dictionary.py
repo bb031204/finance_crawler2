@@ -75,8 +75,10 @@ class IndustryDictionary:
     def evidence_matches(self,key,quote):
         return self.selection_valid(key,quote)
 
-    def candidates(self,source,limit=12,standards=None,headline=''):
+    def candidates(self,source,limit=12,standards=None,headline='',semantic_anchor_count=0):
         if isinstance(limit,bool) or not isinstance(limit,int) or not 1<=limit<=32:raise ValueError('Invalid dictionary candidate limit')
+        if type(semantic_anchor_count) is not int or not 0<=semantic_anchor_count<=11:raise ValueError('Invalid semantic anchor count')
+        source=self.retrieval_text(source);headline=self.retrieval_text(headline)
         tokens=words(source)-GENERIC;title=words(headline)-GENERIC;scored=[]
         allowed=[r for r in self.rows if standards is None or r['industry_standard'] in standards]
         termsets={r['key']:words(r['name']+' '+' '.join(r.get('aliases',[])))-GENERIC for r in allowed}
@@ -87,8 +89,14 @@ class IndustryDictionary:
             score=sum(1+math.log((1+len(allowed))/(1+frequency[t])) for t in overlap)/math.sqrt(max(1,len(terms)))
             score+=sum(4*(1+math.log((1+len(allowed))/(1+frequency[t]))) for t in title & terms)
             if overlap:scored.append((-score,row['key'],row))
+        # Broad dictionary anchors allow semantic selection even without lexical overlap.
+        # They only offer choices; no article code, scope or stock relationship is approved here.
+        anchors=sorted((r for r in allowed if r['industry_standard']=='SP500-SECTOR'),key=lambda r:r['key'])[:min(semantic_anchor_count,limit)]
+        anchor_keys={r['key'] for r in anchors}
+        chosen=[r for _,_,r in self.balanced([v for v in scored if v[2]['key'] not in anchor_keys],limit-len(anchors),standards)]
+        chosen+=anchors
         return [{'key':r['key'],'name':r['name'],'standard':r['industry_standard'],
-                 'membership_basis':r['membership_basis']} for _,_,r in self.balanced(scored,limit,standards)]
+                 'membership_basis':r['membership_basis']} for r in chosen]
 
     @staticmethod
     def balanced(scored,limit,standards):
@@ -101,8 +109,24 @@ class IndustryDictionary:
                 if groups[s] and len(selected)<limit:selected.append(groups[s].pop(0))
         return selected
 
-    def ground(self,note,source,candidates,minimum=.75):
+    def retrieval_text(self,value):
+        """Pinned recall hints only; never article evidence or code assignments."""
+        filename='retrieval_hints.json'
+        if filename not in self.manifest.get('files',{}):return value
+        direct=self.directory/filename
+        if not direct.exists():
+            matches=list(self.directory.glob('*'+filename))
+            if len(matches)!=1:raise ValueError('Missing embedded industry retrieval hints')
+            direct=matches[0]
+        if hashlib.sha256(direct.read_bytes()).hexdigest()!=self.manifest['files'][filename]:raise ValueError('Retrieval hints changed')
+        hints=parse_json(direct.read_text(encoding='utf-8'))
+        return value+' '+' '.join(row['terms'] for row in hints['hints'] if re.search(row['pattern'],value,re.I))
+
+    def ground(self,note,source,candidates,minimum=.75,policy='lexical_v1'):
         """Publish only validated selections; old labels are kept in separate raw/audit snapshots."""
+        from semantic_grounding import SEMANTIC,check_policy,scope_claim
+        check_policy(policy)
+        semantic=scope_claim(note,'industry',source,minimum) if policy==SEMANTIC else None
         allowed={r['key'] for r in candidates};flags=list(note.get('relation_quality_flags',[]));impacts=[]
         summary=note.get('content','')
         for original in note.get('industry_impacts',[]):
@@ -111,12 +135,12 @@ class IndustryDictionary:
                 impacts.append(item);continue  # explicitly unresolved, never guessed by Python
             if key not in allowed or key not in self.by_key:
                 flags.append('industry_dictionary_key_not_offered');continue
-            if not self.selection_valid(key,item.get('industry_name_original')):
+            if not self.selection_valid(key,item.get('industry_name_original')) and not semantic:
                 flags.append('industry_dictionary_name_code_conflict');continue
             quote=item.get('quote');score=item.get('confidence')
             if not isinstance(quote,str) or len(compact(quote))<8 or compact(quote) not in compact(source):
                 flags.append('industry_dictionary_quote_unverified');continue
-            if not self.evidence_matches(key,quote):
+            if not self.evidence_matches(key,quote) and not semantic:
                 flags.append('industry_dictionary_code_quote_conflict');continue
             scope_quote=item.get('industry_scope_quote')
             if not isinstance(scope_quote,str) or len(compact(scope_quote))<8 or compact(scope_quote) not in compact(source):
@@ -132,17 +156,18 @@ class IndustryDictionary:
                 summary_evidence_quote=quote if compact(quote) in compact(summary) else None,
                 industry_scope_status='candidate_not_human_approved')
             from market_scope import industry_scope_candidate
-            approved=industry_scope_candidate(scope_quote) and score>=minimum
+            approved=(bool(semantic) if policy==SEMANTIC else industry_scope_candidate(scope_quote)) and score>=minimum
             item.update(propagation_approved=approved,
                 industry_scope_status='automated_evidence_gate_passed_not_human_reviewed' if approved else 'not_approved')
+            if policy==SEMANTIC:item.update(grounding_policy=policy,scope_judgment=dict(semantic) if semantic else None)
             impacts.append(item)
         note['industry_impacts']=impacts
         topics=[]
         for original in note.get('industries',[]):
             item=dict(original);key=item.get('industry_key')
-            if (key is not None and key in allowed and self.selection_valid(key,item.get('name'))
+            if (key is not None and key in allowed and (self.selection_valid(key,item.get('name')) or policy==SEMANTIC)
                     and item.get('quote') and compact(item['quote']) in compact(source)
-                    and self.evidence_matches(key,item['quote'])):
+                    and (self.evidence_matches(key,item['quote']) or policy==SEMANTIC)):
                 row=self.by_key[key]
                 item.update(industry_standard=row['industry_standard'],industry_version=row['industry_version'],
                     industry_code=row['industry_code'],industry_name_standard=row['name'],dictionary_sha256=self.sha256,
@@ -161,5 +186,6 @@ class IndustryDictionary:
         note['relation_quality_flags']=sorted(set(flags))
         note['industry_dictionary']={'schema_version':SCHEMA,'version':self.manifest['version'],'sha256':self.sha256,
             'source_snapshot':self.manifest.get('source_url'),'candidate_keys':sorted(allowed),
-            'selection_method':'qwen_same_content_request','confidence_basis':'model_self_report_not_calibrated'}
+            'selection_method':'qwen_same_content_request','grounding_policy':policy,
+            'confidence_basis':'model_self_report_not_calibrated'}
         return note

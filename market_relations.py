@@ -27,7 +27,7 @@ EXTRACTION_DEPENDENCIES = (
     'qwen_agent.py', 'market_relations.py', 'interface_schema.py',
     'market_scope.py', 'record_quality.py', 'security_grounding.py', 'analysis_metadata.py',
     'numeric_qualifiers.py', 'summary_quality.py', 'financial_noise.py',
-    'date_evidence.py', 'record_time.py', 'finance_agent/core.py', 'industry_dictionary.py',
+    'date_evidence.py', 'record_time.py', 'finance_agent/core.py', 'industry_dictionary.py','semantic_grounding.py',
 )
 
 
@@ -43,7 +43,7 @@ def extraction_fingerprint(root=None):
     return digest({name:digest((root/name).read_bytes()) for name in EXTRACTION_DEPENDENCIES})
 
 
-def ground_relations(note, source, raw_entities=None):
+def ground_relations(note, source, raw_entities=None, policy='lexical_v1',minimum=.75):
     """Invalid optional relations are omitted, with machine-readable reasons."""
     from record_quality import compact
     from security_grounding import name_pattern
@@ -101,8 +101,10 @@ def ground_relations(note, source, raw_entities=None):
                 if re.search(driver,impact['mechanism'],re.I) and not re.search(driver,impact['quote']+' '+(impact.get('industry_scope_quote') or ''),re.I):
                     from market_scope import industry_scope_candidate
                     scope_quote=impact.get('industry_scope_quote') or ''
+                    from semantic_grounding import SEMANTIC,scope_claim
+                    semantic=policy==SEMANTIC and scope_claim(note,'industry',source,minimum)
                     if (not impact.get('industry_key') or not scope_quote or compact(scope_quote) not in compact(source)
-                            or not industry_scope_candidate(scope_quote)):
+                            or (not industry_scope_candidate(scope_quote) and not semantic)):
                         raise ValueError('mechanism_driver')
                     flags.append('industry_mechanism_semantic_not_literal_driver')
             if impact['event_index'] is not None:
@@ -114,11 +116,11 @@ def ground_relations(note, source, raw_entities=None):
                 flags.append('industry_rejection_'+str(exc))
     note.update(entity_details=entities,events=events,industry_impacts=impacts,relation_quality_flags=sorted(set(flags)))
     from market_scope import ground_market
-    return ground_market(note,source)
+    return ground_market(note,source,minimum=minimum,policy=policy)
 
 
-def preserve_relations(final, notes, source):
-    events=[]; impacts=[]; entities=[]; flags=[]; claims=[]
+def preserve_relations(final, notes, source,policy='lexical_v1',minimum=.75):
+    events=[]; impacts=[]; entities=[]; flags=[]; claims=[]; general_claims=[]
     for note in notes:
         mapping={}
         for i,event in enumerate(note.get('events',[])):
@@ -132,13 +134,20 @@ def preserve_relations(final, notes, source):
             if item not in entities:entities.append(item)
         for claim in note.get('scope_evidence',[]):
             if claim not in claims:claims.append(claim)
+        for claim in note.get('impact_scope_evidence',[]):
+            if claim not in general_claims:general_claims.append(claim)
         flags.extend(note.get('relation_quality_flags',[]))
     chosen={}
     for claim in claims:
         key=claim['scope']
         if key not in chosen or claim['confidence']>chosen[key]['confidence']:chosen[key]=claim
-    final.update(market_scope=sorted(chosen),scope_evidence=[chosen[k] for k in sorted(chosen)],events=events,industry_impacts=impacts,relation_quality_flags=flags)
-    return ground_relations(final,source,entities)
+    scope_claims=[]
+    for scope in ('company','industry','market'):
+        valid=[r for r in general_claims if r.get('scope')==scope and isinstance(r.get('quote'),str)
+               and normalized_content_hash(r['quote']) and re.sub(r'\s+',' ',r['quote']).strip() in re.sub(r'\s+',' ',source)]
+        if valid:scope_claims.append(sorted(valid,key=lambda r:-(r.get('confidence') or 0))[0])
+    final.update(impact_scope_evidence=scope_claims,market_scope=sorted(chosen),scope_evidence=[chosen[k] for k in sorted(chosen)],events=events,industry_impacts=impacts,relation_quality_flags=flags)
+    return ground_relations(final,source,entities,policy=policy,minimum=minimum)
 
 
 def relation_audit(note, page, row, model):
@@ -150,6 +159,7 @@ def relation_audit(note, page, row, model):
         prompt_version=active_prompt_version,content_hash=normalized_content_hash(page['text']),
         source_type=page.get('source_type') or ('sec' if 'sec.gov/' in row['url'] else 'web'),
         entity_details=note.get('entity_details',[]),events=note.get('events',[]),
+        impact_scope_evidence=note.get('impact_scope_evidence',[]),classification_contract=note.get('classification_contract'),
         market_scope=note.get('market_scope',[]),scope_evidence=note.get('scope_evidence',[]),market_scope_version='market-proof-1',
         industry_impacts=note.get('industry_impacts',[]),industry_dictionary=note.get('industry_dictionary'),relation_quality_flags=note.get('relation_quality_flags',[]),
         event_cluster_id=None,extraction_version=digest([row['source_id'],normalized_content_hash(page['text']),

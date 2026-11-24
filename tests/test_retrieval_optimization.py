@@ -237,6 +237,8 @@ class RetrievalOptimizationTests(unittest.TestCase):
 
     def test_implicit_new_defaults_keep_legacy_pause_fingerprint(self):
         before=self.cfg.model_dump(mode='json');before['search'].pop('history_refinement_passes')
+        for key in ('service_auto_recover','service_recovery_interval_seconds','service_recovery_max_attempts'):
+            before['ollama'].pop(key)
         self.assertEqual(control_config_digest(self.cfg),digest(before))
         self.cfg.search.history_refinement_passes=3
         self.assertNotEqual(control_config_digest(self.cfg),digest(before))

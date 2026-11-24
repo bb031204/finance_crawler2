@@ -1,4 +1,4 @@
-﻿# 金融市场信息采集
+# 金融市场信息采集
 
 项目位于 `D:\financial_data_project2`，使用现有 `finance_crawler` 环境、本机 Ollama 和 `qwen3:8b`。Crawl4AI处理HTML正文，PDF先恢复文字，Qwen完成相关性、日期核验和有界摘要；股票代码只能来自证据。Qwen不预测股票收益率，采集器不改全局Conda、Clash Verge或TUN。
 
@@ -105,7 +105,7 @@ structured/manifest.json
 
 SEC默认读取主文档及同一accession中的EX-99/EX-13类文字附件，按财报/业绩等描述优先，每次最多3份。附件URL、类型、哈希、正文区间和超限未读清单放内部审计；公开日期统一绑定申报索引。选中的附件下载失败时整条待处理，主文档和附件共同受下载字节/正文长度预算约束。可在search.sec_edgar下设置include_exhibits（默认true）、max_exhibits_per_filing（默认3）。旧主文档缓存需重新获取，已保存历史JSON沿用只读规则。
 
-Ollama网络、超时、408/429和5xx按原请求退避重试，默认最多3次、间隔1/2秒，Retry-After等待上限30秒；实际推理请求计入原有批次额度。ollama.service_max_attempts和service_retry_base_seconds可调整。服务重试耗尽时保留候选/缓存并暂停本轮模型处理，服务恢复后再次运行main.py续跑；服务故障不累计文章校验失败次数。输出格式/证据错误仍使用原有一次修正。
+Ollama网络、超时、408/429和5xx按原请求退避重试，默认最多3次、间隔1/2秒，Retry-After等待上限30秒；实际推理请求计入原有批次额度。ollama.service_max_attempts和service_retry_base_seconds可调整。服务重试耗尽时保留候选/缓存并暂停当前批次；普通自动批次默认按配置等待并恢复，服务故障不累计文章校验失败次数。输出格式/证据错误仍使用原有一次修正。
 
 ## 关系与时间接口
 
@@ -199,3 +199,39 @@ python validate_market_interface.py --snapshot # 只读目录中正式JSON，隔
 ## 2026-11-18 分类整体替换修复
 
 新版不再合并旧行业/范围标签，使用字典代码回填标准名称并重判三类范围。正式新批次为 `20261118_144829_US_GLOBAL_v5`，全量进度以活跃任务指针为准。详见 [保存规则与验收](NEWS_CLASSIFICATION_REPLACEMENT_20261118.md)。
+
+
+## 2026-11-19 新闻直存协议更新
+
+采集时直接保存字典行业、影响范围与证据，新增第12字段 `market_information`；兼容旧字段版本。下一次采集、导出与补采计划见 [使用说明](NEWS_INLINE_JSON_AND_USAGE_20261119.md)。旧文档固定11字段描述由此更新覆盖。
+
+
+## 2026-11-20 语义筛选与字典分类补充
+
+已将固定关键词否决调整为Qwen语义判断和证据回放，并准备旧库独立v6配置。操作和边界见 [语义映射说明](SEMANTIC_MAPPING_20261120.md)。未启动全库重审、采集或训练。
+
+
+## 2026-11-21 美股来源扩充与采集优化
+
+新增21个候选来源；本机入口检查后默认启用16个，US范围34→50。来源小组轮转、双片文章省略重复筛选、RSS容错与公平读取，以及EIA历史文章标题/日期/正文绑定已落实。旧新闻及生产暂停状态保留。说明见 [US_SOURCES_AND_COLLECTION_20261121.md](US_SOURCES_AND_COLLECTION_20261121.md)。
+
+
+2026-11-21第二轮：新增69条有来源的SEC参考分类；修复首次发现时间、JSON/审计一致性和导出清单变化检查。详见[映射及采集复核说明](D:/finance/model/StockMixer+llm/StockMixer/docs/MAPPING_CRAWLER_RECHECK_20261121_ROUND2.md)。本轮未启动采集、retrace或训练。
+
+
+## 过程文件整理（2026-11-22）
+
+旧的重复验证副本和一次性实施脚本已归档并清理。归档：`archive/maintenance_cleanup_20261122_033004.zip`；清单与结果：`logs/efficiency_cleanup_plan.json`、`logs/efficiency_cleanup_result.json`。正式采集入口仍为main.py、resume_crawler.py、pause_crawler.py，设置仍在config.yaml。tests中的可重复回归源码保留；只删除一个依赖已归档验证快照的过程性检查。
+
+最新待启用版本仍可使用[新增速度优化说明](logs/20261122_news_speed/新增速度优化说明.md)。其验证目录已缩为切换清单所需的最小更新包；完整验证副本和过程源码在上述ZIP内。本次未安装新版本、未停止或恢复采集、未修改正式新闻与证据。
+
+
+## Ollama故障自动恢复（2026-11-24）
+
+普通main.py/resume_crawler.py在同一请求重试3次仍失败后，保存断点，每30秒检查服务，恢复后继续实际任务和兼容分片缓存，不重放已提交搜索。等待可用pause_crawler.py或Ctrl+C安全暂停。
+
+现有ollama组配置：service_auto_recover=true、service_recovery_interval_seconds=30、service_recovery_max_attempts=60。连续最多60轮；纯等待约30分钟，另加模型请求、检查和保存耗时。模型列表通过不等于生成正常，因此仅列表检查通过不会清零连续次数；正常完成一批才重置。
+
+禁用恢复、--once、400等不可恢复错误、缺失模型或恢复达到上限时，保留任务，退出码2，控制状态failed。latest_run.json记录exit_reason、service_recovery、service_interruptions；已恢复的历史故障不再使最终service_pause为true。待复核和来源暂缓不会为凑完成而无限重试。
+
+这次退出后运行python main.py即可从已有队列及搜索/目录断点继续；无需--force或重新retrace。已人工暂停则仍运行python resume_crawler.py。此次修复不自动启动整轮采集。

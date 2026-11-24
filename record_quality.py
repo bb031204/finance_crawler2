@@ -73,6 +73,9 @@ def prepare_record_audit(root, row, note, page, candidate, model, market, paths=
         audit['source_cleaning']={'removed_nonvisible_inline_xbrl_headers':page['removed_inline_xbrl_headers']}
     from market_relations import relation_audit
     audit.update(relation_audit(note,page,row,model))
+    if 'market_information' in row:
+        from news_details import validate_audit_details
+        validate_audit_details(row,audit)
     from market_scope import evidence_pack
     evidence_pack(row,audit,page['text'])  # reject broken quotes before the formal JSON transaction
     return audit

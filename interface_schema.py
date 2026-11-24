@@ -4,7 +4,7 @@ from datetime import datetime,timezone
 from pydantic import BaseModel,ConfigDict,Field
 
 SCHEMA_VERSION='1.1'
-EXTRACTION_VERSION='market-relations-1'
+EXTRACTION_VERSION='market-relations-3-semantic'
 EVENT_TYPES=('earnings','guidance','corporate_action','product_business','regulation_policy',
     'monetary_fiscal','macro_economy','industry_supply_demand','market_structure','risk_incident','other','unknown')
 EventType=Literal['earnings','guidance','corporate_action','product_business','regulation_policy',
@@ -26,9 +26,12 @@ class DataInterfaceConfig(Strict):
     directory:str='structured'
     export_every_records:int=Field(default=50,ge=1,le=10000)
     export_interval_seconds:int=Field(default=300,ge=10,le=3600)
+    compact_transaction_journal:bool=False
 
 
 class IndustryDictionaryConfig(Strict):
+    grounding_policy:Literal['lexical_v1','semantic_evidence_v2']='lexical_v1'
+    semantic_anchor_count:int=Field(default=0,ge=0,le=11)
     min_confidence:float=Field(default=.75,ge=.5,le=1)
     enabled: bool = False
     directory: str = 'industry_data'
@@ -37,6 +40,9 @@ class IndustryDictionaryConfig(Strict):
 
 
 class MarketInformationConfig(Strict):
+    inline_json_details:bool=True
+    ready_export_base_retrace:str|None=None
+    ready_export_root:str='data_enriched/ready_exports'
     scope_min_confidence:float=Field(default=0.75,ge=0.75,le=1)
     multi_label_scope:Literal[True]=True
     allowed_scopes:list[Literal['company','industry','market']]=Field(default_factory=lambda:['company','industry','market'],min_length=1)
@@ -83,7 +89,15 @@ class IndustryImpactNote(Strict):
     quote:str=Field(min_length=1,max_length=180)
 
 
+class ImpactScopeEvidence(Strict):
+    scope:Literal['company','industry','market']
+    quote:str=Field(min_length=8,max_length=180)
+    rationale:str=Field(min_length=8,max_length=300)
+    confidence:float=Field(ge=0,le=1)
+
+
 def public_schema_version(row):
+    if 'market_information' in row:return 'public-market-information-12-v1'
     if 'title' in row and '股票实体' in row:return 'public-title-11'
     if 'title' in row:return 'legacy-title-time-8' if '时间信息' in row else 'legacy-title-7'
     if '股票实体' in row:return 'legacy-analysis-10'

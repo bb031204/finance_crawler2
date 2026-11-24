@@ -1,0 +1,13 @@
+source: data_enriched/retraced/20261118_144829_US_GLOBAL_v5/structured
+output_root: data_enriched/coverage_plans
+datasets:
+  NASDAQ: {start: '2013-01-02', end: '2017-12-08'}
+  NYSE: {start: '2013-01-02', end: '2017-12-08'}
+  SP500: {start: '2016-01-04', end: '2022-05-25'}
+monthly_candidate_targets: {market: 8, industry: 16}
+# 候选规划目标，不是训练门槛，不保证每月有相应数量的独立有效事件。
+official_archives:
+  - https://www.federalreserve.gov/monetarypolicy/fomchistorical{year}.htm
+  - https://www.bls.gov/bls/news-release/
+  - https://www.bea.gov/news/archive
+# 禁止把当时未公开的FOMC逐字稿/Tealbook按会议日期回填。

@@ -12,7 +12,8 @@ from analysis_metadata import ANALYSIS_FIELDS, validate_public_analysis, upgrade
 LEGACY_FIELDS = {"source_id", "url", "时间", "分类", "关键词", "主要内容"}
 TIMED_FIELDS = LEGACY_FIELDS | {"时间信息"}
 LEGACY_ANALYSIS_FIELDS = TIMED_FIELDS | ANALYSIS_FIELDS
-FIELDS = LEGACY_ANALYSIS_FIELDS | {"title"}
+TITLE_FIELDS = LEGACY_ANALYSIS_FIELDS | {"title"}
+FIELDS = TITLE_FIELDS | {'market_information'}
 MARKETS = ["CN", "US", "GLOBAL"]
 
 
@@ -59,7 +60,8 @@ def record_name(row, industry):
 
 
 class Dataset:
-    def __init__(self, root, directory):
+    def __init__(self, root, directory,compact_journal=False):
+        self.compact_journal=compact_journal
         self.root = root.resolve()
         self.directory = bounded(self.root / directory, self.root)
         if (self.root/'.runtime/replica_repair/outbox.json').exists():
@@ -107,7 +109,7 @@ class Dataset:
 
     @staticmethod
     def validate(market, row):
-        if market not in MARKETS or set(row) not in (LEGACY_FIELDS,TIMED_FIELDS,LEGACY_ANALYSIS_FIELDS,FIELDS,
+        if market not in MARKETS or set(row) not in (LEGACY_FIELDS,TIMED_FIELDS,LEGACY_ANALYSIS_FIELDS,TITLE_FIELDS,FIELDS,
                 LEGACY_FIELDS|{'title'},TIMED_FIELDS|{'title'}):
             raise ValueError("正式记录必须属于CN/US/GLOBAL，字段须符合当前或旧版格式")
         if not isinstance(row["source_id"], str) or not row["source_id"]:
@@ -117,6 +119,9 @@ class Dataset:
         original_time(row["时间"])
         if "时间信息" in row:validate_time_information(row)
         if ANALYSIS_FIELDS <= set(row):validate_public_analysis(row)
+        if 'market_information' in row:
+            from news_details import validate_details
+            validate_details(row)
 
     def ensure_dirs(self):
         for market in MARKETS:
@@ -136,6 +141,10 @@ class Dataset:
             if path.exists() and json.loads(path.read_text(encoding="utf-8"))["source_id"] != row["source_id"]:
                 raise ValueError("同名文件对应不同记录，拒绝覆盖")
         return path
+
+    def _write_journal(self,operation):
+        if self.compact_journal:dump(self.outbox,operation,compact=True)
+        else:dump(self.outbox,operation)
 
     def _complete(self, operation):
         if operation.get("action")=="quarantine":return self._complete_quarantine(operation)
@@ -184,7 +193,7 @@ class Dataset:
                 audit_update.update(commit_verified_at=stamp,feature_available_at=stamp,record_hash=digest(row),
                     extraction_version=digest([audit_update.get('extraction_version'),stamp]))
                 operation['commit_finalized']=True
-                dump(self.outbox,operation)
+                self._write_journal(operation)
                 return self._complete(operation)
             if audit_update.get('schema_version')=='1.1':
                 dump(self.root/'.runtime/simple/parquet_retry.json',dict(status='pending',source_id=row['source_id'],at=audit_update.get('commit_verified_at'),rebuild_from='formal_json_and_matching_sidecars'))
@@ -214,7 +223,7 @@ class Dataset:
         market,row=self.rows[identity]
         operation={"action":"quarantine","market":market,"row":row,"reason":reason,
             "paths":[str(p.relative_to(self.root)) for p in self.replicas[identity].values()]}
-        dump(self.outbox,operation);target=self._complete(operation)
+        self._write_journal(operation);target=self._complete(operation)
         for mapping in [self.rows,self.paths,self.replicas,self.industries]:mapping.pop(identity,None)
         return target
 
@@ -234,7 +243,7 @@ class Dataset:
             "previous":[str(path.relative_to(self.root)) for path in previous]}
         if audit_update is not None:
             operation["audit_update"] = dict(audit_update,record_paths=[str(path.relative_to(self.root)) for path in targets.values()])
-        dump(self.outbox,operation)
+        self._write_journal(operation)
         self._complete(operation)
         self.rows[row["source_id"]] = (market,row)
         self.paths[row["source_id"]] = targets[market]
@@ -245,7 +254,7 @@ class Dataset:
     def recover_pending(self):
         if not self.outbox.exists():return False
         previous=self.recovery_count
-        self.__init__(self.root,str(self.directory.relative_to(self.root)))
+        self.__init__(self.root,str(self.directory.relative_to(self.root)),compact_journal=self.compact_journal)
         self.recovery_count+=previous
         return True
 

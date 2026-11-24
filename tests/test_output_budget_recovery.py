@@ -54,7 +54,7 @@ class OutputBudgetRecoveryTests(unittest.TestCase):
 
     def test_long_body_repair_keeps_the_existing_word_limit(self):
         def response(payload,attempt):
-            note=content(' '.join(['Operating']*210)) if attempt==1 else content()
+            note=content(' '.join(['Operating']*330)) if attempt==1 else content()
             return {'done_reason':'stop','message':{'content':json.dumps(note)}}
         model,requests=self.model(response)
         def check(note):validate_summary_quality(note['content'],'en');return note

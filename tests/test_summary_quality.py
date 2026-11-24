@@ -33,14 +33,21 @@ class SummaryQualityTests(unittest.TestCase):
         validate_summary_quality('公司与客户签署2亿元采购合同，付款条件为验收后30天内支付。','zh')
 
     def test_overlong_summary_requests_repair_instead_of_truncation(self):
-        text=' '.join(['Operating']*201)
+        text=' '.join(['Operating']*321)
         with self.assertRaises(ValueError):validate_summary_quality(text,'en')
-        self.assertEqual(len(text.split()),201)
-        with self.assertRaises(ValueError):validate_summary_quality('营收增长'*100,'zh')
+        self.assertEqual(len(text.split()),321)
+        with self.assertRaises(ValueError):validate_summary_quality('营收增长'*160,'zh')
+
+    def test_soft_length_overrun_is_accepted_not_repaired(self):
+        from summary_quality import over_soft_length
+        text=' '.join(['Operating']*250)
+        validate_summary_quality(text,'en');self.assertTrue(over_soft_length(text,'en'))
+        validate_summary_quality('营收增长'*110,'zh');self.assertTrue(over_soft_length('营收增长'*110,'zh'))
+        self.assertFalse(over_soft_length(' '.join(['Operating']*150),'en'))
 
     def test_one_repair_reports_both_noise_and_length(self):
         with self.assertRaises(ValueError) as error:
-            validate_summary_quality('A trailblazing company. '+' '.join(['Operating']*201),'en')
+            validate_summary_quality('A trailblazing company. '+' '.join(['Operating']*321),'en')
         self.assertIn('trailblazing',str(error.exception));self.assertIn('偏长',str(error.exception))
 
     def test_missing_generated_calendar_dates_leave_no_fragments(self):

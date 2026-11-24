@@ -81,7 +81,9 @@ class PublicHTTP:
                 else:raise FetchError("blocked","本轮该主机已返回访问限制")
             if robots and self.cfg.respect_robots:
                 self.check_robots(url,allowed=allowed,excluded=excluded,headers=headers)
-            time.sleep(max(0,1-(time.monotonic()-self.last.get(origin,0))))
+            # Default one request per second per origin; a standalone tool may set a
+            # smaller interval within the host's published limit (SEC: 10/s).
+            time.sleep(max(0,getattr(self,'min_interval_seconds',1.0)-(time.monotonic()-self.last.get(origin,0))))
             self.last[origin]=time.monotonic()
             try:
                 with self.client.stream("GET",url,headers=headers) as r:

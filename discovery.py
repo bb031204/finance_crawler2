@@ -7,6 +7,7 @@ from finance_agent.core import digest
 from finance_agent.progress import log, short
 from qwen_agent import COVERAGE_PROMPT, ModelBudget, ModelServiceError, OutputError, LEGACY_COVERAGE_PROMPT, PLANNING_SCOPE_VERSION
 from record_files import source_id
+from search_rotation import rotating_domains
 
 
 def date_windows(start, end, days):
@@ -57,7 +58,8 @@ def broad_discover(crawler, report, start, end):
         if cfg.search.website_mode == "restricted" and not domains:
             log("搜索跳过", market + "全部来源均被排除")
             progress["cursor"] = position+1; crawler.persist(); continue
-        target = [domains[(pair_index//len(markets)+turn//len(windows))%len(domains)]] if domains and cfg.search.rotate_sources else domains
+        target = rotating_domains(domains,pair_index//len(markets)+turn//len(windows),
+                                  cfg.search.domains_per_query,cfg.search.rotate_sources)
         group_start = (pair_index//len(markets)//2)*2
         if group_start not in plans:
             group = directions[group_start:group_start+2]

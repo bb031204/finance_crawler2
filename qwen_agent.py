@@ -1,5 +1,7 @@
 """Qwen owns relevance, classification, dates, keywords and paragraph summaries."""
 import json
+from throughput_policy import check_article_budget,compact_schema
+from copy import deepcopy
 import re
 import time
 from typing import Literal,Annotated
@@ -17,7 +19,7 @@ from search_topics import english_direction_hint
 from numeric_qualifiers import validate_numeric_qualifiers,validate_numeric_evidence,NUMERIC_EVIDENCE_VERSION
 from summary_quality import validate_summary_quality
 from financial_noise import trim_financial_noise
-from interface_schema import EventNote,IndustryImpactNote,MarketScopeEvidence,EntityType,EntityRole,SCHEMA_VERSION,EXTRACTION_VERSION
+from interface_schema import EventNote,IndustryImpactNote,MarketScopeEvidence,ImpactScopeEvidence,EntityType,EntityRole,SCHEMA_VERSION,EXTRACTION_VERSION
 from market_relations import ground_relations,preserve_relations,prompt_version,normalized_content_hash
 
 from pathlib import Path
@@ -114,7 +116,7 @@ class Publication(Strict):
 
 class ContentNote(Strict):
     useful: bool
-    market: str
+    market: Literal['CN','US','GLOBAL']
     category: str = Field(max_length=64)
     industry: str = Field(min_length=1,max_length=64)
     securities: list[Security] = Field(max_length=32)
@@ -125,6 +127,7 @@ class ContentNote(Strict):
     reason: str = Field(max_length=200)
     market_scope: list[Literal['US_EQUITY','NASDAQ_LISTED','NYSE_LISTED']] = Field(default_factory=list,max_length=3)
     scope_evidence: list[MarketScopeEvidence] = Field(default_factory=list,max_length=3)
+    impact_scope_evidence: list[ImpactScopeEvidence] = Field(default_factory=list,max_length=3)
     events: list[EventNote] = Field(default_factory=list,max_length=3)
     industry_impacts: list[IndustryImpactNote] = Field(default_factory=list,max_length=3)
 
@@ -298,6 +301,9 @@ def preserve_precision(final, source_notes):
 
 
 def normalize_query(value, monitoring):
+    from retrieval_guard import project_context_leak
+    if project_context_leak(value,monitoring):
+        raise ValueError('检索词混入项目处理用途；只搜索来源金融事实、行业变化或有归属观点')
     explicit = str(monitoring.model_dump())
     def year(match):
         return match[0] if match.group(1) in explicit else ""
@@ -374,6 +380,8 @@ class Qwen:
         self.code_version=code_version()
         self.extraction_fingerprint=extraction_fingerprint()
         self.industry_dictionary=None
+        self.grounding_policy=getattr(industry_settings,'grounding_policy','lexical_v1')
+        self.industry_semantic_anchor_count=getattr(industry_settings,'semantic_anchor_count',0) if self.grounding_policy=='semantic_evidence_v2' else 0
         self.industry_candidate_limit=12
         if industry_settings is not None and industry_settings.enabled:
             from industry_dictionary import IndustryDictionary
@@ -385,8 +393,9 @@ class Qwen:
             self.extraction_fingerprint=digest([self.extraction_fingerprint,self.industry_dictionary.sha256])
             self.industry_dictionary_policy=(Path(root)/'prompts/industry_dictionary.md').read_text(encoding='utf-8')
             self.prompt_version=digest([self.prompt_version,self.industry_dictionary.sha256,self.industry_dictionary_policy])
-        self.extraction_fingerprint=digest([self.extraction_fingerprint,market_min_confidence,getattr(self,'industry_min_confidence',.75)])
+        self.extraction_fingerprint=digest([self.extraction_fingerprint,market_min_confidence,getattr(self,'industry_min_confidence',.75),self.grounding_policy,self.industry_semantic_anchor_count])
         self.usage={'requests':0,'prompt_tokens':0,'completion_tokens':0,'seconds':0.0}
+        self.usage_by_purpose={}
         self.inferred_by_source={}
         self.query_limit = query_limit
         self.http = http or httpx.Client(base_url=cfg.base_url, timeout=cfg.timeout_seconds, trust_env=False)
@@ -415,6 +424,7 @@ class Qwen:
             inference=method=='POST'
             if inference and self.calls>=self.cfg.max_calls_per_cycle:
                 raise ModelBudget('本轮Qwen调用达到上限，已保存任务，下次续处理')
+            if inference:check_article_budget(self)
             if inference:self.calls+=1
             retry_after=0
             try:
@@ -456,6 +466,7 @@ class Qwen:
                    "temperature": 0.0, "seed": 42}
         merging=schema is ContentNote and purpose=='段落合并'
         response_schema=schema.model_json_schema()
+        if schema is ContentNote:response_schema['properties']['impact_scope']['uniqueItems']=True
         dictionary=getattr(self,'industry_dictionary',None)
         if dictionary is not None and schema is ContentNote and not merging:
             offered=payload.get('industry_dictionary_candidates',[])
@@ -468,12 +479,41 @@ class Qwen:
             response_schema['$defs']['IndustryTopic'].setdefault('required',[]).append('industry_key')
             if not keys:response_schema['properties']['industry_impacts']['maxItems']=0
         if merging:
-            for field in ['securities','industries','impact_scope','events','industry_impacts','market_scope','scope_evidence']:response_schema['properties'][field]['maxItems']=0
+            for field in ['securities','industries','impact_scope','events','industry_impacts','market_scope','scope_evidence','impact_scope_evidence']:response_schema['properties'][field]['maxItems']=0
         elif schema is ContentNote and isinstance(payload.get('text'),str):
             from market_scope import constrain_market_schema
-            constrain_market_schema(response_schema,payload['text'],response_schema['$defs']['MarketScopeEvidence'])
+            from market_scope import quote_candidates
+            response_schema.setdefault('required',[]).append('impact_scope_evidence')
+            scope_quotes=quote_candidates(payload['text'],180)
+            if scope_quotes:
+                response_schema['$defs']['ImpactScopeEvidence']['properties']['quote']={'type':'string','enum':scope_quotes}
+                if dictionary is not None:
+                    from market_scope import industry_scope_candidate
+                    response_schema['$defs']['IndustryTopic']['properties']['quote']={'type':'string','enum':scope_quotes}
+                    response_schema['$defs']['IndustryImpactNote']['properties']['quote']={'type':'string','enum':scope_quotes}
+                    semantic=getattr(self,'grounding_policy','lexical_v1')=='semantic_evidence_v2'
+                    collective=scope_quotes if semantic else [quote for quote in scope_quotes if industry_scope_candidate(quote)]
+                    if collective:
+                        response_schema['$defs']['IndustryImpactNote']['properties']['industry_scope_quote']={'type':'string','enum':collective}
+                        original=response_schema['$defs']['IndustryImpactNote']
+                        variants=[]
+                        for candidate in payload.get('industry_dictionary_candidates',[]):
+                            key=candidate['key']
+                            matching=scope_quotes if semantic else [quote for quote in scope_quotes if dictionary.evidence_matches(key,quote)]
+                            if not matching:continue
+                            variant=deepcopy(original)
+                            variant['properties']['industry_key']={'type':'string','enum':[key]}
+                            variant['properties']['quote']={'type':'string','enum':matching}
+                            variants.append(variant)
+                        if variants:response_schema['$defs']['IndustryImpactNote']={'oneOf':variants}
+                        else:response_schema['properties']['industry_impacts']['maxItems']=0
+                    else:response_schema['properties']['industry_impacts']['maxItems']=0
+            constrain_market_schema(response_schema,payload['text'],response_schema['$defs']['MarketScopeEvidence'],getattr(self,'grounding_policy','lexical_v1'))
+            if getattr(self,'grounding_policy','lexical_v1')=='semantic_evidence_v2':
+                response_schema['required']=list(dict.fromkeys(response_schema.get('required',[])+['market_scope','scope_evidence','industry_impacts']))
+        if self.cfg.compact_schema_annotations:response_schema=compact_schema(response_schema)
         extraction_key=EXTRACTION_VERSION+('@semantic-v1:'+self.extraction_fingerprint if schema in {ContentNote,CompactNote} else '')
-        key = digest([extraction_key,SCHEMA_VERSION,VALIDATION_VERSION,SECURITY_VALIDATION_VERSION,self.model_digest, prompt, payload, response_schema, options])
+        key = digest([extraction_key,SCHEMA_VERSION,VALIDATION_VERSION,SECURITY_VALIDATION_VERSION,self.model_digest, prompt, payload, response_schema, options,self.cfg.max_repair_predict])
         cache = bounded(self.root / ".runtime/simple/model_cache" / (key + ".json"), self.root)
         def remember(stamp):
             if schema in {ContentNote,CompactNote} and payload.get('source_id'):
@@ -486,25 +526,17 @@ class Qwen:
         def parse(value):
             if merging:
                 value=dict(value)
-                for field in ['securities','industries','impact_scope','events','industry_impacts','market_scope','scope_evidence']:value[field]=[]
+                for field in ['securities','industries','impact_scope','events','industry_impacts','market_scope','scope_evidence','impact_scope_evidence']:value[field]=[]
             result = partial_parser(value) if partial_parser else schema.model_validate(value).model_dump()
             if dictionary is not None and schema is ContentNote and not merging:
-                allowed={r['key'] for r in payload.get('industry_dictionary_candidates',[])}
-                if any(item.get('industry_key') is not None and item['industry_key'] not in allowed for item in result.get('industries',[])):
-                    raise ValueError('行业分类须从当前字典候选选择，不能生成新代码')
-                for item in result.get('industries',[])+result.get('industry_impacts',[]):
-                    key=item.get('industry_key')
-                    if key and not dictionary.selection_valid(key,item.get('industry_name_original',item.get('name'))):
-                        raise ValueError('行业名称与所选代码含义不符：'+str(item.get('industry_name_original',item.get('name')))+' -> '+key+'；按候选name改正代码，无法对应则null')
-                    if key and not dictionary.evidence_matches(key,item.get('quote','')):
-                        raise ValueError('行业代码与引文缺少对应依据；选择与引文行业相符的代码，不确定则null或[]')
-                for item in result.get('industry_impacts',[]):
-                    if item.get('industry_key') is not None and item['industry_key'] not in allowed:
-                        raise ValueError('行业代码必须从当前字典候选选择，不能生成新代码')
-                    if item.get('industry_key') and item.get('confidence') is None:
-                        raise ValueError('已选择行业代码时须给出模型自评confidence；不确定则不建立行业影响')
-                    if item.get('industry_key') and (not isinstance(item.get('industry_scope_quote'),str) or len(item['industry_scope_quote'].strip())<8):
-                        raise ValueError('已选行业须提供逐字原文industry_scope_quote，支持事件影响行业或多家公司；公司简介不能替代')
+                # Optional relationship mistakes must not discard a valid summary.
+                # The same source/dictionary gates prune them and retain audit flags.
+                result=dictionary.ground(result,payload.get('text',''),payload.get('industry_dictionary_candidates',[]),
+                                         getattr(self,'industry_min_confidence',.75),getattr(self,'grounding_policy','lexical_v1'))
+                # Keep this stage in the model schema. Canonical metadata is
+                # restored once after relation validation of the full article.
+                for field,kind in (('industries',IndustryTopic),('industry_impacts',IndustryImpactNote)):
+                    result[field]=[{key:item[key] for key in kind.model_fields if key in item} for item in result.get(field,[])]
             result=validate(result) if validate else result
             if schema is ContentNote and isinstance(payload.get('text'),str):
                 source=re.sub(r'\s+',' ',payload['text']).strip()
@@ -518,6 +550,8 @@ class Qwen:
             try:
                 cached=json.loads(cache.read_text(encoding="utf-8"))
                 result = parse(cached['output'] if cached.get('cache_format')==2 else cached)
+                if schema is ContentNote and isinstance(cached.get('validation_flags'),list):
+                    result['relation_quality_flags']=sorted(set(result.get('relation_quality_flags',[])+cached['validation_flags']))
                 remember(cached.get('llm_inferred_at'))
                 self.cache_hits += 1
                 log("Qwen缓存", purpose)
@@ -534,13 +568,19 @@ class Qwen:
             raw = {}
             try:
                 response = self.service_request('POST',"/api/chat",purpose,json={"model": self.cfg.model, "think": False, "stream": False,
-                    "format": response_schema, "messages": messages, "options": options, "keep_alive": "5m"})
+                    "format": response_schema, "messages": messages, "options": options, "keep_alive": str(self.cfg.keep_alive_seconds)+"s"})
                 raw = response.json()
                 self.usage['requests']+=1
                 self.usage['seconds']+=time.perf_counter()-started
                 self.usage['prompt_tokens']+=raw.get('prompt_eval_count') or 0
                 self.usage['completion_tokens']+=raw.get('eval_count') or 0
+                purpose_usage=self.usage_by_purpose.setdefault(purpose,{'requests':0,'prompt_tokens':0,'completion_tokens':0,'seconds':0.0,'length_stops':0})
+                purpose_usage['requests']+=1
+                purpose_usage['prompt_tokens']+=raw.get('prompt_eval_count') or 0
+                purpose_usage['completion_tokens']+=raw.get('eval_count') or 0
+                purpose_usage['seconds']+=time.perf_counter()-started
                 if raw.get("done_reason") == "length":
+                    purpose_usage['length_stops']+=1
                     if raw.get('eval_count') is not None:
                         log('Qwen预算',f"完整JSON输出{raw['eval_count']}/{prediction_limit} token | 输入{raw.get('prompt_eval_count','未知')} token | 不接收残缺结果")
                     raise ValueError("模型输出被截断")
@@ -550,12 +590,18 @@ class Qwen:
                 cache_value={k:result[k] for k in schema.model_fields if k in result}
                 if schema is ContentNote and result.get('entity_details'):
                     cache_value['securities']=result['entity_details']
+                if schema is ContentNote:
+                    for field,kind in (('securities',Security),('industries',IndustryTopic),('industry_impacts',IndustryImpactNote),
+                                       ('events',EventNote),('scope_evidence',MarketScopeEvidence),('impact_scope_evidence',ImpactScopeEvidence)):
+                        cache_value[field]=[{key:item[key] for key in kind.model_fields if key in item} for item in cache_value.get(field,[])]
+                    cache_value['industries']=cache_value['industries'][:12]  # Impact-only mentions reconstruct from the retained impacts.
                 inferred_at=datetime.now(timezone.utc).isoformat()
                 remember(inferred_at)
-                dump(cache,dict(cache_format=2,source_id=payload.get('source_id'),llm_inferred_at=inferred_at,code_version=self.code_version,
+                dump(cache,dict(cache_format=2,validation_flags=result.get('relation_quality_flags',[]),source_id=payload.get('source_id'),llm_inferred_at=inferred_at,code_version=self.code_version,
                     content_hash=payload.get('content_hash'),prompt_version=self.prompt_version,
                     model_digest=self.model_digest,schema_version=SCHEMA_VERSION,
-                    extraction_fingerprint=self.extraction_fingerprint,output=cache_value))
+                    extraction_fingerprint=self.extraction_fingerprint,output=cache_value,
+                    generation_num_predict=prediction_limit,repair_max_predict=self.cfg.max_repair_predict))
                 if payload.get('source_id'):
                     index_path=bounded(self.root/'.runtime/simple/model_cache_index'/(payload['source_id']+'.json'),self.root)
                     index=json.loads(index_path.read_text(encoding='utf-8')) if index_path.exists() else []
@@ -578,6 +624,13 @@ class Qwen:
                 instruction=output_repair_hint(schema,payload,error)
                 messages[-1] = {"role": "user", "content": json.dumps(payload, ensure_ascii=False) +
                     "\n修正：" + str(error)[:80] + '；'+instruction}
+                if raw.get('done_reason')=='length' and schema is ContentNote and self.cfg.max_repair_predict>prediction_limit:
+                    # Reserve the complete repair prompt plus exactly the same context safety margin.
+                    available=self.cfg.num_ctx-sum(tokens(m['content']) for m in messages)-350
+                    expanded=min(self.cfg.max_repair_predict,available)
+                    if expanded>prediction_limit:
+                        log('输出预算恢复',f'截断后完整重试预算{prediction_limit}→{expanded}；原文及校验不变')
+                        prediction_limit=expanded;options=dict(options,num_predict=expanded)
 
     def plan(self, monitoring, limit, start=None, end=None):
         payload = {"markets": monitoring.markets, "directions": monitoring.directions,
@@ -729,7 +782,7 @@ class Qwen:
         if dictionary is not None:
             context['industry_dictionary_policy']=self.industry_dictionary_policy
             context['industry_dictionary_sha256']=dictionary.sha256
-            context['industry_dictionary_candidates']=dictionary.candidates(page['text'],self.industry_candidate_limit,self.industry_active_standards,headline=page['title'])
+            context['industry_dictionary_candidates']=dictionary.candidates(page['text'],self.industry_candidate_limit,self.industry_active_standards,headline=page['title'],semantic_anchor_count=getattr(self,'industry_semantic_anchor_count',0))
         return context
 
     def read_chunks(self,text,context,check_only=False):
@@ -831,7 +884,7 @@ class Qwen:
                 for item in note.get(field,[]):
                     if item not in result[field]:result[field].append(dict(item))
         result['impact_scope']=validate_scopes([scope for note in group for scope in note.get('impact_scope',[])])
-        result=preserve_relations(result,group,'\n'.join(note.get('content','')+'\n'+'\n'.join((x.get('quote') or x.get('evidence_quote') or '') for f in ['securities','industries','events','industry_impacts','scope_evidence'] for x in note.get(f,[])) for note in group))
+        result=preserve_relations(result,group,'\n'.join(note.get('content','')+'\n'+'\n'.join((x.get('quote') or x.get('evidence_quote') or '') for f in ['securities','industries','events','industry_impacts','scope_evidence','impact_scope_evidence'] for x in note.get(f,[])) for note in group),policy=getattr(self,'grounding_policy','lexical_v1'),minimum=getattr(self,'market_min_confidence',.75))
         return result
 
     def summarize(self, page, monitoring, prepared=None):
@@ -873,7 +926,7 @@ class Qwen:
                 result["securities"] = grounded_securities(raw_entities, validation_source)
                 result["industries"] = grounded_industries(result["industries"], validation_source)
                 result["impact_scope"] = validate_scopes(result["impact_scope"])
-                result=ground_relations(result,validation_source,raw_entities)
+                result=ground_relations(result,validation_source,raw_entities,policy=getattr(self,'grounding_policy','lexical_v1'),minimum=getattr(self,'market_min_confidence',.75))
                 if context["output_language"] == "en" and any(re.search(r"[\u4e00-\u9fff]", item["name"]) for item in result["industries"]):
                     raise ValueError("英文原文的行业名称也应保持英文")
             return result
@@ -916,7 +969,7 @@ class Qwen:
         final['summary_cleanup']=list(dict.fromkeys(tag for note in source_notes+[final] for tag in note.get('summary_cleanup',[])))
         final = preserve_securities(final, source_notes, page["text"], context["output_language"])
         final=preserve_analysis(final, source_notes, page["text"])
-        final=preserve_relations(final,source_notes,page['text'])
+        final=preserve_relations(final,source_notes,page['text'],policy=getattr(self,'grounding_policy','lexical_v1'),minimum=getattr(self,'market_min_confidence',.75))
         # Restoring explicit securities may append names/codes after the ordinary validator.
         # Repair that rare overflow without changing the grounded relation metadata.
         try:validate_summary_quality(final['content'],context['output_language'])
@@ -934,9 +987,9 @@ class Qwen:
         final['numeric_evidence_version']=NUMERIC_EVIDENCE_VERSION
         dictionary=getattr(self,'industry_dictionary',None)
         if dictionary is not None:
-            final=dictionary.ground(final,page['text'],context.get('industry_dictionary_candidates',[]),getattr(self,'industry_min_confidence',.75))
+            final=dictionary.ground(final,page['text'],context.get('industry_dictionary_candidates',[]),getattr(self,'industry_min_confidence',.75),getattr(self,'grounding_policy','lexical_v1'))
         from market_scope import ground_market
-        final=ground_market(final,page['text'],minimum=getattr(self,'market_min_confidence',.75))
+        final=ground_market(final,page['text'],minimum=getattr(self,'market_min_confidence',.75),policy=getattr(self,'grounding_policy','lexical_v1'))
         # General scope cannot bypass the grounded typed-market / industry evidence gates.
         if not final.get('market_scope'):
             final['impact_scope']=[s for s in final.get('impact_scope',[]) if s!='market']
@@ -946,4 +999,7 @@ class Qwen:
             if 'industry' not in final.get('impact_scope',[]):
                 for item in final.get('industry_impacts',[]):
                     item.update(propagation_approved=False,industry_scope_status='not_approved')
+        from classification_projection import ground_classification
+        final=ground_classification(final,page['text'],'original_article_quote_verified_before_raw_cleanup',
+                                    getattr(self,'market_min_confidence',.75))
         return final

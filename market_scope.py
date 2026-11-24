@@ -50,11 +50,17 @@ def quote_candidates(source, maximum):
     return result
 
 
-def constrain_market_schema(schema, source, evidence_definition):
+def constrain_market_schema(schema, source, evidence_definition, policy='lexical_v1'):
     """Company-only inputs cannot decode a typed whole-market claim at all."""
     quotes=quote_candidates(source,350)
-    selected=[q for q in quotes if any(broad_scope(s,q) for s in SCOPES)]
-    scopes=[s for s in SCOPES if any(broad_scope(s,q) for q in selected)]
+    from semantic_grounding import SEMANTIC,check_policy
+    check_policy(policy)
+    selected=quotes if policy==SEMANTIC else [q for q in quotes if any(broad_scope(s,q) for s in SCOPES)]
+    if policy==SEMANTIC and selected:
+        scopes=['US_EQUITY']
+        if re.search(r'NASDAQ|纳斯达克',source,re.I):scopes.append('NASDAQ_LISTED')
+        if re.search(r'NYSE|New York Stock Exchange|纽约证券交易所',source,re.I):scopes.append('NYSE_LISTED')
+    else:scopes=[s for s in SCOPES if any(broad_scope(s,q) for q in selected)]
     if not scopes:
         schema['properties']['market_scope']['maxItems']=0
         schema['properties']['scope_evidence']['maxItems']=0
@@ -65,11 +71,28 @@ def constrain_market_schema(schema, source, evidence_definition):
     return schema
 
 
-def ground_market(note, source, basis='original_article_quote_verified_before_raw_cleanup', minimum=.75):
+def ground_market(note, source, basis='original_article_quote_verified_before_raw_cleanup', minimum=.75, policy='lexical_v1'):
+    from semantic_grounding import SEMANTIC,check_policy,scope_claim
+    check_policy(policy)
+    semantic=scope_claim(note,'market',source,minimum) if policy==SEMANTIC else None
     flags = list(note.get('relation_quality_flags', [])); claims = []
     text = normalized(source); summary = normalized(note.get('content', ''))
-    offered = note.get('market_scope', [])
-    evidence = note.get('scope_evidence', [])
+    offered = list(note.get('market_scope', [])) if isinstance(note.get('market_scope',[]),list) else note.get('market_scope')
+    evidence = list(note.get('scope_evidence', []))
+    # Reuse a model-selected general market quote when its literal wording
+    # unambiguously names one allowed typed scope. Never promote company scope.
+    if isinstance(offered,list) and not offered and 'market' in note.get('impact_scope',[]):
+        for claim in note.get('impact_scope_evidence',[]):
+            quote=claim.get('quote');score=claim.get('confidence');reason=claim.get('rationale')
+            if (claim.get('scope')!='market' or not isinstance(quote,str) or normalized(quote) not in text
+                    or not 8<=len(quote)<=180 or not isinstance(score,(int,float)) or isinstance(score,bool)
+                    or not math.isfinite(score) or not minimum<=score<=1
+                    or not isinstance(reason,str) or not 8<=len(reason)<=300):continue
+            options=[scope for scope in SCOPES if broad_scope(scope,quote)]
+            if len(options)==1:
+                flags.append('typed_scope_from_general_quote')
+                offered=[options[0]];evidence=[dict(scope=options[0],evidence_quote=quote,rationale=reason,confidence=score,
+                    selection_method='model_general_scope_quote_to_unique_typed_scope')];break
     if not isinstance(offered, list) or len(set(offered)) != len(offered) or not set(offered) <= set(SCOPES):
         offered = []; flags.append('market_scope_invalid')
     for scope in offered:
@@ -80,14 +103,21 @@ def ground_market(note, source, basis='original_article_quote_verified_before_ra
         if (not isinstance(quote, str) or not 8 <= len(quote) <= 350 or normalized(quote) not in text
                 or not isinstance(rationale, str) or not 8 <= len(rationale) <= 300
                 or isinstance(score, bool) or not isinstance(score, (int, float)) or not math.isfinite(score)
-                or not minimum <= score <= 1 or not broad_scope(scope, quote)):
+                or not minimum <= score <= 1 or (not broad_scope(scope, quote) and not semantic)):
             flags.append('market_scope_evidence_unverified'); continue
+        if policy==SEMANTIC and not semantic:
+            flags.append('market_semantic_scope_evidence_missing');continue
+        if policy==SEMANTIC and scope!='US_EQUITY':
+            venue=r'NASDAQ|纳斯达克' if scope=='NASDAQ_LISTED' else r'NYSE|New York Stock Exchange|纽约证券交易所'
+            if not re.search(venue,source,re.I):
+                flags.append('market_semantic_venue_unverified');continue
         claims.append(dict(row, evidence_basis=basis,
             original_evidence_verified=basis == 'original_article_quote_verified_before_raw_cleanup',
             original_evidence_quote=quote if basis.startswith('original_article') else None,
             summary_evidence_quote=quote if normalized(quote) in summary else None,
             scope_status='automated_evidence_gate_passed_not_human_reviewed',
             confidence_interpretation='uncalibrated_model_self_assessment'))
+        if policy==SEMANTIC:claims[-1].update(grounding_policy=policy,scope_judgment=dict(semantic))
     note.update(market_scope=[r['scope'] for r in claims], scope_evidence=claims,
                 relation_quality_flags=sorted(set(flags)))
     return note
