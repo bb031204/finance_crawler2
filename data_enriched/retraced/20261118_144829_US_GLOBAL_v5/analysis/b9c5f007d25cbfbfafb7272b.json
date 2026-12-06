@@ -1,0 +1,256 @@
+{
+  "source_id": "b9c5f007d25cbfbfafb7272b",
+  "status": "completed",
+  "source_record_hash": "439ac2e4190023b4c80b54fcbc80024eef61956d00a7e1e6a6cf41301ad83200",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000753/0001000753-16-000078-index.html",
+    "attempted_at": "2026-11-19T06:55:10.221911+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "523a3e00392a996eaa156b5036116e4a34e70f8da4f2f1f508850236adf6a58e"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/b9c5f007d25cbfbfafb7272b.json",
+    "sha256": "d9c0c72f66037069f854cd36fb5d9577b055c1dd8ec31227bf251398ca6994b8",
+    "bundled_path": "legacy_audit/b9c5f007d25cbfbfafb7272b.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "6f9e1f0b75c463efba5b3373e48e26d3e27a5242092d935553ec48c2aa2b8ec8",
+      "llm_inferred_at": "2026-11-19T06:55:22.039114+00:00",
+      "model_duration_seconds": 9.3277846,
+      "prompt_tokens": 1984,
+      "completion_tokens": 465,
+      "selection": [
+        {
+          "source_id": "b9c5f007d25cbfbfafb7272b",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On March 14, 2016, Insperity, Inc. entered into Amendment No. 4 to its Credit Agreement, which increased the maximum borrowing amount from $125 million to $200 million and the",
+              "rationale": "The event is specific to Insperity, Inc. and its credit agreement, indicating a company-level impact.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The amendment was filed as Exhibit 99.1 and is subject to the full text of the amendment.",
+              "rationale": "The amendment relates to credit facilities, which are part of the financial services industry, specifically legal services or credit institutions.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:8111",
+              "name": "SERVICES-LEGAL SERVICES",
+              "basis": "explicit",
+              "quote": "The amendment was filed as Exhibit 99.1 and is subject to the full text of the amendment."
+            },
+            {
+              "industry_key": "SEC-SIC:6159",
+              "name": "MISCELLANEOUS BUSINESS CREDIT INSTITUTION",
+              "basis": "explicit",
+              "quote": "On March 14, 2016, Insperity, Inc. entered into Amendment No. 4 to its Credit Agreement, which increased the maximum borrowing amount from $125 million to $200 million and the"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "c277a2978f6dbf87b4d11302eeefc2ab2149df281821246be5e4e42202618be6",
+      "llm_inferred_at": "2026-11-19T06:55:29.417003+00:00",
+      "model_duration_seconds": 7.3725363,
+      "prompt_tokens": 2028,
+      "completion_tokens": 395,
+      "selection": [
+        {
+          "source_id": "b9c5f007d25cbfbfafb7272b",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On March 14, 2016, Insperity, Inc. entered into Amendment No. 4 to its Credit Agreement, which increased the maximum borrowing amount from $125 million to $200 million and the",
+              "rationale": "The event is specific to Insperity, Inc. and its credit agreement, indicating a company-level impact.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The amendment was filed as Exhibit 99.1 and is subject to the full text of the amendment.",
+              "rationale": "The amendment relates to credit facilities, which are part of the financial services industry, specifically the credit institutions sector.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6153",
+              "name": "SHORT-TERM BUSINESS CREDIT INSTITUTIONS",
+              "basis": "explicit",
+              "quote": "On March 14, 2016, Insperity, Inc. entered into Amendment No. 4 to its Credit Agreement, which increased the maximum borrowing amount from $125 million to $200 million and the"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T06:55:29.427984+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "523a3e00392a996eaa156b5036116e4a34e70f8da4f2f1f508850236adf6a58e",
+    "raw_sha256": null,
+    "date_quote": "Date of Report (date of earliest event reported): March 14, 2016",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000753/000100075316000078/a8-kx4thamendtocreditagmt2.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Insperity, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Insperity, Inc."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:6153",
+        "name": "SHORT-TERM BUSINESS CREDIT INSTITUTIONS",
+        "basis": "inferred",
+        "quote": "On March 14, 2016, Insperity, Inc. entered into Amendment No. 4 to its Credit Agreement, which increased the maximum borrowing amount from $125 million to $200 million and the",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6153",
+        "industry_name_standard": "SHORT-TERM BUSINESS CREDIT INSTITUTIONS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On March 14, 2016, Insperity, Inc. entered into Amendment No. 4 to its Credit Agreement, which increased the maximum borrowing amount from $125 million to $200 million and the"
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "b9c5f007d25cbfbfafb7272b",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2016_03_14_Finance_Finance_sec.json",
+        "sha256": "3177bc3b52eef92745df7818be273cf534762c6eb71badbf45ed76b1766e9bba",
+        "filename": "2016_03_14_Finance_Finance_sec.json"
+      }
+    ],
+    "original_record_hash": "2c18f76fb483359c1ef0a7ea6ef970ad70b0fc124e525552c3f3a35c579fc93d",
+    "input_hash": "6bd8728eb59f97dcaf06a34cf5cfd17cbea9d1d2c35b52b2380e5ea81b2a8ee8",
+    "matching_audit_hash": "eb55242b7760e150103839f95270e06489c2a009eb1b3066f10716b7ffab25a4",
+    "legacy_security_evidence": [
+      {
+        "name": "Insperity, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Insperity, Inc."
+      }
+    ],
+    "record_hash": "439ac2e4190023b4c80b54fcbc80024eef61956d00a7e1e6a6cf41301ad83200",
+    "outputs": [
+      {
+        "path": "US\\2016_03_14_Finance_Finance_sec.json",
+        "sha256": "9061f5b0a531a589b7d1a5d350ccceeaf67238ba2b875de83460d6fe43944772"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2016-03-14",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:04.849469+00:00",
+      "fetched_at": "2026-11-11T01:08:37.872182+00:00",
+      "feature_available_at": "2026-11-11T01:08:45.802435+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T06:55:29.417003+00:00",
+    "feature_available_at": "2026-11-19T06:55:29.427984+00:00",
+    "commit_verified_at": "2026-11-12T13:53:07.076798+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "On March 14, 2016, Insperity, Inc. entered into Amendment No. 4 to its Credit Agreement, which increased the maximum borrowing amount from $125 million to $200 million and the",
+        "rationale": "The event is specific to Insperity, Inc. and its credit agreement, indicating a company-level impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On March 14, 2016, Insperity, Inc. entered into Amendment No. 4 to its Credit Agreement, which increased the maximum borrowing amount from $125 million to $200 million and the"
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000753/0001000753-16-000078-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "439ac2e4190023b4c80b54fcbc80024eef61956d00a7e1e6a6cf41301ad83200",
+    "content_hash": "523a3e00392a996eaa156b5036116e4a34e70f8da4f2f1f508850236adf6a58e",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T06:55:29.418145+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/b9c5f007d25cbfbfafb7272b.json",
+      "sha256": "a876c0fbfb5d945b7312be6f0afd8d8733a99170ca154320d41a60299abd6688",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 19.21799999999348
+}

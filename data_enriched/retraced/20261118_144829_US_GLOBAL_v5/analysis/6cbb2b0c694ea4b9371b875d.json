@@ -1,0 +1,214 @@
+{
+  "source_id": "6cbb2b0c694ea4b9371b875d",
+  "status": "completed",
+  "source_record_hash": "a4972c46edd88417c80a9e5e2d9f3ff28fd4579c8f5399dcad263b34cda4701b",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001233/0001193125-14-114603-index.html",
+    "attempted_at": "2026-11-18T18:34:14.422707+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "bec5d1b80d37aebd5a9879d8496886d3c0e3d135dd5a68cb68cbea008e0dd387"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/6cbb2b0c694ea4b9371b875d.json",
+    "sha256": "5cb1c708fe916617f234c93752c5fe212fb797233af79f628e6e0d8662071cd7",
+    "bundled_path": "legacy_audit/6cbb2b0c694ea4b9371b875d.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "a69675e8cefd8d20966c80f1cfa4582bd684566b34fd12fd3b1ecb630b17a983",
+      "llm_inferred_at": "2026-11-18T18:35:07.283011+00:00",
+      "model_duration_seconds": 7.7757016,
+      "prompt_tokens": 1301,
+      "completion_tokens": 394,
+      "selection": [
+        {
+          "source_id": "6cbb2b0c694ea4b9371b875d",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On March 20, 2014, Sangamo BioSciences, Inc. entered into an underwriting agreement with J.P. Morgan Securities LLC, enabling the issuance and sale of 4,444,444 shares of common",
+              "rationale": "The event is specific to Sangamo BioSciences, Inc., and involves a company-level action (issuance of shares).",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The Offering was conducted under the Company’s effective registration statement on Form S-3ASR and supplemented by a final prospectus dated March 20, 2014.",
+              "rationale": "The offering is part of the broader securities industry, involving registration and prospectus requirements.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:2761",
+              "name": "MANIFOLD BUSINESS FORMS",
+              "basis": "explicit",
+              "quote": "The Offering was conducted under the Company’s effective registration statement on Form S-3ASR and supplemented by a final prospectus dated March 20, 2014."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "1313c9a6497eb59f930eb6616c669cd4fac00f28258022d3a726e71831dc53ae",
+      "llm_inferred_at": "2026-11-18T18:35:10.942063+00:00",
+      "model_duration_seconds": 3.637073,
+      "prompt_tokens": 1345,
+      "completion_tokens": 189,
+      "selection": [
+        {
+          "source_id": "6cbb2b0c694ea4b9371b875d",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:2761",
+              "name": "MANIFOLD BUSINESS FORMS",
+              "basis": "explicit",
+              "quote": "On March 20, 2014, Sangamo BioSciences, Inc. entered into an underwriting agreement with J.P. Morgan Securities LLC, enabling the issuance and sale of 4,444,444 shares of common"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T18:35:10.961779+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "bec5d1b80d37aebd5a9879d8496886d3c0e3d135dd5a68cb68cbea008e0dd387",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2014-03-25",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312514114603/d698236d8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "The summary details a public offering by Sangamo BioSciences, including the number of shares issued, price per share, net proceeds, and underwriting terms.",
+    "securities": [
+      {
+        "name": "Sangamo BioSciences, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Sangamo BioSciences, Inc."
+      },
+      {
+        "name": "J.P. Morgan Securities LLC",
+        "ticker": null,
+        "exchange": null,
+        "quote": "J.P. Morgan Securities LLC"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "entity_types": {
+      "Sangamo BioSciences, Inc.": "company",
+      "J.P. Morgan Securities LLC": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "6cbb2b0c694ea4b9371b875d",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2014_03_25_Financing_Biotechnology_sec.json",
+        "sha256": "e2dcb2048d15ff638fcd434836ff5c1193ec603f1695bbe29bc5df73616f4ced",
+        "filename": "2014_03_25_Financing_Biotechnology_sec.json"
+      }
+    ],
+    "original_record_hash": "4c38028c13e144d8dba315fb76c9d656222fc49c902e45d240135d54ab9e23a2",
+    "input_hash": "f9fd6118ca0d209438a5b7873bfff24d9512d6af5cda72080b80b18f67e24eb5",
+    "matching_audit_hash": "598c4dbd0229d345c47b54d635ce2cd6cabc8dc2ddd34b35319545f929556a83",
+    "legacy_security_evidence": [
+      {
+        "name": "Sangamo BioSciences, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Sangamo BioSciences, Inc."
+      }
+    ],
+    "record_hash": "a4972c46edd88417c80a9e5e2d9f3ff28fd4579c8f5399dcad263b34cda4701b",
+    "outputs": [
+      {
+        "path": "US\\2014_03_25_Financing_Biotechnology_sec.json",
+        "sha256": "1267af83da0736d1d2e5e0a2ddc47ca76731a6f1a47b08073370032eac6b9e54"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2014-03-25",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:56.920249+00:00",
+      "fetched_at": "2026-11-11T00:10:27.914026+00:00",
+      "feature_available_at": "2026-11-11T10:21:03.422136+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T18:35:10.942063+00:00",
+    "feature_available_at": "2026-11-18T18:35:10.961779+00:00",
+    "commit_verified_at": "2026-11-12T14:14:00.076233+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "industry_unknown",
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001233/0001193125-14-114603-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "a4972c46edd88417c80a9e5e2d9f3ff28fd4579c8f5399dcad263b34cda4701b",
+    "content_hash": "bec5d1b80d37aebd5a9879d8496886d3c0e3d135dd5a68cb68cbea008e0dd387",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T18:35:10.942726+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/6cbb2b0c694ea4b9371b875d.json",
+      "sha256": "baca517e3934039ee2264eb05987247ee90de48964f62d262e0f2292cdeae818",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 56.59399999998277
+}

@@ -1,0 +1,222 @@
+{
+  "source_id": "9fc1c658e6d835cefd7bd8f9",
+  "status": "completed",
+  "source_record_hash": "0e311b9ff1e1579d24cd0064ec1a757100390b31d91c00e131c4ea48c55b546e",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000753/0001140361-13-008940-index.html",
+    "attempted_at": "2026-11-19T05:36:23.997362+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "c8152f530c35fab3a47b9e871e14ebfe666d124969f9c92297dfd2147e3205ae"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/9fc1c658e6d835cefd7bd8f9.json",
+    "sha256": "91827d49b5280be3195fcd561c1fed6eb642e13611237774ed29b096b05d590d",
+    "bundled_path": "legacy_audit/9fc1c658e6d835cefd7bd8f9.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "8fe211523f84fd33adadbecb9ae998e82074a592f5e4a958943f00a23a5260ef",
+      "llm_inferred_at": "2026-11-19T05:36:32.840685+00:00",
+      "model_duration_seconds": 5.4149877,
+      "prompt_tokens": 2033,
+      "completion_tokens": 232,
+      "selection": [
+        {
+          "source_id": "9fc1c658e6d835cefd7bd8f9",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "The amendment is referenced in Exhibit 10.6.",
+              "rationale": "The text discusses changes to the compensation structure and vesting conditions for executives and directors of Insperity, Inc., which are specific to the company.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6153",
+              "name": "SHORT-TERM BUSINESS CREDIT INSTITUTIONS",
+              "basis": "inferred",
+              "quote": "The amendment is referenced in Exhibit 10.6."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "67fef9360ca4398e762162e73bfc11c45a07565c4b21108ad5b77d0ccf1d3232",
+      "llm_inferred_at": "2026-11-19T05:36:37.529432+00:00",
+      "model_duration_seconds": 4.6834491,
+      "prompt_tokens": 2077,
+      "completion_tokens": 240,
+      "selection": [
+        {
+          "source_id": "9fc1c658e6d835cefd7bd8f9",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "The amendment is referenced in Exhibit 10.6.",
+              "rationale": "The text discusses changes to the Directors Compensation Plan and the Incentive Plan, which are internal corporate governance actions affecting Insperity, Inc.'s compensation structure and vesting conditions.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6153",
+              "name": "SHORT-TERM BUSINESS CREDIT INSTITUTIONS",
+              "basis": "inferred",
+              "quote": "These changes affect the compensation structure and vesting conditions for executives and directors of Insperity, Inc.."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T05:36:37.540552+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "c8152f530c35fab3a47b9e871e14ebfe666d124969f9c92297dfd2147e3205ae",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2013-02-22",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000753/000114036113008940/form8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "The summary discusses changes to compensation plans and vesting conditions for executives and directors of Insperity, Inc., which are relevant to corporate治理and",
+    "securities": [
+      {
+        "name": "Insperity, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Insperity, Inc."
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "entity_types": {
+      "Insperity, Inc.": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "9fc1c658e6d835cefd7bd8f9",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2013_02_22_Compensation-and-Governance_Business-Services_sec.json",
+        "sha256": "011e0eadeeb21bf4f5541616e94679b62c8879081fb9900356730f42a33d4e5e",
+        "filename": "2013_02_22_Compensation-and-Governance_Business-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "1ba39f6302f3b42a12556b82494dab4860f1800ef2a3c4b809ffa60040fc8561",
+    "input_hash": "067939620e51d81e6e2d618be7f268d3ac3d6ac9169962eeb773dfdb298e318e",
+    "matching_audit_hash": "38794e222d0a58f56f73574e4caec3cf0ec5ee50dc43f482ac4aaae7ed1f40f5",
+    "legacy_security_evidence": [
+      {
+        "name": "Insperity, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Insperity, Inc."
+      }
+    ],
+    "record_hash": "0e311b9ff1e1579d24cd0064ec1a757100390b31d91c00e131c4ea48c55b546e",
+    "outputs": [
+      {
+        "path": "US\\2013_02_22_Compensation-and-Governance_Business-Services_sec.json",
+        "sha256": "4e987eaf71775b5ab7b585211aefd1bff5d5d06e7f7c5e1e6af6c925a1826d2b"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2013-02-22",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:53.190893+00:00",
+      "fetched_at": "2026-11-11T09:54:30.426960+00:00",
+      "feature_available_at": "2026-11-11T09:54:47.152278+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T05:36:37.529432+00:00",
+    "feature_available_at": "2026-11-19T05:36:37.540552+00:00",
+    "commit_verified_at": "2026-11-12T14:04:03.630838+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "industry_unknown",
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "The amendment is referenced in Exhibit 10.6.",
+        "rationale": "The text discusses changes to the Directors Compensation Plan and the Incentive Plan, which are internal corporate governance actions affecting Insperity, Inc.'s compensation structure and vesting conditions.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The amendment is referenced in Exhibit 10.6."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000753/0001140361-13-008940-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "0e311b9ff1e1579d24cd0064ec1a757100390b31d91c00e131c4ea48c55b546e",
+    "content_hash": "c8152f530c35fab3a47b9e871e14ebfe666d124969f9c92297dfd2147e3205ae",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T05:36:37.530052+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/9fc1c658e6d835cefd7bd8f9.json",
+      "sha256": "3b59f9344a9f9420f89d5aafa106c5f5aa3e93868279392d622910ae0604144d",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 13.563000000023749
+}

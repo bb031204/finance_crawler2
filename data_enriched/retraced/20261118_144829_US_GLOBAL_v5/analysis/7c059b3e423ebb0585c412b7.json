@@ -1,0 +1,314 @@
+{
+  "source_id": "7c059b3e423ebb0585c412b7",
+  "status": "completed",
+  "source_record_hash": "4f76946dadd02aaca3435af6f239beed9f68f55397122d808a5a8414110273a9",
+  "source_trace": {
+    "requested_url": "https://www.cnbc.com/2018/09/13/sears-earnings-q2-2018.html",
+    "attempted_at": "2026-11-18T20:29:03.959076+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "0f57c69fe3095448437df3892cce4325c57497c43c83f13f9d182aa2a3b410a2"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/7c059b3e423ebb0585c412b7.json",
+    "sha256": "3c4762f5231cf4858d13228e84ba29d4a5eb96d99159ff5981ccf0379893472a",
+    "bundled_path": "legacy_audit/7c059b3e423ebb0585c412b7.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "7c51c183c208c04530c3cf1ac8c77135c06bb86aa45c7ae93002602820b19607",
+      "llm_inferred_at": "2026-11-18T20:30:03.104015+00:00",
+      "model_duration_seconds": 14.1251799,
+      "prompt_tokens": 2157,
+      "completion_tokens": 596,
+      "selection": [
+        {
+          "source_id": "7c059b3e423ebb0585c412b7",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Sears and Kmart same-store sales declined 3.9 percent in the second quarter, compared with an 11.9 percent drop in the prior period.",
+              "rationale": "The article discusses Sears and Kmart, which are retail companies, and their sales performance. This indicates an impact on the retail industry.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Sears' shares rose as much as 27 percent in after-hours trading.",
+              "rationale": "The article directly mentions Sears' stock performance, indicating a company-specific impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Sears attributed the decline to falling foot traffic at U.S.",
+              "rationale": "The decline in foot traffic at U.S. mall locations is a sector-wide issue affecting retail, indicating an industry impact.",
+              "confidence": 0.9
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:5531",
+              "name": "RETAIL-AUTO & HOME SUPPLY STORES",
+              "basis": "explicit",
+              "quote": "Sears and Kmart same-store sales declined 3.9 percent in the second quarter, compared with an 11.9 percent drop in the prior period."
+            },
+            {
+              "industry_key": "SEC-SIC:6510",
+              "name": "REAL ESTATE OPERATORS (NO DEVELOPERS) & LESSORS",
+              "basis": "explicit",
+              "quote": "Sears also struck a deal with the Pension Benefit Guaranty Corporation (PBGC) to release liens on certain real estate properties, paying $32 million in return."
+            },
+            {
+              "industry_key": "SEC-SIC:6500",
+              "name": "REAL ESTATE",
+              "basis": "explicit",
+              "quote": "Sears also struck a deal with the Pension Benefit Guaranty Corporation (PBGC) to release liens on certain real estate properties, paying $32 million in return."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "03491017b59a2df4790ca2dec7d8c8e6a90fcd0093a2ad136d66d25eb31c1774",
+      "llm_inferred_at": "2026-11-18T20:30:12.377689+00:00",
+      "model_duration_seconds": 9.2663024,
+      "prompt_tokens": 2201,
+      "completion_tokens": 512,
+      "selection": [
+        {
+          "source_id": "7c059b3e423ebb0585c412b7",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Sears and Kmart same-store sales declined 3.9 percent in the second quarter, compared with an 11.9 percent drop in the prior period.",
+              "rationale": "The article discusses Sears' specific financial performance, including sales and revenue figures, which are company-specific.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "Sears attributed the decline to falling foot traffic at U.S.",
+              "rationale": "The article mentions Sears' challenges with foot traffic at U.S. mall locations, which can be interpreted as an industry-wide issue affecting retail.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6500",
+              "name": "REAL ESTATE",
+              "basis": "inferred",
+              "quote": "Sears also struck a deal with the Pension Benefit Guaranty Corporation (PBGC) to release liens on certain real estate properties, paying $32 million in return."
+            },
+            {
+              "industry_key": "SEC-SIC:5531",
+              "name": "RETAIL-AUTO & HOME SUPPLY STORES",
+              "basis": "inferred",
+              "quote": "Sears and Kmart same-store sales declined 3.9 percent in the second quarter, compared with an 11.9 percent drop in the prior period."
+            },
+            {
+              "industry_key": "TRSR:5226954feafeae18",
+              "name": "Real Estate",
+              "basis": "inferred",
+              "quote": "Sears also struck a deal with the Pension Benefit Guaranty Corporation (PBGC) to release liens on certain real estate properties, paying $32 million in return."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T20:30:12.391740+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "0f57c69fe3095448437df3892cce4325c57497c43c83f13f9d182aa2a3b410a2",
+    "raw_sha256": null,
+    "date_quote": "article:published_time=2018-09-13T20:41:31+0000",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": null,
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Sears",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Sears has watched its shares fall more than 80 percent from a year ago, trading around $1.21 and bringing the retailer's market cap to less than $150 million."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:6500",
+        "name": "REAL ESTATE",
+        "basis": "inferred",
+        "quote": "Sears also struck a deal with the Pension Benefit Guaranty Corporation (PBGC) to release liens on certain real estate properties, paying $32 million in return.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6500",
+        "industry_name_standard": "REAL ESTATE",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Sears also struck a deal with the Pension Benefit Guaranty Corporation (PBGC) to release liens on certain real estate properties, paying $32 million in return."
+      },
+      {
+        "industry_key": "SEC-SIC:5531",
+        "name": "RETAIL-AUTO & HOME SUPPLY STORES",
+        "basis": "inferred",
+        "quote": "Sears and Kmart same-store sales declined 3.9 percent in the second quarter, compared with an 11.9 percent drop in the prior period.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "5531",
+        "industry_name_standard": "RETAIL-AUTO & HOME SUPPLY STORES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Sears and Kmart same-store sales declined 3.9 percent in the second quarter, compared with an 11.9 percent drop in the prior period."
+      },
+      {
+        "industry_key": "TRSR:5226954feafeae18",
+        "name": "Real Estate",
+        "basis": "inferred",
+        "quote": "Sears also struck a deal with the Pension Benefit Guaranty Corporation (PBGC) to release liens on certain real estate properties, paying $32 million in return.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "5226954feafeae18",
+        "industry_name_standard": "Real Estate",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Sears also struck a deal with the Pension Benefit Guaranty Corporation (PBGC) to release liens on certain real estate properties, paying $32 million in return."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "7c059b3e423ebb0585c412b7",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2018_09_13_Finance_Retail_cnbc.json",
+        "sha256": "00433c15e7ac96934f79d09a99f38be5296bc26a43710b26942a6ee5f7762af5",
+        "filename": "2018_09_13_Finance_Retail_cnbc.json"
+      }
+    ],
+    "original_record_hash": "b5825a7510f5b8cd654f08b37d23364af43ccc72f039bfe2c89e886b0e5a4a0c",
+    "input_hash": "8276215ef55ba55e44da129a34df3f17616d2a092f53ab81f34abee4476ead17",
+    "matching_audit_hash": "03a8812576d35a60fe9145a23ec82600120c195f1f021e9e984a51b5c07979bf",
+    "legacy_security_evidence": [
+      {
+        "name": "Sears",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Sears has watched its shares fall more than 80 percent from a year ago, trading around $1.21 and bringing the retailer's market cap to less than $150 million."
+      }
+    ],
+    "record_hash": "4f76946dadd02aaca3435af6f239beed9f68f55397122d808a5a8414110273a9",
+    "outputs": [
+      {
+        "path": "US\\2018_09_13_Finance_Retail_cnbc.json",
+        "sha256": "8135c43e80a675361089b2f1dcfeb397c8511e79b70d0f5e8edea5ef305452f0"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2018-09-13",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T16:06:09.726180+00:00",
+      "fetched_at": "2026-11-10T17:29:38.832260+00:00",
+      "feature_available_at": "2026-11-10T17:53:21.390435+00:00",
+      "availability_basis": "migration"
+    },
+    "llm_inferred_at": "2026-11-18T20:30:12.377689+00:00",
+    "feature_available_at": "2026-11-18T20:30:12.391740+00:00",
+    "commit_verified_at": "2026-11-12T13:53:23.540191+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Sears and Kmart same-store sales declined 3.9 percent in the second quarter, compared with an 11.9 percent drop in the prior period.",
+        "rationale": "The article discusses Sears' specific financial performance, including sales and revenue figures, which are company-specific.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Sears and Kmart same-store sales declined 3.9 percent in the second quarter, compared with an 11.9 percent drop in the prior period."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.cnbc.com/2018/09/13/sears-earnings-q2-2018.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "4f76946dadd02aaca3435af6f239beed9f68f55397122d808a5a8414110273a9",
+    "content_hash": "0f57c69fe3095448437df3892cce4325c57497c43c83f13f9d182aa2a3b410a2",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T20:30:12.379797+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/7c059b3e423ebb0585c412b7.json",
+      "sha256": "f9c92c11952f44ec3eae7d2137d942d04e6c07bc82d176287098f66ffb590f73",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 68.43799999999464
+}

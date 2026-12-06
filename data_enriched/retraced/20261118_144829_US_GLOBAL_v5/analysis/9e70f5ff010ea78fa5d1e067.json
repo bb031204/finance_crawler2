@@ -1,0 +1,226 @@
+{
+  "source_id": "9e70f5ff010ea78fa5d1e067",
+  "status": "completed",
+  "source_record_hash": "90be95668f54b51742e2133dea10725c5d4fbb1330512586137ad1bcd1269039",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001085/0001102624-15-000217-index.html",
+    "attempted_at": "2026-11-19T05:30:40.208391+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "ca2dec036fa6ad026e4f92a07cd53688747540bf7cb628354bee6797f2730f2e"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/9e70f5ff010ea78fa5d1e067.json",
+    "sha256": "4cec3ce59fc04f38e8604f7be7f55b63cccc55d61e6dc4fbb53d7f78bf6f1dd9",
+    "bundled_path": "legacy_audit/9e70f5ff010ea78fa5d1e067.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "32028e03aa998d1a01cb4999d98c5fdfa68e799bece8f6dab8813b91bea3de99",
+      "llm_inferred_at": "2026-11-19T05:30:49.522373+00:00",
+      "model_duration_seconds": 7.0560398,
+      "prompt_tokens": 2008,
+      "completion_tokens": 311,
+      "selection": [
+        {
+          "source_id": "9e70f5ff010ea78fa5d1e067",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Brookfield Asset Management Inc. reported a net income of $5.2 billion in its February 2015 filing. The report was submitted as part of a Form 6-K filing with the U.S. Securities",
+              "rationale": "The report is specific to Brookfield Asset Management Inc. and its compliance with U.S. securities regulations, indicating a company-level impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "inferred",
+              "quote": "Brookfield Asset Management Inc. reported a net income of $5.2 billion in its February 2015 filing. The report was submitted as part of a Form 6-K filing with the U.S. Securities"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "754092e9c389a49fbf838da4d5b834fdfb7b98cf1f48a29ab9aaf3c2fc9d10c9",
+      "llm_inferred_at": "2026-11-19T05:30:56.902779+00:00",
+      "model_duration_seconds": 7.3748075,
+      "prompt_tokens": 2052,
+      "completion_tokens": 375,
+      "selection": [
+        {
+          "source_id": "9e70f5ff010ea78fa5d1e067",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Brookfield Asset Management Inc. reported a net income of $5.2 billion in its February 2015 filing. The report was submitted as part of a Form 6-K filing with the U.S. Securities",
+              "rationale": "The report is specific to Brookfield Asset Management Inc., indicating a company-level event.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The filing includes an exhibit, Exhibit 99.1, which is incorporated by reference into the Registration Statement of Brookfield Asset Management Inc.",
+              "rationale": "The filing is part of the company's compliance with U.S. securities regulations, which may have industry-wide implications for financial services.",
+              "confidence": 0.7
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "explicit",
+              "quote": "The report was submitted as part of a Form 6-K filing with the U.S."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T05:30:56.914961+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "ca2dec036fa6ad026e4f92a07cd53688747540bf7cb628354bee6797f2730f2e",
+    "raw_sha256": null,
+    "date_quote": "Published=2015-02-13",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001085/000110262415000217/brookfield6k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Brookfield Asset Management Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Brookfield Asset Management Inc."
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "9e70f5ff010ea78fa5d1e067",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2015_02_13_Financial_Financial-Services_sec.json",
+        "sha256": "9aef50bd42677c1d42c554476bfbd39b769fc7a4cf8fa355adab5eb7b5735d44",
+        "filename": "2015_02_13_Financial_Financial-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "958b0076fc17d813f808ec6c15b2764d7d31909631ff323779bd86bd606cf58e",
+    "input_hash": "53882d5b74368af3ad6e8bd69449843b19bc56284b58ade25dd7b55d09c2ff78",
+    "matching_audit_hash": "e70420e8b4ce2d642ec04bcf13112b60e717fc50cffba336c18e4a8bf53f6484",
+    "legacy_security_evidence": [
+      {
+        "name": "Brookfield Asset Management Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Brookfield Asset Management Inc."
+      }
+    ],
+    "record_hash": "90be95668f54b51742e2133dea10725c5d4fbb1330512586137ad1bcd1269039",
+    "outputs": [
+      {
+        "path": "US\\2015_02_13_Financial_Financial-Services_sec.json",
+        "sha256": "cbe51a8246a2f1121d7988ca142621641f5f3f5842d0af95673f98d39b017122"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2015-02-13",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:00.826285+00:00",
+      "fetched_at": "2026-11-11T00:47:59.034825+00:00",
+      "feature_available_at": "2026-11-11T00:48:06.450566+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T05:30:56.902779+00:00",
+    "feature_available_at": "2026-11-19T05:30:56.914961+00:00",
+    "commit_verified_at": "2026-11-12T13:52:55.414393+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Brookfield Asset Management Inc. reported a net income of $5.2 billion in its February 2015 filing. The report was submitted as part of a Form 6-K filing with the U.S. Securities",
+        "rationale": "The report is specific to Brookfield Asset Management Inc., indicating a company-level event.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Brookfield Asset Management Inc. reported a net income of $5.2 billion in its February 2015 filing. The report was submitted as part of a Form 6-K filing with the U.S. Securities"
+      }
+    ],
+    "relation_quality_flags": [
+      "impact_scope_evidence_unverified",
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001085/0001102624-15-000217-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "90be95668f54b51742e2133dea10725c5d4fbb1330512586137ad1bcd1269039",
+    "content_hash": "ca2dec036fa6ad026e4f92a07cd53688747540bf7cb628354bee6797f2730f2e",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T05:30:56.903413+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/9e70f5ff010ea78fa5d1e067.json",
+      "sha256": "7ebf4ce6e54c3fd550b2b7cd6aa998ebfe1f9c96f03ad39dbe61f9f0d1b16c6b",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 16.719000000040978
+}

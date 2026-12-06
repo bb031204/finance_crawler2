@@ -1,0 +1,327 @@
+{
+  "source_id": "c27fc70074eccbe379c3a8c1",
+  "status": "completed",
+  "source_record_hash": "0122f62b27dffdba86608c331c38bbee438e35a8644d1ce25f075d153d97135b",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000177/0000919574-12-002822-index.html",
+    "attempted_at": "2026-11-19T07:22:46.275050+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "850ead15d20622a17b4d042701570e3a9889c9e2589b6a38cdf3bd9ea769a0fb"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": ".runtime/simple/audit/c27fc70074eccbe379c3a8c1.json",
+    "sha256": "a51a9c3ab0a8625b71b540d4864dec25278484644cd5649d14839bec313e25e3",
+    "bundled_path": "legacy_audit/c27fc70074eccbe379c3a8c1.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "c4e19ede9a9d9a2d38d0adf594d466ff0980dd1971a031ae455fd211a7f84ea9",
+      "llm_inferred_at": "2026-11-19T07:22:58.346860+00:00",
+      "model_duration_seconds": 10.0184449,
+      "prompt_tokens": 2070,
+      "completion_tokens": 507,
+      "selection": [
+        {
+          "source_id": "c27fc70074eccbe379c3a8c1",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "NORDIC AMERICAN TANKERS Ltd announced a shareholder meeting on April 17, 2012, to elect seven directors, appoint Deloitte AS as auditors, and approve a share premium account",
+              "rationale": "The article discusses specific actions taken by NORDIC AMERICAN TANKERS Ltd, such as shareholder meetings and financial decisions, which are company-specific events.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The surplus from the reduction will be credited to the contributed surplus account, not resulting in an immediate shareholder distribution.",
+              "rationale": "The article discusses financial actions related to share capital and surplus, which are relevant to the finance industry.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:2c7efa2df04b9379",
+              "name": "Finance Companies",
+              "basis": "inferred",
+              "quote": "The surplus from the reduction will be credited to the contributed surplus account, not resulting in an immediate shareholder distribution."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:2c7efa2df04b9379",
+              "industry_scope_quote": "newspaper and filing a memorandum with the Bermuda Registrar of Companies. The proposal requires the affirmative vote of the majority of shareholders and is unanimously",
+              "industry_name_original": "Finance Companies",
+              "mechanism": "The article discusses financial actions related to share capital and surplus, which are relevant to the finance industry.",
+              "confidence": 0.85,
+              "quote": "The surplus from the reduction will be credited to the contributed surplus account, not resulting in an immediate shareholder distribution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "73c2baabbe94ab5f1ec1727a29e42dd7d169bf1b316a67ae66236b6dd6d51334",
+      "llm_inferred_at": "2026-11-19T07:23:06.285678+00:00",
+      "model_duration_seconds": 7.9321261,
+      "prompt_tokens": 2114,
+      "completion_tokens": 425,
+      "selection": [
+        {
+          "source_id": "c27fc70074eccbe379c3a8c1",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "NORDIC AMERICAN TANKERS Ltd announced a shareholder meeting on April 17, 2012, to elect seven directors, appoint Deloitte AS as auditors, and approve a share premium account",
+              "rationale": "The article discusses specific actions taken by NORDIC AMERICAN TANKERS Ltd, such as shareholder meetings, director elections, and financial decisions, which are company-specific events.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:2c7efa2df04b9379",
+              "name": "Finance Companies",
+              "basis": "explicit",
+              "quote": "The surplus from the reduction will be credited to the contributed surplus account, not resulting in an immediate shareholder distribution."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:2c7efa2df04b9379",
+              "industry_scope_quote": "newspaper and filing a memorandum with the Bermuda Registrar of Companies. The proposal requires the affirmative vote of the majority of shareholders and is unanimously",
+              "industry_name_original": "Finance Companies",
+              "mechanism": "The company's financial actions, such as share premium account reduction and compliance with Bermuda law, are specific to its financial operations and governance.",
+              "confidence": 0.85,
+              "quote": "The proposal requires the affirmative vote of the majority of shareholders and is unanimously recommended by the Board of Directors."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T07:23:06.298986+00:00",
+  "audit": {
+    "source_id": "c27fc70074eccbe379c3a8c1",
+    "url": "https://www.sec.gov/Archives/edgar/data/1000177/0000919574-12-002822-index.html",
+    "canonical_market": "US",
+    "origin_market": "US",
+    "source_published_at": "2012-04-17",
+    "date_quote": "SEC filing datePublished=2012-04-17",
+    "date_kind": "published",
+    "publication_validation_version": 3,
+    "source_body_hash": "850ead15d20622a17b4d042701570e3a9889c9e2589b6a38cdf3bd9ea769a0fb",
+    "raw_sha256": null,
+    "first_seen_at": "2026-11-11T04:56:03.068820+00:00",
+    "fetched_at": "2026-11-12T07:38:19.589364+00:00",
+    "first_extracted_at": "2026-11-12T07:40:38.148077+00:00",
+    "extracted_at": "2026-11-19T07:23:06.287205+00:00",
+    "feature_available_at": "2026-11-19T07:23:06.298986+00:00",
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "language": "en",
+    "securities": [],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "analysis_schema_version": 1,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "security_cleanup": [],
+    "record_hash": "0122f62b27dffdba86608c331c38bbee438e35a8644d1ce25f075d153d97135b",
+    "summary_cleanup": [],
+    "record_paths": [
+      "data\\US\\2012_04_17_Finance_Marine-Transportation_sec.json"
+    ],
+    "raw_deleted": [
+      ".runtime\\simple\\model_cache\\0e48d55bf8790663a3a337e1fa4abe006f5edf2a8f870aec33e51d851898024f.json",
+      ".runtime\\simple\\model_cache\\28d3fda835a4e095679a3659822983e169bce5381810910cccdc901b605e4ddf.json",
+      ".runtime\\simple\\model_cache\\2e608e24f0cc89dc313af594a3e5bdb23eaa84a3c183a45aa8619ec6eb3270d0.json",
+      ".runtime\\simple\\model_cache\\50f46e08f8e29a7aedb34a638449d460f5628bcdd0d6c1b2025625f6702e332e.json",
+      ".runtime\\simple\\model_cache\\588fbb831ae92cf4bb310831778bc90908fb8996a8c2b71c15d6f844082d3b9e.json",
+      ".runtime\\simple\\model_cache\\69b60aaf06251e3ca96f57b55f0ab4111dae94b00767abedc0087616fd19f0ab.json",
+      ".runtime\\simple\\model_cache\\7fc9a4b7061876bfbd62cffaf9ff3d92c2b44b1cea01f1c2e108f5e6939511c5.json",
+      ".runtime\\simple\\model_cache\\8993b3d60341205571154a8af3a03e1dc567e2cc3d9dca99e75bce64756ab779.json",
+      ".runtime\\simple\\model_cache\\ad2705533e365ddcc57757b94d5a74cd3b07448a005424955f14e4cb219fdfbd.json",
+      ".runtime\\simple\\model_cache\\ad7637437ce1ec96ae07100ae5f39580ff4263ee3b6ead79ead1f89355d60b0a.json",
+      ".runtime\\simple\\model_cache\\b3c44ea2c983fc68e4b6a16c4632b2077c820304d218c8cdd7884c1b0cc82beb.json",
+      ".runtime\\simple\\model_cache\\bad6ad4dac56a91a9914bb718b2ced863d497f7999f85187826bfbf2f1e16bcb.json",
+      ".runtime\\simple\\model_cache\\bf737092615011e40d0ab0cfb0aafe37738b918de0d451f5be7b4e4faf2b905f.json",
+      ".runtime\\simple\\model_cache\\da80b163c8b9480e60a8f524983956ec3d60e86eb0a8886a8abed256739e722e.json",
+      ".runtime\\simple\\model_cache\\e3044c31c103215329fe5b96c30dea81a5c50351eef2fdd6ace7e8d86d5fb606.json",
+      ".runtime\\simple\\model_cache\\f31d39d0ab4ab414f1f9d0355a93d1e76772cfcc3d72224c44f84554e05ce0b3.json",
+      ".runtime\\simple\\model_cache\\fd8b8a1f0dff62a41f9987c2f2d67683f0a4fc8009ce1b9bfe1b04a873ba14f1.json",
+      ".runtime\\simple\\pages\\c27fc70074eccbe379c3a8c1.json"
+    ],
+    "cleanup_errors": [],
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000177/000091957412002822/d1283083_6-k.htm",
+    "request_url": "https://www.sec.gov/Archives/edgar/data/1000177/0000919574-12-002822-index.html",
+    "title": null,
+    "title_origin": "unknown",
+    "article_binding_version": 4,
+    "schema_version": "1.1",
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "llm_inferred_at": "2026-11-19T07:23:06.285678+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "content_hash": "850ead15d20622a17b4d042701570e3a9889c9e2589b6a38cdf3bd9ea769a0fb",
+    "source_type": "sec",
+    "entity_details": [],
+    "events": [
+      {
+        "event_type": "corporate_action",
+        "subject": null,
+        "action": null,
+        "object": "shareholders",
+        "key_period": null,
+        "key_values": "seven directors",
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "To elect a total of seven directors to serve until the next Annual General Meeting of Shareholders"
+      },
+      {
+        "event_type": "corporate_action",
+        "subject": null,
+        "action": null,
+        "object": "Deloitte AS",
+        "key_period": null,
+        "key_values": "independent auditors",
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "To appoint Deloitte AS as the Company's independent auditors until the close of the next Annual General Meeting of Shareholders"
+      },
+      {
+        "event_type": "corporate_action",
+        "subject": null,
+        "action": null,
+        "object": "share premium account",
+        "key_period": null,
+        "key_values": "$75.5 million",
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "To ratify and approve the reduction of the Company's share premium account by approximately $75.5 million"
+      },
+      {
+        "event_type": "product_business",
+        "subject": null,
+        "action": "reduction",
+        "object": "share premium account",
+        "key_period": null,
+        "key_values": null,
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "The Board is submitting for approval at the Meeting the reduction of the Company's share premium account by approximately $75.5 million"
+      },
+      {
+        "event_type": "corporate_action",
+        "subject": null,
+        "action": "credit",
+        "object": null,
+        "key_period": null,
+        "key_values": null,
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "The reduction in share premium will not result in a distribution to shareholders at this time but rather the surplus resulting from such reduction will be credited to the Company's"
+      },
+      {
+        "event_type": "corporate_action",
+        "subject": null,
+        "action": null,
+        "object": null,
+        "key_period": null,
+        "key_values": null,
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "The reduction in share premium will give our Board of Directors greater flexibility to declare dividends and distributions to our shareholders."
+      }
+    ],
+    "industry_impacts": [],
+    "relation_quality_flags": [
+      "industry_dictionary_code_quote_conflict",
+      "industry_mention_unverified"
+    ],
+    "event_cluster_id": null,
+    "extraction_version": "705557f61dc4bc4f2ff292da2c48fc064a3a83e8a71b0f0a897d7d6090121a1a",
+    "commit_verified_at": "2026-11-12T07:40:38.252945+00:00",
+    "raw_cleanup_status": "deleted",
+    "raw_deleted_at": "2026-11-12T07:40:38.504193+00:00",
+    "raw_deleted_paths": [
+      ".runtime\\simple\\pages\\c27fc70074eccbe379c3a8c1.json",
+      ".runtime\\simple\\model_cache\\e3044c31c103215329fe5b96c30dea81a5c50351eef2fdd6ace7e8d86d5fb606.json",
+      ".runtime\\simple\\model_cache\\da80b163c8b9480e60a8f524983956ec3d60e86eb0a8886a8abed256739e722e.json",
+      ".runtime\\simple\\model_cache\\ad7637437ce1ec96ae07100ae5f39580ff4263ee3b6ead79ead1f89355d60b0a.json",
+      ".runtime\\simple\\model_cache\\b3c44ea2c983fc68e4b6a16c4632b2077c820304d218c8cdd7884c1b0cc82beb.json",
+      ".runtime\\simple\\model_cache\\bf737092615011e40d0ab0cfb0aafe37738b918de0d451f5be7b4e4faf2b905f.json",
+      ".runtime\\simple\\model_cache\\69b60aaf06251e3ca96f57b55f0ab4111dae94b00767abedc0087616fd19f0ab.json",
+      ".runtime\\simple\\model_cache\\0e48d55bf8790663a3a337e1fa4abe006f5edf2a8f870aec33e51d851898024f.json",
+      ".runtime\\simple\\model_cache\\7fc9a4b7061876bfbd62cffaf9ff3d92c2b44b1cea01f1c2e108f5e6939511c5.json",
+      ".runtime\\simple\\model_cache\\28d3fda835a4e095679a3659822983e169bce5381810910cccdc901b605e4ddf.json",
+      ".runtime\\simple\\model_cache\\588fbb831ae92cf4bb310831778bc90908fb8996a8c2b71c15d6f844082d3b9e.json",
+      ".runtime\\simple\\model_cache\\f31d39d0ab4ab414f1f9d0355a93d1e76772cfcc3d72224c44f84554e05ce0b3.json",
+      ".runtime\\simple\\model_cache\\ad2705533e365ddcc57757b94d5a74cd3b07448a005424955f14e4cb219fdfbd.json",
+      ".runtime\\simple\\model_cache\\2e608e24f0cc89dc313af594a3e5bdb23eaa84a3c183a45aa8619ec6eb3270d0.json",
+      ".runtime\\simple\\model_cache\\fd8b8a1f0dff62a41f9987c2f2d67683f0a4fc8009ce1b9bfe1b04a873ba14f1.json",
+      ".runtime\\simple\\model_cache\\50f46e08f8e29a7aedb34a638449d460f5628bcdd0d6c1b2025625f6702e332e.json",
+      ".runtime\\simple\\model_cache\\8993b3d60341205571154a8af3a03e1dc567e2cc3d9dca99e75bce64756ab779.json",
+      ".runtime\\simple\\model_cache\\bad6ad4dac56a91a9914bb718b2ced863d497f7999f85187826bfbf2f1e16bcb.json"
+    ],
+    "raw_cleanup_errors": [],
+    "raw_cleanup_reason": "success",
+    "raw_policy_version": "raw-transient-1",
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "NORDIC AMERICAN TANKERS Ltd announced a shareholder meeting on April 17, 2012, to elect seven directors, appoint Deloitte AS as auditors, and approve a share premium account",
+        "rationale": "The article discusses specific actions taken by NORDIC AMERICAN TANKERS Ltd, such as shareholder meetings, director elections, and financial decisions, which are company-specific events.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "NORDIC AMERICAN TANKERS Ltd announced a shareholder meeting on April 17, 2012, to elect seven directors, appoint Deloitte AS as auditors, and approve a share premium account"
+      }
+    ],
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "0122f62b27dffdba86608c331c38bbee438e35a8644d1ce25f075d153d97135b",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "classification_contract": "dictionary-scope-replacement-1",
+    "analysis_input": "legacy_summary",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "evidence_pack": {
+      "path": "evidence/c27fc70074eccbe379c3a8c1.json",
+      "sha256": "8f16149cacede71095be4bfaabb047078aedc04483c10e468564e03a9efa0632",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 20.030999999959022
+}

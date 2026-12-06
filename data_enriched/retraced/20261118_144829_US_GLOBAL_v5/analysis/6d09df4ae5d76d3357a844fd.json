@@ -1,0 +1,260 @@
+{
+  "source_id": "6d09df4ae5d76d3357a844fd",
+  "status": "completed",
+  "source_record_hash": "d8e0ba2d9e2f87d311d3e7a5553fe3d22d5d55491d2a34ae67cb528a06741b73",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000180/0001000180-16-000072-index.html",
+    "attempted_at": "2026-11-18T18:38:16.883591+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "4081ab999392cdb84cea9f48c6c5a85424ed95505c98f16cbe346eae1410badd"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/6d09df4ae5d76d3357a844fd.json",
+    "sha256": "c575db7f9125430290be9cb39b23415ee40b55d9e844a3fddc3357cc6a559543",
+    "bundled_path": "legacy_audit/6d09df4ae5d76d3357a844fd.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "c5e6f5bdbaa8c576127f439d717eab811c1e9a13723cfb7290ff63e9adceeed9",
+      "llm_inferred_at": "2026-11-18T18:39:08.444354+00:00",
+      "model_duration_seconds": 6.4787521,
+      "prompt_tokens": 2184,
+      "completion_tokens": 288,
+      "selection": [
+        {
+          "source_id": "6d09df4ae5d76d3357a844fd",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On February 16, 2016, the Compensation Committee of SanDisk Corporation (SANDISK) approved bonuses for fiscal year 2015, base salaries, and target bonus percentages for fiscal year",
+              "rationale": "The article discusses internal compensation decisions for SanDisk Corporation's named executive officers, which is a company-specific event.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:8111",
+              "name": "SERVICES-LEGAL SERVICES",
+              "basis": "inferred",
+              "quote": "On February 16, 2016, the Compensation Committee of SanDisk Corporation (SANDISK) approved bonuses for fiscal year 2015, base salaries, and target bonus percentages for fiscal year"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "f5805dfa456efef6e934479ad8b6cd77bb6d186047c39fed7abcbad468ff7079",
+      "llm_inferred_at": "2026-11-18T18:39:11.725788+00:00",
+      "model_duration_seconds": 3.263719,
+      "prompt_tokens": 2228,
+      "completion_tokens": 165,
+      "selection": [
+        {
+          "source_id": "6d09df4ae5d76d3357a844fd",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:8111",
+              "name": "SERVICES-LEGAL SERVICES",
+              "basis": "explicit",
+              "quote": "The target bonus percentages for fiscal year 2016 remained the same as for fiscal year 2015, as a percentage of base salary."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T18:39:11.760969+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "4081ab999392cdb84cea9f48c6c5a85424ed95505c98f16cbe346eae1410badd",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2016-02-19",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000180/000100018016000072/a2016-q18xkexeccomp.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "Compensation details for named executive officers",
+    "securities": [
+      {
+        "name": "SanDisk Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "SanDisk Corporation"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "entity_types": {
+      "SanDisk Corporation": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "6d09df4ae5d76d3357a844fd",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2016_02_19_Compensation_Technology_sec.json",
+        "sha256": "85dcdfde2e312cd11d0ce2034c45bf44224243037f616d2098ab293979aa1f57",
+        "filename": "2016_02_19_Compensation_Technology_sec.json"
+      }
+    ],
+    "original_record_hash": "4729458cdfb05723d8fcf8da5f283a3fcec86e39e8f2c77d2479e0324065267c",
+    "input_hash": "e95386eb69592b4ac11ac63f46bde8d43283f4b08e6c498f0231606873f2b91f",
+    "matching_audit_hash": "446311da4f95b3619244617245cf3b421c1ee909f6a19d115696e64f01736fda",
+    "legacy_security_evidence": [
+      {
+        "name": "SanDisk Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "SanDisk Corporation"
+      }
+    ],
+    "record_hash": "d8e0ba2d9e2f87d311d3e7a5553fe3d22d5d55491d2a34ae67cb528a06741b73",
+    "outputs": [
+      {
+        "path": "US\\2016_02_19_Compensation_Technology_sec.json",
+        "sha256": "d1ed55cde4010bc7e6c0dd0de835204c455ad2f6cc6fd7e74d4f6efa5d5b3b1d"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2016-02-19",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:04.846742+00:00",
+      "fetched_at": "2026-11-11T00:54:44.606637+00:00",
+      "feature_available_at": "2026-11-11T10:53:54.818050+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T18:39:11.725788+00:00",
+    "feature_available_at": "2026-11-18T18:39:11.760969+00:00",
+    "commit_verified_at": "2026-11-12T15:16:38.935952+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "refinement": {
+      "status": "completed",
+      "at": "2026-11-12T15:16:38.957358+00:00",
+      "code_version": "8cfb36cfeff19aabd7ac4f95f6043dd099faa42b07aff6d093c69c07630ec9b7",
+      "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+      "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+      "model": "qwen3:8b",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "llm_inferred_at": "2026-11-12T15:04:48.201730+00:00",
+      "prior_analysis": {
+        "useful": true,
+        "reason": "Compensation details for named executive officers",
+        "securities": [
+          {
+            "name": "SanDisk Corporation",
+            "ticker": null,
+            "exchange": null,
+            "quote": "SanDisk Corporation"
+          }
+        ],
+        "industries": [
+          {
+            "name": "Technology",
+            "basis": "inferred",
+            "quote": "SanDisk Corporation"
+          }
+        ],
+        "impact_scope": [
+          "company"
+        ],
+        "entity_types": {
+          "SanDisk Corporation": "company"
+        },
+        "method": "local_qwen_legacy_summary"
+      },
+      "prior_feature_available_at": "2026-11-12T15:04:48.225764+00:00",
+      "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+      "chunks": 1,
+      "prior_refinement": {
+        "status": "completed",
+        "at": "2026-11-12T15:04:48.236069+00:00",
+        "code_version": "2654bf09be7d3f02aac3cfd2f2014a1551d6a59fc6c085afa85f00dd9315e7b4",
+        "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+        "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+        "model": "qwen3:8b",
+        "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "llm_inferred_at": "2026-11-12T15:04:48.217764+00:00",
+        "prior_analysis": {
+          "useful": true,
+          "reason": "The summary contains information about compensation decisions for named executive officers at SanDisk Corporation, including bonuses, base salaries, and target-",
+          "securities": [],
+          "industries": [],
+          "impact_scope": [],
+          "entity_types": {},
+          "method": "local_qwen_legacy_summary"
+        },
+        "prior_feature_available_at": "2026-11-12T14:30:37.116849+00:00",
+        "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+        "chunks": 1
+      }
+    },
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000180/0001000180-16-000072-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "d8e0ba2d9e2f87d311d3e7a5553fe3d22d5d55491d2a34ae67cb528a06741b73",
+    "content_hash": "4081ab999392cdb84cea9f48c6c5a85424ed95505c98f16cbe346eae1410badd",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T18:39:11.727710+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/6d09df4ae5d76d3357a844fd.json",
+      "sha256": "24a9f4d269023d253dd7d941bd20c79f732aab8b88e06219bcb923093ec73db4",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 54.937999999994645
+}

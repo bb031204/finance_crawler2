@@ -1,0 +1,200 @@
+{
+  "source_id": "b769513e622e668f55fa2209",
+  "status": "completed",
+  "source_record_hash": "667ca082916d6b91e3a14621e2436c251d50559536cb154ace71fffcd409a17a",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000209/0001193125-15-000678-index.html",
+    "attempted_at": "2026-11-19T06:48:11.414066+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "70f3d1cfb89f489e075e63ebb0f551a0946faf0d47a28e8436ddaf339c5554c1"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/b769513e622e668f55fa2209.json",
+    "sha256": "c36c31b29ca2a438be8732d4f5c83769d1d3d91153482662552bbd47c19c6030",
+    "bundled_path": "legacy_audit/b769513e622e668f55fa2209.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "cac8895c3b394265f4051dc0c6ffd7686a47c06303691edb3433091c390bfa7c",
+      "llm_inferred_at": "2026-11-19T06:48:19.451457+00:00",
+      "model_duration_seconds": 5.7708112,
+      "prompt_tokens": 2040,
+      "completion_tokens": 278,
+      "selection": [
+        {
+          "source_id": "b769513e622e668f55fa2209",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On January 2, 2015, Medallion Financial Corp. issued a press release announcing the death of its board member, Governor Mario M. Cuomo. The press release was included as Exhibit 99",
+              "rationale": "The event is specific to Medallion Financial Corp. and its board member, indicating a company-level impact.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "inferred",
+              "quote": "The company's press release was part of its disclosure obligations under the Securities Exchange Act of 1934."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T06:48:19.471157+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "70f3d1cfb89f489e075e63ebb0f551a0946faf0d47a28e8436ddaf339c5554c1",
+    "raw_sha256": null,
+    "date_quote": "Date of report (Date of earliest event reported) January 2, 2015",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000209/000119312515000678/d845362d8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Medallion Financial Corp.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Medallion Financial Corp."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:6200",
+        "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+        "basis": "inferred",
+        "quote": "The company's press release was part of its disclosure obligations under the Securities Exchange Act of 1934.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6200",
+        "industry_name_standard": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The company's press release was part of its disclosure obligations under the Securities Exchange Act of 1934."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "b769513e622e668f55fa2209",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2015_01_02_Corporate-Governance_Financial-Services_sec.json",
+        "sha256": "1f5f1cfa1cf3dda29d9ca889d56aaa173cb5ac489df3e5c725152830c5c1d195",
+        "filename": "2015_01_02_Corporate-Governance_Financial-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "f326458f420b5e77c91ecca33e95bd659687c5f755f164f18bef0b3ac27a4e64",
+    "input_hash": "293f3a4e341748271435446c07fdd939462c9057817fbf7b9a46c01f079ca5ab",
+    "matching_audit_hash": "40eafd5c5c3b88c0ed06bf3dd9f75898f6d3d672cbd57eca42c8086cb119fbc2",
+    "legacy_security_evidence": [
+      {
+        "name": "Medallion Financial Corp.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Medallion Financial Corp."
+      }
+    ],
+    "record_hash": "667ca082916d6b91e3a14621e2436c251d50559536cb154ace71fffcd409a17a",
+    "outputs": [
+      {
+        "path": "US\\2015_01_02_Corporate-Governance_Financial-Services_sec.json",
+        "sha256": "0b9c9ff54e0c9d525de259054c779a2e43359cc54f1f41c36949d4836b88d928"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2015-01-02",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:00.823285+00:00",
+      "fetched_at": "2026-11-11T00:18:36.187355+00:00",
+      "feature_available_at": "2026-11-11T00:18:46.598872+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T06:48:19.451457+00:00",
+    "feature_available_at": "2026-11-19T06:48:19.471157+00:00",
+    "commit_verified_at": "2026-11-12T13:52:53.524676+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "On January 2, 2015, Medallion Financial Corp. issued a press release announcing the death of its board member, Governor Mario M. Cuomo. The press release was included as Exhibit 99",
+        "rationale": "The event is specific to Medallion Financial Corp. and its board member, indicating a company-level impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On January 2, 2015, Medallion Financial Corp. issued a press release announcing the death of its board member, Governor Mario M. Cuomo. The press release was included as Exhibit 99"
+      }
+    ],
+    "relation_quality_flags": [],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000209/0001193125-15-000678-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "667ca082916d6b91e3a14621e2436c251d50559536cb154ace71fffcd409a17a",
+    "content_hash": "70f3d1cfb89f489e075e63ebb0f551a0946faf0d47a28e8436ddaf339c5554c1",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T06:48:19.451962+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/b769513e622e668f55fa2209.json",
+      "sha256": "463db8761ea7646a78f204861a4dbd42fade5d3278c4bd95ef9a120555092abd",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 8.077999999979511
+}

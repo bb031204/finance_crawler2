@@ -1,0 +1,480 @@
+{
+  "source_id": "87ecd230a060349eb9c9f387",
+  "status": "completed",
+  "source_record_hash": "c07c411df0fa5a7a5ae389d6ea56d5800405fbfac3dc088c4e09446f465bbfb3",
+  "source_trace": {
+    "requested_url": "https://home.treasury.gov/news/press-releases/jl2629",
+    "attempted_at": "2026-11-18T22:19:20.078061+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "1502a622aa6a8637a3772c20d346059f6c46e7266669b17db25b29ab5a7676f4"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/87ecd230a060349eb9c9f387.json",
+    "sha256": "41756650f76dee2d16b164dfb9c634d000d6bc3970fb1287317b105172204b0c",
+    "bundled_path": "legacy_audit/87ecd230a060349eb9c9f387.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "58ffe8b9944e9939b3b074d60f0bf6cb276c238306ddd8b80c252bcb03f94d54",
+      "llm_inferred_at": "2026-11-18T22:20:28.348846+00:00",
+      "model_duration_seconds": 23.251778,
+      "prompt_tokens": 2415,
+      "completion_tokens": 1085,
+      "selection": [
+        {
+          "source_id": "87ecd230a060349eb9c9f387",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry",
+            "market"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "These measures aim to limit access to U.S.",
+              "rationale": "The sanctions target specific sectors such as financial services, energy, and defense, which are industry-wide impacts as they affect the operations and financing of companies within these sectors.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "market",
+              "quote": "The U.S.",
+              "rationale": "The sanctions are part of broader U.S. efforts to counter Russian activities in these critical sectors, which affects the U.S. financial and energy markets.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "S. dollar financing and increase costs for the Russian government. The U.S. Treasury has imposed new sanctions and strengthened existing ones targeting Russian energy companies, including Gazprom, Gazprom Neft, Lukoil, Surgutneftegas, and Rosneft. These measures, under Executive Order 13662, prohibit U.S. persons and entities from providing goods,",
+              "rationale": "The sanctions affect U.S. dollar financing and the U.S. financial market, which is a broad market impact.",
+              "confidence": 0.9
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SP500-SECTOR:f2fcd3f7dccadd19",
+              "name": "Energy",
+              "basis": "explicit",
+              "quote": "The U.S."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "The U.S."
+            },
+            {
+              "industry_key": "TRSR:a64a395cab4c60b7",
+              "name": "Oil/Gas Transmission",
+              "basis": "explicit",
+              "quote": "The targeted entities include Gazprom Neft and AK Transneft OAO, a government-owned pipeline company responsible for oil and oil products transportation within Russia and abroad."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SP500-SECTOR:f2fcd3f7dccadd19",
+              "industry_scope_quote": "supply or prevent Russian companies from selling oil and gas, they limit long-term development of technically challenging projects. Gazprom Neft and Transneft have also been added",
+              "industry_name_original": "Energy",
+              "mechanism": "The sanctions prohibit U.S. persons and entities from providing goods, services, or technology to support exploration or production in deepwater, Arctic offshore, or shale projects in Russia, which affects the energy and",
+              "confidence": 0.95,
+              "quote": "These measures, under Executive Order 13662, prohibit U.S."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "industry_scope_quote": "supply or prevent Russian companies from selling oil and gas, they limit long-term development of technically challenging projects. Gazprom Neft and Transneft have also been added",
+              "industry_name_original": "Financials",
+              "mechanism": "The sanctions aim to limit access to U.S. dollar financing and increase costs for the Russian government, which affects the financial sector's operations and access to capital.",
+              "confidence": 0.95,
+              "quote": "The U.S."
+            },
+            {
+              "industry_key": "TRSR:a64a395cab4c60b7",
+              "industry_scope_quote": "supply or prevent Russian companies from selling oil and gas, they limit long-term development of technically challenging projects. Gazprom Neft and Transneft have also been added",
+              "industry_name_original": "Oil/Gas Transmission",
+              "mechanism": "The sanctions prohibit U.S. persons and entities from providing goods, services, or technology to support exploration or production in deepwater, Arctic offshore, or shale projects in Russia, which affects the oil and",
+              "confidence": 0.95,
+              "quote": "The targeted entities include Gazprom Neft and AK Transneft OAO, a government-owned pipeline company responsible for oil and oil products transportation within Russia and abroad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "0c50c606e69e11376feb551aee287db27cde9742479a549b529d624ab99ba648",
+      "llm_inferred_at": "2026-11-18T22:20:48.041318+00:00",
+      "model_duration_seconds": 19.6807875,
+      "prompt_tokens": 2459,
+      "completion_tokens": 1066,
+      "selection": [
+        {
+          "source_id": "87ecd230a060349eb9c9f387",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry",
+            "market"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "These measures aim to limit access to U.S.",
+              "rationale": "The sanctions target specific sectors such as financial services, energy, and defense, which are industry-wide impacts.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "market",
+              "quote": "The U.S.",
+              "rationale": "The sanctions are part of broader U.S. efforts to counter Russian activities in these critical sectors, indicating a market-level impact.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "S. dollar financing and increase costs for the Russian government. The U.S. Treasury has imposed new sanctions and strengthened existing ones targeting Russian energy companies, including Gazprom, Gazprom Neft, Lukoil, Surgutneftegas, and Rosneft. These measures, under Executive Order 13662, prohibit U.S. persons and entities from providing goods,",
+              "rationale": "The sanctions affect U.S. dollar financing and are part of broader U.S. efforts, which are market-level impacts.",
+              "confidence": 0.9
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SP500-SECTOR:f2fcd3f7dccadd19",
+              "name": "Energy",
+              "basis": "explicit",
+              "quote": "The U.S."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "The U.S."
+            },
+            {
+              "industry_key": "TRSR:a64a395cab4c60b7",
+              "name": "Oil/Gas Transmission",
+              "basis": "explicit",
+              "quote": "The targeted entities include Gazprom Neft and AK Transneft OAO, a government-owned pipeline company responsible for oil and oil products transportation within Russia and abroad."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SP500-SECTOR:f2fcd3f7dccadd19",
+              "industry_scope_quote": "supply or prevent Russian companies from selling oil and gas, they limit long-term development of technically challenging projects. Gazprom Neft and Transneft have also been added",
+              "industry_name_original": "Energy",
+              "mechanism": "The sanctions prohibit U.S. persons and entities from providing goods, services, or technology to support exploration or production in deepwater, Arctic offshore, or shale projects in Russia, which affects the energy-ind",
+              "confidence": 0.95,
+              "quote": "These measures, under Executive Order 13662, prohibit U.S."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "industry_scope_quote": "supply or prevent Russian companies from selling oil and gas, they limit long-term development of technically challenging projects. Gazprom Neft and Transneft have also been added",
+              "industry_name_original": "Financials",
+              "mechanism": "The sanctions restrict U.S. persons and entities from engaging in transactions involving new debt with a maturity of more than 30 days for sanctioned financial institutions, which affects the financial sector.",
+              "confidence": 0.95,
+              "quote": "The U.S."
+            },
+            {
+              "industry_key": "TRSR:a64a395cab4c60b7",
+              "industry_scope_quote": "supply or prevent Russian companies from selling oil and gas, they limit long-term development of technically challenging projects. Gazprom Neft and Transneft have also been added",
+              "industry_name_original": "Oil/Gas Transmission",
+              "mechanism": "The sanctions prohibit U.S. persons and entities from providing goods, services, or technology to support exploration or production in deepwater, Arctic offshore, or shale projects in Russia, which affects the oil andgas",
+              "confidence": 0.95,
+              "quote": "The targeted entities include Gazprom Neft and AK Transneft OAO, a government-owned pipeline company responsible for oil and oil products transportation within Russia and abroad."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T22:20:48.059375+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "1502a622aa6a8637a3772c20d346059f6c46e7266669b17db25b29ab5a7676f4",
+    "raw_sha256": null,
+    "date_quote": "September 12, 2014 (Archived Content)",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Sberbank of Russia",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Treasury has added Russia’s largest bank, Sberbank of Russia, to the existing prohibitions on U.S. persons providing equity or certain long-term debt financing."
+      },
+      {
+        "name": "Rostec",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Treasury has imposed sanctions that prohibit transactions by U.S. persons or within the United States involving new debt of greater than 30 days maturity issued by Rostec, a major Russian conglomerate that operates in the defense and related materiel sector."
+      },
+      {
+        "name": "Gazprom Neft",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Gazprom Neft and Transneft"
+      },
+      {
+        "name": "Transneft",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Gazprom Neft and Transneft"
+      },
+      {
+        "name": "Gazprom",
+        "ticker": null,
+        "exchange": null,
+        "quote": "OAO Gazprom is a Russia-based, government-owned global energy company engaged in gas exploration, production, transportation, storage, processing, and sales."
+      },
+      {
+        "name": "Lukoil",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Lukoil OAO is a Russia-based integrated oil and gas company. Lukoil is engaged in the business of oil exploration, production, refining, marketing, and distribution."
+      },
+      {
+        "name": "Surgutneftegas",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Surgutneftegas is a Russian oil company involved in oil and gas production and exploration, gas processing, power generation, output and marketing of petroleum products, petrochemicals and gas products."
+      },
+      {
+        "name": "AK Transneft OAO",
+        "ticker": null,
+        "exchange": null,
+        "quote": "AK Transneft OAO is Russia’s government-owned pipeline company."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:a64a395cab4c60b7",
+        "name": "Oil/Gas Transmission",
+        "basis": "inferred",
+        "quote": "The targeted entities include Gazprom Neft and AK Transneft OAO, a government-owned pipeline company responsible for oil and oil products transportation within Russia and abroad.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "a64a395cab4c60b7",
+        "industry_name_standard": "Oil/Gas Transmission",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The targeted entities include Gazprom Neft and AK Transneft OAO, a government-owned pipeline company responsible for oil and oil products transportation within Russia and abroad."
+      }
+    ],
+    "impact_scope": [
+      "industry",
+      "market"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "87ecd230a060349eb9c9f387",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2014_09_12_Sanctions_Financial-Services,-Energy,-Defense_treasury.json",
+        "sha256": "292e0dd720c63e985cc6710ab96ec90d88af6b59c47e79f3c0b0313c2e0dbada",
+        "filename": "2014_09_12_Sanctions_Financial-Services,-Energy,-Defense_treasury.json"
+      }
+    ],
+    "original_record_hash": "f74e7447511baf1fdbe054a3c151b4a06f7a6ead83232d2d5d8184811701d47f",
+    "input_hash": "add4a5e60ac012b54e388cbca31a45888aac76b893350d773198bc3ab0d9e28a",
+    "matching_audit_hash": "c710f6a77b0555facbb2ab5c98d127f754ebc50c41e9378885f8afd6fb300f71",
+    "legacy_security_evidence": [
+      {
+        "name": "Sberbank of Russia",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Treasury has added Russia’s largest bank, Sberbank of Russia, to the existing prohibitions on U.S. persons providing equity or certain long-term debt financing."
+      },
+      {
+        "name": "Rostec",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Treasury has imposed sanctions that prohibit transactions by U.S. persons or within the United States involving new debt of greater than 30 days maturity issued by Rostec, a major Russian conglomerate that operates in the defense and related materiel sector."
+      },
+      {
+        "name": "Gazprom Neft",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Gazprom Neft and Transneft"
+      },
+      {
+        "name": "Transneft",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Gazprom Neft and Transneft"
+      },
+      {
+        "name": "Gazprom",
+        "ticker": null,
+        "exchange": null,
+        "quote": "OAO Gazprom is a Russia-based, government-owned global energy company engaged in gas exploration, production, transportation, storage, processing, and sales."
+      },
+      {
+        "name": "Lukoil",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Lukoil OAO is a Russia-based integrated oil and gas company. Lukoil is engaged in the business of oil exploration, production, refining, marketing, and distribution."
+      },
+      {
+        "name": "Surgutneftegas",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Surgutneftegas is a Russian oil company involved in oil and gas production and exploration, gas processing, power generation, output and marketing of petroleum products, petrochemicals and gas products."
+      },
+      {
+        "name": "AK Transneft OAO",
+        "ticker": null,
+        "exchange": null,
+        "quote": "AK Transneft OAO is Russia’s government-owned pipeline company."
+      }
+    ],
+    "record_hash": "c07c411df0fa5a7a5ae389d6ea56d5800405fbfac3dc088c4e09446f465bbfb3",
+    "outputs": [
+      {
+        "path": "US\\2014_09_12_Sanctions_Financial-Services,-Energy,-Defense_treasury.json",
+        "sha256": "bf641e3ac9fdfc15e452ba52e5bb00c251a3ce25ac81287313d822674f80bcc0"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2014-09-12",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T16:04:18.470815+00:00",
+      "fetched_at": "2026-11-10T19:02:57.195887+00:00",
+      "feature_available_at": "2026-11-10T19:04:49.789327+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T22:20:48.041318+00:00",
+    "feature_available_at": "2026-11-18T22:20:48.059375+00:00",
+    "commit_verified_at": "2026-11-12T13:52:52.930236+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [
+      {
+        "industry_key": "TRSR:a64a395cab4c60b7",
+        "industry_scope_quote": "supply or prevent Russian companies from selling oil and gas, they limit long-term development of technically challenging projects. Gazprom Neft and Transneft have also been added",
+        "industry_name_original": "Oil/Gas Transmission",
+        "event_index": null,
+        "impact_role": "unknown",
+        "direction": "uncertain",
+        "mechanism": "The sanctions prohibit U.S. persons and entities from providing goods, services, or technology to support exploration or production in deepwater, Arctic offshore, or shale projects in Russia, which affects the oil andgas",
+        "horizon": "unknown",
+        "evidence_type": "inferred",
+        "confidence": 0.95,
+        "quote": "The targeted entities include Gazprom Neft and AK Transneft OAO, a government-owned pipeline company responsible for oil and oil products transportation within Russia and abroad.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "a64a395cab4c60b7",
+        "industry_name_standard": "Oil/Gas Transmission",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "original_evidence_quote": null,
+        "original_evidence_verified": false,
+        "evidence_basis": "stored_summary_only",
+        "summary_evidence_quote": "The targeted entities include Gazprom Neft and AK Transneft OAO, a government-owned pipeline company responsible for oil and oil products transportation within Russia and abroad.",
+        "industry_scope_status": "automated_evidence_gate_passed_not_human_reviewed",
+        "propagation_approved": true
+      }
+    ],
+    "market_scope": [
+      "US_EQUITY"
+    ],
+    "scope_evidence": [
+      {
+        "scope": "US_EQUITY",
+        "evidence_quote": "S. dollar financing and increase costs for the Russian government. The U.S. Treasury has imposed new sanctions and strengthened existing ones targeting Russian energy companies, including Gazprom, Gazprom Neft, Lukoil, Surgutneftegas, and Rosneft. These measures, under Executive Order 13662, prohibit U.S. persons and entities from providing goods,",
+        "rationale": "The sanctions affect U.S. dollar financing and are part of broader U.S. efforts, which are market-level impacts.",
+        "confidence": 0.9,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "S. dollar financing and increase costs for the Russian government. The U.S. Treasury has imposed new sanctions and strengthened existing ones targeting Russian energy companies, including Gazprom, Gazprom Neft, Lukoil, Surgutneftegas, and Rosneft. These measures, under Executive Order 13662, prohibit U.S. persons and entities from providing goods,",
+        "scope_status": "automated_evidence_gate_passed_not_human_reviewed",
+        "confidence_interpretation": "uncalibrated_model_self_assessment"
+      }
+    ],
+    "impact_scope_evidence": [
+      {
+        "scope": "industry",
+        "quote": "These measures aim to limit access to U.S.",
+        "rationale": "The sanctions target specific sectors such as financial services, energy, and defense, which are industry-wide impacts.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "These measures aim to limit access to U.S."
+      },
+      {
+        "scope": "market",
+        "quote": "The U.S.",
+        "rationale": "The sanctions are part of broader U.S. efforts to counter Russian activities in these critical sectors, indicating a market-level impact.",
+        "confidence": 0.85,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The U.S."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_dictionary_code_quote_conflict",
+      "industry_mechanism_semantic_not_literal_driver",
+      "industry_mention_unverified"
+    ],
+    "url": "https://home.treasury.gov/news/press-releases/jl2629",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "c07c411df0fa5a7a5ae389d6ea56d5800405fbfac3dc088c4e09446f465bbfb3",
+    "content_hash": "1502a622aa6a8637a3772c20d346059f6c46e7266669b17db25b29ab5a7676f4",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T22:20:48.045330+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/87ecd230a060349eb9c9f387.json",
+      "sha256": "f1ddf27ff746e18c0a68d09a008c389c4a154be31b483759d91ee7866dd50379",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 88.0
+}

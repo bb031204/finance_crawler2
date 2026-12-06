@@ -2,6 +2,7 @@
 import argparse
 import copy
 import json
+import sys
 from datetime import datetime,timezone
 from pathlib import Path
 
@@ -11,7 +12,13 @@ from market_scope import validate_pack
 from news_details import attach_audit_details,validate_audit_details
 
 
-def freeze_ready(root,output,base_batch=None):
+def _log(enabled, message):
+    if enabled:
+        stamp = datetime.now().strftime('%H:%M:%S')
+        print(f'[{stamp}] [export_ready_news] {message}', file=sys.stderr, flush=True)
+
+
+def freeze_ready(root,output,base_batch=None,show_progress=True):
     root=Path(root).resolve();output=bounded(output,root)
     output.relative_to(root/'data_enriched')
     if output.exists():raise ValueError('Use a new output version')
@@ -54,20 +61,29 @@ def freeze_ready(root,output,base_batch=None):
             value=read(path)
             if pins[path]!=manifest['files'][relative]:raise ValueError('Accepted base source changed')
             return value
-        for path in sorted((base/'analysis').glob('*.json')):
+        base_paths=sorted((base/'analysis').glob('*.json'))
+        _log(show_progress,f'1/4 校验基线 retrace 文件（共 {len(base_paths)} 条）...')
+        for idx,path in enumerate(base_paths,1):
             value=read_base(path);sid=value['source_id'];base_ids.add(sid)
             if value['status']!='completed':
                 failures[sid]={'status':'needs_review','error_code':value.get('error_code','base_requires_review')};continue
             row=read_base(base/'adapted/data/US'/(sid+'.json'))
             audit=read_base(base/'adapted/audit'/(sid+'.json'));pack=read_base(base/'adapted/evidence'/(sid+'.json'))
             accept(row,audit,pack,'accepted_retrace')
+            if idx%300==0 or idx==len(base_paths):
+                _log(show_progress,f'    基线校验 {idx}/{len(base_paths)}（accepted={len(selected)}）')
     records={}
-    for market in ('US','GLOBAL'):
-        for path in sorted((root/'data'/market).glob('*.json')):
-            row=read(path);sid=row['source_id']
-            if sid in records and digest(records[sid])!=digest(row):raise ValueError('Conflicting production replicas')
-            records[sid]=row
-    for sid,row in records.items():
+    pub_paths=[(market,path) for market in ('US','GLOBAL') for path in sorted((root/'data'/market).glob('*.json'))]
+    _log(show_progress,f'2/4 读取正式库并校验新增内联记录（共 {len(pub_paths)} 个文件）...')
+    for idx,(market,path) in enumerate(pub_paths,1):
+        row=read(path);sid=row['source_id']
+        if sid in records and digest(records[sid])!=digest(row):raise ValueError('Conflicting production replicas')
+        records[sid]=row
+        if idx%500==0 or idx==len(pub_paths):
+            _log(show_progress,f'    读取正式 JSON {idx}/{len(pub_paths)}（唯一文章={len(records)}）')
+    inline_count=0
+    rec_items=list(records.items())
+    for idx,(sid,row) in enumerate(rec_items,1):
         if 'market_information' not in row:
             if sid not in selected:failures.setdefault(sid,{'status':'needs_review','error_code':'legacy_record_requires_existing_enrichment'})
             continue
@@ -76,15 +92,21 @@ def freeze_ready(root,output,base_batch=None):
         pack=read(proof)
         if pins[proof]!=audit['evidence_pack']['sha256']:raise ValueError('Production evidence hash mismatch')
         accept(row,audit,pack,'collector_inline_json')
+        inline_count+=1
+        if inline_count%200==0:
+            _log(show_progress,f'    已校验内联记录 {inline_count} 条（合计可用={len(selected)}）')
+    _log(show_progress,f'    内联校验完成：新增/覆盖 {inline_count} 条，合计可用={len(selected)}，needs_review={len(failures)}')
     if not selected:raise ValueError('No accepted source-grounded news; original records were not modified')
     # All input versions must remain stable, including a producer that might still append new articles.
     if any(digest(path.read_bytes())!=pin for path,pin in pins.items()):raise ValueError('Sources changed during export')
     if inventory()!=source_inventory:raise ValueError('Source inventory changed during export; pause collection and retry')
     output.mkdir(parents=True,exist_ok=False)
+    _log(show_progress,f'3/4 写出导出文件（{len(selected)} 条正文/审计/证据/分析）-> {output.name}')
     fingerprint=digest({str(path.relative_to(root)):pin for path,pin in pins.items()})
     from structured_export import project,schemas,arrow,validate_tables
     records_out=[]
-    for sid,(row,audit,pack) in sorted(selected.items()):
+    selected_items=sorted(selected.items())
+    for idx,(sid,(row,audit,pack)) in enumerate(selected_items,1):
         proof=output/'adapted/evidence'/(sid+'.json');dump(proof,pack)
         audit['evidence_pack']['sha256']=digest(proof.read_bytes())
         dump(output/'adapted/data/US'/(sid+'.json'),row)
@@ -93,7 +115,10 @@ def freeze_ready(root,output,base_batch=None):
         dump(output/'analysis'/(sid+'.json'),{'source_id':sid,'status':'completed','fingerprint':fingerprint,
              'audit':audit,'source_trace':{'status':audit['export_origin']},'feature_available_at':audit.get('feature_available_at')})
         records_out.append((audit['canonical_market'],row,audit))
+        if idx%300==0 or idx==len(selected_items):
+            _log(show_progress,f'    写出文章 {idx}/{len(selected_items)}')
     for sid,item in failures.items():dump(output/'analysis'/(sid+'.json'),dict(item,source_id=sid,fingerprint=fingerprint))
+    _log(show_progress,'    写出 Parquet 结构化表...')
     tables=project(records_out);validate_tables(tables);pa,pq=arrow()
     for name,schema in schemas().items():
         path=output/'structured'/(name+'.parquet');path.parent.mkdir(exist_ok=True)
@@ -105,11 +130,18 @@ def freeze_ready(root,output,base_batch=None):
     dump(output/'run.json',{'kind':'collector_ready_snapshot_v1','total':total,'fingerprint':fingerprint,
         'classification_contract':'dictionary-scope-replacement-1','model_calls':0,'network_requests':0,
         'base_retrace':str(base_batch) if base_batch else None,'source_files_sha256':{str(k.relative_to(root)):v for k,v in pins.items()}})
-    files={p.relative_to(output).as_posix():digest(p.read_bytes()) for p in output.rglob('*') if p.is_file()}
+    out_files=[p for p in output.rglob('*') if p.is_file()]
+    _log(show_progress,f'4/4 计算全目录 SHA256 清单（{len(out_files)} 个文件）...')
+    files={}
+    for idx,p in enumerate(out_files,1):
+        files[p.relative_to(output).as_posix()]=digest(p.read_bytes())
+        if idx%2000==0 or idx==len(out_files):
+            _log(show_progress,f'    计算清单哈希 {idx}/{len(out_files)}')
     dump(output/'manifest.json',dict(progress,kind='collector_ready_snapshot_v1',files=files,
         classification_contract='dictionary-scope-replacement-1',strict_historical_PIT=False))
     dump(output/'acceptance.json',{'passed':True,'total':total,'processed':total,'pending':0,'completed':len(selected),
         'errors':[],'model_calls':0,'network_requests':0,'strict_historical_PIT':False,'final_finbert_panel_verified':False})
+    _log(show_progress,f'导出完成: completed={len(selected)}, needs_review={len(failures)}')
     return {'output':str(output),'completed':len(selected),'needs_review':len(failures),'model_calls':0,'network_requests':0}
 
 

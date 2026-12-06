@@ -1,0 +1,194 @@
+{
+  "source_id": "61ad7d1ae1de1487b418fc86",
+  "status": "needs_review",
+  "source_record_hash": "ea15a35cab69cd76f3c57094df171c3e43cf804b665b404c61c721fe966c730e",
+  "source_trace": {
+    "requested_url": "https://www.bls.gov/opub/ted/2012/ted_20121217.htm",
+    "attempted_at": "2026-11-19T10:12:11.077705+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "6de99dc6f0c38e3024aff9e1f4562012e7a3b0a0b701bef35a92c1c959e03899"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/61ad7d1ae1de1487b418fc86.json",
+    "sha256": "fe7b30d82f9a41f979c18dd109178f1b18d85a74a5e783d90ecdceb958080823",
+    "bundled_path": "legacy_audit/61ad7d1ae1de1487b418fc86.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "cb0d1e19b71a1794b1f043d0ec5415184a7ca818d4481736b30a4aa9d16e210b",
+      "llm_inferred_at": "2026-11-19T10:12:25.365013+00:00",
+      "model_duration_seconds": 11.5272413,
+      "prompt_tokens": 2032,
+      "completion_tokens": 610,
+      "selection": [
+        {
+          "source_id": "61ad7d1ae1de1487b418fc86",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "industry",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The medical care index saw the highest increase at 3.4 percent, followed by shelter and transportation services, both rising by 2.2 percent.",
+              "rationale": "The article reports that the medical care index saw the highest increase, indicating an industry-wide impact on the medical care sector.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The food index also increased by 1.8 percent, while the energy index rose by 0.3 percent.",
+              "rationale": "The article reports that the food index increased, indicating an industry-wide impact on the food sector.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "industry",
+              "quote": "In contrast, the index for used cars and trucks fell by 2.3 percent over the year.",
+              "rationale": "The article reports that the index for used cars and trucks fell, indicating an industry-wide impact on the used cars and trucks sector.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SP500-SECTOR:4d635f128d2fa099",
+              "name": "Consumer Discretionary",
+              "basis": "inferred",
+              "quote": "The medical care index saw the highest increase at 3.4 percent, followed by shelter and transportation services, both rising by 2.2 percent."
+            },
+            {
+              "industry_key": "SP500-SECTOR:04b0a88a87070712",
+              "name": "Health Care",
+              "basis": "inferred",
+              "quote": "The medical care index saw the highest increase at 3.4 percent, followed by shelter and transportation services, both rising by 2.2 percent."
+            },
+            {
+              "industry_key": "SEC-SIC:4700",
+              "name": "TRANSPORTATION SERVICES",
+              "basis": "inferred",
+              "quote": "The medical care index saw the highest increase at 3.4 percent, followed by shelter and transportation services, both rising by 2.2 percent."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "error_type": "ValueError",
+  "error_code": "impact_scope_invalid",
+  "error_fingerprint": "b24cc4fbf9e3579e0e62080727ba0ab38dc55899e02663ed6222db8f02c2f790",
+  "feature_available_at": "2026-11-19T10:12:25.377774+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "6de99dc6f0c38e3024aff9e1f4562012e7a3b0a0b701bef35a92c1c959e03899",
+    "raw_sha256": null,
+    "date_quote": "December 17, 2012",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": null,
+    "useful": true,
+    "reason": "The summary provides inflationary trends across various sectors, including specific industry data such as medical care, shelter, transportation, food, and能源.",
+    "securities": [
+      {
+        "name": "U.S. Bureau of Labor Statistics",
+        "ticker": null,
+        "exchange": null,
+        "quote": "U.S. Bureau of Labor Statistics (BLS)"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "entity_types": {
+      "U.S. Bureau of Labor Statistics": "organization"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "61ad7d1ae1de1487b418fc86",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2012_12_17_Economics_Consumer-Price-Index_bls.json",
+        "sha256": "845a174f486edffc2a694b0400289c546eb3c8aef9c617bf6ac3cc86d6f21bed",
+        "filename": "2012_12_17_Economics_Consumer-Price-Index_bls.json"
+      }
+    ],
+    "original_record_hash": "dff457a56246f2726f1614b32f19dd13c4a743360a0145a42664178c323fb6d4",
+    "input_hash": "30e86e58d34e65d3db18cb65ad82f429026f808a8a95495232ea37971c6d4e1a",
+    "matching_audit_hash": "e5ad87f3ce3a839c94ce630d7075379fad984070851fbf3e5c04e566c0526e40",
+    "legacy_security_evidence": [],
+    "record_hash": "ea15a35cab69cd76f3c57094df171c3e43cf804b665b404c61c721fe966c730e",
+    "outputs": [
+      {
+        "path": "US\\2012_12_17_Economics_Consumer-Price-Index_bls.json",
+        "sha256": "5b7c9efd16c093e07ee93b543df9462f6b710a2a9b8d0b955cec101a6b86a5ab"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2012-12-17",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T09:58:47.037011+00:00",
+      "fetched_at": "2026-11-10T11:26:18.116760+00:00",
+      "feature_available_at": "2026-11-10T17:53:13.478628+00:00",
+      "availability_basis": "migration"
+    },
+    "llm_inferred_at": "2026-11-19T10:12:25.365013+00:00",
+    "feature_available_at": "2026-11-19T10:12:25.377774+00:00",
+    "commit_verified_at": "2026-11-12T13:59:40.132061+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [],
+    "url": "https://www.bls.gov/opub/ted/2012/ted_20121217.htm",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "ea15a35cab69cd76f3c57094df171c3e43cf804b665b404c61c721fe966c730e",
+    "content_hash": "6de99dc6f0c38e3024aff9e1f4562012e7a3b0a0b701bef35a92c1c959e03899",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T10:12:25.365520+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/61ad7d1ae1de1487b418fc86.json",
+      "sha256": "94ce7dfbae7c1966c7ba5264151c8fe0601458fdf0acb012ebb4c3cffb1927d5",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 14.313000000023749
+}

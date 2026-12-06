@@ -1,0 +1,279 @@
+{
+  "source_id": "923ad6be4836acb883ae880b",
+  "status": "completed",
+  "source_record_hash": "b2727106678561ac034596ae13f4e6010f6c72b1e0327a559ace322b37351c99",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001258/0001437749-17-001500-index.html",
+    "attempted_at": "2026-11-18T23:42:08.956537+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "0e6ce781f35329ce5860404098c90348074905c7982e041b84b29376ee43c8e1"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/923ad6be4836acb883ae880b.json",
+    "sha256": "e050d8d168b964ec6c98e9c86325e3ad41bd345f8401d013a986a6fb6c4a5b93",
+    "bundled_path": "legacy_audit/923ad6be4836acb883ae880b.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "b44be9c728b45495665a7e3848c5b0ac4f57db3bbfde36c6de6618fa51c7f316",
+      "llm_inferred_at": "2026-11-18T23:43:05.232230+00:00",
+      "model_duration_seconds": 11.2275889,
+      "prompt_tokens": 1352,
+      "completion_tokens": 462,
+      "selection": [
+        {
+          "source_id": "923ad6be4836acb883ae880b",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The tender offer extension is a corporate action related to the company's financial services industry, impacting its equity structure and shareholder base.",
+              "rationale": "The event is explicitly tied to the financial services industry, indicating an industry-wide impact on equity structure and shareholder base.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Asta Funding, Inc. issued a press release announcing the extension of its self-tender offer to repurchase up to 5,314,009 shares of its common stock at a price of $10.35 per share.",
+              "rationale": "The event is directly related to Asta Funding, Inc.'s corporate action, which is a company-specific event.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The tender offer extension is a corporate action related to the company's financial services industry, impacting its equity structure and shareholder base."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "The tender offer extension is a corporate action related to the company's financial services industry, impacting its equity structure and shareholder base."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "d0ee00ebac401d55bdf562cbb9b7bebb7c8f8ac5eb0b57ec7df737ed16287a6e",
+      "llm_inferred_at": "2026-11-18T23:43:13.788493+00:00",
+      "model_duration_seconds": 8.5499917,
+      "prompt_tokens": 1396,
+      "completion_tokens": 476,
+      "selection": [
+        {
+          "source_id": "923ad6be4836acb883ae880b",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The tender offer extension is a corporate action related to the company's financial services industry, impacting its equity structure and shareholder base.",
+              "rationale": "The text explicitly states that the tender offer extension is related to the company's financial services industry and impacts its equity structure and shareholder base, indicating an industry-wide impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Asta Funding, Inc. issued a press release announcing the extension of its self-tender offer to repurchase up to 5,314,009 shares of its common stock at a price of $10.35 per share.",
+              "rationale": "The text directly mentions Asta Funding, Inc. and its specific action of extending a tender offer, which is a company-specific event.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The tender offer extension is a corporate action related to the company's financial services industry, impacting its equity structure and shareholder base."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "The tender offer extension is a corporate action related to the company's financial services industry, impacting its equity structure and shareholder base."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T23:43:13.799994+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "0e6ce781f35329ce5860404098c90348074905c7982e041b84b29376ee43c8e1",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2017-02-02",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001258/000143774917001500/asta20170201_8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Asta Funding, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Asta Funding, Inc."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:7d8172e8794ecf56",
+        "name": "Diversified Financial Services",
+        "basis": "inferred",
+        "quote": "The tender offer extension is a corporate action related to the company's financial services industry, impacting its equity structure and shareholder base.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "7d8172e8794ecf56",
+        "industry_name_standard": "Diversified Financial Services",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The tender offer extension is a corporate action related to the company's financial services industry, impacting its equity structure and shareholder base."
+      },
+      {
+        "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+        "name": "Financials",
+        "basis": "inferred",
+        "quote": "The tender offer extension is a corporate action related to the company's financial services industry, impacting its equity structure and shareholder base.",
+        "industry_standard": "SP500-SECTOR",
+        "industry_version": "released-reference-v1",
+        "industry_code": "4e4f1565fb7c9f2a",
+        "industry_name_standard": "Financials",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The tender offer extension is a corporate action related to the company's financial services industry, impacting its equity structure and shareholder base."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "923ad6be4836acb883ae880b",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2017_02_02_Corporate-Action_Financial-Services_sec.json",
+        "sha256": "c1bb08dcafde8e4b784ab783f60629d1b1816aedaf1a5c6adcbcea7c893466d7",
+        "filename": "2017_02_02_Corporate-Action_Financial-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "9da86c5568aa3344f50428b660956e947279aaf87e9c9301ba9a861edc79f637",
+    "input_hash": "74d53239aae2dcfd5370106482e35e19909bf9f577b88c0e35b25ddbcfd033fc",
+    "matching_audit_hash": "17d9a30bb7a7cf065aa3c122c7f27fa4aab62e0bdd7aec13c8296357b5465ef9",
+    "legacy_security_evidence": [
+      {
+        "name": "Asta Funding, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Asta Funding, Inc."
+      }
+    ],
+    "record_hash": "b2727106678561ac034596ae13f4e6010f6c72b1e0327a559ace322b37351c99",
+    "outputs": [
+      {
+        "path": "US\\2017_02_02_Corporate-Action_Financial-Services_sec.json",
+        "sha256": "bddc289b5793a7f93470e3dc51cd6f6e8fabc89d2bc99aadbc00df1a121d6558"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2017-02-02",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:10.448076+00:00",
+      "fetched_at": "2026-11-11T12:41:04.285562+00:00",
+      "feature_available_at": "2026-11-11T12:41:38.006318+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T23:43:13.788493+00:00",
+    "feature_available_at": "2026-11-18T23:43:13.799994+00:00",
+    "commit_verified_at": "2026-11-12T13:53:11.856648+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Asta Funding, Inc. issued a press release announcing the extension of its self-tender offer to repurchase up to 5,314,009 shares of its common stock at a price of $10.35 per share.",
+        "rationale": "The text directly mentions Asta Funding, Inc. and its specific action of extending a tender offer, which is a company-specific event.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Asta Funding, Inc. issued a press release announcing the extension of its self-tender offer to repurchase up to 5,314,009 shares of its common stock at a price of $10.35 per share."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001258/0001437749-17-001500-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "b2727106678561ac034596ae13f4e6010f6c72b1e0327a559ace322b37351c99",
+    "content_hash": "0e6ce781f35329ce5860404098c90348074905c7982e041b84b29376ee43c8e1",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T23:43:13.789015+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/923ad6be4836acb883ae880b.json",
+      "sha256": "67c8c3a3faba26a9fdb7cf710ea39134eb181fd367c9d0dcd7e86ac227c65dc8",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 64.85899999999674
+}

@@ -1,0 +1,233 @@
+{
+  "source_id": "a84e2988b7073a2e941e62f4",
+  "status": "completed",
+  "source_record_hash": "7f15462c068207b01e83c5861e2de9b35f63e672f457e1093baf0c2af1aa01d9",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000753/0001140361-12-010559-index.html",
+    "attempted_at": "2026-11-19T06:00:43.476102+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "942d4dcf3eba37b56ee132d3c33c3b0f8aacb1398aed22fb328f56c1ba76d26d"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/a84e2988b7073a2e941e62f4.json",
+    "sha256": "49e3f0c4a68b7425dc2436169a4422e9e8b836618a8acbbb2ea3b92e9a0c1218",
+    "bundled_path": "legacy_audit/a84e2988b7073a2e941e62f4.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "1061b9e4a50878030086184465d4c931975b96434e9e8205a2b9dbb5c5f19397",
+      "llm_inferred_at": "2026-11-19T06:00:52.930204+00:00",
+      "model_duration_seconds": 7.3849996,
+      "prompt_tokens": 2130,
+      "completion_tokens": 361,
+      "selection": [
+        {
+          "source_id": "a84e2988b7073a2e941e62f4",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Mr. Rawson’s most recent trading plans expired in 2011. Under the new trading plans, Mr. Rawson may sell a maximum of 258,000 shares, which represents approximately 31% of his",
+              "rationale": "This is a specific action taken by an individual insider at Insperity, Inc., indicating a company-specific event.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Under the new trading plans, Mr.",
+              "rationale": "The article discusses insider trading and stock sales, which are part of the broader financial services industry, particularly in the context of securities trading.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "inferred",
+              "quote": "Under the new trading plans, Mr."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "ea42c07ebeb5c42d4d0fb17d2c42066aaa7e549e4db3800edc30703a3473a988",
+      "llm_inferred_at": "2026-11-19T06:00:59.708407+00:00",
+      "model_duration_seconds": 6.7715599,
+      "prompt_tokens": 2174,
+      "completion_tokens": 361,
+      "selection": [
+        {
+          "source_id": "a84e2988b7073a2e941e62f4",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Mr. Rawson’s most recent trading plans expired in 2011. Under the new trading plans, Mr. Rawson may sell a maximum of 258,000 shares, which represents approximately 31% of his",
+              "rationale": "This describes the specific actions of an individual insider at Insperity, Inc., indicating a company-specific event.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Under the new trading plans, Mr.",
+              "rationale": "The article discusses insider trading under Rule 10b5-1, which is a regulatory framework applicable to the broader financial services industry.",
+              "confidence": 0.75
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "inferred",
+              "quote": "Under the new trading plans, Mr."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T06:00:59.727828+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "942d4dcf3eba37b56ee132d3c33c3b0f8aacb1398aed22fb328f56c1ba76d26d",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2012-02-24",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000753/000114036112010559/form8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Insperity, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Insperity, Inc."
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "a84e2988b7073a2e941e62f4",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2012_02_24_Regulation-FD-Disclosure_Business-Services_sec.json",
+        "sha256": "d28b3d8b3c7fb8e3d547bf8626c6118a9a480d8611d4758efad5748abfa6e0d6",
+        "filename": "2012_02_24_Regulation-FD-Disclosure_Business-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "0fa4a42af721dc63e7740fe4e5e8af614328eecf8bd092eb2f604aa4c5540307",
+    "input_hash": "4d8cb6d87e78bd8dacd21b344741fb3f6cf0a6c6454f487c8d213c01a3e294c6",
+    "matching_audit_hash": "c6ddf4f70ac00148b5bc81b3dcc4025ce3d303f18896db3a0636f85d7ebea8d6",
+    "legacy_security_evidence": [
+      {
+        "name": "Insperity, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Insperity, Inc."
+      }
+    ],
+    "record_hash": "7f15462c068207b01e83c5861e2de9b35f63e672f457e1093baf0c2af1aa01d9",
+    "outputs": [
+      {
+        "path": "US\\2012_02_24_Regulation-FD-Disclosure_Business-Services_sec.json",
+        "sha256": "fcb6d1e9ccecddb5f9ce605aa7dd053edd571a41318042e11fe81a4497c99d53"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2012-02-24",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:49.195879+00:00",
+      "fetched_at": "2026-11-10T22:49:50.816173+00:00",
+      "feature_available_at": "2026-11-11T09:43:44.002756+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T06:00:59.708407+00:00",
+    "feature_available_at": "2026-11-19T06:00:59.727828+00:00",
+    "commit_verified_at": "2026-11-12T13:52:39.128572+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Mr. Rawson’s most recent trading plans expired in 2011. Under the new trading plans, Mr. Rawson may sell a maximum of 258,000 shares, which represents approximately 31% of his",
+        "rationale": "This describes the specific actions of an individual insider at Insperity, Inc., indicating a company-specific event.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Mr. Rawson’s most recent trading plans expired in 2011. Under the new trading plans, Mr. Rawson may sell a maximum of 258,000 shares, which represents approximately 31% of his"
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000753/0001140361-12-010559-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "7f15462c068207b01e83c5861e2de9b35f63e672f457e1093baf0c2af1aa01d9",
+    "content_hash": "942d4dcf3eba37b56ee132d3c33c3b0f8aacb1398aed22fb328f56c1ba76d26d",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T06:00:59.709595+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/a84e2988b7073a2e941e62f4.json",
+      "sha256": "6e4ea7bbc7335cff0fa87f72e073b8e36f0e7470ca7adb991a7989935370360d",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 16.26500000001397
+}

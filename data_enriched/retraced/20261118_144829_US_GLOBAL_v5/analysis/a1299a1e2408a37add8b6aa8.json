@@ -1,0 +1,255 @@
+{
+  "source_id": "a1299a1e2408a37add8b6aa8",
+  "status": "completed",
+  "source_record_hash": "c0a665716eb661386fdcc0aa99c2664614fbee12fc051171283f15e4b0a8eb31",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000753/0001000753-14-000011-index.html",
+    "attempted_at": "2026-11-19T05:40:21.165842+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "d3f66ed6bc6add21c2b2fa84bef6ceeac9e53c5f92ab9262d49347d458baa538"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/a1299a1e2408a37add8b6aa8.json",
+    "sha256": "6ab4a7233d276ceac02c2e7185f5c64e91db59e2f492651c1fa0393bf733ed74",
+    "bundled_path": "legacy_audit/a1299a1e2408a37add8b6aa8.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "cd4eefdc736b7df56fda5299f6aab57cd1386ed92f78d95c3feb19b456b38b63",
+      "llm_inferred_at": "2026-11-19T05:40:28.885909+00:00",
+      "model_duration_seconds": 5.421969,
+      "prompt_tokens": 2091,
+      "completion_tokens": 237,
+      "selection": [
+        {
+          "source_id": "a1299a1e2408a37add8b6aa8",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "The amendment does not directly impact the company’s financial performance or stock price but may influence internal governance practices and director responsibilities.",
+              "rationale": "The text explicitly states that the amendment does not directly affect the company's financial performance or stock price, indicating a company-specific impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:8111",
+              "name": "SERVICES-LEGAL SERVICES",
+              "basis": "explicit",
+              "quote": "The amendment allows for compensatory arrangements but requires written disclosure to the company."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "e37a4a720cc6d1d55c6c666367d52084c2cb57d0cc1bdee4fe384f6e02c2dbae",
+      "llm_inferred_at": "2026-11-19T05:40:32.467132+00:00",
+      "model_duration_seconds": 3.575691,
+      "prompt_tokens": 2135,
+      "completion_tokens": 171,
+      "selection": [
+        {
+          "source_id": "a1299a1e2408a37add8b6aa8",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:8111",
+              "name": "SERVICES-LEGAL SERVICES",
+              "basis": "explicit",
+              "quote": "the company’s Amended and Restated Bylaws to eliminate the prohibition of compensatory arrangements with third parties as a qualification for service as a director, provided such"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T05:40:32.480784+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "d3f66ed6bc6add21c2b2fa84bef6ceeac9e53c5f92ab9262d49347d458baa538",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2014-02-18",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000753/000100075314000011/a8-kamendedrestatedbylaws2.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "Amendment to bylaws affects governance and director responsibilities.",
+    "securities": [
+      {
+        "name": "Insperity, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "the Board of Directors of Insperity, Inc."
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "entity_types": {
+      "Insperity, Inc.": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "a1299a1e2408a37add8b6aa8",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2014_02_18_Corporate-Governance_Business-Services_sec.json",
+        "sha256": "b3256e75f32d90020c78b6e560be933f7deb7d501ce88af7b11c043eda818b28",
+        "filename": "2014_02_18_Corporate-Governance_Business-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "ca7af8894facb476f9b0cd6cc6d39836b09526ff35508200fd5bc48ade22202d",
+    "input_hash": "d79100431e54702571f26020d624a9b7190524c0caed9e50e497a319f0a6e5a9",
+    "matching_audit_hash": "66c29b774cb39976de4f1355fc0d2f733b2c1a3a9e7c14a01bd7778a79e7fc60",
+    "legacy_security_evidence": [
+      {
+        "name": "Insperity, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Insperity, Inc."
+      }
+    ],
+    "record_hash": "c0a665716eb661386fdcc0aa99c2664614fbee12fc051171283f15e4b0a8eb31",
+    "outputs": [
+      {
+        "path": "US\\2014_02_18_Corporate-Governance_Business-Services_sec.json",
+        "sha256": "4379138fda16d66a7317eeb89aed14755a9ca7fc71c6727e132553b2dedea2c9"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2014-02-18",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:56.919592+00:00",
+      "fetched_at": "2026-11-10T23:52:28.444080+00:00",
+      "feature_available_at": "2026-11-11T10:13:35.872190+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T05:40:32.467132+00:00",
+    "feature_available_at": "2026-11-19T05:40:32.480784+00:00",
+    "commit_verified_at": "2026-11-12T15:16:36.000118+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "industry_unknown",
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "refinement": {
+      "status": "completed",
+      "at": "2026-11-12T15:16:36.025206+00:00",
+      "code_version": "8cfb36cfeff19aabd7ac4f95f6043dd099faa42b07aff6d093c69c07630ec9b7",
+      "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+      "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+      "model": "qwen3:8b",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "llm_inferred_at": "2026-11-12T15:01:58.360821+00:00",
+      "prior_analysis": {
+        "useful": true,
+        "reason": "Amendment to bylaws affects governance and director responsibilities.",
+        "securities": [
+          {
+            "name": "Insperity, Inc.",
+            "ticker": null,
+            "exchange": null,
+            "quote": "the Board of Directors of Insperity, Inc."
+          }
+        ],
+        "industries": [],
+        "impact_scope": [
+          "company"
+        ],
+        "entity_types": {
+          "Insperity, Inc.": "company"
+        },
+        "method": "local_qwen_legacy_summary"
+      },
+      "prior_feature_available_at": "2026-11-12T15:01:58.384602+00:00",
+      "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+      "chunks": 1,
+      "prior_refinement": {
+        "status": "completed",
+        "at": "2026-11-12T15:01:58.392602+00:00",
+        "code_version": "2654bf09be7d3f02aac3cfd2f2014a1551d6a59fc6c085afa85f00dd9315e7b4",
+        "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+        "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+        "model": "qwen3:8b",
+        "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "llm_inferred_at": "2026-11-12T15:01:58.375917+00:00",
+        "prior_analysis": {
+          "useful": true,
+          "reason": "The summary discusses a change in corporate governance policy regarding director compensation and third-party arrangements, which is relevant to the company's治理",
+          "securities": [],
+          "industries": [],
+          "impact_scope": [],
+          "entity_types": {},
+          "method": "local_qwen_legacy_summary"
+        },
+        "prior_feature_available_at": "2026-11-12T14:12:14.078426+00:00",
+        "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+        "chunks": 1
+      }
+    },
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000753/0001000753-14-000011-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "c0a665716eb661386fdcc0aa99c2664614fbee12fc051171283f15e4b0a8eb31",
+    "content_hash": "d3f66ed6bc6add21c2b2fa84bef6ceeac9e53c5f92ab9262d49347d458baa538",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T05:40:32.467743+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/a1299a1e2408a37add8b6aa8.json",
+      "sha256": "a2f00c9ff7d0bee26f9e3894d565c9e52725656433958093253a54fa16436324",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 11.327999999979511
+}

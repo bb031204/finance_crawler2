@@ -1,0 +1,325 @@
+{
+  "source_id": "cd4c1b8015e0b899b1264d31",
+  "status": "completed",
+  "source_record_hash": "5c41742abf59012296191f3e30d8cb378d3da8a51b21e43aa63016d4ca6a75b7",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001039/0001001039-15-000094-index.html",
+    "attempted_at": "2026-11-19T07:57:31.806788+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "b4049102197747c63f691d720daf247efd587b79ba13f0b512e2836485b92542"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/cd4c1b8015e0b899b1264d31.json",
+    "sha256": "cf70243af2fa2bf07b1d63dae3566836cb5d2fedb86d0aeb38b80a6d6dc3e1bd",
+    "bundled_path": "legacy_audit/cd4c1b8015e0b899b1264d31.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "200e385014e5b0dd4de3211c90dbd7cb65372c881ee96e2f1910cd6320b8f6a0",
+      "llm_inferred_at": "2026-11-19T07:57:39.937706+00:00",
+      "model_duration_seconds": 5.8352707,
+      "prompt_tokens": 1921,
+      "completion_tokens": 293,
+      "selection": [
+        {
+          "source_id": "cd4c1b8015e0b899b1264d31",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "The Walt Disney Company entered into a new $1.5 billion 364-Day Credit Agreement with a syndicate of lenders on March 13, 2015.",
+              "rationale": "The event is specific to The Walt Disney Company and its financial operations, indicating a company-level impact.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:5ddd903ad32e4a9a",
+              "name": "Movies/Entertainment",
+              "basis": "explicit",
+              "quote": "The Walt Disney Company entered into a new $1.5 billion 364-Day Credit Agreement with a syndicate of lenders on March 13, 2015. The new facility will expire on March 11, 2016."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "adec01d18ec2ad71fa6d54530d98cbdc7a4562818ad7ee1e82ee7ef777c8afca",
+      "llm_inferred_at": "2026-11-19T07:57:45.324969+00:00",
+      "model_duration_seconds": 5.3820853,
+      "prompt_tokens": 1965,
+      "completion_tokens": 296,
+      "selection": [
+        {
+          "source_id": "cd4c1b8015e0b899b1264d31",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "The Walt Disney Company entered into a new $1.5 billion 364-Day Credit Agreement with a syndicate of lenders on March 13, 2015.",
+              "rationale": "The event is specific to The Walt Disney Company and its financial operations, not affecting the broader industry or market.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:5ddd903ad32e4a9a",
+              "name": "Movies/Entertainment",
+              "basis": "explicit",
+              "quote": "The Walt Disney Company entered into a new $1.5 billion 364-Day Credit Agreement with a syndicate of lenders on March 13, 2015. The new facility will expire on March 11, 2016."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T07:57:45.345755+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "b4049102197747c63f691d720daf247efd587b79ba13f0b512e2836485b92542",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2015-03-13",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103915000094/fy2015_q2x8kxannualmeeting.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "Credit agreement details and financial operations relevant to Disney and the娱乐行业",
+    "securities": [
+      {
+        "name": "The Walt Disney Company",
+        "ticker": null,
+        "exchange": null,
+        "quote": "The Walt Disney Company"
+      },
+      {
+        "name": "Euro Disney",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Euro Disney"
+      },
+      {
+        "name": "Hong Kong Disneyland",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Hong Kong Disneyland"
+      },
+      {
+        "name": "Shanghai Disney Resort",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Shanghai Disney Resort"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "entity_types": {
+      "The Walt Disney Company": "company",
+      "Euro Disney": "company",
+      "Hong Kong Disneyland": "company",
+      "Shanghai Disney Resort": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "cd4c1b8015e0b899b1264d31",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2015_03_13_Financing_Entertainment_sec.json",
+        "sha256": "7eef3102c5ae57fa0faf860704deeea405ceb9ebcaef1735fa5cdd710717432b",
+        "filename": "2015_03_13_Financing_Entertainment_sec.json"
+      }
+    ],
+    "original_record_hash": "5373f0862412db38572941a41e4d3ddaeffa1b2b9028c8d586f454fbdbabad8e",
+    "input_hash": "95d315ac1f7448f1ebacef4113dd1e0f95a2342e4d10449d716771d828de9b7e",
+    "matching_audit_hash": "c2753f10bfd77c8ee9651c2542e32718252b407ac3aec9f5763275e05e10bc9f",
+    "legacy_security_evidence": [
+      {
+        "name": "The Walt Disney Company",
+        "ticker": null,
+        "exchange": null,
+        "quote": "The Walt Disney Company"
+      }
+    ],
+    "record_hash": "5c41742abf59012296191f3e30d8cb378d3da8a51b21e43aa63016d4ca6a75b7",
+    "outputs": [
+      {
+        "path": "US\\2015_03_13_Financing_Entertainment_sec.json",
+        "sha256": "93f95279ce8a4d530e4e4de20e36953995e54cf90f7b5b567bee3307299569c9"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2015-03-13",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:00.825282+00:00",
+      "fetched_at": "2026-11-11T00:43:19.895005+00:00",
+      "feature_available_at": "2026-11-11T10:44:32.964790+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T07:57:45.324969+00:00",
+    "feature_available_at": "2026-11-19T07:57:45.345755+00:00",
+    "commit_verified_at": "2026-11-12T15:16:37.631449+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "refinement": {
+      "status": "completed",
+      "at": "2026-11-12T15:16:37.653450+00:00",
+      "code_version": "8cfb36cfeff19aabd7ac4f95f6043dd099faa42b07aff6d093c69c07630ec9b7",
+      "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+      "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+      "model": "qwen3:8b",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "llm_inferred_at": "2026-11-12T15:03:22.619974+00:00",
+      "prior_analysis": {
+        "useful": true,
+        "reason": "Credit agreement details and financial operations relevant to Disney and the娱乐行业",
+        "securities": [
+          {
+            "name": "The Walt Disney Company",
+            "ticker": null,
+            "exchange": null,
+            "quote": "The Walt Disney Company"
+          },
+          {
+            "name": "Euro Disney",
+            "ticker": null,
+            "exchange": null,
+            "quote": "Euro Disney"
+          },
+          {
+            "name": "Hong Kong Disneyland",
+            "ticker": null,
+            "exchange": null,
+            "quote": "Hong Kong Disneyland"
+          },
+          {
+            "name": "Shanghai Disney Resort",
+            "ticker": null,
+            "exchange": null,
+            "quote": "Shanghai Disney Resort"
+          }
+        ],
+        "industries": [
+          {
+            "name": "Entertainment",
+            "basis": "explicit",
+            "quote": "entertainment"
+          }
+        ],
+        "impact_scope": [
+          "company",
+          "industry"
+        ],
+        "entity_types": {
+          "The Walt Disney Company": "company",
+          "Euro Disney": "company",
+          "Hong Kong Disneyland": "company",
+          "Shanghai Disney Resort": "company"
+        },
+        "method": "local_qwen_legacy_summary"
+      },
+      "prior_feature_available_at": "2026-11-12T15:03:22.643515+00:00",
+      "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+      "chunks": 1,
+      "prior_refinement": {
+        "status": "completed",
+        "at": "2026-11-12T15:03:22.653509+00:00",
+        "code_version": "2654bf09be7d3f02aac3cfd2f2014a1551d6a59fc6c085afa85f00dd9315e7b4",
+        "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+        "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+        "model": "qwen3:8b",
+        "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "llm_inferred_at": "2026-11-12T15:03:22.635508+00:00",
+        "prior_analysis": {
+          "useful": true,
+          "reason": "The summary discusses a financing agreement involving The Walt Disney Company, including details about the credit facility, its terms, and its relevance to the娛",
+          "securities": [],
+          "industries": [],
+          "impact_scope": [],
+          "entity_types": {},
+          "method": "local_qwen_legacy_summary"
+        },
+        "prior_feature_available_at": "2026-11-12T14:23:52.390176+00:00",
+        "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+        "chunks": 1
+      }
+    },
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "The Walt Disney Company entered into a new $1.5 billion 364-Day Credit Agreement with a syndicate of lenders on March 13, 2015.",
+        "rationale": "The event is specific to The Walt Disney Company and its financial operations, not affecting the broader industry or market.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The Walt Disney Company entered into a new $1.5 billion 364-Day Credit Agreement with a syndicate of lenders on March 13, 2015."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001039/0001001039-15-000094-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "5c41742abf59012296191f3e30d8cb378d3da8a51b21e43aa63016d4ca6a75b7",
+    "content_hash": "b4049102197747c63f691d720daf247efd587b79ba13f0b512e2836485b92542",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T07:57:45.326034+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/cd4c1b8015e0b899b1264d31.json",
+      "sha256": "296acb6bb86e0f13c5bc6b3a3f46e943b6c17035828b7f523625ab4ac7161a46",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 13.561999999976251
+}

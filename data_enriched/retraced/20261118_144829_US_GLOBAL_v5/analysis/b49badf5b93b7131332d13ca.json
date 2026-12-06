@@ -1,0 +1,271 @@
+{
+  "source_id": "b49badf5b93b7131332d13ca",
+  "status": "completed",
+  "source_record_hash": "4335c07c558453689a07e820bbb9f481ecc49e5972782dfa871f08fdd42e4438",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001115/0001181431-14-013656-index.html",
+    "attempted_at": "2026-11-19T06:40:51.472177+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "07add8f73bbc1f88db90194460f3e6c121b49d941b9410469a50ebfa42d1edb2"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/b49badf5b93b7131332d13ca.json",
+    "sha256": "c4435c117bf9fa688162509789cdad81138afb81e6b290096f6a35f941fe99d6",
+    "bundled_path": "legacy_audit/b49badf5b93b7131332d13ca.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "85d82b70ca6bf605ff125c5a6c342d1038b0b5d79017787ec812c86d0cf82e6d",
+      "llm_inferred_at": "2026-11-19T06:41:02.932265+00:00",
+      "model_duration_seconds": 9.3773857,
+      "prompt_tokens": 1779,
+      "completion_tokens": 492,
+      "selection": [
+        {
+          "source_id": "b49badf5b93b7131332d13ca",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Geospace Technologies Corporation announced a $29.4 million order from Seafloor Geophysical Solutions for over 2,300 deep water OBX seafloor nodes, expected to be delivered during",
+              "rationale": "The order is related to deep water OBX seafloor nodes, which are part of the water supply or transportation industry, indicating an industry-wide impact due to the nature of the product and its application.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "company",
+              "quote": "However, SGS recently informed the company that some of its previous capital commitment has been withdrawn, and it is now seeking new investors.",
+              "rationale": "The company is directly affected by the withdrawal of capital commitment and the search for new investors, which impacts its operations and delivery schedule.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:4941",
+              "name": "WATER SUPPLY",
+              "basis": "inferred",
+              "quote": "Geospace Technologies Corporation announced a $29.4 million order from Seafloor Geophysical Solutions for over 2,300 deep water OBX seafloor nodes, expected to be delivered during"
+            },
+            {
+              "industry_key": "SEC-SIC:4412",
+              "name": "DEEP SEA FOREIGN TRANSPORTATION OF FREIGHT",
+              "basis": "inferred",
+              "quote": "Geospace Technologies Corporation announced a $29.4 million order from Seafloor Geophysical Solutions for over 2,300 deep water OBX seafloor nodes, expected to be delivered during"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "97a74b277e3cacccc4767f0bc5e93e2937f04b9f37971c85441087e7c4e60dcc",
+      "llm_inferred_at": "2026-11-19T06:41:10.756717+00:00",
+      "model_duration_seconds": 7.8175763,
+      "prompt_tokens": 1823,
+      "completion_tokens": 437,
+      "selection": [
+        {
+          "source_id": "b49badf5b93b7131332d13ca",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Geospace Technologies Corporation announced a $29.4 million order from Seafloor Geophysical Solutions for over 2,300 deep water OBX seafloor nodes, expected to be delivered during",
+              "rationale": "The article discusses a specific company, Geospace Technologies Corporation, and its order from Seafloor Geophysical Solutions, indicating a company-specific event.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "company",
+              "quote": "However, SGS recently informed the company that some of its previous capital commitment has been withdrawn, and it is now seeking new investors.",
+              "rationale": "This statement refers to the company's capital commitment being withdrawn, which is a company-specific event.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "company",
+              "quote": "This may result in a delay in the delivery of the system beyond the fiscal third quarter.",
+              "rationale": "The delay in delivery is directly related to the company's situation and its partnership with SGS.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:4412",
+              "name": "DEEP SEA FOREIGN TRANSPORTATION OF FREIGHT",
+              "basis": "explicit",
+              "quote": "Geospace Technologies Corporation announced a $29.4 million order from Seafloor Geophysical Solutions for over 2,300 deep water OBX seafloor nodes, expected to be delivered during"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T06:41:10.778046+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "07add8f73bbc1f88db90194460f3e6c121b49d941b9410469a50ebfa42d1edb2",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2014-03-21",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001115/000118143114013656/rrd405981.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Geospace Technologies Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Geospace Technologies Corporation"
+      },
+      {
+        "name": "Seafloor Geophysical Solutions",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Seafloor Geophysical Solutions"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:4412",
+        "name": "DEEP SEA FOREIGN TRANSPORTATION OF FREIGHT",
+        "basis": "inferred",
+        "quote": "Geospace Technologies Corporation announced a $29.4 million order from Seafloor Geophysical Solutions for over 2,300 deep water OBX seafloor nodes, expected to be delivered during",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "4412",
+        "industry_name_standard": "DEEP SEA FOREIGN TRANSPORTATION OF FREIGHT",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Geospace Technologies Corporation announced a $29.4 million order from Seafloor Geophysical Solutions for over 2,300 deep water OBX seafloor nodes, expected to be delivered during"
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "b49badf5b93b7131332d13ca",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2014_03_21_operational_Technology_sec.json",
+        "sha256": "a1c2e0bfb2193f0905bf8f82b77776c1904fd3663f4a302a21666471ffcce322",
+        "filename": "2014_03_21_operational_Technology_sec.json"
+      }
+    ],
+    "original_record_hash": "dbb3c629c636b783d3d4effac26adb524e55cb151180017fb6341f08de9cbcb6",
+    "input_hash": "aacbbb8290fb077fd6a798550f61258e74c33777f0b5e7553274aca6311b0b47",
+    "matching_audit_hash": "39ccee1eb2a0653a0dc971584053545f5da62e3535d162830b44aa53670a959d",
+    "legacy_security_evidence": [
+      {
+        "name": "Geospace Technologies Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Geospace Technologies Corporation"
+      },
+      {
+        "name": "Seafloor Geophysical Solutions",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Seafloor Geophysical Solutions"
+      }
+    ],
+    "record_hash": "4335c07c558453689a07e820bbb9f481ecc49e5972782dfa871f08fdd42e4438",
+    "outputs": [
+      {
+        "path": "US\\2014_03_21_operational_Technology_sec.json",
+        "sha256": "987865a9a1012a6c4963e3a30881205fff9f34508c8a076f7207c1ad60b991e4"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2014-03-21",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:56.920249+00:00",
+      "fetched_at": "2026-11-11T00:08:09.053016+00:00",
+      "feature_available_at": "2026-11-11T10:18:10.771441+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T06:41:10.756717+00:00",
+    "feature_available_at": "2026-11-19T06:41:10.778046+00:00",
+    "commit_verified_at": "2026-11-12T13:52:51.253910+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Geospace Technologies Corporation announced a $29.4 million order from Seafloor Geophysical Solutions for over 2,300 deep water OBX seafloor nodes, expected to be delivered during",
+        "rationale": "The article discusses a specific company, Geospace Technologies Corporation, and its order from Seafloor Geophysical Solutions, indicating a company-specific event.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Geospace Technologies Corporation announced a $29.4 million order from Seafloor Geophysical Solutions for over 2,300 deep water OBX seafloor nodes, expected to be delivered during"
+      }
+    ],
+    "relation_quality_flags": [],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001115/0001181431-14-013656-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "4335c07c558453689a07e820bbb9f481ecc49e5972782dfa871f08fdd42e4438",
+    "content_hash": "07add8f73bbc1f88db90194460f3e6c121b49d941b9410469a50ebfa42d1edb2",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T06:41:10.756717+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/b49badf5b93b7131332d13ca.json",
+      "sha256": "df833c3f206edc085f60c92b733223521494aa111beb34e17c550109ed6e45ab",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 19.31200000003446
+}

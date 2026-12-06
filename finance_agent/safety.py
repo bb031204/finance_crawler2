@@ -1,10 +1,16 @@
 import ipaddress
 import re
 import socket
+import threading
 import time
 from urllib.parse import urlsplit,urlunsplit,parse_qsl,urlencode,urljoin
 from urllib.robotparser import RobotFileParser
 import httpx
+
+_DNS_CACHE={}
+_DNS_LOCK=threading.Lock()
+_DNS_TTL_SECONDS=300.0
+_SEC_HOSTS={"sec.gov","www.sec.gov","data.sec.gov"}
 
 class FetchError(RuntimeError):
     def __init__(self,status,message,raw=b"",info=None):
@@ -25,8 +31,15 @@ def public_url(url,allowed=None,resolver=None,excluded=None,allow_fake_ip=False)
         raise FetchError("blocked", "链接位于排除的网站范围")
     if allowed and not any(p.hostname==d or p.hostname.endswith("."+d) for d in allowed):
         raise FetchError("blocked","链接不在指定域名范围")
+    port=p.port or (443 if p.scheme=="https" else 80)
+    cache_key=(p.hostname.lower(),port,bool(allow_fake_ip)) if resolver is None else None
+    if cache_key is not None:
+        with _DNS_LOCK:
+            expires=_DNS_CACHE.get(cache_key)
+        if expires and time.monotonic()<expires:
+            return canonical(url)
     try:
-        addresses=(resolver or socket.getaddrinfo)(p.hostname,p.port or (443 if p.scheme=="https" else 80),type=socket.SOCK_STREAM)
+        addresses=(resolver or socket.getaddrinfo)(p.hostname,port,type=socket.SOCK_STREAM)
         ips = sorted({ipaddress.ip_address(address[4][0]) for address in addresses}, key=str)
         # Only explicit local-proxy Fake-IP compatibility may accept these benchmark ranges.
         fake_networks = (ipaddress.ip_network("198.18.0.0/15"), ipaddress.ip_network("2001:2::/48"))
@@ -50,6 +63,10 @@ def public_url(url,allowed=None,resolver=None,excluded=None,allow_fake_ip=False)
             raise FetchError("blocked", f"DNS包含非公网地址：{p.hostname} -> {','.join(map(str, unsafe))}", info=info)
     except socket.gaierror as exc:
         raise FetchError("network_error","DNS解析失败") from exc
+    if cache_key is not None:
+        with _DNS_LOCK:
+            if len(_DNS_CACHE)>2048:_DNS_CACHE.clear()
+            _DNS_CACHE[cache_key]=time.monotonic()+_DNS_TTL_SECONDS
     return canonical(url)
 
 def challenge(raw):
@@ -81,9 +98,10 @@ class PublicHTTP:
                 else:raise FetchError("blocked","本轮该主机已返回访问限制")
             if robots and self.cfg.respect_robots:
                 self.check_robots(url,allowed=allowed,excluded=excluded,headers=headers)
-            # Default one request per second per origin; a standalone tool may set a
-            # smaller interval within the host's published limit (SEC: 10/s).
-            time.sleep(max(0,getattr(self,'min_interval_seconds',1.0)-(time.monotonic()-self.last.get(origin,0))))
+            # Default 1 req/s per origin; SEC's published limit is 10 req/s so 0.25s is conservative.
+            default_interval=0.25 if (urlsplit(url).hostname or "").lower() in _SEC_HOSTS else 1.0
+            interval=getattr(self,'min_interval_seconds',default_interval)
+            time.sleep(max(0,interval-(time.monotonic()-self.last.get(origin,0))))
             self.last[origin]=time.monotonic()
             try:
                 with self.client.stream("GET",url,headers=headers) as r:

@@ -1,0 +1,248 @@
+{
+  "source_id": "a6874673a257d5d9b4a080c7",
+  "status": "completed",
+  "source_record_hash": "aa2adfb300bfc3819505f135cce401a5d1d6c226bb47356953a7a51c96b8257b",
+  "source_trace": {
+    "requested_url": "https://www.bloomberg.com/news/articles/2016-01-11/electrolux-ceo-mcloughlin-retires-after-collapse-of-ge-deal",
+    "attempted_at": "2026-11-19T05:54:36.498584+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "b91daecec56b080e2c1edbfbb12cdf930aa55a6cc5f43f86e746caacfc42707e"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/a6874673a257d5d9b4a080c7.json",
+    "sha256": "b8f22643dab92abfac6168cba262ab8239c8a490f76bee4c180adfe1ef52eee3",
+    "bundled_path": "legacy_audit/a6874673a257d5d9b4a080c7.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "a0a77648026b72641797002507d7570fa95c374b3fa9a4cd7dca0d7b3db86ac9",
+      "llm_inferred_at": "2026-11-19T05:54:47.465053+00:00",
+      "model_duration_seconds": 8.9074003,
+      "prompt_tokens": 2011,
+      "completion_tokens": 455,
+      "selection": [
+        {
+          "source_id": "a6874673a257d5d9b4a080c7",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The failed GE deal marked the end of a 15-month pursuit by Electrolux.",
+              "rationale": "The failed acquisition attempt by Electrolux in the household goods sector indicates an industry-wide impact on the household appliances industry, as it reflects a strategic shift and potential market dynamics affecting the sector.",
+              "confidence": 0.85
+            },
+            {
+              "scope": "company",
+              "quote": "Electrolux AB announced that Chief Executive Officer Keith McLoughlin will step down after the company failed to secure a $3.3 billion deal to acquire General Electric Co.'s",
+              "rationale": "The CEO's resignation and the failed acquisition directly impact Electrolux as a company, affecting its leadership and strategic direction.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:3630",
+              "name": "HOUSEHOLD APPLIANCES",
+              "basis": "explicit",
+              "quote": "Electrolux AB announced that Chief Executive Officer Keith McLoughlin will step down after the company failed to secure a $3.3 billion deal to acquire General Electric Co.'s"
+            },
+            {
+              "industry_key": "SEC-SIC:3630",
+              "name": "HOUSEHOLD APPLIANCES",
+              "basis": "explicit",
+              "quote": "The failed GE deal marked the end of a 15-month pursuit by Electrolux."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "43fee476ad68e706709984ca0073554a3348a369667d8cf145d19ab108880359",
+      "llm_inferred_at": "2026-11-19T05:54:55.874935+00:00",
+      "model_duration_seconds": 8.4039961,
+      "prompt_tokens": 2055,
+      "completion_tokens": 460,
+      "selection": [
+        {
+          "source_id": "a6874673a257d5d9b4a080c7",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Electrolux AB announced that Chief Executive Officer Keith McLoughlin will step down after the company failed to secure a $3.3 billion deal to acquire General Electric Co.'s",
+              "rationale": "The failed acquisition attempt by Electrolux of GE's household goods business is an industry-specific event affecting the household appliances sector.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Electrolux AB announced that Chief Executive Officer Keith McLoughlin will step down after the company failed to secure a $3.3 billion deal to acquire General Electric Co.'s",
+              "rationale": "The announcement is directly related to Electrolux's internal leadership change and failed acquisition attempt.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:3630",
+              "name": "HOUSEHOLD APPLIANCES",
+              "basis": "explicit",
+              "quote": "Electrolux AB announced that Chief Executive Officer Keith McLoughlin will step down after the company failed to secure a $3.3 billion deal to acquire General Electric Co.'s"
+            },
+            {
+              "industry_key": "TRSR:f1a1ddf93d57fd06",
+              "name": "Consumer Electronics/Appliances",
+              "basis": "explicit",
+              "quote": "The failed GE deal marked the end of a 15-month pursuit by Electrolux."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T05:54:55.888848+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "b91daecec56b080e2c1edbfbb12cdf930aa55a6cc5f43f86e746caacfc42707e",
+    "raw_sha256": null,
+    "date_quote": "January 11, 2016 at 7:12 AM UTC",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": null,
+    "useful": true,
+    "reason": "The summary discusses a CEO change at Electrolux due to a failed acquisition attempt, which is relevant for corporate and market analysis.",
+    "securities": [
+      {
+        "name": "Electrolux AB",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Electrolux AB"
+      },
+      {
+        "name": "General Electric Co.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "General Electric Co."
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "entity_types": {
+      "Electrolux AB": "company",
+      "General Electric Co.": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "a6874673a257d5d9b4a080c7",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2016_01_11_Corporate_Consumer-Goods_bloomberg.json",
+        "sha256": "ab365936fe6ebf9678f43d2b0c6ff1b13f0389d2f21b10e0951369ffd4e78bfb",
+        "filename": "2016_01_11_Corporate_Consumer-Goods_bloomberg.json"
+      }
+    ],
+    "original_record_hash": "fc008c49d79a4b0ba35482f719ac1acc327ee0c446f109bbda0692e9d0a527d4",
+    "input_hash": "b84784ea84419da586a4a796da72ff103594d57c80eadd69df08b9d7678eb94c",
+    "matching_audit_hash": "777efc536f1844693ebf9101c2235f898594606c1e94db493951d2302403df7c",
+    "legacy_security_evidence": [],
+    "record_hash": "aa2adfb300bfc3819505f135cce401a5d1d6c226bb47356953a7a51c96b8257b",
+    "outputs": [
+      {
+        "path": "US\\2016_01_11_Corporate_Consumer-Goods_bloomberg.json",
+        "sha256": "abf5765402f1cec2883eb771762fbb0ef5378729036896f751c61532fe77067f"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2016-01-11",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T16:06:02.702921+00:00",
+      "fetched_at": "2026-11-10T17:25:32.912209+00:00",
+      "feature_available_at": "2026-11-10T17:53:16.964162+00:00",
+      "availability_basis": "migration"
+    },
+    "llm_inferred_at": "2026-11-19T05:54:55.874935+00:00",
+    "feature_available_at": "2026-11-19T05:54:55.888848+00:00",
+    "commit_verified_at": "2026-11-12T14:29:48.044457+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Electrolux AB announced that Chief Executive Officer Keith McLoughlin will step down after the company failed to secure a $3.3 billion deal to acquire General Electric Co.'s",
+        "rationale": "The announcement is directly related to Electrolux's internal leadership change and failed acquisition attempt.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Electrolux AB announced that Chief Executive Officer Keith McLoughlin will step down after the company failed to secure a $3.3 billion deal to acquire General Electric Co.'s"
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.bloomberg.com/news/articles/2016-01-11/electrolux-ceo-mcloughlin-retires-after-collapse-of-ge-deal",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "aa2adfb300bfc3819505f135cce401a5d1d6c226bb47356953a7a51c96b8257b",
+    "content_hash": "b91daecec56b080e2c1edbfbb12cdf930aa55a6cc5f43f86e746caacfc42707e",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T05:54:55.876029+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/a6874673a257d5d9b4a080c7.json",
+      "sha256": "fda5bfa5b3680f73b4093627547f2b0188017c49b995af20c0d7fcce9ba644dd",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 19.39100000000326
+}

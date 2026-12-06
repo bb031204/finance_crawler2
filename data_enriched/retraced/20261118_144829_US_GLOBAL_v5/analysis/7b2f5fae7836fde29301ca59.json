@@ -1,0 +1,245 @@
+{
+  "source_id": "7b2f5fae7836fde29301ca59",
+  "status": "completed",
+  "source_record_hash": "7a38be874db67f3fc1e3f1e42a53869819f702991b51200db079f6966b2cb501",
+  "source_trace": {
+    "requested_url": "https://www.cnbc.com/2022/03/17/moderna-ceo-stephane-bancel-has-sold-more-than-400-million-of-company-stock-during-the-pandemic.html",
+    "attempted_at": "2026-11-18T20:21:30.579434+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "73348a081abe2753d3c83f9a2ca782499fff6f2e17c13df9a077fed53dd59a25"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/7b2f5fae7836fde29301ca59.json",
+    "sha256": "3a869a50263fe2dc56153d8a26f4ef195798b73bfa2430e1292d3829befcaa4f",
+    "bundled_path": "legacy_audit/7b2f5fae7836fde29301ca59.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "61145a7ae0e8384435da424797e35a36515f2adce4ce20a9766b20a0c60cca8a",
+      "llm_inferred_at": "2026-11-18T20:22:23.492806+00:00",
+      "model_duration_seconds": 7.8610024,
+      "prompt_tokens": 1817,
+      "completion_tokens": 378,
+      "selection": [
+        {
+          "source_id": "7b2f5fae7836fde29301ca59",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Moderna's stock has surged 614% since the company announced it received funding to develop a coronavirus vaccine in January 2020.",
+              "rationale": "The article discusses the impact of Moderna's vaccine development on its stock performance, which is part of the broader health care industry.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Moderna CEO Stephane Bancel has sold more than $400 million in company stock since the start of the pandemic, according to CNBC's analysis of the company's securities filings.",
+              "rationale": "The article specifically mentions the CEO's stock sales, which is a company-specific event.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SP500-SECTOR:04b0a88a87070712",
+              "name": "Health Care",
+              "basis": "explicit",
+              "quote": "Moderna's stock has surged 614% since the company announced it received funding to develop a coronavirus vaccine in January 2020."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "1c8706c96ff90ac19a2d9234efc8795146f77f00b24d1ae72c0704d8792f3888",
+      "llm_inferred_at": "2026-11-18T20:22:30.343305+00:00",
+      "model_duration_seconds": 6.8442003,
+      "prompt_tokens": 1861,
+      "completion_tokens": 377,
+      "selection": [
+        {
+          "source_id": "7b2f5fae7836fde29301ca59",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Moderna CEO Stephane Bancel has sold more than $400 million in company stock since the start of the pandemic, according to CNBC's analysis of the company's securities filings.",
+              "rationale": "The article discusses the CEO's stock sales, which are specific to the company's performance and actions.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "Moderna's stock has surged 614% since the company announced it received funding to develop a coronavirus vaccine in January 2020.",
+              "rationale": "The article highlights the impact of the vaccine development on the broader health care industry, as the vaccine is part of the health care sector and has influenced market dynamics.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SP500-SECTOR:04b0a88a87070712",
+              "name": "Health Care",
+              "basis": "explicit",
+              "quote": "Moderna's stock has surged 614% since the company announced it received funding to develop a coronavirus vaccine in January 2020."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T20:22:30.357310+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "73348a081abe2753d3c83f9a2ca782499fff6f2e17c13df9a077fed53dd59a25",
+    "raw_sha256": null,
+    "date_quote": "article:published_time=2022-03-17T12:35:24+0000",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Moderna",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Moderna"
+      },
+      {
+        "name": "Boston Biotech Ventures",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Boston Biotech Ventures is a limited liability company that provides angel investing to start-ups in the Boston area and files patents to launch new companies"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "7b2f5fae7836fde29301ca59",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2022_03_17_Finance_Biotechnology_cnbc.json",
+        "sha256": "21775a8f4174a90509a5b99efe2ec2dbd371dec1b7f21d9b1d2806531da31823",
+        "filename": "2022_03_17_Finance_Biotechnology_cnbc.json"
+      }
+    ],
+    "original_record_hash": "c75aa0bc1c476cb7663445b061a40f4f869bc6a7722f3c0790895b9a8c1d7131",
+    "input_hash": "a714ea39f249b4b307e882ccdbe1381bd2910202824c5be39cdfedbfc9639809",
+    "matching_audit_hash": "744b7810fd68bb584a48b67ec936dae5ed2d6cd2627dfc76a3aded06dd43813b",
+    "legacy_security_evidence": [
+      {
+        "name": "Moderna",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Moderna"
+      },
+      {
+        "name": "Boston Biotech Ventures",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Boston Biotech Ventures is a limited liability company that provides angel investing to start-ups in the Boston area and files patents to launch new companies"
+      }
+    ],
+    "record_hash": "7a38be874db67f3fc1e3f1e42a53869819f702991b51200db079f6966b2cb501",
+    "outputs": [
+      {
+        "path": "US\\2022_03_17_Finance_Biotechnology_cnbc.json",
+        "sha256": "92a2c983f76281d3904b8db6f1ad3e7306ca965edc8762b437b1ac4bf49cff11"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2022-03-17",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:38:01.991764+00:00",
+      "fetched_at": "2026-11-10T20:57:22.958288+00:00",
+      "feature_available_at": "2026-11-10T20:58:08.631575+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T20:22:30.343305+00:00",
+    "feature_available_at": "2026-11-18T20:22:30.357310+00:00",
+    "commit_verified_at": "2026-11-12T13:53:40.433044+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Moderna CEO Stephane Bancel has sold more than $400 million in company stock since the start of the pandemic, according to CNBC's analysis of the company's securities filings.",
+        "rationale": "The article discusses the CEO's stock sales, which are specific to the company's performance and actions.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Moderna CEO Stephane Bancel has sold more than $400 million in company stock since the start of the pandemic, according to CNBC's analysis of the company's securities filings."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.cnbc.com/2022/03/17/moderna-ceo-stephane-bancel-has-sold-more-than-400-million-of-company-stock-during-the-pandemic.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "7a38be874db67f3fc1e3f1e42a53869819f702991b51200db079f6966b2cb501",
+    "content_hash": "73348a081abe2753d3c83f9a2ca782499fff6f2e17c13df9a077fed53dd59a25",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T20:22:30.344314+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/7b2f5fae7836fde29301ca59.json",
+      "sha256": "dde9461c43a3bf70ac6b224c4f54825379ad7e2c68588d01f3f1711aa747540c",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 59.796000000002095
+}

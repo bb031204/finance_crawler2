@@ -1,0 +1,219 @@
+{
+  "source_id": "ea779ea200ff8b9dcc251d10",
+  "status": "needs_review",
+  "source_record_hash": "53612084344f9f1d7ab9b2f3a25e3662cd177517ee4d789ab0aea4a746efd30a",
+  "source_trace": {
+    "requested_url": "https://www.bea.gov/news/2020/gross-domestic-product-industry-fourth-quarter-and-year-2019",
+    "attempted_at": "2026-11-19T10:13:55.984519+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "0530cfc6c69a6f82db7d576b4967ed3e57b9191187d7514cb77f1bf92953c6ea"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/ea779ea200ff8b9dcc251d10.json",
+    "sha256": "361ce03d938a246f213508de7b2d9155cb4e460f9813ecfe257e1baffd2ea9f1",
+    "bundled_path": "legacy_audit/ea779ea200ff8b9dcc251d10.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "7841e5e8777765af79d0056572e45ca1f572f6b12d80142818398dc64fa68add",
+      "llm_inferred_at": "2026-11-19T10:14:16.449610+00:00",
+      "model_duration_seconds": 18.3862139,
+      "prompt_tokens": 2425,
+      "completion_tokens": 973,
+      "selection": [
+        {
+          "source_id": "ea779ea200ff8b9dcc251d10",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "industry",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Finance and insurance saw a 5.1 percent increase, with securities, commodity contracts, and investments being the largest contributors.",
+              "rationale": "The article explicitly states that the finance and insurance sector saw a significant increase in real value added, indicating an industry-wide impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Utilities increased 23.3 percent, mainly due to an increase in electric power generation.",
+              "rationale": "The article highlights that the utilities sector, specifically electric power generation, experienced a substantial increase, indicating an industry-wide impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Information services increased 4.6 percent in 2019, after increasing 8.5 percent in 2018.",
+              "rationale": "The article indicates that the information services sector saw a significant increase in real value added, indicating an industry-wide impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:7373",
+              "name": "SERVICES-COMPUTER INTEGRATED SYSTEMS DESIGN",
+              "basis": "explicit",
+              "quote": "For professional, scientific, and technical services, real value added increased 5.5 percent in 2019, after increasing 5.2 percent in 2018."
+            },
+            {
+              "industry_key": "SEC-SIC:6399",
+              "name": "INSURANCE CARRIERS, NEC",
+              "basis": "explicit",
+              "quote": "Finance and insurance increased 3.3 percent in 2019, after decreasing 1.9 percent in 2018."
+            },
+            {
+              "industry_key": "TRSR:580c48ccabbeef7a",
+              "name": "Electric Utilities: Central",
+              "basis": "explicit",
+              "quote": "Utilities increased 23.3 percent, mainly due to an increase in electric power generation."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:7373",
+              "industry_scope_quote": "The 2019 increase primarily reflected increases in data processing, internet publishing, and other information services as well as publishing industries.",
+              "industry_name_original": "SERVICES-COMPUTER INTEGRATED SYSTEMS DESIGN",
+              "mechanism": "Conditional economic transmission",
+              "confidence": 0.95,
+              "quote": "For professional, scientific, and technical services, real value added increased 5.5 percent in 2019, after increasing 5.2 percent in 2018."
+            },
+            {
+              "industry_key": "SEC-SIC:6399",
+              "industry_scope_quote": "The 2019 increase followed two consecutive years of decline and primarily reflected an increase in insurance carriers and related activities.",
+              "industry_name_original": "INSURANCE CARRIERS, NEC",
+              "mechanism": "Conditional economic transmission",
+              "confidence": 0.95,
+              "quote": "Finance and insurance increased 3.3 percent in 2019, after decreasing 1.9 percent in 2018."
+            },
+            {
+              "industry_key": "TRSR:580c48ccabbeef7a",
+              "industry_scope_quote": "Utilities increased 23.3 percent, mainly due to an increase in electric power generation.",
+              "industry_name_original": "Electric Utilities: Central",
+              "mechanism": "Conditional economic transmission",
+              "confidence": 0.95,
+              "quote": "Utilities increased 23.3 percent, mainly due to an increase in electric power generation."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "error_type": "ValueError",
+  "error_code": "impact_scope_invalid",
+  "error_fingerprint": "b24cc4fbf9e3579e0e62080727ba0ab38dc55899e02663ed6222db8f02c2f790",
+  "feature_available_at": "2026-11-19T10:14:16.464969+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "0530cfc6c69a6f82db7d576b4967ed3e57b9191187d7514cb77f1bf92953c6ea",
+    "raw_sha256": null,
+    "date_quote": "EMBARGOED UNTIL RELEASE AT 8:30 A.M. EDT, MONDAY, APRIL 6, 2020",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": null,
+    "useful": true,
+    "reason": "The text provides detailed information on the contributors to real GDP growth in the U.S. in 2019, including specific industry groups and their performance.",
+    "securities": [
+      {
+        "name": "U.S. Bureau of Economic Analysis (BEA)",
+        "ticker": null,
+        "exchange": null,
+        "quote": "U.S. Bureau of Economic Analysis (BEA)"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "entity_types": {
+      "U.S. Bureau of Economic Analysis (BEA)": "organization"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "ea779ea200ff8b9dcc251d10",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2020_04_06_Economic-Report_Finance-and-Insurance_bea.json",
+        "sha256": "9e9054f97d8af32b6443f11736e7f92b532a97b3e6d1163ac7b513baecf70c1d",
+        "filename": "2020_04_06_Economic-Report_Finance-and-Insurance_bea.json"
+      }
+    ],
+    "original_record_hash": "7940f31898908c8aae981a3063dfe0d277229747cf2d195b7e321bec25800793",
+    "input_hash": "a535c619af294b125fd8aaa3c4076ffe18ff73a717d7edd2f548d429dc2a1209",
+    "matching_audit_hash": "7ccee354f7f95a67f3d501bc422fb3794aadb851f30e274c54ecf45a157955f8",
+    "legacy_security_evidence": [],
+    "record_hash": "53612084344f9f1d7ab9b2f3a25e3662cd177517ee4d789ab0aea4a746efd30a",
+    "outputs": [
+      {
+        "path": "US\\2020_04_06_Economic-Report_Finance-and-Insurance_bea.json",
+        "sha256": "e71f993e3ffa3231471db27bdb6f005975e8e32d2400ded2d68a04905b26ea56"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2020-04-06",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T16:05:35.577832+00:00",
+      "fetched_at": "2026-11-10T17:00:08.287354+00:00",
+      "feature_available_at": "2026-11-10T17:53:24.104825+00:00",
+      "availability_basis": "migration"
+    },
+    "llm_inferred_at": "2026-11-19T10:14:16.449610+00:00",
+    "feature_available_at": "2026-11-19T10:14:16.464969+00:00",
+    "commit_verified_at": "2026-11-12T14:52:37.471946+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [],
+    "url": "https://www.bea.gov/news/2020/gross-domestic-product-industry-fourth-quarter-and-year-2019",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "53612084344f9f1d7ab9b2f3a25e3662cd177517ee4d789ab0aea4a746efd30a",
+    "content_hash": "0530cfc6c69a6f82db7d576b4967ed3e57b9191187d7514cb77f1bf92953c6ea",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T10:14:16.451755+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/ea779ea200ff8b9dcc251d10.json",
+      "sha256": "f183a3b9e75af39533eda9c0de860928cf6771d8e19040e83ba0df4619628ed8",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 20.46899999998277
+}

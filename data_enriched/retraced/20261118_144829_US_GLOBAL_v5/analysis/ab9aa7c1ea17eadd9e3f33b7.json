@@ -1,0 +1,355 @@
+{
+  "source_id": "ab9aa7c1ea17eadd9e3f33b7",
+  "status": "completed",
+  "source_record_hash": "bf346797c972e3cd1ea059759c3bbc255e820764c80402789d009ae116652a45",
+  "source_trace": {
+    "requested_url": "https://www.bea.gov/news/2019/gross-domestic-product-industry-second-quarter-2019",
+    "attempted_at": "2026-11-19T06:14:57.510964+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "700050f642d499602d036c097b084cd956b610fa4baab64182a55ded97dc64bc"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/ab9aa7c1ea17eadd9e3f33b7.json",
+    "sha256": "da369c0dee4cf7767495643f7e969745d6a8b1ec351c4646b1d45c4df25bc179",
+    "bundled_path": "legacy_audit/ab9aa7c1ea17eadd9e3f33b7.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "79f0ae6478fa87765b92dcfe6e45670a0b9d5e2e70c6f74c06ad40fb79dc7649",
+      "llm_inferred_at": "2026-11-19T06:15:24.132668+00:00",
+      "model_duration_seconds": 19.9160355,
+      "prompt_tokens": 2250,
+      "completion_tokens": 1066,
+      "selection": [
+        {
+          "source_id": "ab9aa7c1ea17eadd9e3f33b7",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Professional, scientific, and technical services, real estate and rental and leasing, and mining were the leading contributors to the growth.",
+              "rationale": "The article explicitly states that these industries were the main contributors to GDP growth, indicating their impact on the U.S. economy.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The growth was primarily driven by the retail sector, particularly nonstore retailers.",
+              "rationale": "The retail sector, specifically nonstore retailers, is identified as the primary driver of growth, showing a direct industry impact.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "industry",
+              "quote": "The professional, scientific, and technical services industry saw a 7.4 percent increase in real value added, while real estate and rental and leasing increased by 2.6 percent.",
+              "rationale": "This quote provides specific data on the performance of these industries, showing their direct impact on GDP growth.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "The report reflects the annual update of the Industry Economic Accounts, covering the first quarter of 2014 through the first quarter of 2019. Key improvements include updated data on video streaming revenue and revised source data from the Census Bureau, Bureau of Labor Statistics, and Department of Treasury. The report highlights the importance",
+              "rationale": "The report discusses macroeconomic data and updates that affect the broader U.S. equity market, indicating a market-wide impact.",
+              "confidence": 0.85
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:5960",
+              "name": "RETAIL-NONSTORE RETAILERS",
+              "basis": "explicit",
+              "quote": "The growth was primarily driven by the retail sector, particularly nonstore retailers."
+            },
+            {
+              "industry_key": "SEC-SIC:6500",
+              "name": "REAL ESTATE",
+              "basis": "explicit",
+              "quote": "The professional, scientific, and technical services industry saw a 7.4 percent increase in real value added, while real estate and rental and leasing increased by 2.6 percent."
+            },
+            {
+              "industry_key": "TRSR:7c50f8a38a76f3e1",
+              "name": "Advertising",
+              "basis": "explicit",
+              "quote": "Professional, scientific, and technical services, real estate and rental and leasing, and mining were the leading contributors to the growth."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:5960",
+              "industry_scope_quote": "The growth was primarily driven by the retail sector, particularly nonstore retailers.",
+              "industry_name_original": "RETAIL-NONSTORE RETAILERS",
+              "mechanism": "economic transmission",
+              "confidence": 0.9,
+              "quote": "The growth was primarily driven by the retail sector, particularly nonstore retailers."
+            },
+            {
+              "industry_key": "SEC-SIC:6500",
+              "industry_scope_quote": "The professional, scientific, and technical services industry saw a 7.4 percent increase in real value added, while real estate and rental and leasing increased by 2.6 percent.",
+              "industry_name_original": "REAL ESTATE",
+              "mechanism": "economic transmission",
+              "confidence": 0.95,
+              "quote": "The professional, scientific, and technical services industry saw a 7.4 percent increase in real value added, while real estate and rental and leasing increased by 2.6 percent."
+            },
+            {
+              "industry_key": "TRSR:7c50f8a38a76f3e1",
+              "industry_scope_quote": "The professional, scientific, and technical services industry saw a 7.4 percent increase in real value added, while real estate and rental and leasing increased by 2.6 percent.",
+              "industry_name_original": "Advertising",
+              "mechanism": "economic transmission",
+              "confidence": 0.95,
+              "quote": "The professional, scientific, and technical services industry saw a 7.4 percent increase in real value added, while real estate and rental and leasing increased by 2.6 percent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "73f1b43ec70fd0cb88b52cbdd97aa481475a712755571121e53b2f3511d712b5",
+      "llm_inferred_at": "2026-11-19T06:15:43.054918+00:00",
+      "model_duration_seconds": 18.911846,
+      "prompt_tokens": 2294,
+      "completion_tokens": 1058,
+      "selection": [
+        {
+          "source_id": "ab9aa7c1ea17eadd9e3f33b7",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Professional, scientific, and technical services, real estate and rental and leasing, and mining were the leading contributors to the growth.",
+              "rationale": "The article explicitly states that these industries were the leading contributors to GDP growth, indicating a sector-wide impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The growth was primarily driven by the retail sector, particularly nonstore retailers.",
+              "rationale": "The retail sector, specifically nonstore retailers, is identified as the primary driver of growth, indicating an industry-wide impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The professional, scientific, and technical services industry saw a 7.4 percent increase in real value added, while real estate and rental and leasing increased by 2.6 percent.",
+              "rationale": "The article provides specific growth figures for these industries, indicating a sector-wide impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "The report reflects the annual update of the Industry Economic Accounts, covering the first quarter of 2014 through the first quarter of 2019. Key improvements include updated data on video streaming revenue and revised source data from the Census Bureau, Bureau of Labor Statistics, and Department of Treasury. The report highlights the importance",
+              "rationale": "The report discusses macroeconomic data and updates that affect the broader U.S. equity market, indicating a market-wide impact.",
+              "confidence": 0.85
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:5960",
+              "name": "RETAIL-NONSTORE RETAILERS",
+              "basis": "explicit",
+              "quote": "The growth was primarily driven by the retail sector, particularly nonstore retailers."
+            },
+            {
+              "industry_key": "SEC-SIC:6500",
+              "name": "REAL ESTATE",
+              "basis": "explicit",
+              "quote": "The professional, scientific, and technical services industry saw a 7.4 percent increase in real value added, while real estate and rental and leasing increased by 2.6 percent."
+            },
+            {
+              "industry_key": "TRSR:7c50f8a38a76f3e1",
+              "name": "Advertising",
+              "basis": "explicit",
+              "quote": "Professional, scientific, and technical services, real estate and rental and leasing, and mining were the leading contributors to the growth."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:5960",
+              "industry_scope_quote": "The growth was primarily driven by the retail sector, particularly nonstore retailers.",
+              "industry_name_original": "RETAIL-NONSTORE RETAILERS",
+              "mechanism": "economic transmission",
+              "confidence": 0.95,
+              "quote": "The growth was primarily driven by the retail sector, particularly nonstore retailers."
+            },
+            {
+              "industry_key": "SEC-SIC:6500",
+              "industry_scope_quote": "The professional, scientific, and technical services industry saw a 7.4 percent increase in real value added, while real estate and rental and leasing increased by 2.6 percent.",
+              "industry_name_original": "REAL ESTATE",
+              "mechanism": "economic transmission",
+              "confidence": 0.95,
+              "quote": "The professional, scientific, and technical services industry saw a 7.4 percent increase in real value added, while real estate and rental and leasing increased by 2.6 percent."
+            },
+            {
+              "industry_key": "TRSR:7c50f8a38a76f3e1",
+              "industry_scope_quote": "The professional, scientific, and technical services industry saw a 7.4 percent increase in real value added, while real estate and rental and leasing increased by 2.6 percent.",
+              "industry_name_original": "Advertising",
+              "mechanism": "economic transmission",
+              "confidence": 0.95,
+              "quote": "The professional, scientific, and technical services industry saw a 7.4 percent increase in real value added, while real estate and rental and leasing increased by 2.6 percent."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T06:15:43.069075+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "700050f642d499602d036c097b084cd956b610fa4baab64182a55ded97dc64bc",
+    "raw_sha256": null,
+    "date_quote": "EMBARGOED UNTIL RELEASE AT 8:30 A.M. EDT, TUESDAY, October 29, 2019",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": true,
+    "reason": "The text provides detailed information on GDP growth by industry, including specific industry contributions and updates to economic data sources.",
+    "securities": [
+      {
+        "name": "U.S. Bureau of Economic Analysis (BEA)",
+        "ticker": null,
+        "exchange": null,
+        "quote": "U.S. Bureau of Economic Analysis (BEA)"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:5960",
+        "name": "RETAIL-NONSTORE RETAILERS",
+        "basis": "inferred",
+        "quote": "The growth was primarily driven by the retail sector, particularly nonstore retailers.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "5960",
+        "industry_name_standard": "RETAIL-NONSTORE RETAILERS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The growth was primarily driven by the retail sector, particularly nonstore retailers."
+      },
+      {
+        "industry_key": "SEC-SIC:6500",
+        "name": "REAL ESTATE",
+        "basis": "explicit",
+        "quote": "The professional, scientific, and technical services industry saw a 7.4 percent increase in real value added, while real estate and rental and leasing increased by 2.6 percent.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6500",
+        "industry_name_standard": "REAL ESTATE",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The professional, scientific, and technical services industry saw a 7.4 percent increase in real value added, while real estate and rental and leasing increased by 2.6 percent."
+      }
+    ],
+    "impact_scope": [],
+    "entity_types": {
+      "U.S. Bureau of Economic Analysis (BEA)": "organization"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "ab9aa7c1ea17eadd9e3f33b7",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2019_10_29_Economic-Data_Professional,-scientific,-and-technical_bea.json",
+        "sha256": "2b5d04d34ff72cea42437ec8ffcbce2f8151b298a712168f9db9fe228d7c6434",
+        "filename": "2019_10_29_Economic-Data_Professional,-scientific,-and-technical_bea.json"
+      }
+    ],
+    "original_record_hash": "fee5dbd01e4f2e67f47c6b0c3e94c8a8ef97605648001ca4dff054da45a3cc19",
+    "input_hash": "1c0746da57a3bf77bbe23596b549de7adb954202721efe5f6660e5d474f30c2f",
+    "matching_audit_hash": "2e28848debf3a613cebe6dc66f3f922071e29a2b560c9bb7fad6e79e42232f10",
+    "legacy_security_evidence": [],
+    "record_hash": "bf346797c972e3cd1ea059759c3bbc255e820764c80402789d009ae116652a45",
+    "outputs": [
+      {
+        "path": "US\\2019_10_29_Economic-Data_Professional,-scientific,-and-technical_bea.json",
+        "sha256": "dfc1667cbb7642686cb6439defe7d07bb8d191473f9fbbc38fd346a287d1aa8d"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2019-10-29",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:28:22.409700+00:00",
+      "fetched_at": "2026-11-11T03:53:46.024754+00:00",
+      "feature_available_at": "2026-11-11T03:55:00.081038+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T06:15:43.054918+00:00",
+    "feature_available_at": "2026-11-19T06:15:43.069075+00:00",
+    "commit_verified_at": "2026-11-12T14:51:05.765506+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_impact_unverified",
+      "industry_mention_unverified",
+      "industry_rejection_mechanism_label_only",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.bea.gov/news/2019/gross-domestic-product-industry-second-quarter-2019",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "bf346797c972e3cd1ea059759c3bbc255e820764c80402789d009ae116652a45",
+    "content_hash": "700050f642d499602d036c097b084cd956b610fa4baab64182a55ded97dc64bc",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T06:15:43.057347+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/ab9aa7c1ea17eadd9e3f33b7.json",
+      "sha256": "f168dee876aab433ec9a964088a58f935aac2a34fd59272febc726b4040384bc",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 45.57799999997951
+}

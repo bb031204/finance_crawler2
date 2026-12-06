@@ -1,0 +1,208 @@
+{
+  "source_id": "5dec227cfb09480ea7a3501b",
+  "status": "completed",
+  "source_record_hash": "d4e377bac5ead8adbb93f7ba98e502fe5047ea08a263a9f200cbb1cc2c193c3a",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001250/0001104659-17-005986-index.html",
+    "attempted_at": "2026-11-18T16:19:22.786702+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "5b754a39b8f4c6c8a74772dc09b3b4a2f617f4022ab0c6fb6d9f46af56b5298a"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/5dec227cfb09480ea7a3501b.json",
+    "sha256": "c64feebc1de2cc41fb737b8c918252dd2d2289fe0fecc58994376d1533627cc5",
+    "bundled_path": "legacy_audit/5dec227cfb09480ea7a3501b.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "e48f37f5015a213b5004961ab3b8fce605cc370ab5ea3794161cf4aaa98bd03c",
+      "llm_inferred_at": "2026-11-18T16:20:14.622117+00:00",
+      "model_duration_seconds": 6.7646256,
+      "prompt_tokens": 1912,
+      "completion_tokens": 332,
+      "selection": [
+        {
+          "source_id": "5dec227cfb09480ea7a3501b",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:7389",
+              "name": "SERVICES-BUSINESS SERVICES, NEC",
+              "basis": "explicit",
+              "quote": "The release also includes the Company's estimates related to its fiscal 2017 third quarter and full year net sales and diluted net earnings per common share."
+            },
+            {
+              "industry_key": "SEC-SIC:7380",
+              "name": "SERVICES-MISCELLANEOUS BUSINESS SERVICES",
+              "basis": "explicit",
+              "quote": "The release also includes the Company's estimates related to its fiscal 2017 third quarter and full year net sales and diluted net earnings per common share."
+            },
+            {
+              "industry_key": "SEC-SIC:6211",
+              "name": "SECURITY BROKERS, DEALERS & FLOTATION COMPANIES",
+              "basis": "explicit",
+              "quote": "The release also includes the Company's estimates related to its fiscal 2017 third quarter and full year net sales and diluted net earnings per common share."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "e48f37f5015a213b5004961ab3b8fce605cc370ab5ea3794161cf4aaa98bd03c",
+      "llm_inferred_at": "2026-11-18T16:20:20.469318+00:00",
+      "model_duration_seconds": 5.8250449,
+      "prompt_tokens": 1956,
+      "completion_tokens": 324,
+      "selection": [
+        {
+          "source_id": "5dec227cfb09480ea7a3501b",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:7389",
+              "name": "SERVICES-BUSINESS SERVICES, NEC",
+              "basis": "explicit",
+              "quote": "The release also includes the Company's estimates related to its fiscal 2017 third quarter and full year net sales and diluted net earnings per common share."
+            },
+            {
+              "industry_key": "SEC-SIC:7380",
+              "name": "SERVICES-MISCELLANEOUS BUSINESS SERVICES",
+              "basis": "explicit",
+              "quote": "The release also includes the Company's estimates related to its fiscal 2017 third quarter and full year net sales and diluted net earnings per common share."
+            },
+            {
+              "industry_key": "SEC-SIC:6211",
+              "name": "SECURITY BROKERS, DEALERS & FLOTATION COMPANIES",
+              "basis": "explicit",
+              "quote": "The release also includes the Company's estimates related to its fiscal 2017 third quarter and full year net sales and diluted net earnings per common share."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T16:20:20.517356+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "5b754a39b8f4c6c8a74772dc09b3b4a2f617f4022ab0c6fb6d9f46af56b5298a",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2017-02-02",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001250/000110465917005986/a17-3482_18k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "The summary contains financial results, dividend information, and estimates related to the company's performance, which are relevant for the StockMixer pipeline",
+    "securities": [
+      {
+        "name": "The Estée Lauder Companies Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "The Estée Lauder Companies Inc."
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "entity_types": {
+      "The Estée Lauder Companies Inc.": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "5dec227cfb09480ea7a3501b",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2017_02_02_Financial-Results_Consumer-Goods_sec.json",
+        "sha256": "955b23d6ce08b708f8d2aabb529fde6706b7e5703a67711ad6e7cb581d6e03fa",
+        "filename": "2017_02_02_Financial-Results_Consumer-Goods_sec.json"
+      }
+    ],
+    "original_record_hash": "f7fd473309e95e13fa91f654a66b2abe27f5aac0a90e1a4a77d0a9b840dfa42e",
+    "input_hash": "d11b9b37e8b6d1309dd8f300b5a0db82821d793eec22dd750a6547d7913accc7",
+    "matching_audit_hash": "072ea484867269ade25cd971d00c51e8d36534f8afce6b9a4511d1a08f5fe0b8",
+    "legacy_security_evidence": [],
+    "record_hash": "d4e377bac5ead8adbb93f7ba98e502fe5047ea08a263a9f200cbb1cc2c193c3a",
+    "outputs": [
+      {
+        "path": "US\\2017_02_02_Financial-Results_Consumer-Goods_sec.json",
+        "sha256": "f3b6ef17835c29dd7695034fa996a955a9fc5a622838b5428d8dd734ab9584ba"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2017-02-02",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:10.447076+00:00",
+      "fetched_at": "2026-11-11T12:37:36.405702+00:00",
+      "feature_available_at": "2026-11-11T12:38:09.292298+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T16:20:20.469318+00:00",
+    "feature_available_at": "2026-11-18T16:20:20.517356+00:00",
+    "commit_verified_at": "2026-11-12T14:39:00.370935+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "industry_unknown",
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001250/0001104659-17-005986-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "d4e377bac5ead8adbb93f7ba98e502fe5047ea08a263a9f200cbb1cc2c193c3a",
+    "content_hash": "5b754a39b8f4c6c8a74772dc09b3b4a2f617f4022ab0c6fb6d9f46af56b5298a",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T16:20:20.471315+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/5dec227cfb09480ea7a3501b.json",
+      "sha256": "449a3ca538f9c90f7d5253fdfa286072be348e7f0867db7944fef239e49f407f",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 57.75
+}

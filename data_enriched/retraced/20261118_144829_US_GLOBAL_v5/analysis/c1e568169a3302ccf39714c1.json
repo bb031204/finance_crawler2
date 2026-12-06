@@ -1,0 +1,209 @@
+{
+  "source_id": "c1e568169a3302ccf39714c1",
+  "status": "completed",
+  "source_record_hash": "343da6126bdd6a29445336291e54078d748884946d079f667e85a7825852e314",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001039/0001001039-14-000081-index.html",
+    "attempted_at": "2026-11-19T07:21:34.687040+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "ccb881099ccf6cf2609b3ce90b4e0beb22f2408c424cc090517455f99dbcdc92"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/c1e568169a3302ccf39714c1.json",
+    "sha256": "152bb6cb08eced80c870fa6fc76e4df57d92a14c39dc65c56f54115696a65c5a",
+    "bundled_path": "legacy_audit/c1e568169a3302ccf39714c1.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "be8d8a387abe62ad56979b20165ffa2aa599e3abe4d0055a4287f877212db8f3",
+      "llm_inferred_at": "2026-11-19T07:21:40.813001+00:00",
+      "model_duration_seconds": 3.8812499,
+      "prompt_tokens": 1998,
+      "completion_tokens": 174,
+      "selection": [
+        {
+          "source_id": "c1e568169a3302ccf39714c1",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:2761",
+              "name": "MANIFOLD BUSINESS FORMS",
+              "basis": "explicit",
+              "quote": "The Walt Disney Company issued a press release on February 5, 2014, detailing its results for the quarter ended December 28, 2013."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "b76847836cb4df0b8158a094fc78128233a1a1eab07dc765bb3dbe3798403569",
+      "llm_inferred_at": "2026-11-19T07:21:45.783612+00:00",
+      "model_duration_seconds": 4.9651844,
+      "prompt_tokens": 2042,
+      "completion_tokens": 272,
+      "selection": [
+        {
+          "source_id": "c1e568169a3302ccf39714c1",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "The Walt Disney Company issued a press release on February 5, 2014, detailing its results for the quarter ended December 28, 2013.",
+              "rationale": "The press release is specifically about The Walt Disney Company's financial performance and operational results, indicating a company-level impact.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:2761",
+              "name": "MANIFOLD BUSINESS FORMS",
+              "basis": "explicit",
+              "quote": "The Walt Disney Company issued a press release on February 5, 2014, detailing its results for the quarter ended December 28, 2013."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T07:21:45.794829+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "ccb881099ccf6cf2609b3ce90b4e0beb22f2408c424cc090517455f99dbcdc92",
+    "raw_sha256": null,
+    "date_quote": "Date of Report (Date of Earliest Event Reported): February 5, 2014",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001039/000100103914000081/fy2014_q1x8kxcover.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "The Walt Disney Company",
+        "ticker": null,
+        "exchange": null,
+        "quote": "The Walt Disney Company"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "c1e568169a3302ccf39714c1",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2014_02_05_Financial-Report_Entertainment_sec.json",
+        "sha256": "01408589bee8c963798debaa0c0c223ce23a131f39702e63f0e7e8bfe34e3386",
+        "filename": "2014_02_05_Financial-Report_Entertainment_sec.json"
+      }
+    ],
+    "original_record_hash": "ced88f22ca5c24d9879ed7fa2dfba34c9e32b98c4610f77c740ae8a8f7a797a1",
+    "input_hash": "4efb1ba82c954a5d7d8bba3d03c9c2bad60772a99d3d9f0be5a64dd45bf36d8d",
+    "matching_audit_hash": "411d5cd42a9dc837589c914d9de19aef818a181877ef394be9bd41f4323a2530",
+    "legacy_security_evidence": [
+      {
+        "name": "The Walt Disney Company",
+        "ticker": null,
+        "exchange": null,
+        "quote": "The Walt Disney Company"
+      }
+    ],
+    "record_hash": "343da6126bdd6a29445336291e54078d748884946d079f667e85a7825852e314",
+    "outputs": [
+      {
+        "path": "US\\2014_02_05_Financial-Report_Entertainment_sec.json",
+        "sha256": "b01a321231993cb778aefa92cbbcae520a88ecaadbe530e6379c22841f8449d1"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2014-02-05",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:56.919592+00:00",
+      "fetched_at": "2026-11-11T00:02:46.773053+00:00",
+      "feature_available_at": "2026-11-11T00:02:54.300794+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T07:21:45.783612+00:00",
+    "feature_available_at": "2026-11-19T07:21:45.794829+00:00",
+    "commit_verified_at": "2026-11-12T13:52:49.268888+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "The Walt Disney Company issued a press release on February 5, 2014, detailing its results for the quarter ended December 28, 2013.",
+        "rationale": "The press release is specifically about The Walt Disney Company's financial performance and operational results, indicating a company-level impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The Walt Disney Company issued a press release on February 5, 2014, detailing its results for the quarter ended December 28, 2013."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001039/0001001039-14-000081-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "343da6126bdd6a29445336291e54078d748884946d079f667e85a7825852e314",
+    "content_hash": "ccb881099ccf6cf2609b3ce90b4e0beb22f2408c424cc090517455f99dbcdc92",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T07:21:45.784159+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/c1e568169a3302ccf39714c1.json",
+      "sha256": "e8f97a75a92875fc741c47386b434d998b854654ee34c4ddcd517869fc5a2df1",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 11.125
+}

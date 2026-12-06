@@ -1,0 +1,269 @@
+{
+  "source_id": "93e76d41cc87bd902186d628",
+  "status": "completed",
+  "source_record_hash": "c3569a01618c01b3600771206da57547614d0e848cb3c54aa3394a3bde67a2b7",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/100122/0000100122-16-000038-index.html",
+    "attempted_at": "2026-11-18T23:53:12.660770+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "9e2b140de7eb6a463a65865ce7ea71643ac67475bdf5753c7e9fe341b32e1c9d"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/93e76d41cc87bd902186d628.json",
+    "sha256": "94119e102a670cd3e1c2fc354eea59b979cc767ccb44579498123e5f2990c52c",
+    "bundled_path": "legacy_audit/93e76d41cc87bd902186d628.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "6c45ec7fa9cffd753617f6430d933ed4c64e22aead5281df1dd933757dc64be6",
+      "llm_inferred_at": "2026-11-18T23:54:06.517076+00:00",
+      "model_duration_seconds": 8.8319034,
+      "prompt_tokens": 1754,
+      "completion_tokens": 444,
+      "selection": [
+        {
+          "source_id": "93e76d41cc87bd902186d628",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Tucson Electric Power Company (TEP) entered into a settlement agreement with Third-Party Owners on February 29, 2016, to resolve disputes and litigation related to Springerville",
+              "rationale": "The transaction involves a specific company, Tucson Electric Power Company (TEP), and its settlement agreement with Third-Party Owners.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "TEP expects the transaction to close in the second quarter of 2016.",
+              "rationale": "The transaction is related to the power generation and electric utility industry, as TEP is an electric utility company involved in power generation.",
+              "confidence": 0.9
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:580c48ccabbeef7a",
+              "name": "Electric Utilities: Central",
+              "basis": "explicit",
+              "quote": "Tucson Electric Power Company (TEP) entered into a settlement agreement with Third-Party Owners on February 29, 2016, to resolve disputes and litigation related to Springerville"
+            },
+            {
+              "industry_key": "TRSR:58ceba4958e0415d",
+              "name": "Power Generation",
+              "basis": "explicit",
+              "quote": "TEP expects the transaction to close in the second quarter of 2016."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "da5865ab43a7244876273214dd7a1adf403f535cc3a16b5611ec23ff10b668f2",
+      "llm_inferred_at": "2026-11-18T23:54:16.073642+00:00",
+      "model_duration_seconds": 9.5505242,
+      "prompt_tokens": 1798,
+      "completion_tokens": 518,
+      "selection": [
+        {
+          "source_id": "93e76d41cc87bd902186d628",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Tucson Electric Power Company (TEP) entered into a settlement agreement with Third-Party Owners on February 29, 2016, to resolve disputes and litigation related to Springerville",
+              "rationale": "The transaction involves a specific company, Tucson Electric Power Company (TEP), and its settlement agreement with Third-Party Owners.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "TEP expects the transaction to close in the second quarter of 2016.",
+              "rationale": "The transaction is related to the power generation and electric utility industry, as TEP is an electric utility company.",
+              "confidence": 0.9
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:580c48ccabbeef7a",
+              "name": "Electric Utilities: Central",
+              "basis": "explicit",
+              "quote": "Tucson Electric Power Company (TEP) entered into a settlement agreement with Third-Party Owners on February 29, 2016, to resolve disputes and litigation related to Springerville"
+            },
+            {
+              "industry_key": "TRSR:58ceba4958e0415d",
+              "name": "Power Generation",
+              "basis": "explicit",
+              "quote": "TEP expects the transaction to close in the second quarter of 2016."
+            },
+            {
+              "industry_key": "SEC-SIC:4900",
+              "name": "ELECTRIC, GAS & SANITARY SERVICES",
+              "basis": "explicit",
+              "quote": "TEP expects the transaction to close in the second quarter of 2016."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T23:54:16.086302+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "9e2b140de7eb6a463a65865ce7ea71643ac67475bdf5753c7e9fe341b32e1c9d",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2016-03-04",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/100122/000010012216000038/a8-k_tepagreementforsettle.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Tucson Electric Power Company",
+        "ticker": "TEP",
+        "exchange": null,
+        "quote": "Tucson Electric Power Company (TEP)"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:580c48ccabbeef7a",
+        "name": "Electric Utilities: Central",
+        "basis": "inferred",
+        "quote": "Tucson Electric Power Company (TEP) entered into a settlement agreement with Third-Party Owners on February 29, 2016, to resolve disputes and litigation related to Springerville",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "580c48ccabbeef7a",
+        "industry_name_standard": "Electric Utilities: Central",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Tucson Electric Power Company (TEP) entered into a settlement agreement with Third-Party Owners on February 29, 2016, to resolve disputes and litigation related to Springerville"
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "93e76d41cc87bd902186d628",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2016_03_04_Legal-Dispute-Resolution_Utilities_sec.json",
+        "sha256": "cfc165e54c391c6cdbae500f91ed554adcca12c99997333dc92587b2cacbbdb0",
+        "filename": "2016_03_04_Legal-Dispute-Resolution_Utilities_sec.json"
+      }
+    ],
+    "original_record_hash": "6187e9fce97c486675c4194b6df5cf43583007ffe2dad80e9f212dcc75e85d8d",
+    "input_hash": "670151bf54df3f9258de3c31babd7b542965239b6b287306afeafda0bd0c474e",
+    "matching_audit_hash": "294ef615cdbf24e206d03c50b0bd2377650c1dcedc217e36f5e37ad0e81a47b2",
+    "legacy_security_evidence": [
+      {
+        "name": "Tucson Electric Power Company",
+        "ticker": "TEP",
+        "exchange": null,
+        "quote": "Tucson Electric Power Company (TEP)"
+      }
+    ],
+    "record_hash": "c3569a01618c01b3600771206da57547614d0e848cb3c54aa3394a3bde67a2b7",
+    "outputs": [
+      {
+        "path": "US\\2016_03_04_Legal-Dispute-Resolution_Utilities_sec.json",
+        "sha256": "68c940e015f8b0b244574e615049d1a3c7ab2db75d751d0e2e85f79b4a54cdc3"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2016-03-04",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:04.850017+00:00",
+      "fetched_at": "2026-11-11T01:25:50.463654+00:00",
+      "feature_available_at": "2026-11-11T11:15:53.104812+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T23:54:16.073642+00:00",
+    "feature_available_at": "2026-11-18T23:54:16.086302+00:00",
+    "commit_verified_at": "2026-11-12T13:53:06.870028+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Tucson Electric Power Company (TEP) entered into a settlement agreement with Third-Party Owners on February 29, 2016, to resolve disputes and litigation related to Springerville",
+        "rationale": "The transaction involves a specific company, Tucson Electric Power Company (TEP), and its settlement agreement with Third-Party Owners.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Tucson Electric Power Company (TEP) entered into a settlement agreement with Third-Party Owners on February 29, 2016, to resolve disputes and litigation related to Springerville"
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/100122/0000100122-16-000038-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "c3569a01618c01b3600771206da57547614d0e848cb3c54aa3394a3bde67a2b7",
+    "content_hash": "9e2b140de7eb6a463a65865ce7ea71643ac67475bdf5753c7e9fe341b32e1c9d",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T23:54:16.074665+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/93e76d41cc87bd902186d628.json",
+      "sha256": "4c232c6957e6df0e09cf6ea660af3c44db8ead0b7d53143589de74d671c3e579",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 63.45300000003772
+}

@@ -1,0 +1,329 @@
+{
+  "source_id": "aa3d7ad5a95bbbea43ff0c7c",
+  "status": "completed",
+  "source_record_hash": "9d690046df20ca9610e0cebd16374b09bfb578374cbc1b6d8baab8714675e9ce",
+  "source_trace": {
+    "requested_url": "https://www.cnbc.com/2020/05/21/elf-beauty-elf-4q-2020-earnings.html",
+    "attempted_at": "2026-11-19T06:08:20.004224+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "d105700f2c744df9ca3f006a477d5516131c838db141b1089f7ad4e3cb965c1d"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/aa3d7ad5a95bbbea43ff0c7c.json",
+    "sha256": "04c60b0fdb06d612a6a3d681185989a9456609d69ac2bf6114fe4ae310ab06af",
+    "bundled_path": "legacy_audit/aa3d7ad5a95bbbea43ff0c7c.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "f7c9066b411c9bb29e57fd24c2b91ff7fdc04d775782dfdd3b73ca28a7ec3386",
+      "llm_inferred_at": "2026-11-19T06:08:45.905084+00:00",
+      "model_duration_seconds": 23.8494114,
+      "prompt_tokens": 2280,
+      "completion_tokens": 1290,
+      "selection": [
+        {
+          "source_id": "aa3d7ad5a95bbbea43ff0c7c",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "E.l.f. Beauty (ELF) reported better-than-expected fourth-quarter results for 2020, driven by strong online sales growth. The company's digital sales rose by triple digits as",
+              "rationale": "The article discusses the performance of E.l.f. Beauty in the context of the broader beauty sector, highlighting how the company's online sales growth is influenced by the pandemic and consumer behavior changes, which are industry-wide factors.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "market",
+              "quote": "E.l.f. Beauty (ELF) reported better-than-expected fourth-quarter results for 2020, driven by strong online sales growth. The company's digital sales rose by triple digits as",
+              "rationale": "The article discusses the performance of E.l.f. Beauty in the context of the broader beauty sector, highlighting how the company's online sales growth is influenced by the pandemic and consumer behavior changes, which are industry-wide factors.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "Despite a loss of $300,000, or 1 cent per share, for the quarter ended March 31, adjusted earnings of 10 cents per share exceeded Wall Street analysts' expectations.",
+              "rationale": "The article discusses E.l.f. Beauty's financial performance and its comparison to Wall Street expectations, which is relevant to the US equity market.",
+              "confidence": 0.9
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SP500-SECTOR:c2ef8c5fb4379b89",
+              "name": "Consumer Discretionary",
+              "basis": "inferred",
+              "quote": "E.l.f. Beauty (ELF) reported better-than-expected fourth-quarter results for 2020, driven by strong online sales growth. The company's digital sales rose by triple digits as"
+            },
+            {
+              "industry_key": "SP500-SECTOR:4d635f128d2fa099",
+              "name": "Consumer Staples",
+              "basis": "inferred",
+              "quote": "E.l.f. Beauty (ELF) reported better-than-expected fourth-quarter results for 2020, driven by strong online sales growth. The company's digital sales rose by triple digits as"
+            },
+            {
+              "industry_key": "TRSR:53784145af657a70",
+              "name": "Other Consumer Services",
+              "basis": "inferred",
+              "quote": "E.l.f. Beauty (ELF) reported better-than-expected fourth-quarter results for 2020, driven by strong online sales growth. The company's digital sales rose by triple digits as"
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SP500-SECTOR:c2ef8c5fb4379b89",
+              "industry_scope_quote": "strength and value proposition should allow it to recover more quickly from the coronavirus crisis compared to competitors. Despite a nearly 11% decline in shares this year, E.l.f.",
+              "industry_name_original": "Consumer Discretionary",
+              "mechanism": "The article discusses how E.l.f. Beauty's online sales growth and value proposition are influencing its recovery from the coronavirus crisis, which is an industry-wide impact in the consumer discretionary sector.",
+              "confidence": 0.95,
+              "quote": "strength and value proposition should allow it to recover more quickly from the coronavirus crisis compared to competitors. Despite a nearly 11% decline in shares this year, E.l.f."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4d635f128d2fa099",
+              "industry_scope_quote": "strength and value proposition should allow it to recover more quickly from the coronavirus crisis compared to competitors. Despite a nearly 11% decline in shares this year, E.l.f.",
+              "industry_name_original": "Consumer Staples",
+              "mechanism": "The article discusses how E.l.f. Beauty's online sales growth and value proposition are influencing its recovery from the coronavirus crisis, which is an industry-wide impact in the consumer staples sector.",
+              "confidence": 0.95,
+              "quote": "strength and value proposition should allow it to recover more quickly from the coronavirus crisis compared to competitors. Despite a nearly 11% decline in shares this year, E.l.f."
+            },
+            {
+              "industry_key": "TRSR:53784145af657a70",
+              "industry_scope_quote": "strength and value proposition should allow it to recover more quickly from the coronavirus crisis compared to competitors. Despite a nearly 11% decline in shares this year, E.l.f.",
+              "industry_name_original": "Other Consumer Services",
+              "mechanism": "The article discusses how E.l.f. Beauty's online sales growth and value proposition are influencing its recovery from the coronavirus crisis, which is an industry-wide impact in the other consumer services sector.",
+              "confidence": 0.95,
+              "quote": "strength and value proposition should allow it to recover more quickly from the coronavirus crisis compared to competitors. Despite a nearly 11% decline in shares this year, E.l.f."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "04cf71709cebc63ed9b60e64fe94872930eed1c29ed5a3e228a6cdac8db68328",
+      "llm_inferred_at": "2026-11-19T06:09:09.193151+00:00",
+      "model_duration_seconds": 23.2798734,
+      "prompt_tokens": 2324,
+      "completion_tokens": 1297,
+      "selection": [
+        {
+          "source_id": "aa3d7ad5a95bbbea43ff0c7c",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "E.l.f. Beauty (ELF) reported better-than-expected fourth-quarter results for 2020, driven by strong online sales growth. The company's digital sales rose by triple digits as",
+              "rationale": "The article discusses the performance of E.l.f. Beauty in the context of the broader consumer behavior shift due to the coronavirus pandemic, which affects the entire beauty sector.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The company's CEO, Amin, stated that its digital strength and value proposition should allow it to recover more quickly from the coronavirus crisis compared to competitors.",
+              "rationale": "This indicates that the company's performance is being compared to competitors within the same industry, highlighting the sector-wide impact of the pandemic.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "industry",
+              "quote": "E.l.f. Beauty (ELF) reported better-than-expected fourth-quarter results for 2020, driven by strong online sales growth. The company's digital sales rose by triple digits as",
+              "rationale": "The article highlights the shift in consumer behavior to online shopping, which is a sector-wide trend affecting the beauty industry.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "Despite a loss of $300,000, or 1 cent per share, for the quarter ended March 31, adjusted earnings of 10 cents per share exceeded Wall Street analysts' expectations.",
+              "rationale": "This quote shows the company's financial performance in the context of the broader US equity market, as it is compared to Wall Street analysts.",
+              "confidence": 0.8
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SP500-SECTOR:c2ef8c5fb4379b89",
+              "name": "Consumer Discretionary",
+              "basis": "inferred",
+              "quote": "E.l.f. Beauty (ELF) reported better-than-expected fourth-quarter results for 2020, driven by strong online sales growth. The company's digital sales rose by triple digits as"
+            },
+            {
+              "industry_key": "SP500-SECTOR:4d635f128d2fa099",
+              "name": "Consumer Staples",
+              "basis": "inferred",
+              "quote": "E.l.f. Beauty (ELF) reported better-than-expected fourth-quarter results for 2020, driven by strong online sales growth. The company's digital sales rose by triple digits as"
+            },
+            {
+              "industry_key": "TRSR:53784145af657a70",
+              "name": "Other Consumer Services",
+              "basis": "inferred",
+              "quote": "E.l.f. Beauty (ELF) reported better-than-expected fourth-quarter results for 2020, driven by strong online sales growth. The company's digital sales rose by triple digits as"
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SP500-SECTOR:c2ef8c5fb4379b89",
+              "industry_scope_quote": "strength and value proposition should allow it to recover more quickly from the coronavirus crisis compared to competitors. Despite a nearly 11% decline in shares this year, E.l.f.",
+              "industry_name_original": "Consumer Discretionary",
+              "mechanism": "The company's performance is compared to competitors within the same industry, indicating a sector-wide impact of the pandemic on consumer behavior and recovery.",
+              "confidence": 0.85,
+              "quote": "The company's CEO, Amin, stated that its digital strength and value proposition should allow it to recover more quickly from the coronavirus crisis compared to competitors."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4d635f128d2fa099",
+              "industry_scope_quote": "strength and value proposition should allow it to recover more quickly from the coronavirus crisis compared to competitors. Despite a nearly 11% decline in shares this year, E.l.f.",
+              "industry_name_original": "Consumer Staples",
+              "mechanism": "The article discusses the impact of the pandemic on consumer behavior, which affects the broader consumer staples industry, including beauty products.",
+              "confidence": 0.8,
+              "quote": "The company's CEO, Amin, stated that its digital strength and value proposition should allow it to recover more quickly from the coronavirus crisis compared to competitors."
+            },
+            {
+              "industry_key": "TRSR:53784145af657a70",
+              "industry_scope_quote": "strength and value proposition should allow it to recover more quickly from the coronavirus crisis compared to competitors. Despite a nearly 11% decline in shares this year, E.l.f.",
+              "industry_name_original": "Other Consumer Services",
+              "mechanism": "The article highlights the impact of the pandemic on consumer behavior, which affects the broader consumer services industry, including beauty and retail sectors.",
+              "confidence": 0.75,
+              "quote": "The company's CEO, Amin, stated that its digital strength and value proposition should allow it to recover more quickly from the coronavirus crisis compared to competitors."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T06:09:09.217425+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "d105700f2c744df9ca3f006a477d5516131c838db141b1089f7ad4e3cb965c1d",
+    "raw_sha256": null,
+    "date_quote": "article:published_time=2020-05-21T21:04:20+0000",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "E.l.f. Beauty",
+        "ticker": "ELF",
+        "exchange": null,
+        "quote": "E.l.f. Beauty (ELF)"
+      },
+      {
+        "name": "Ulta Beauty",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Its quarter-to-date performance has outpaced main competitor Ulta Beauty's 26% advance."
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "aa3d7ad5a95bbbea43ff0c7c",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2020_05_21_Finance_Beauty_cnbc.json",
+        "sha256": "a5f0f86de471d42d1704bb4a5beba73dd021001de1c3751158d3780d3d7d3ab3",
+        "filename": "2020_05_21_Finance_Beauty_cnbc.json"
+      }
+    ],
+    "original_record_hash": "457e182ce47d7c0cdcbeb9be6800a4f235bd248cab3df718df865205917aa998",
+    "input_hash": "13f9834c1c57fb027e3983f5d28f731682ed1df433ff3c7ea5a90d5ca430c2e7",
+    "matching_audit_hash": "de1a5a13d741d39b5881c1bde7153e6ee7610255f9df78db3d49c69f0cc3c75f",
+    "legacy_security_evidence": [
+      {
+        "name": "E.l.f. Beauty",
+        "ticker": "ELF",
+        "exchange": null,
+        "quote": "E.l.f. Beauty (ELF)"
+      },
+      {
+        "name": "Ulta Beauty",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Its quarter-to-date performance has outpaced main competitor Ulta Beauty's 26% advance."
+      }
+    ],
+    "record_hash": "9d690046df20ca9610e0cebd16374b09bfb578374cbc1b6d8baab8714675e9ce",
+    "outputs": [
+      {
+        "path": "US\\2020_05_21_Finance_Beauty_cnbc.json",
+        "sha256": "4d6c38d7b5ed7ab0862145a79fc318f63e93eace6b2e0dc05b25668b0ab24b7c"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2020-05-21",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:37:12.457175+00:00",
+      "fetched_at": "2026-11-10T20:08:03.391056+00:00",
+      "feature_available_at": "2026-11-10T20:08:41.294437+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T06:09:09.193151+00:00",
+    "feature_available_at": "2026-11-19T06:09:09.217425+00:00",
+    "commit_verified_at": "2026-11-12T13:53:33.740622+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_dictionary_code_quote_conflict",
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.cnbc.com/2020/05/21/elf-beauty-elf-4q-2020-earnings.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "9d690046df20ca9610e0cebd16374b09bfb578374cbc1b6d8baab8714675e9ce",
+    "content_hash": "d105700f2c744df9ca3f006a477d5516131c838db141b1089f7ad4e3cb965c1d",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T06:09:09.195191+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/aa3d7ad5a95bbbea43ff0c7c.json",
+      "sha256": "63a906fc461a909522817b4e4853f4b6d03523391bee067e6004a467c18df586",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 49.21899999998277
+}

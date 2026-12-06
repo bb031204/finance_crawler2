@@ -1,0 +1,178 @@
+{
+  "source_id": "83670ec4b674e421c5124871",
+  "status": "completed",
+  "source_record_hash": "2b5b7b988f9802925a5cd15febe6215aabccf9180532afe6d1521e3248e60283",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000230/0001000230-14-000007-index.html",
+    "attempted_at": "2026-11-18T21:31:14.258625+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "2d33916981d8705487becb5d20f4ffefc7658483704227e22dea5d5961ca752d"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/83670ec4b674e421c5124871.json",
+    "sha256": "00adc6493fbba190a393d2f619c6aa396eb011c7bc9ad9f5b402143f80ceaf50",
+    "bundled_path": "legacy_audit/83670ec4b674e421c5124871.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "5ef0525c9d0047e1fd3c74072a30d7640ac49f8b1d6d0b7c8d96c3360c792ab8",
+      "llm_inferred_at": "2026-11-18T21:32:05.552204+00:00",
+      "model_duration_seconds": 6.2562522,
+      "prompt_tokens": 2026,
+      "completion_tokens": 176,
+      "selection": [
+        {
+          "source_id": "83670ec4b674e421c5124871",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:3827",
+              "name": "OPTICAL INSTRUMENTS & LENSES",
+              "basis": "explicit",
+              "quote": "On March 14, 2014, Optical Cable Corporation issued a press release announcing its first quarter of fiscal year 2014 financial results."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T21:32:05.563031+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "2d33916981d8705487becb5d20f4ffefc7658483704227e22dea5d5961ca752d",
+    "raw_sha256": null,
+    "date_quote": "Date of Report (Date of earliest event reported): March 14, 2014",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000230/000100023014000007/form8-kq1x14earnings.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Optical Cable Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Optical Cable Corporation"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:3827",
+        "name": "OPTICAL INSTRUMENTS & LENSES",
+        "basis": "inferred",
+        "quote": "On March 14, 2014, Optical Cable Corporation issued a press release announcing its first quarter of fiscal year 2014 financial results.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "3827",
+        "industry_name_standard": "OPTICAL INSTRUMENTS & LENSES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On March 14, 2014, Optical Cable Corporation issued a press release announcing its first quarter of fiscal year 2014 financial results."
+      }
+    ],
+    "impact_scope": [],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "83670ec4b674e421c5124871",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2014_03_14_Financial-Report_Telecommunications-Equipment_sec.json",
+        "sha256": "c1146ce5730564f484402563d75b16d8c614088e1af1d5a693927408dd1615d7",
+        "filename": "2014_03_14_Financial-Report_Telecommunications-Equipment_sec.json"
+      }
+    ],
+    "original_record_hash": "d0f07d62c7af01405fc4578302324d1a92a60ce460684cd3a67565ba0cfa0817",
+    "input_hash": "ac1e7f79e905c78d7d5b61658e20c2081f02f17b25894d487386d80188c559fd",
+    "matching_audit_hash": "43263fd258ea16414129f64f1563ede86ef5cf9a916e937b665335cad172ce97",
+    "legacy_security_evidence": [
+      {
+        "name": "Optical Cable Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Optical Cable Corporation"
+      }
+    ],
+    "record_hash": "2b5b7b988f9802925a5cd15febe6215aabccf9180532afe6d1521e3248e60283",
+    "outputs": [
+      {
+        "path": "US\\2014_03_14_Financial-Report_Telecommunications-Equipment_sec.json",
+        "sha256": "8fb053b08e6f688d3c0aa82532f50df6eef1aa18c50005fd55b571e5b583bda2"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2014-03-14",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:56.918984+00:00",
+      "fetched_at": "2026-11-10T23:46:02.988027+00:00",
+      "feature_available_at": "2026-11-10T23:46:12.885982+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T21:32:05.552204+00:00",
+    "feature_available_at": "2026-11-18T21:32:05.563031+00:00",
+    "commit_verified_at": "2026-11-12T13:52:50.704127+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000230/0001000230-14-000007-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "2b5b7b988f9802925a5cd15febe6215aabccf9180532afe6d1521e3248e60283",
+    "content_hash": "2d33916981d8705487becb5d20f4ffefc7658483704227e22dea5d5961ca752d",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T21:32:05.552770+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/83670ec4b674e421c5124871.json",
+      "sha256": "d32d236163c4e9999e528a19dcbefed1683c910631426b01b61c6d126e7dd293",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 51.31300000002375
+}

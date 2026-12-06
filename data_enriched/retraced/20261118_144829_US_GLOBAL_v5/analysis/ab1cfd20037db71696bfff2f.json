@@ -1,0 +1,269 @@
+{
+  "source_id": "ab1cfd20037db71696bfff2f",
+  "status": "completed",
+  "source_record_hash": "3298f6c9b24044205181319408051005cec01cf8806d96c8239d4cb7f76ba0c1",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000184/0001193125-13-013817-index.html",
+    "attempted_at": "2026-11-19T06:12:37.005201+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "e4ef31492a624277bea6c3cb71dcf1c13c46616b613fd3c9d27dd92bb182d67c"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/ab1cfd20037db71696bfff2f.json",
+    "sha256": "51bbbf06bf74fd91e6bad5c77fcb8a544d3ca29be8f56e012c983764d7047941",
+    "bundled_path": "legacy_audit/ab1cfd20037db71696bfff2f.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "989fdd45e5988f7463e359ee3bbd88667f10ef4def45de3659f67a9a1fb1850a",
+      "llm_inferred_at": "2026-11-19T06:12:48.111554+00:00",
+      "model_duration_seconds": 8.8309851,
+      "prompt_tokens": 2175,
+      "completion_tokens": 438,
+      "selection": [
+        {
+          "source_id": "ab1cfd20037db71696bfff2f",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Securities and Exchange Commission (SEC).",
+              "rationale": "The text discusses SAP AG's compliance with SEC regulations and its reporting obligations, which is a company-specific event.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Securities and Exchange Commission (SEC).",
+              "rationale": "The text refers to the SEC, which is a regulatory body affecting the financial services industry, indicating an industry-wide impact.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "Securities and Exchange Commission (SEC)."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "Securities and Exchange Commission (SEC)."
+            },
+            {
+              "industry_key": "TRSR:b77d150d2b7cc6d3",
+              "name": "Finance/Investors Services",
+              "basis": "explicit",
+              "quote": "Securities and Exchange Commission (SEC)."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "d9d52358067da8eed511a135f42cccde7371d8f6bb0a1d933c05f4a620ba5991",
+      "llm_inferred_at": "2026-11-19T06:12:55.901599+00:00",
+      "model_duration_seconds": 7.7828727,
+      "prompt_tokens": 2219,
+      "completion_tokens": 425,
+      "selection": [
+        {
+          "source_id": "ab1cfd20037db71696bfff2f",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Securities and Exchange Commission (SEC).",
+              "rationale": "The text discusses SAP AG's compliance with SEC regulations and its reporting obligations, which is a company-specific action.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Securities and Exchange Commission (SEC).",
+              "rationale": "The text refers to the SEC, which is a regulatory body overseeing financial markets and corporate disclosures, indicating an industry-wide impact on financial reporting standards.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:c92336aad3ca3697",
+              "name": "Computer Software: Prepackaged Software",
+              "basis": "explicit",
+              "quote": "Securities and Exchange Commission (SEC)."
+            },
+            {
+              "industry_key": "TRSR:7555736bd02b64df",
+              "name": "Computer Software: Programming, Data Processing",
+              "basis": "explicit",
+              "quote": "Securities and Exchange Commission (SEC)."
+            },
+            {
+              "industry_key": "TRSR:862ffc59fbd93ff0",
+              "name": "Retail: Computer Software & Peripheral Equipment",
+              "basis": "explicit",
+              "quote": "Securities and Exchange Commission (SEC)."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T06:12:55.914184+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "e4ef31492a624277bea6c3cb71dcf1c13c46616b613fd3c9d27dd92bb182d67c",
+    "raw_sha256": null,
+    "date_quote": "January 16, 2013",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000184/000119312513013817/d468715d6k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "SAP AG",
+        "ticker": null,
+        "exchange": null,
+        "quote": "SAP AG (Exact name of registrant as specified in its charter)"
+      },
+      {
+        "name": "SAP CORPORATION",
+        "ticker": null,
+        "exchange": null,
+        "quote": "SAP CORPORATION (Translation of registrants name into English)"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "ab1cfd20037db71696bfff2f",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2013_01_16_Financial-Report_Information-Technology_sec.json",
+        "sha256": "deff84467ce5285b1585e16d1f7b6712eee1cef7076a9c9aa9a37c319ca7d4ab",
+        "filename": "2013_01_16_Financial-Report_Information-Technology_sec.json"
+      }
+    ],
+    "original_record_hash": "db2de122ec210984981f4774ca2029f8ca1b58399c4f981b81553ccc607235cc",
+    "input_hash": "73da31224b5dfd2cab972c79a51ec5dce1a5e5d0c5e16c0fb31365a8dff54c17",
+    "matching_audit_hash": "1b9e1af3e59aaeb4da78e845a36660e46767c1fdbe682536018967b3bb7e9a92",
+    "legacy_security_evidence": [
+      {
+        "name": "SAP AG",
+        "ticker": null,
+        "exchange": null,
+        "quote": "SAP AG (Exact name of registrant as specified in its charter)"
+      },
+      {
+        "name": "SAP CORPORATION",
+        "ticker": null,
+        "exchange": null,
+        "quote": "SAP CORPORATION (Translation of registrants name into English)"
+      }
+    ],
+    "record_hash": "3298f6c9b24044205181319408051005cec01cf8806d96c8239d4cb7f76ba0c1",
+    "outputs": [
+      {
+        "path": "US\\2013_01_16_Financial-Report_Information-Technology_sec.json",
+        "sha256": "7dccc93d9e654abc0a632712e6a482121a76a0b8a90d6efc289c5675b018e8e6"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2013-01-16",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:53.188895+00:00",
+      "fetched_at": "2026-11-10T23:11:04.985732+00:00",
+      "feature_available_at": "2026-11-10T23:11:30.056057+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T06:12:55.901599+00:00",
+    "feature_available_at": "2026-11-19T06:12:55.914184+00:00",
+    "commit_verified_at": "2026-11-12T13:52:43.412248+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Securities and Exchange Commission (SEC).",
+        "rationale": "The text discusses SAP AG's compliance with SEC regulations and its reporting obligations, which is a company-specific action.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Securities and Exchange Commission (SEC)."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000184/0001193125-13-013817-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "3298f6c9b24044205181319408051005cec01cf8806d96c8239d4cb7f76ba0c1",
+    "content_hash": "e4ef31492a624277bea6c3cb71dcf1c13c46616b613fd3c9d27dd92bb182d67c",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T06:12:55.902354+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/ab1cfd20037db71696bfff2f.json",
+      "sha256": "877fe396d35417c058a38b456f28ad5505f3e16ee83f12f839a55d90bfd13e53",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 18.92200000002049
+}

@@ -1,0 +1,313 @@
+{
+  "source_id": "66650343c1c3459a9248d935",
+  "status": "completed",
+  "source_record_hash": "1860fd9fec23c295c460efb90178ad734adafdc7162079d32d636bdf0a34388c",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001085/0001193125-16-524120-index.html",
+    "attempted_at": "2026-11-18T17:38:54.756399+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "279cf2e6d224fb9f46e3ab0a24ca41080a0110a9c6797918aa953bfb3be96198"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/66650343c1c3459a9248d935.json",
+    "sha256": "c64fab26d36c468074eb90fae9900f01092134726cff26e4457cb31009875916",
+    "bundled_path": "legacy_audit/66650343c1c3459a9248d935.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "a4b417652062f5b5894d406de3f218066d6559c195b975d030e3a151f131dc8c",
+      "llm_inferred_at": "2026-11-18T17:39:52.490942+00:00",
+      "model_duration_seconds": 12.6315189,
+      "prompt_tokens": 2440,
+      "completion_tokens": 641,
+      "selection": [
+        {
+          "source_id": "66650343c1c3459a9248d935",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The document outlines the internal control over financial reporting for Brookfield Asset Management Inc.",
+              "rationale": "The report discusses internal control over financial reporting, which is a sector-wide practice in the financial services industry, indicating an industry-level impact.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "market",
+              "quote": "The registrant's audit committee includes individuals qualified as 'audit committee financial experts' and deemed 'independent' under NYSE rules.",
+              "rationale": "The mention of NYSE rules and the audit committee's composition indicates a broader market-level impact, as it relates to the governance and compliance standards of the U.S. equity market.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "Brookfield Asset Management Inc. filed an annual report titled '40-F' with the U.S. Securities and Exchange Commission (SEC) on March 31, 2016. The report covers the fiscal year ended December 31, 2015, and includes the Annual Information Form and Audited Annual Financial Statements. The document is incorporated by reference into several",
+              "rationale": "The report is filed with the SEC and includes details about the company's compliance with NYSE standards, which are part of the U.S. equity market framework.",
+              "confidence": 0.9
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "inferred",
+              "quote": "The report highlights the company's compliance with NYSE standards and its commitment to transparency and governance."
+            },
+            {
+              "industry_key": "TRSR:df01973c2ce9dd88",
+              "name": "Business Services",
+              "basis": "inferred",
+              "quote": "The document outlines the internal control over financial reporting for Brookfield Asset Management Inc."
+            },
+            {
+              "industry_key": "SEC-SIC:6189",
+              "name": "ASSET-BACKED SECURITIES",
+              "basis": "inferred",
+              "quote": "The report includes certifications, disclosure controls and procedures, and management's annual report on internal control over financial reporting."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "0c445b2eab047357803a87f5efc6cdf99ffe06948890128a237bd5409409dbcf",
+      "llm_inferred_at": "2026-11-18T17:40:05.810364+00:00",
+      "model_duration_seconds": 13.2743355,
+      "prompt_tokens": 2484,
+      "completion_tokens": 728,
+      "selection": [
+        {
+          "source_id": "66650343c1c3459a9248d935",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Brookfield Asset Management Inc. filed an annual report titled '40-F' with the U.S. Securities and Exchange Commission (SEC) on March 31, 2016. The report covers the fiscal year",
+              "rationale": "The report is specific to Brookfield Asset Management Inc., indicating a company-level event.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The document outlines the internal control over financial reporting for Brookfield Asset Management Inc.",
+              "rationale": "The internal control over financial reporting is a sector-wide policy, and the document outlines it for the company.",
+              "confidence": 0.85
+            },
+            {
+              "scope": "market",
+              "quote": "The registrant's audit committee includes individuals qualified as 'audit committee financial experts' and deemed 'independent' under NYSE rules.",
+              "rationale": "The NYSE rules and the audit committee's composition are part of the broader US equity market framework.",
+              "confidence": 0.75
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "Brookfield Asset Management Inc. filed an annual report titled '40-F' with the U.S. Securities and Exchange Commission (SEC) on March 31, 2016. The report covers the fiscal year ended December 31, 2015, and includes the Annual Information Form and Audited Annual Financial Statements. The document is incorporated by reference into several",
+              "rationale": "The report is filed with the SEC, which is part of the US equity market framework.",
+              "confidence": 0.95
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6189",
+              "name": "ASSET-BACKED SECURITIES",
+              "basis": "inferred",
+              "quote": "Brookfield Asset Management Inc. filed an annual report titled '40-F' with the U.S. Securities and Exchange Commission (SEC) on March 31, 2016. The report covers the fiscal year"
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "inferred",
+              "quote": "The document outlines the internal control over financial reporting for Brookfield Asset Management Inc."
+            },
+            {
+              "industry_key": "TRSR:df01973c2ce9dd88",
+              "name": "Business Services",
+              "basis": "inferred",
+              "quote": "The document outlines the internal control over financial reporting for Brookfield Asset Management Inc."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T17:40:05.856018+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "279cf2e6d224fb9f46e3ab0a24ca41080a0110a9c6797918aa953bfb3be96198",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2016-03-31",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001085/000119312516524120/d171993d40f.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Brookfield Asset Management Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Brookfield Asset Management Inc."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:6189",
+        "name": "ASSET-BACKED SECURITIES",
+        "basis": "inferred",
+        "quote": "Brookfield Asset Management Inc. filed an annual report titled '40-F' with the U.S. Securities and Exchange Commission (SEC) on March 31, 2016. The report covers the fiscal year",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6189",
+        "industry_name_standard": "ASSET-BACKED SECURITIES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Brookfield Asset Management Inc. filed an annual report titled '40-F' with the U.S. Securities and Exchange Commission (SEC) on March 31, 2016. The report covers the fiscal year"
+      },
+      {
+        "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+        "name": "Financials",
+        "basis": "inferred",
+        "quote": "The document outlines the internal control over financial reporting for Brookfield Asset Management Inc.",
+        "industry_standard": "SP500-SECTOR",
+        "industry_version": "released-reference-v1",
+        "industry_code": "4e4f1565fb7c9f2a",
+        "industry_name_standard": "Financials",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The document outlines the internal control over financial reporting for Brookfield Asset Management Inc."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "66650343c1c3459a9248d935",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2016_03_31_Corporate-Governance_Financial-Services_sec.json",
+        "sha256": "6da1c6f67161db58fac0ef68ba8c256125ba6959a2db733d2ace5faa60f56753",
+        "filename": "2016_03_31_Corporate-Governance_Financial-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "d570cd00e94cd1448778156c014cb595fc4a56f0c614a87dc87da5300e9c250d",
+    "input_hash": "7aee1dc83bb5a8877267feae9152c1e24c11ebdd8056e6836ff355974f9d299f",
+    "matching_audit_hash": "2f042f202c04474ccc1087488dcaa96ecb5093467b2023c12b5651d66cb14c97",
+    "legacy_security_evidence": [
+      {
+        "name": "Brookfield Asset Management Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Brookfield Asset Management Inc."
+      }
+    ],
+    "record_hash": "1860fd9fec23c295c460efb90178ad734adafdc7162079d32d636bdf0a34388c",
+    "outputs": [
+      {
+        "path": "US\\2016_03_31_Corporate-Governance_Financial-Services_sec.json",
+        "sha256": "3e2de81d08de2aee8f5013faaba5c7e03b0c78a23552a419e6ceb9e55b25671b"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2016-03-31",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:04.849469+00:00",
+      "fetched_at": "2026-11-11T01:20:59.270358+00:00",
+      "feature_available_at": "2026-11-11T01:22:28.414751+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T17:40:05.810364+00:00",
+    "feature_available_at": "2026-11-18T17:40:05.856018+00:00",
+    "commit_verified_at": "2026-11-12T13:53:07.712705+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Brookfield Asset Management Inc. filed an annual report titled '40-F' with the U.S. Securities and Exchange Commission (SEC) on March 31, 2016. The report covers the fiscal year",
+        "rationale": "The report is specific to Brookfield Asset Management Inc., indicating a company-level event.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Brookfield Asset Management Inc. filed an annual report titled '40-F' with the U.S. Securities and Exchange Commission (SEC) on March 31, 2016. The report covers the fiscal year"
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001085/0001193125-16-524120-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "1860fd9fec23c295c460efb90178ad734adafdc7162079d32d636bdf0a34388c",
+    "content_hash": "279cf2e6d224fb9f46e3ab0a24ca41080a0110a9c6797918aa953bfb3be96198",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T17:40:05.821055+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/66650343c1c3459a9248d935.json",
+      "sha256": "78bcb96dbb9efa49a120d934c9f7e30a811987e55ff907ab7ec6c3c987690c27",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 71.14000000001397
+}

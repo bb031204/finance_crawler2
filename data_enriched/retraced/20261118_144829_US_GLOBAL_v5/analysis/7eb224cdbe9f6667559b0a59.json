@@ -1,0 +1,276 @@
+{
+  "source_id": "7eb224cdbe9f6667559b0a59",
+  "status": "completed",
+  "source_record_hash": "4e2470e507adfe8ff3f7a802fcf3dd8eb594497c691c38ba252c913d17818368",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001085/0001102624-15-000034-index.html",
+    "attempted_at": "2026-11-18T20:50:40.679755+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "13a3c108a926afbcab1a2e44a26749bb31e44cd1b36314c0e0b492b5545b2d9a"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/7eb224cdbe9f6667559b0a59.json",
+    "sha256": "08717e05a95f7eae508e268d3750c6ede879ca1dc9dc5fed199cfee3c0779aae",
+    "bundled_path": "legacy_audit/7eb224cdbe9f6667559b0a59.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "e63a68c00d06822c284255fbe33d2f22d509a156c8b11c34300b7efc10bf3340",
+      "llm_inferred_at": "2026-11-18T20:51:37.273348+00:00",
+      "model_duration_seconds": 11.5492099,
+      "prompt_tokens": 1935,
+      "completion_tokens": 568,
+      "selection": [
+        {
+          "source_id": "7eb224cdbe9f6667559b0a59",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Brookfield Asset Management Inc. announced the pricing of a US$500 million note offering in January 2015. The filing was made under the Securities Exchange Act of 1934, and the",
+              "rationale": "The event is specific to Brookfield Asset Management Inc., which is a company, and the announcement is about its financial activity.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The filing indicates that the company is submitting the Form 6-K in paper as permitted by Regulation S-T Rule 101(b)(1).",
+              "rationale": "The mention of submitting the Form 6-K in paper relates to the industry of paper and its associated regulations, indicating an industry-wide impact.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:35045eff549e30b5",
+              "name": "Paper",
+              "basis": "explicit",
+              "quote": "The filing indicates that the company is submitting the Form 6-K in paper as permitted by Regulation S-T Rule 101(b)(1)."
+            },
+            {
+              "industry_key": "SEC-SIC:6189",
+              "name": "ASSET-BACKED SECURITIES",
+              "basis": "explicit",
+              "quote": "Brookfield Asset Management Inc. announced the pricing of a US$500 million note offering in January 2015. The filing was made under the Securities Exchange Act of 1934, and the"
+            },
+            {
+              "industry_key": "SEC-SIC:8741",
+              "name": "SERVICES-MANAGEMENT SERVICES",
+              "basis": "explicit",
+              "quote": "The company is based in Toronto, Ontario, Canada, with its principal executive office at Brookfield Place Suite 300, 181 Bay Street, P.O."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "bee2161ffb2eb0d0b7010bf38f081ad221549a7bbd0ccb97c35425be7387ec58",
+      "llm_inferred_at": "2026-11-18T20:51:44.200054+00:00",
+      "model_duration_seconds": 6.9206266,
+      "prompt_tokens": 1979,
+      "completion_tokens": 382,
+      "selection": [
+        {
+          "source_id": "7eb224cdbe9f6667559b0a59",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Brookfield Asset Management Inc. announced the pricing of a US$500 million note offering in January 2015. The filing was made under the Securities Exchange Act of 1934, and the",
+              "rationale": "The article discusses a specific company, Brookfield Asset Management Inc., and its financial activity, which is a company-specific event.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6189",
+              "name": "ASSET-BACKED SECURITIES",
+              "basis": "explicit",
+              "quote": "Brookfield Asset Management Inc. announced the pricing of a US$500 million note offering in January 2015. The filing was made under the Securities Exchange Act of 1934, and the"
+            },
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "explicit",
+              "quote": "The filing was made under the Securities Exchange Act of 1934, and the report was submitted as a Form 6-K."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T20:51:44.211958+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "13a3c108a926afbcab1a2e44a26749bb31e44cd1b36314c0e0b492b5545b2d9a",
+    "raw_sha256": null,
+    "date_quote": "Published=2015-01-12",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001085/000110262415000034/bam6k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Brookfield Asset Management Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Brookfield Asset Management Inc."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:6189",
+        "name": "ASSET-BACKED SECURITIES",
+        "basis": "inferred",
+        "quote": "Brookfield Asset Management Inc. announced the pricing of a US$500 million note offering in January 2015. The filing was made under the Securities Exchange Act of 1934, and the",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6189",
+        "industry_name_standard": "ASSET-BACKED SECURITIES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Brookfield Asset Management Inc. announced the pricing of a US$500 million note offering in January 2015. The filing was made under the Securities Exchange Act of 1934, and the"
+      },
+      {
+        "industry_key": "SEC-SIC:6200",
+        "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+        "basis": "inferred",
+        "quote": "The filing was made under the Securities Exchange Act of 1934, and the report was submitted as a Form 6-K.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6200",
+        "industry_name_standard": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The filing was made under the Securities Exchange Act of 1934, and the report was submitted as a Form 6-K."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "7eb224cdbe9f6667559b0a59",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2015_01_12_Financial_Financial-Services_sec_7eb224cdbe9f6667559b0a59.json",
+        "sha256": "4b62e1032f0474291658c53c85cd1c8ba809922d3ced9baef7e80256bfcf4007",
+        "filename": "2015_01_12_Financial_Financial-Services_sec_7eb224cdbe9f6667559b0a59.json"
+      }
+    ],
+    "original_record_hash": "fa08460f572bba522ce27c55ee9e5883d55d42fd04d3b4d1cbbd318052d34657",
+    "input_hash": "f2b38622987695dddf6e20a9fe38ac18a3d4d381825d8f87a5c986acd790212d",
+    "matching_audit_hash": "0d1354c8a3ea998c783b242069c69a131cff4a83566f4ddf164e495a2b3aa46d",
+    "legacy_security_evidence": [
+      {
+        "name": "Brookfield Asset Management Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Brookfield Asset Management Inc."
+      }
+    ],
+    "record_hash": "4e2470e507adfe8ff3f7a802fcf3dd8eb594497c691c38ba252c913d17818368",
+    "outputs": [
+      {
+        "path": "US\\2015_01_12_Financial_Financial-Services_sec_7eb224cdbe9f6667559b0a59.json",
+        "sha256": "742f0608a557ea4ec0370ff8756b8452f4176a6607b3c2e79f5bbb8e42cfdea9"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2015-01-12",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:00.826285+00:00",
+      "fetched_at": "2026-11-11T00:47:09.872749+00:00",
+      "feature_available_at": "2026-11-11T00:47:17.398321+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T20:51:44.200054+00:00",
+    "feature_available_at": "2026-11-18T20:51:44.211958+00:00",
+    "commit_verified_at": "2026-11-12T13:52:53.822215+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Brookfield Asset Management Inc. announced the pricing of a US$500 million note offering in January 2015. The filing was made under the Securities Exchange Act of 1934, and the",
+        "rationale": "The article discusses a specific company, Brookfield Asset Management Inc., and its financial activity, which is a company-specific event.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Brookfield Asset Management Inc. announced the pricing of a US$500 million note offering in January 2015. The filing was made under the Securities Exchange Act of 1934, and the"
+      }
+    ],
+    "relation_quality_flags": [],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001085/0001102624-15-000034-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "4e2470e507adfe8ff3f7a802fcf3dd8eb594497c691c38ba252c913d17818368",
+    "content_hash": "13a3c108a926afbcab1a2e44a26749bb31e44cd1b36314c0e0b492b5545b2d9a",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T20:51:44.200054+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/7eb224cdbe9f6667559b0a59.json",
+      "sha256": "cca508032fab4ac6514c8537c2fd5fba1f3d30934864ba3f115b65c975b33951",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 63.546999999991385
+}

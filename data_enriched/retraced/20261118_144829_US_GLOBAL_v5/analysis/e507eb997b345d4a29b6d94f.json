@@ -1,0 +1,418 @@
+{
+  "source_id": "e507eb997b345d4a29b6d94f",
+  "status": "completed",
+  "source_record_hash": "cb49b432a5ccdb1728ccc31cb29bbf01bf3f01edf59a0589bc23a4432d61eab8",
+  "source_trace": {
+    "requested_url": "https://www.cnbc.com/2018/10/01/the-problems-at-ges-troubled-power-unit-cant-be-fixed-quickly.html",
+    "attempted_at": "2026-11-19T09:00:10.947259+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "50ba9f08f82d30f10a03c795f129e538b831b72b31236d2116d721a5e772c3f9"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/e507eb997b345d4a29b6d94f.json",
+    "sha256": "449189c747b4bfdcf86999b47137874cd8c46e7d748519fcadf4eae90751742f",
+    "bundled_path": "legacy_audit/e507eb997b345d4a29b6d94f.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "7e722dafa13e0ba49d1eb7daac1bbc02bc00d1b207a5aceed7cbbd20ca971610",
+      "llm_inferred_at": "2026-11-19T09:00:24.251657+00:00",
+      "model_duration_seconds": 11.037338,
+      "prompt_tokens": 2099,
+      "completion_tokens": 557,
+      "selection": [
+        {
+          "source_id": "e507eb997b345d4a29b6d94f",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "GE has also announced a $23 billion impairment charge related to its $10.6 billion acquisition of Alstom's power assets in 2015.",
+              "rationale": "The impairment charge is directly tied to the power generation industry, as it relates to the acquisition of power assets, indicating a sector-wide financial impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "General Electric's power unit faces significant challenges, with a 19% revenue decline and 58% profit drop in its latest quarter.",
+              "rationale": "The article specifically discusses the financial performance and challenges of General Electric's power unit, which is a company-specific event.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:58ceba4958e0415d",
+              "name": "Power Generation",
+              "basis": "explicit",
+              "quote": "GE has also announced a $23 billion impairment charge related to its $10.6 billion acquisition of Alstom's power assets in 2015."
+            },
+            {
+              "industry_key": "SEC-SIC:3510",
+              "name": "ENGINES & TURBINES",
+              "basis": "explicit",
+              "quote": "GE has also announced a $23 billion impairment charge related to its $10.6 billion acquisition of Alstom's power assets in 2015."
+            },
+            {
+              "industry_key": "SEC-SIC:3560",
+              "name": "GENERAL INDUSTRIAL MACHINERY & EQUIPMENT",
+              "basis": "explicit",
+              "quote": "GE has also announced a $23 billion impairment charge related to its $10.6 billion acquisition of Alstom's power assets in 2015."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "53d06e8fa86cde4a491cb0f860164024292be994082be9439b0cc17466598c44",
+      "llm_inferred_at": "2026-11-19T09:00:34.932998+00:00",
+      "model_duration_seconds": 10.675158,
+      "prompt_tokens": 2143,
+      "completion_tokens": 593,
+      "selection": [
+        {
+          "source_id": "e507eb997b345d4a29b6d94f",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "GE has also announced a $23 billion impairment charge related to its $10.6 billion acquisition of Alstom's power assets in 2015.",
+              "rationale": "The impairment charge is directly tied to the power generation industry, as it relates to the acquisition of power assets, indicating a sector-wide financial impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "General Electric's power unit faces significant challenges, with a 19% revenue decline and 58% profit drop in its latest quarter.",
+              "rationale": "The article specifically discusses General Electric's performance, indicating a company-level impact.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "Orders for new equipment fell 26% to $7.4 billion.",
+              "rationale": "The decline in orders for new equipment is an industry-wide indicator, as it reflects reduced demand for power plant equipment across the sector.",
+              "confidence": 0.9
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:58ceba4958e0415d",
+              "name": "Power Generation",
+              "basis": "explicit",
+              "quote": "GE has also announced a $23 billion impairment charge related to its $10.6 billion acquisition of Alstom's power assets in 2015."
+            },
+            {
+              "industry_key": "SEC-SIC:3510",
+              "name": "ENGINES & TURBINES",
+              "basis": "explicit",
+              "quote": "The company admitted to a production issue with a blade in its next-generation HA-turbines, though a fix has been identified."
+            },
+            {
+              "industry_key": "SEC-SIC:3560",
+              "name": "GENERAL INDUSTRIAL MACHINERY & EQUIPMENT",
+              "basis": "explicit",
+              "quote": "Orders for new equipment fell 26% to $7.4 billion."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T09:00:34.947495+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "50ba9f08f82d30f10a03c795f129e538b831b72b31236d2116d721a5e772c3f9",
+    "raw_sha256": null,
+    "date_quote": "datePublished  Published Mon, Oct 1 2018 1:02 PM EDT",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "Reports on GE's financial performance and operational challenges",
+    "securities": [
+      {
+        "name": "General Electric",
+        "ticker": null,
+        "exchange": null,
+        "quote": "General Electric's power unit"
+      },
+      {
+        "name": "Alstom",
+        "ticker": null,
+        "exchange": null,
+        "quote": "its $10.6 billion acquisition of Alstom's power assets"
+      },
+      {
+        "name": "Gabelli & Company",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Gabelli & Company noted the issue is"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:58ceba4958e0415d",
+        "name": "Power Generation",
+        "basis": "inferred",
+        "quote": "GE has also announced a $23 billion impairment charge related to its $10.6 billion acquisition of Alstom's power assets in 2015.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "58ceba4958e0415d",
+        "industry_name_standard": "Power Generation",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "GE has also announced a $23 billion impairment charge related to its $10.6 billion acquisition of Alstom's power assets in 2015."
+      },
+      {
+        "industry_key": "SEC-SIC:3510",
+        "name": "ENGINES & TURBINES",
+        "basis": "inferred",
+        "quote": "The company admitted to a production issue with a blade in its next-generation HA-turbines, though a fix has been identified.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "3510",
+        "industry_name_standard": "ENGINES & TURBINES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The company admitted to a production issue with a blade in its next-generation HA-turbines, though a fix has been identified."
+      },
+      {
+        "industry_key": "SEC-SIC:3560",
+        "name": "GENERAL INDUSTRIAL MACHINERY & EQUIPMENT",
+        "basis": "inferred",
+        "quote": "Orders for new equipment fell 26% to $7.4 billion.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "3560",
+        "industry_name_standard": "GENERAL INDUSTRIAL MACHINERY & EQUIPMENT",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Orders for new equipment fell 26% to $7.4 billion."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "entity_types": {
+      "General Electric": "company",
+      "Alstom": "company",
+      "Gabelli & Company": "issuer"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "e507eb997b345d4a29b6d94f",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2018_10_01_stock_Energy_cnbc.json",
+        "sha256": "94e7504f78d74e845c7b45ebcc15475e4761cda380136d09a480d02481c99e87",
+        "filename": "2018_10_01_stock_Energy_cnbc.json"
+      }
+    ],
+    "original_record_hash": "1e9343e2dff3e594de9abd7f4acc56a986a3e42510db6233209dc58f324072e3",
+    "input_hash": "165f78e2cb181176f393a41f8b3d8cd81e531e394a370b71e1606fda0fee9e07",
+    "matching_audit_hash": "61551a0662368a97094cf5a7d5b7e7312045561f8fa6b61d567fdc07d3e5e610",
+    "legacy_security_evidence": [
+      {
+        "name": "General Electric",
+        "ticker": null,
+        "exchange": null,
+        "quote": "General Electric"
+      },
+      {
+        "name": "Alstom",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Alstom"
+      }
+    ],
+    "record_hash": "cb49b432a5ccdb1728ccc31cb29bbf01bf3f01edf59a0589bc23a4432d61eab8",
+    "outputs": [
+      {
+        "path": "US\\2018_10_01_stock_Energy_cnbc.json",
+        "sha256": "683a6275709fcf34db2040cda3bc2c1bd7d122eca6e873addd4356c5ad75283f"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2018-10-01",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:31:52.734922+00:00",
+      "fetched_at": "2026-11-11T11:48:32.303675+00:00",
+      "feature_available_at": "2026-11-11T11:49:02.442012+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T09:00:34.932998+00:00",
+    "feature_available_at": "2026-11-19T09:00:34.947495+00:00",
+    "commit_verified_at": "2026-11-12T15:16:44.068360+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "refinement": {
+      "status": "completed",
+      "at": "2026-11-12T15:16:44.096820+00:00",
+      "code_version": "8cfb36cfeff19aabd7ac4f95f6043dd099faa42b07aff6d093c69c07630ec9b7",
+      "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+      "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+      "model": "qwen3:8b",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "llm_inferred_at": "2026-11-12T15:09:49.446781+00:00",
+      "prior_analysis": {
+        "useful": true,
+        "reason": "Reports on GE's financial performance and operational challenges",
+        "securities": [
+          {
+            "name": "General Electric",
+            "ticker": null,
+            "exchange": null,
+            "quote": "General Electric's power unit"
+          },
+          {
+            "name": "Alstom",
+            "ticker": null,
+            "exchange": null,
+            "quote": "its $10.6 billion acquisition of Alstom's power assets"
+          },
+          {
+            "name": "Gabelli & Company",
+            "ticker": null,
+            "exchange": null,
+            "quote": "Gabelli & Company noted the issue is"
+          }
+        ],
+        "industries": [
+          {
+            "name": "Power generation",
+            "basis": "inferred",
+            "quote": "power unit"
+          },
+          {
+            "name": "Energy",
+            "basis": "inferred",
+            "quote": "power plant equipment"
+          }
+        ],
+        "impact_scope": [
+          "company",
+          "industry"
+        ],
+        "entity_types": {
+          "General Electric": "company",
+          "Alstom": "company",
+          "Gabelli & Company": "issuer"
+        },
+        "method": "local_qwen_legacy_summary"
+      },
+      "prior_feature_available_at": "2026-11-12T15:09:49.471090+00:00",
+      "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+      "chunks": 1,
+      "prior_refinement": {
+        "status": "completed",
+        "at": "2026-11-12T15:09:49.479623+00:00",
+        "code_version": "2654bf09be7d3f02aac3cfd2f2014a1551d6a59fc6c085afa85f00dd9315e7b4",
+        "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+        "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+        "model": "qwen3:8b",
+        "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "llm_inferred_at": "2026-11-12T15:09:49.463091+00:00",
+        "prior_analysis": {
+          "useful": true,
+          "reason": "The summary contains information about General Electric's financial performance, operational challenges, and strategic actions, including revenue decline, cost-",
+          "securities": [],
+          "industries": [],
+          "impact_scope": [],
+          "entity_types": {},
+          "method": "local_qwen_legacy_summary"
+        },
+        "prior_feature_available_at": "2026-11-12T14:46:15.388374+00:00",
+        "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+        "chunks": 1
+      }
+    },
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "General Electric's power unit faces significant challenges, with a 19% revenue decline and 58% profit drop in its latest quarter.",
+        "rationale": "The article specifically discusses General Electric's performance, indicating a company-level impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "General Electric's power unit faces significant challenges, with a 19% revenue decline and 58% profit drop in its latest quarter."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.cnbc.com/2018/10/01/the-problems-at-ges-troubled-power-unit-cant-be-fixed-quickly.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "cb49b432a5ccdb1728ccc31cb29bbf01bf3f01edf59a0589bc23a4432d61eab8",
+    "content_hash": "50ba9f08f82d30f10a03c795f129e538b831b72b31236d2116d721a5e772c3f9",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T09:00:34.934333+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/e507eb997b345d4a29b6d94f.json",
+      "sha256": "1e47ffea0554347729262af06e189cdc8de0e950722f30662e052e6e3bccaa83",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 24.01600000000326
+}

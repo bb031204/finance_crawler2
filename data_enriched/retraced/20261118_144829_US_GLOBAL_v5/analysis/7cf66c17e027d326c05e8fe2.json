@@ -1,0 +1,428 @@
+{
+  "source_id": "7cf66c17e027d326c05e8fe2",
+  "status": "completed",
+  "source_record_hash": "b216f62585c1636dd9e1c09ac086b7e38ad54d2cd3c78bc9deb9d65ddda6f2cb",
+  "source_trace": {
+    "requested_url": "https://www.cnbc.com/2019/06/24/beyond-meat-and-impossible-foods-in-an-alternative-meat-arms-race.html",
+    "attempted_at": "2026-11-18T20:33:26.727140+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "eb127d0e7da157c2b693c50c1e09666af3b44c515ea59f2a709ec60bf37807b4"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/7cf66c17e027d326c05e8fe2.json",
+    "sha256": "fc354f02eae863e727891f3723b3396647d5cd7b748ee311e7241f3e168bd2e5",
+    "bundled_path": "legacy_audit/7cf66c17e027d326c05e8fe2.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "4d29b566241372cafb7906331e404b381fd39afe893dc60e806695e1512d8a4e",
+      "llm_inferred_at": "2026-11-18T20:34:33.193026+00:00",
+      "model_duration_seconds": 21.4462829,
+      "prompt_tokens": 2394,
+      "completion_tokens": 1002,
+      "selection": [
+        {
+          "source_id": "7cf66c17e027d326c05e8fe2",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Consumer demand and competition are driving the shift toward plant-based protein, with Morgan Springer noting it is a matter of survival for large companies.",
+              "rationale": "The article discusses a sector-wide shift in consumer preferences and competition, which affects the entire food industry, particularly the plant-based protein sector.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Beyond Meat and Impossible Foods are leading the alternative-meat arms race, with Burger King reporting that foot traffic for the Impossible Whopper outperformed the national",
+              "rationale": "The article highlights specific companies (Beyond Meat and Impossible Foods) and their market performance, indicating company-specific impacts.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The restaurant sector is also facing slower growth, prompting the need for innovation to attract customers and increase spending on higher-priced menu items.",
+              "rationale": "The article discusses the restaurant industry's challenges and the need for innovation, which is an industry-wide impact.",
+              "confidence": 0.9
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:0beeae358e6644c8",
+              "name": "Restaurants",
+              "basis": "explicit",
+              "quote": "White Castle and Little Caesars have added plant-based options, while KFC is in an exploration phase for plant-based fried chicken."
+            },
+            {
+              "industry_key": "SEC-SIC:2000",
+              "name": "FOOD AND KINDRED PRODUCTS",
+              "basis": "explicit",
+              "quote": "Barclays estimates the alternative-meat market has grown to $140 billion."
+            },
+            {
+              "industry_key": "TRSR:d4906bc839979866",
+              "name": "Food Chains",
+              "basis": "explicit",
+              "quote": "McDonald's has embraced sustainable food changes, such as cage-free eggs and antibiotic-free chicken, but has not announced plans for plant-based burgers."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:0beeae358e6644c8",
+              "industry_scope_quote": "The restaurant sector is also facing slower growth, prompting the need for innovation to attract customers and increase spending on higher-priced menu items.",
+              "industry_name_original": "Restaurants",
+              "mechanism": "The article discusses the restaurant industry's challenges and the need for innovation, which is an industry-wide impact.",
+              "confidence": 0.95,
+              "quote": "The restaurant sector is also facing slower growth, prompting the need for innovation to attract customers and increase spending on higher-priced menu items."
+            },
+            {
+              "industry_key": "SEC-SIC:2000",
+              "industry_scope_quote": "Consumer demand and competition are driving the shift toward plant-based protein, with Morgan Springer noting it is a matter of survival for large companies.",
+              "industry_name_original": "FOOD AND KINDRED PRODUCTS",
+              "mechanism": "The article discusses a sector-wide shift in consumer preferences and competition, which affects the entire food industry, particularly the plant-based protein sector.",
+              "confidence": 0.95,
+              "quote": "Consumer demand and competition are driving the shift toward plant-based protein, with Morgan Springer noting it is a matter of survival for large companies."
+            },
+            {
+              "industry_key": "TRSR:d4906bc839979866",
+              "industry_scope_quote": "The restaurant sector is also facing slower growth, prompting the need for innovation to attract customers and increase spending on higher-priced menu items.",
+              "industry_name_original": "Food Chains",
+              "mechanism": "The article discusses the restaurant industry's challenges and the need for innovation, which is an industry-wide impact.",
+              "confidence": 0.95,
+              "quote": "The restaurant sector is also facing slower growth, prompting the need for innovation to attract customers and increase spending on higher-priced menu items."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "3861ce7feb7c02a0c7b8d96355363fccabfa937f3a266e31c0417b6f31194081",
+      "llm_inferred_at": "2026-11-18T20:34:50.614436+00:00",
+      "model_duration_seconds": 17.4096078,
+      "prompt_tokens": 2438,
+      "completion_tokens": 954,
+      "selection": [
+        {
+          "source_id": "7cf66c17e027d326c05e8fe2",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "market"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Consumer demand and competition are driving the shift toward plant-based protein, with Morgan Springer noting it is a matter of survival for large companies.",
+              "rationale": "The article discusses how the shift toward plant-based protein is affecting the food industry, indicating an industry-wide impact due to consumer demand and competition.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "market",
+              "quote": "Barclays estimates the alternative-meat market has grown to $140 billion.",
+              "rationale": "The article provides a specific market size estimate for the alternative-meat market, indicating a market-wide impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:0beeae358e6644c8",
+              "name": "Restaurants",
+              "basis": "explicit",
+              "quote": "White Castle and Little Caesars have added plant-based options, while KFC is in an exploration phase for plant-based fried chicken."
+            },
+            {
+              "industry_key": "SEC-SIC:2000",
+              "name": "FOOD AND KINDRED PRODUCTS",
+              "basis": "explicit",
+              "quote": "Beyond Meat and Impossible Foods are leading the alternative-meat arms race, with Burger King reporting that foot traffic for the Impossible Whopper outperformed the national"
+            },
+            {
+              "industry_key": "TRSR:4fb8be5e521154e9",
+              "name": "Consumer Electronics/Video Chains",
+              "basis": "explicit",
+              "quote": "The restaurant sector is also facing slower growth, prompting the need for innovation to attract customers and increase spending on higher-priced menu items."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:0beeae358e6644c8",
+              "industry_scope_quote": "Consumer demand and competition are driving the shift toward plant-based protein, with Morgan Springer noting it is a matter of survival for large companies.",
+              "industry_name_original": "Restaurants",
+              "mechanism": "Consumer demand and competition are driving the shift toward plant-based protein, which is affecting the restaurant industry as companies adapt to new expectations and innovate their offerings.",
+              "confidence": 0.95,
+              "quote": "Consumer demand and competition are driving the shift toward plant-based protein, with Morgan Springer noting it is a matter of survival for large companies."
+            },
+            {
+              "industry_key": "SEC-SIC:2000",
+              "industry_scope_quote": "Consumer demand and competition are driving the shift toward plant-based protein, with Morgan Springer noting it is a matter of survival for large companies.",
+              "industry_name_original": "FOOD AND KINDRED PRODUCTS",
+              "mechanism": "Consumer demand and competition are driving the shift toward plant-based protein, which is affecting the food industry as companies adapt to new expectations and innovate their offerings.",
+              "confidence": 0.95,
+              "quote": "Consumer demand and competition are driving the shift toward plant-based protein, with Morgan Springer noting it is a matter of survival for large companies."
+            },
+            {
+              "industry_key": "TRSR:4fb8be5e521154e9",
+              "industry_scope_quote": "The restaurant sector is also facing slower growth, prompting the need for innovation to attract customers and increase spending on higher-priced menu items.",
+              "industry_name_original": "Consumer Electronics/Video Chains",
+              "mechanism": "The restaurant sector is facing slower growth, prompting the need for innovation to attract customers and increase spending on higher-priced menu items, which is affecting the restaurant industry as companies adapt to a ",
+              "confidence": 0.95,
+              "quote": "The restaurant sector is also facing slower growth, prompting the need for innovation to attract customers and increase spending on higher-priced menu items."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T20:34:50.627367+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "eb127d0e7da157c2b693c50c1e09666af3b44c515ea59f2a709ec60bf37807b4",
+    "raw_sha256": null,
+    "date_quote": "article:published_time=2019-06-24T13:08:48+0000",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Beyond Meat",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Beyond Meat"
+      },
+      {
+        "name": "Impossible Foods",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Impossible Foods"
+      },
+      {
+        "name": "White Castle",
+        "ticker": null,
+        "exchange": null,
+        "quote": "White Castle"
+      },
+      {
+        "name": "Little Caesars",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Little Caesars"
+      },
+      {
+        "name": "KFC",
+        "ticker": null,
+        "exchange": null,
+        "quote": "KFC"
+      },
+      {
+        "name": "McDonald's",
+        "ticker": null,
+        "exchange": null,
+        "quote": "McDonald's"
+      },
+      {
+        "name": "Restaurant Brands",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Restaurant Brands"
+      },
+      {
+        "name": "Tim Hortons",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Tim Hortons"
+      },
+      {
+        "name": "Nestle",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Nestle"
+      },
+      {
+        "name": "Tyson Foods",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Tyson Foods"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:2000",
+        "name": "FOOD AND KINDRED PRODUCTS",
+        "basis": "inferred",
+        "quote": "Beyond Meat and Impossible Foods are leading the alternative-meat arms race, with Burger King reporting that foot traffic for the Impossible Whopper outperformed the national",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "2000",
+        "industry_name_standard": "FOOD AND KINDRED PRODUCTS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Beyond Meat and Impossible Foods are leading the alternative-meat arms race, with Burger King reporting that foot traffic for the Impossible Whopper outperformed the national"
+      }
+    ],
+    "impact_scope": [],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "7cf66c17e027d326c05e8fe2",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2019_06_24_food_food_cnbc.json",
+        "sha256": "d74e0e80cf8bc7fc204b46f5a1d56cbc24eb3691dcae8f88781c6c8aed269d03",
+        "filename": "2019_06_24_food_food_cnbc.json"
+      }
+    ],
+    "original_record_hash": "8e26e51b56117b910c0766b5a5786e8a0aa0d4286670d6f3b9f3da34117b26c9",
+    "input_hash": "07e2ac17d8645f7713903d5786e36c26cf088b841460d1b9d39704e652dc6595",
+    "matching_audit_hash": "890d9c91185aecf1eeeb5cdcf4c482244559080b92a5f00ca4e6774056d4bb35",
+    "legacy_security_evidence": [
+      {
+        "name": "Beyond Meat",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Beyond Meat"
+      },
+      {
+        "name": "Impossible Foods",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Impossible Foods"
+      },
+      {
+        "name": "White Castle",
+        "ticker": null,
+        "exchange": null,
+        "quote": "White Castle"
+      },
+      {
+        "name": "Little Caesars",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Little Caesars"
+      },
+      {
+        "name": "KFC",
+        "ticker": null,
+        "exchange": null,
+        "quote": "KFC"
+      },
+      {
+        "name": "McDonald's",
+        "ticker": null,
+        "exchange": null,
+        "quote": "McDonald's"
+      },
+      {
+        "name": "Restaurant Brands",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Restaurant Brands"
+      },
+      {
+        "name": "Tim Hortons",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Tim Hortons"
+      },
+      {
+        "name": "Nestle",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Nestle"
+      },
+      {
+        "name": "Tyson Foods",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Tyson Foods"
+      }
+    ],
+    "record_hash": "b216f62585c1636dd9e1c09ac086b7e38ad54d2cd3c78bc9deb9d65ddda6f2cb",
+    "outputs": [
+      {
+        "path": "US\\2019_06_24_food_food_cnbc.json",
+        "sha256": "6a3c45f8b95725507087a7f79f7c1b17e0e7dbdb07a618bca05e299d55b5c470"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2019-06-24",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:40:53.424714+00:00",
+      "fetched_at": "2026-11-10T21:59:18.774939+00:00",
+      "feature_available_at": "2026-11-10T22:00:55.038870+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T20:34:50.614436+00:00",
+    "feature_available_at": "2026-11-18T20:34:50.627367+00:00",
+    "commit_verified_at": "2026-11-12T13:53:28.535126+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_dictionary_code_quote_conflict",
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact",
+      "market_scope_without_typed_scope"
+    ],
+    "url": "https://www.cnbc.com/2019/06/24/beyond-meat-and-impossible-foods-in-an-alternative-meat-arms-race.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "b216f62585c1636dd9e1c09ac086b7e38ad54d2cd3c78bc9deb9d65ddda6f2cb",
+    "content_hash": "eb127d0e7da157c2b693c50c1e09666af3b44c515ea59f2a709ec60bf37807b4",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T20:34:50.617533+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/7cf66c17e027d326c05e8fe2.json",
+      "sha256": "63e674f7ad1e9328f86283aed87ca2e6ab7fb707405ac8fe7415acf2071b4fc8",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 83.90600000001723
+}

@@ -1,0 +1,292 @@
+{
+  "source_id": "ab549e16ee260d2aa2adcd25",
+  "status": "completed",
+  "source_record_hash": "249a6b158f5431fd01cec1a78ed46490f02908f9f8b3d27c5222417eb0ccbcd8",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000275/0001214659-13-000351-index.html",
+    "attempted_at": "2026-11-19T06:13:16.487138+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "d11c2d1caef8df27a57f9653794f7795c399c2effa210f35bf201b12ec3bdfa6"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/ab549e16ee260d2aa2adcd25.json",
+    "sha256": "e7d811e1dfc84e3871a718800627434651e1b287a8acc56bb40c2cb2ff7301d1",
+    "bundled_path": "legacy_audit/ab549e16ee260d2aa2adcd25.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "a199b78e312522c55c86667f4405af0cc44687133e03d0416a2e52a0805ecb52",
+      "llm_inferred_at": "2026-11-19T06:13:30.268585+00:00",
+      "model_duration_seconds": 10.707106,
+      "prompt_tokens": 2074,
+      "completion_tokens": 545,
+      "selection": [
+        {
+          "source_id": "ab549e16ee260d2aa2adcd25",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The filing includes information about the issuance of $100,000,000 in Floating Rate Senior Notes, due January 25, 2018.",
+              "rationale": "The issuance of senior notes by a financial institution is an industry-wide event that affects the financial services sector, particularly commercial banks.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "The document is incorporated by reference into the Bank's registration statement and serves as part of the disclosure for the issuance of the Notes.",
+              "rationale": "The filing is specific to Royal Bank of Canada, indicating a company-level event related to its financial instruments.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "The filing includes information about the issuance of $100,000,000 in Floating Rate Senior Notes, due January 25, 2018."
+            },
+            {
+              "industry_key": "SEC-SIC:6029",
+              "name": "COMMERCIAL BANKS, NEC",
+              "basis": "explicit",
+              "quote": "The filing includes information about the issuance of $100,000,000 in Floating Rate Senior Notes, due January 25, 2018."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The filing includes information about the issuance of $100,000,000 in Floating Rate Senior Notes, due January 25, 2018."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "57916e467740af07a3c1007c739e843c1a779ded921720e8b8c9981143ad3981",
+      "llm_inferred_at": "2026-11-19T06:13:40.296993+00:00",
+      "model_duration_seconds": 10.0229953,
+      "prompt_tokens": 2118,
+      "completion_tokens": 560,
+      "selection": [
+        {
+          "source_id": "ab549e16ee260d2aa2adcd25",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The filing includes information about the issuance of $100,000,000 in Floating Rate Senior Notes, due January 25, 2018.",
+              "rationale": "The issuance of senior notes is a financial activity that impacts the broader financial services industry, particularly for institutions like Royal Bank of Canada.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "company",
+              "quote": "The document is incorporated by reference into the Bank's registration statement and serves as part of the disclosure for the issuance of the Notes.",
+              "rationale": "The filing is specific to Royal Bank of Canada's disclosure and does not generalize to other companies.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "The document titled 'a1241326k.htm' is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, published on January 25, 2013."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The filing includes information about the issuance of $100,000,000 in Floating Rate Senior Notes, due January 25, 2018."
+            },
+            {
+              "industry_key": "SEC-SIC:6029",
+              "name": "COMMERCIAL BANKS, NEC",
+              "basis": "explicit",
+              "quote": "The document titled 'a1241326k.htm' is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, published on January 25, 2013."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T06:13:40.309932+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "d11c2d1caef8df27a57f9653794f7795c399c2effa210f35bf201b12ec3bdfa6",
+    "raw_sha256": null,
+    "date_quote": "Published=2013-01-25",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000275/000121465913000351/a1241326k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Royal Bank of Canada",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Royal Bank of Canada"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:5cb1f4aac7515026",
+        "name": "Commercial Banks",
+        "basis": "inferred",
+        "quote": "The document titled 'a1241326k.htm' is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, published on January 25, 2013.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "5cb1f4aac7515026",
+        "industry_name_standard": "Commercial Banks",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The document titled 'a1241326k.htm' is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, published on January 25, 2013."
+      },
+      {
+        "industry_key": "SEC-SIC:6029",
+        "name": "COMMERCIAL BANKS, NEC",
+        "basis": "inferred",
+        "quote": "The document titled 'a1241326k.htm' is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, published on January 25, 2013.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6029",
+        "industry_name_standard": "COMMERCIAL BANKS, NEC",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The document titled 'a1241326k.htm' is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, published on January 25, 2013."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "ab549e16ee260d2aa2adcd25",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2013_01_25_Financial-Services_Banking_sec.json",
+        "sha256": "50582506cad261028e9c6b1e09a8b514471fc4ae6666f6563d47414a283171d0",
+        "filename": "2013_01_25_Financial-Services_Banking_sec.json"
+      }
+    ],
+    "original_record_hash": "0a14ef420e3731c98dcceca568867e8fbeab0b749042a232f1ac0f21c0cb0361",
+    "input_hash": "b57432bbc513c133d29943b48ecc52e26d97e39e7f1fab7861f233eb3faf0d6e",
+    "matching_audit_hash": "dfd9b981fe56ac807718c55c48cec379c2dd9564c1832b7999b64d95105f8e83",
+    "legacy_security_evidence": [
+      {
+        "name": "Royal Bank of Canada",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Royal Bank of Canada"
+      }
+    ],
+    "record_hash": "249a6b158f5431fd01cec1a78ed46490f02908f9f8b3d27c5222417eb0ccbcd8",
+    "outputs": [
+      {
+        "path": "US\\2013_01_25_Financial-Services_Banking_sec.json",
+        "sha256": "b1447bace4579f9c80567f12374ceacf41e83899ecf413fb1fdc9ac6333e1ff1"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2013-01-25",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:53.189896+00:00",
+      "fetched_at": "2026-11-10T23:18:12.499789+00:00",
+      "feature_available_at": "2026-11-10T23:18:21.189945+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T06:13:40.296993+00:00",
+    "feature_available_at": "2026-11-19T06:13:40.309932+00:00",
+    "commit_verified_at": "2026-11-12T13:52:43.785953+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "The document is incorporated by reference into the Bank's registration statement and serves as part of the disclosure for the issuance of the Notes.",
+        "rationale": "The filing is specific to Royal Bank of Canada's disclosure and does not generalize to other companies.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The document is incorporated by reference into the Bank's registration statement and serves as part of the disclosure for the issuance of the Notes."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000275/0001214659-13-000351-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "249a6b158f5431fd01cec1a78ed46490f02908f9f8b3d27c5222417eb0ccbcd8",
+    "content_hash": "d11c2d1caef8df27a57f9653794f7795c399c2effa210f35bf201b12ec3bdfa6",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T06:13:40.298201+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/ab549e16ee260d2aa2adcd25.json",
+      "sha256": "3ac3642106bcab99b1356b412bc1a9bf625175d34a453e39c31832916eede679",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 23.82799999997951
+}

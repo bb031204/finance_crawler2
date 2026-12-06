@@ -1,0 +1,287 @@
+{
+  "source_id": "64f5a0013e0e9ab9e31762ff",
+  "status": "completed",
+  "source_record_hash": "91f3c05badc3337c6650f1d51299de08647431ee22db2d85d8e22e54f89a13ad",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000230/0001437749-17-005532-index.html",
+    "attempted_at": "2026-11-18T17:22:46.467957+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "9bd4bd445db9df8100181e9edabb59cc2c18fe73b7f1182a4c0d88c9e11b377e"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/64f5a0013e0e9ab9e31762ff.json",
+    "sha256": "8f384eaac1d7e3a9422c7329903cc793568de13228863e6cb7d3bd1534866b80",
+    "bundled_path": "legacy_audit/64f5a0013e0e9ab9e31762ff.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "5ae4293f7b5bdf1beac850b65c6d4213dff304b29960ad4b87b3adee1e9bd600",
+      "llm_inferred_at": "2026-11-18T17:23:38.676876+00:00",
+      "model_duration_seconds": 7.1560563,
+      "prompt_tokens": 1916,
+      "completion_tokens": 342,
+      "selection": [
+        {
+          "source_id": "64f5a0013e0e9ab9e31762ff",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "The plan aligns with SEC Rule 16b-3 and Section 409A of the Code for deferred compensation.",
+              "rationale": "The text discusses a specific company's internal plan and its alignment with regulatory rules, indicating a company-specific impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "inferred",
+              "quote": "The plan provides a framework for incentive compensation structures within the company's financial services sector."
+            },
+            {
+              "industry_key": "SEC-SIC:3827",
+              "name": "OPTICAL INSTRUMENTS & LENSES",
+              "basis": "inferred",
+              "quote": "The plan includes 536,903 shares for issuance, with caps of 250,000 shares and $2,000,000 in cash per participant annually."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "1cff0e70de92a736fabdc19ce1bc4e5a8e1983bf4b1cf2e4381fb9ea7292ebc9",
+      "llm_inferred_at": "2026-11-18T17:23:44.677458+00:00",
+      "model_duration_seconds": 5.9947182,
+      "prompt_tokens": 1960,
+      "completion_tokens": 320,
+      "selection": [
+        {
+          "source_id": "64f5a0013e0e9ab9e31762ff",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "The plan aligns with SEC Rule 16b-3 and Section 409A of the Code for deferred compensation.",
+              "rationale": "The text discusses a specific company's internal plan and its alignment with regulatory rules, indicating a company-specific impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The plan provides a framework for incentive compensation structures within the company's financial services sector."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "The plan provides a framework for incentive compensation structures within the company's financial services sector."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T17:23:44.689856+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "9bd4bd445db9df8100181e9edabb59cc2c18fe73b7f1182a4c0d88c9e11b377e",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2017-03-29",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000230/000143774917005532/occ20170329_8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Optical Cable Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Optical Cable Corporation"
+      },
+      {
+        "name": "Common Shares",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Common Shares"
+      },
+      {
+        "name": "ipant",
+        "ticker": null,
+        "exchange": null,
+        "quote": "ipant"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:7d8172e8794ecf56",
+        "name": "Diversified Financial Services",
+        "basis": "inferred",
+        "quote": "The plan provides a framework for incentive compensation structures within the company's financial services sector.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "7d8172e8794ecf56",
+        "industry_name_standard": "Diversified Financial Services",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The plan provides a framework for incentive compensation structures within the company's financial services sector."
+      },
+      {
+        "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+        "name": "Financials",
+        "basis": "inferred",
+        "quote": "The plan provides a framework for incentive compensation structures within the company's financial services sector.",
+        "industry_standard": "SP500-SECTOR",
+        "industry_version": "released-reference-v1",
+        "industry_code": "4e4f1565fb7c9f2a",
+        "industry_name_standard": "Financials",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The plan provides a framework for incentive compensation structures within the company's financial services sector."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "64f5a0013e0e9ab9e31762ff",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2017_03_29_Corporate-Governance_Financial-Services_sec.json",
+        "sha256": "ce2d26b8cf5333a2d9b2691977f1d5e249d4844444d3062f631064ef028941ee",
+        "filename": "2017_03_29_Corporate-Governance_Financial-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "a77695efb7d5c91688675f94a6c49ee6507657fc55ae9374aed0bfada7e4d1e9",
+    "input_hash": "1093a797e30247e019406025488821ad8f5a040a84f8534ec7b625fc46822754",
+    "matching_audit_hash": "8f2cffb722b7e3f690ed68bb2a5992069b8dda4d93c0a4d5ed34fd5fe570abd6",
+    "legacy_security_evidence": [
+      {
+        "name": "Optical Cable Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Optical Cable Corporation"
+      },
+      {
+        "name": "Common Shares",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Common Shares"
+      },
+      {
+        "name": "ipant",
+        "ticker": null,
+        "exchange": null,
+        "quote": "ipant"
+      }
+    ],
+    "record_hash": "91f3c05badc3337c6650f1d51299de08647431ee22db2d85d8e22e54f89a13ad",
+    "outputs": [
+      {
+        "path": "US\\2017_03_29_Corporate-Governance_Financial-Services_sec.json",
+        "sha256": "6d48d34cd5c0a0da89284c9b6057970ad49e9ba5b9235e222831fb03198c4fc2"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2017-03-29",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:10.445072+00:00",
+      "fetched_at": "2026-11-11T12:03:20.571692+00:00",
+      "feature_available_at": "2026-11-11T12:06:22.133372+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T17:23:44.677458+00:00",
+    "feature_available_at": "2026-11-18T17:23:44.689856+00:00",
+    "commit_verified_at": "2026-11-12T13:53:14.257558+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "The plan aligns with SEC Rule 16b-3 and Section 409A of the Code for deferred compensation.",
+        "rationale": "The text discusses a specific company's internal plan and its alignment with regulatory rules, indicating a company-specific impact.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The plan aligns with SEC Rule 16b-3 and Section 409A of the Code for deferred compensation."
+      }
+    ],
+    "relation_quality_flags": [],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000230/0001437749-17-005532-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "91f3c05badc3337c6650f1d51299de08647431ee22db2d85d8e22e54f89a13ad",
+    "content_hash": "9bd4bd445db9df8100181e9edabb59cc2c18fe73b7f1182a4c0d88c9e11b377e",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T17:23:44.677966+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/64f5a0013e0e9ab9e31762ff.json",
+      "sha256": "960bee409675aa6e93b2bd96a95e5bdea1047b494ee3184e9924126f206a8f42",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 58.25
+}

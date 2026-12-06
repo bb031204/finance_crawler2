@@ -1,0 +1,281 @@
+{
+  "source_id": "624f048dba9b77ff679fc528",
+  "status": "completed",
+  "source_record_hash": "eb0aafa45882871590afed64f0a82d98111df0e2ebda6772a8ba96b9ccaf33d7",
+  "source_trace": {
+    "requested_url": "https://www.cnbc.com/2017/11/16/coca-cola-ceo-james-quincey.html",
+    "attempted_at": "2026-11-18T16:54:24.627742+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "1e8e7108b70f141c174153ef579c25bccab70d2a900c5e345d6d2c551b1297bd"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/624f048dba9b77ff679fc528.json",
+    "sha256": "cf2ac965b7d1de585222150eaf5d0022fe8cc207f735873cf5e96f34d9410ee1",
+    "bundled_path": "legacy_audit/624f048dba9b77ff679fc528.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "8c831682af6bb159a92eaa255f4424226f4b4090de73d342167b5a4c486c6e76",
+      "llm_inferred_at": "2026-11-18T16:55:19.330787+00:00",
+      "model_duration_seconds": 9.6229422,
+      "prompt_tokens": 2043,
+      "completion_tokens": 483,
+      "selection": [
+        {
+          "source_id": "624f048dba9b77ff679fc528",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Coca-Cola CEO James Quincey stated that entering the alcoholic beverage market does not make sense at the moment.",
+              "rationale": "The statement directly references Coca-Cola's strategic focus and potential expansion into the alcoholic beverage market, which is a specific industry sector.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Coca-Cola's new Zero Sugar product is gaining traction, contributing to the company's recent performance.",
+              "rationale": "The statement is about Coca-Cola's specific product and its performance, which is a company-level impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:2080",
+              "name": "BEVERAGES",
+              "basis": "inferred",
+              "quote": "Coca-Cola CEO James Quincey stated that entering the alcoholic beverage market does not make sense at the moment."
+            },
+            {
+              "industry_key": "SEC-SIC:2060",
+              "name": "SUGAR & CONFECTIONERY PRODUCTS",
+              "basis": "inferred",
+              "quote": "Coca-Cola's new Zero Sugar product is gaining traction, contributing to the company's recent performance."
+            },
+            {
+              "industry_key": "SEC-SIC:5180",
+              "name": "WHOLESALE-BEER, WINE & DISTILLED ALCOHOLIC BEVERAGES",
+              "basis": "inferred",
+              "quote": "Coca-Cola CEO James Quincey stated that entering the alcoholic beverage market does not make sense at the moment."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "3a33409b71ad8bf8d2fecd5bbba67055440545e743e6fb95f2b3e69965cfeca6",
+      "llm_inferred_at": "2026-11-18T16:55:26.769326+00:00",
+      "model_duration_seconds": 7.4109613,
+      "prompt_tokens": 2087,
+      "completion_tokens": 399,
+      "selection": [
+        {
+          "source_id": "624f048dba9b77ff679fc528",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Coca-Cola CEO James Quincey stated that entering the alcoholic beverage market does not make sense at the moment.",
+              "rationale": "The statement refers to Coca-Cola's strategic decision regarding the alcoholic beverage market, which is a specific industry sector.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Coca-Cola's new Zero Sugar product is gaining traction, contributing to the company's recent performance.",
+              "rationale": "The statement directly refers to Coca-Cola's internal product performance and its impact on the company's results.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:2080",
+              "name": "BEVERAGES",
+              "basis": "explicit",
+              "quote": "Coca-Cola CEO James Quincey stated that entering the alcoholic beverage market does not make sense at the moment."
+            },
+            {
+              "industry_key": "SEC-SIC:2060",
+              "name": "SUGAR & CONFECTIONERY PRODUCTS",
+              "basis": "explicit",
+              "quote": "Coca-Cola's new Zero Sugar product is gaining traction, contributing to the company's recent performance."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T16:55:26.800039+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "1e8e7108b70f141c174153ef579c25bccab70d2a900c5e345d6d2c551b1297bd",
+    "raw_sha256": null,
+    "date_quote": "article:published_time=2017-11-16T15:18:40+0000",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": null,
+    "useful": true,
+    "reason": "The text discusses Coca-Cola's strategic focus, product innovation, and market positioning, including comments on expansion into alcoholic beverages, soda taxes",
+    "securities": [
+      {
+        "name": "Coca-Cola",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Coca-Cola"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:2080",
+        "name": "BEVERAGES",
+        "basis": "inferred",
+        "quote": "Coca-Cola CEO James Quincey stated that entering the alcoholic beverage market does not make sense at the moment.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "2080",
+        "industry_name_standard": "BEVERAGES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Coca-Cola CEO James Quincey stated that entering the alcoholic beverage market does not make sense at the moment."
+      },
+      {
+        "industry_key": "SEC-SIC:2060",
+        "name": "SUGAR & CONFECTIONERY PRODUCTS",
+        "basis": "inferred",
+        "quote": "Coca-Cola's new Zero Sugar product is gaining traction, contributing to the company's recent performance.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "2060",
+        "industry_name_standard": "SUGAR & CONFECTIONERY PRODUCTS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Coca-Cola's new Zero Sugar product is gaining traction, contributing to the company's recent performance."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "entity_types": {
+      "Coca-Cola": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "624f048dba9b77ff679fc528",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2017_11_16_Consumer-Goods_Beverages_cnbc.json",
+        "sha256": "faf6a363eddcd369171f5f980cae5fe667f788bf3282ce5a3b58317b06e1dc45",
+        "filename": "2017_11_16_Consumer-Goods_Beverages_cnbc.json"
+      }
+    ],
+    "original_record_hash": "3be0b99655c09b052d3b52d93371f3520ea66b723953987a1bdb8d44a6b59538",
+    "input_hash": "85e7ce47cd0d20e22d267e0184da62f37aa1d7d72e68a8a5983f54ab17aa9ace",
+    "matching_audit_hash": "8c194424e1232721db2d81c7540ce81c7d8e1f03cf8dd4c896a3bc140d77b081",
+    "legacy_security_evidence": [],
+    "record_hash": "eb0aafa45882871590afed64f0a82d98111df0e2ebda6772a8ba96b9ccaf33d7",
+    "outputs": [
+      {
+        "path": "US\\2017_11_16_Consumer-Goods_Beverages_cnbc.json",
+        "sha256": "9e90950a2b1b3b01f9b717453e430dfd0045ba7865840da228ca26a2328a284b"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2017-11-16",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T16:05:24.936362+00:00",
+      "fetched_at": "2026-11-10T16:52:51.700606+00:00",
+      "feature_available_at": "2026-11-10T17:53:19.381855+00:00",
+      "availability_basis": "migration"
+    },
+    "llm_inferred_at": "2026-11-18T16:55:26.769326+00:00",
+    "feature_available_at": "2026-11-18T16:55:26.800039+00:00",
+    "commit_verified_at": "2026-11-12T14:41:38.009147+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Coca-Cola's new Zero Sugar product is gaining traction, contributing to the company's recent performance.",
+        "rationale": "The statement directly refers to Coca-Cola's internal product performance and its impact on the company's results.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Coca-Cola's new Zero Sugar product is gaining traction, contributing to the company's recent performance."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.cnbc.com/2017/11/16/coca-cola-ceo-james-quincey.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "eb0aafa45882871590afed64f0a82d98111df0e2ebda6772a8ba96b9ccaf33d7",
+    "content_hash": "1e8e7108b70f141c174153ef579c25bccab70d2a900c5e345d6d2c551b1297bd",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T16:55:26.774331+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/624f048dba9b77ff679fc528.json",
+      "sha256": "77ee810bf90007bf506dc575e7d9b8a457c42ca9b93c212dcde1f77225212a85",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 62.21899999998277
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": "phase2_layer1_im_adapted_v1",
+  "adapter_version": "phase2_layer1_im_adapter_v1",
+  "code_sha256": "6756630468bf218ce317452a5a87cc4a11bd2ed399da0d117b9efc28e7508697",
+  "created_at": "2026-12-04T17:28:23.036423+00:00",
+  "company_channel_touched": false,
+  "raw_formal_json_modified": false,
+  "llm_calls": 0,
+  "external_tokens": 0,
+  "raw_region_files": {
+    "US": 4036,
+    "GLOBAL": 96
+  },
+  "counts": {
+    "total_unique_articles": 4036,
+    "industry_adapted_accepted": 1428,
+    "sec_articles_seen": 1753,
+    "sec_excluded_from_im": 1753,
+    "industry_candidate_unresolved_sic4": 511,
+    "market_fred_aligned_articles": 711,
+    "market_adapted_accepted": 711,
+    "market_high_fred_shock_articles": 436,
+    "market_fomc_aligned_articles": 97,
+    "industry_with_10k_supply_chain_hit": 2
+  },
+  "industry_summary": {
+    "total": 1428,
+    "in_NASDAQ_NYSE_2013_2017": 684,
+    "in_SP500_2016_2022": 1006,
+    "precision_second": 622,
+    "precision_date_only": 806,
+    "unique_sec_sic4_codes_hit": 180,
+    "unique_edgar_8k_stocks_reachable_by_sic4": {
+      "NASDAQ": 622,
+      "SP500": 362,
+      "NYSE": 856
+    },
+    "impact_role_distribution": {
+      "unknown": 684,
+      "competitive_substitution": 198,
+      "regulatory_exposure": 265,
+      "supply_exposure": 84,
+      "demand_exposure": 81,
+      "macro_rate_exposure": 87,
+      "cost_exposure": 29
+    },
+    "direction_distribution": {
+      "uncertain": 971,
+      "positive_conditional": 285,
+      "negative_conditional": 156,
+      "mixed": 16
+    },
+    "binding_source_distribution": {
+      "alias_header": 3565,
+      "existing_inline_sec_sic": 285,
+      "alias_summary": 1533
+    }
+  },
+  "market_summary": {
+    "total": 711,
+    "in_NASDAQ_NYSE_2013_2017": 319,
+    "in_SP500_2016_2022": 491,
+    "precision_second": 138,
+    "precision_date_only": 573,
+    "macro_surprise_z_threshold": 1.5,
+    "macro_topic_distribution": {
+      "general_macro": 236,
+      "monetary_policy": 197,
+      "equity_volatility": 37,
+      "trade_tariff": 56,
+      "energy_oil": 55,
+      "gdp_growth": 161,
+      "fiscal_policy": 46,
+      "labor_market": 47,
+      "inflation": 102,
+      "rates_treasury": 30,
+      "credit_stress": 40
+    }
+  },
+  "files": {
+    "industry_adapted.jsonl": "c0ec575fb74723d3d9a280cdd58584c31cfc85c5cb92aacc88a04ff2a8335ab8",
+    "market_adapted.jsonl": "8256f8a32f429c1f0be0cab2025aaa12c53ceed5613ce8e7fe185173905f4acd"
+  }
+}

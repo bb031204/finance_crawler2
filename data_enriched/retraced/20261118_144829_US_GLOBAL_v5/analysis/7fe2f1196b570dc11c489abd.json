@@ -1,0 +1,292 @@
+{
+  "source_id": "7fe2f1196b570dc11c489abd",
+  "status": "completed",
+  "source_record_hash": "9d914ce131733752ec593ed67e7664fc3c7822b86b9925cfcafcde42bf4cb68d",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000697/0001193125-12-021040-index.html",
+    "attempted_at": "2026-11-18T21:00:46.635114+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "267527d4fda7e0d8bc0da964f9ca6bf7eac4afdf30bcadb4c284aae1d1528436"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/7fe2f1196b570dc11c489abd.json",
+    "sha256": "438ec4b6c03bf6a75ede4d192c5d8c31e6a030475575a7b83f0b99874daec7c9",
+    "bundled_path": "legacy_audit/7fe2f1196b570dc11c489abd.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "3bebc624c449c5e3dff6728d01d8092e08dc2fa8ef8872200c5f6879e3536b60",
+      "llm_inferred_at": "2026-11-18T21:01:43.693871+00:00",
+      "model_duration_seconds": 12.0260263,
+      "prompt_tokens": 2006,
+      "completion_tokens": 559,
+      "selection": [
+        {
+          "source_id": "7fe2f1196b570dc11c489abd",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Waters Corporation, a U.S.-based company, announced its results of operations for the quarter and year ended December 31, 2011, on January 24, 2012.",
+              "rationale": "The article discusses the financial results of Waters Corporation, a specific company, indicating a company-level impact.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The company provided a press release detailing its financial performance for the period, which is attached as Exhibit 99.1 to the Form 8-K filing.",
+              "rationale": "The press release and financial performance details are relevant to the broader financial services industry, indicating an industry-level impact.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6199",
+              "name": "FINANCE SERVICES",
+              "basis": "explicit",
+              "quote": "Waters Corporation, a U.S.-based company, announced its results of operations for the quarter and year ended December 31, 2011, on January 24, 2012."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The company provided a press release detailing its financial performance for the period, which is attached as Exhibit 99.1 to the Form 8-K filing."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "The company provided a press release detailing its financial performance for the period, which is attached as Exhibit 99.1 to the Form 8-K filing."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "f7993afbfd7a5518dd67295aa306145ed9094ed285677042dca0f7e9617b2505",
+      "llm_inferred_at": "2026-11-18T21:01:53.762812+00:00",
+      "model_duration_seconds": 10.0622557,
+      "prompt_tokens": 2050,
+      "completion_tokens": 559,
+      "selection": [
+        {
+          "source_id": "7fe2f1196b570dc11c489abd",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Waters Corporation, a U.S.-based company, announced its results of operations for the quarter and year ended December 31, 2011, on January 24, 2012.",
+              "rationale": "The article discusses the financial results of Waters Corporation, which is a specific company, indicating a company-level impact.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The company provided a press release detailing its financial performance for the period, which is attached as Exhibit 99.1 to the Form 8-K filing.",
+              "rationale": "The press release and financial performance details are part of the broader financial services industry, indicating an industry-level impact.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6199",
+              "name": "FINANCE SERVICES",
+              "basis": "explicit",
+              "quote": "Waters Corporation, a U.S.-based company, announced its results of operations for the quarter and year ended December 31, 2011, on January 24, 2012."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The company provided a press release detailing its financial performance for the period, which is attached as Exhibit 99.1 to the Form 8-K filing."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "The company provided a press release detailing its financial performance for the period, which is attached as Exhibit 99.1 to the Form 8-K filing."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T21:01:53.774077+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "267527d4fda7e0d8bc0da964f9ca6bf7eac4afdf30bcadb4c284aae1d1528436",
+    "raw_sha256": null,
+    "date_quote": "Date of report (Date of earliest event reported) January 24, 2012",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000697/000119312512021040/d286997d8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Waters Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Waters Corporation"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:7d8172e8794ecf56",
+        "name": "Diversified Financial Services",
+        "basis": "inferred",
+        "quote": "The company provided a press release detailing its financial performance for the period, which is attached as Exhibit 99.1 to the Form 8-K filing.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "7d8172e8794ecf56",
+        "industry_name_standard": "Diversified Financial Services",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The company provided a press release detailing its financial performance for the period, which is attached as Exhibit 99.1 to the Form 8-K filing."
+      },
+      {
+        "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+        "name": "Financials",
+        "basis": "inferred",
+        "quote": "The company provided a press release detailing its financial performance for the period, which is attached as Exhibit 99.1 to the Form 8-K filing.",
+        "industry_standard": "SP500-SECTOR",
+        "industry_version": "released-reference-v1",
+        "industry_code": "4e4f1565fb7c9f2a",
+        "industry_name_standard": "Financials",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The company provided a press release detailing its financial performance for the period, which is attached as Exhibit 99.1 to the Form 8-K filing."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "7fe2f1196b570dc11c489abd",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2012_01_24_Financial-Report_Chemicals_sec.json",
+        "sha256": "27a118e1e6bea49f62942d788bcfd1dfb709f0b07daefc81a8672cdf19a0f1fa",
+        "filename": "2012_01_24_Financial-Report_Chemicals_sec.json"
+      }
+    ],
+    "original_record_hash": "001e27cf0df2787c018ed33cad34541c1fad7c16d7d728c6f9d6d93cc32fe6eb",
+    "input_hash": "4d060260972f52f3a42c228c16962b8cce77f4438a1a5cf9ac3ad554dff5ab12",
+    "matching_audit_hash": "aee1abe8fc461cdd37046b7d038489133bd4e2c9a597a15e8a95e6c9033bbb0b",
+    "legacy_security_evidence": [
+      {
+        "name": "Waters Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Waters Corporation"
+      }
+    ],
+    "record_hash": "9d914ce131733752ec593ed67e7664fc3c7822b86b9925cfcafcde42bf4cb68d",
+    "outputs": [
+      {
+        "path": "US\\2012_01_24_Financial-Report_Chemicals_sec.json",
+        "sha256": "4530a7df1942543cac2677ee979ad4d4b96adad9c3491ea7bb40f4d17e480326"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2012-01-24",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:49.195879+00:00",
+      "fetched_at": "2026-11-10T22:49:22.676093+00:00",
+      "feature_available_at": "2026-11-10T22:49:31.211282+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T21:01:53.762812+00:00",
+    "feature_available_at": "2026-11-18T21:01:53.774077+00:00",
+    "commit_verified_at": "2026-11-12T13:52:37.495932+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Waters Corporation, a U.S.-based company, announced its results of operations for the quarter and year ended December 31, 2011, on January 24, 2012.",
+        "rationale": "The article discusses the financial results of Waters Corporation, which is a specific company, indicating a company-level impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Waters Corporation, a U.S.-based company, announced its results of operations for the quarter and year ended December 31, 2011, on January 24, 2012."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000697/0001193125-12-021040-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "9d914ce131733752ec593ed67e7664fc3c7822b86b9925cfcafcde42bf4cb68d",
+    "content_hash": "267527d4fda7e0d8bc0da964f9ca6bf7eac4afdf30bcadb4c284aae1d1528436",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T21:01:53.763935+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/7fe2f1196b570dc11c489abd.json",
+      "sha256": "65f815973d899837e93282218704b25aa10488b6bf142aec1b7eeb7233e84480",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 67.15599999998813
+}

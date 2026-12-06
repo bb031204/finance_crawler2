@@ -1,0 +1,203 @@
+{
+  "source_id": "80069e2ba728fe39420097dd",
+  "status": "completed",
+  "source_record_hash": "9ccff8b8112e29eb5755772fdd63c0e180f5555282a775b4dbaae40ee0a0ca56",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000683/0001307942-14-000016-index.html",
+    "attempted_at": "2026-11-18T21:03:05.976070+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "3f365f91c0b60c6a6230d03c4084aacba188ba314b49a15256c405640c5fa734"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": ".runtime/simple/audit/80069e2ba728fe39420097dd.json",
+    "sha256": "667643497fb31d10e6c62d163277b7a0cde0c3f37744ac55d4fdef4ee6009dd4",
+    "bundled_path": "legacy_audit/80069e2ba728fe39420097dd.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "e7bd8398b278c1d1c11d2a1931fe3df6bf29add9e7786efb3dc57430cd6792c1",
+      "llm_inferred_at": "2026-11-18T21:03:56.741472+00:00",
+      "model_duration_seconds": 5.7213755,
+      "prompt_tokens": 914,
+      "completion_tokens": 285,
+      "selection": [
+        {
+          "source_id": "80069e2ba728fe39420097dd",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On April 21, 2014, Blonder Tongue Laboratories, Inc. issued a press release announcing that it had received a favorable ruling in the K Tech patent litigation. The press release is",
+              "rationale": "The event is specific to Blonder Tongue Laboratories, Inc., and does not indicate a broader industry or market impact.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6794",
+              "name": "PATENT OWNERS & LESSORS",
+              "basis": "explicit",
+              "quote": "On April 21, 2014, Blonder Tongue Laboratories, Inc. issued a press release announcing that it had received a favorable ruling in the K Tech patent litigation. The press release is"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T21:03:56.752610+00:00",
+  "audit": {
+    "source_id": "80069e2ba728fe39420097dd",
+    "url": "https://www.sec.gov/Archives/edgar/data/1000683/0001307942-14-000016-index.html",
+    "canonical_market": "US",
+    "origin_market": "US",
+    "source_published_at": "2014-04-21",
+    "date_quote": "SEC filing datePublished=2014-04-21",
+    "date_kind": "published",
+    "publication_validation_version": 3,
+    "source_body_hash": "3f365f91c0b60c6a6230d03c4084aacba188ba314b49a15256c405640c5fa734",
+    "raw_sha256": null,
+    "first_seen_at": "2026-11-11T04:56:11.457107+00:00",
+    "fetched_at": "2026-11-12T14:12:06.469719+00:00",
+    "first_extracted_at": "2026-11-12T14:12:43.446764+00:00",
+    "extracted_at": "2026-11-18T21:03:56.742006+00:00",
+    "feature_available_at": "2026-11-18T21:03:56.752610+00:00",
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "language": "en",
+    "securities": [
+      {
+        "name": "Blonder Tongue Laboratories, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Blonder Tongue Laboratories, Inc."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:6794",
+        "name": "PATENT OWNERS & LESSORS",
+        "basis": "inferred",
+        "quote": "On April 21, 2014, Blonder Tongue Laboratories, Inc. issued a press release announcing that it had received a favorable ruling in the K Tech patent litigation. The press release is",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6794",
+        "industry_name_standard": "PATENT OWNERS & LESSORS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On April 21, 2014, Blonder Tongue Laboratories, Inc. issued a press release announcing that it had received a favorable ruling in the K Tech patent litigation. The press release is"
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "analysis_schema_version": 1,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "security_cleanup": [],
+    "record_hash": "9ccff8b8112e29eb5755772fdd63c0e180f5555282a775b4dbaae40ee0a0ca56",
+    "summary_cleanup": [],
+    "record_paths": [
+      "data\\US\\2014_04_21_regulation-policy_Electronics_sec.json"
+    ],
+    "raw_deleted": [
+      ".runtime\\simple\\model_cache\\43c388f9455f3b59ca9c6aa979c08c82d178f9f425d59c8aa8e7d985355b8ac2.json",
+      ".runtime\\simple\\model_cache\\c0903843fef17f88f285efcdc3eeb61859d0f1cdf6d1c72d4730ff2461454919.json",
+      ".runtime\\simple\\pages\\80069e2ba728fe39420097dd.json"
+    ],
+    "cleanup_errors": [],
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000683/000130794214000016/blonder8k042114.htm",
+    "request_url": "https://www.sec.gov/Archives/edgar/data/1000683/0001307942-14-000016-index.html",
+    "title": null,
+    "title_origin": "unknown",
+    "article_binding_version": 4,
+    "schema_version": "1.1",
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "llm_inferred_at": "2026-11-18T21:03:56.741472+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "content_hash": "3f365f91c0b60c6a6230d03c4084aacba188ba314b49a15256c405640c5fa734",
+    "source_type": "sec",
+    "entity_details": [
+      {
+        "name": "Blonder Tongue Laboratories, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Blonder Tongue Laboratories, Inc.",
+        "entity_type": "unknown",
+        "entity_role": "unknown",
+        "role_quote": null
+      }
+    ],
+    "events": [],
+    "industry_impacts": [],
+    "relation_quality_flags": [],
+    "event_cluster_id": null,
+    "extraction_version": "8ffa4838120a490df37f7238059f86cab12458f55362ec422cb6c5610a922951",
+    "commit_verified_at": "2026-11-12T14:12:43.530779+00:00",
+    "raw_cleanup_status": "deleted",
+    "raw_deleted_at": "2026-11-12T14:12:43.658547+00:00",
+    "raw_deleted_paths": [
+      ".runtime\\simple\\pages\\80069e2ba728fe39420097dd.json",
+      ".runtime\\simple\\model_cache\\43c388f9455f3b59ca9c6aa979c08c82d178f9f425d59c8aa8e7d985355b8ac2.json",
+      ".runtime\\simple\\model_cache\\c0903843fef17f88f285efcdc3eeb61859d0f1cdf6d1c72d4730ff2461454919.json"
+    ],
+    "raw_cleanup_errors": [],
+    "raw_cleanup_reason": "success",
+    "raw_policy_version": "raw-transient-1",
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "On April 21, 2014, Blonder Tongue Laboratories, Inc. issued a press release announcing that it had received a favorable ruling in the K Tech patent litigation. The press release is",
+        "rationale": "The event is specific to Blonder Tongue Laboratories, Inc., and does not indicate a broader industry or market impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On April 21, 2014, Blonder Tongue Laboratories, Inc. issued a press release announcing that it had received a favorable ruling in the K Tech patent litigation. The press release is"
+      }
+    ],
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "9ccff8b8112e29eb5755772fdd63c0e180f5555282a775b4dbaae40ee0a0ca56",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "classification_contract": "dictionary-scope-replacement-1",
+    "analysis_input": "legacy_summary",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "evidence_pack": {
+      "path": "evidence/80069e2ba728fe39420097dd.json",
+      "sha256": "ed1781a879db0a8177a152e9206479cea4e1b6a273146cafd93c66156dd4d700",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 50.78100000001723
+}

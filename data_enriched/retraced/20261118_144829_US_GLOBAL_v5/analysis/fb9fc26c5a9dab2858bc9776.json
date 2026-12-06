@@ -1,0 +1,255 @@
+{
+  "source_id": "fb9fc26c5a9dab2858bc9776",
+  "status": "completed",
+  "source_record_hash": "319b44fcc603156ebe7d48d4488f476b84c972b73e569a751860e1d14a86cd7c",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001233/0001628280-21-005022-index.html",
+    "attempted_at": "2026-11-19T09:55:05.979624+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "e48d69be0704831178ae618b6598fdb538a9953534ae530156edf1b29bd82cf9"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/fb9fc26c5a9dab2858bc9776.json",
+    "sha256": "8e15f24092e74d29fb29ed98bca8ad1e86d69605d4b16288b27d404789f081e0",
+    "bundled_path": "legacy_audit/fb9fc26c5a9dab2858bc9776.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "67ffb89df9d5e23506b055796fe049f0efe2af738c1eb7cbabfc5815519551ff",
+      "llm_inferred_at": "2026-11-19T09:55:19.111793+00:00",
+      "model_duration_seconds": 10.8492077,
+      "prompt_tokens": 2089,
+      "completion_tokens": 578,
+      "selection": [
+        {
+          "source_id": "fb9fc26c5a9dab2858bc9776",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "She has over 22 years of experience in financial operations, organizational change, and team building.",
+              "rationale": "The appointment of Prathyusha Duraibabu as principal financial officer is a company-specific event, indicating internal management changes.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Duraibabu has served as the Company’s principal accounting officer since June 2019 and as Vice President, Finance since March 2019.",
+              "rationale": "This highlights her role within the company and the internal structure, which is a company-specific event.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "No new compensatory arrangements or modifications were made in connection with her appointment.",
+              "rationale": "This confirms that the event is limited to the company and does not affect external entities.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6199",
+              "name": "FINANCE SERVICES",
+              "basis": "inferred",
+              "quote": "Duraibabu has served as the Company’s principal accounting officer since June 2019 and as Vice President, Finance since March 2019."
+            },
+            {
+              "industry_key": "TRSR:2c7efa2df04b9379",
+              "name": "Finance Companies",
+              "basis": "inferred",
+              "quote": "Duraibabu has served as the Company’s principal accounting officer since June 2019 and as Vice President, Finance since March 2019."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "inferred",
+              "quote": "Duraibabu has served as the Company’s principal accounting officer since June 2019 and as Vice President, Finance since March 2019."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "0d4279ea0b111d92bc136a4eafb2d05ea559a867c33eca06de0f039b1c88bd1b",
+      "llm_inferred_at": "2026-11-19T09:55:23.944015+00:00",
+      "model_duration_seconds": 4.8250153,
+      "prompt_tokens": 2133,
+      "completion_tokens": 258,
+      "selection": [
+        {
+          "source_id": "fb9fc26c5a9dab2858bc9776",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:49486f0e20b712e1",
+              "name": "Finance: Consumer Services",
+              "basis": "explicit",
+              "quote": "Duraibabu has served as the Company’s principal accounting officer since June 2019 and as Vice President, Finance since March 2019."
+            },
+            {
+              "industry_key": "TRSR:1a6cc151cbaf00f5",
+              "name": "Biotechnology: Biological Products (No Diagnostic Substances)",
+              "basis": "explicit",
+              "quote": "She has over 22 years of experience in financial operations, organizational change, and team building."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T09:55:23.955251+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "e48d69be0704831178ae618b6598fdb538a9953534ae530156edf1b29bd82cf9",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2021-03-17",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001233/000162828021005022/sgmo-20210311.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "The summary details a management change at Sangamo Therapeutics, including the appointment of a new principal financial officer and her background.",
+    "securities": [
+      {
+        "name": "Sangamo Therapeutics, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Sangamo Therapeutics, Inc."
+      },
+      {
+        "name": "Pacific Biosciences of California, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Pacific Biosciences of California, Inc."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:49486f0e20b712e1",
+        "name": "Finance: Consumer Services",
+        "basis": "inferred",
+        "quote": "Duraibabu has served as the Company’s principal accounting officer since June 2019 and as Vice President, Finance since March 2019.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "49486f0e20b712e1",
+        "industry_name_standard": "Finance: Consumer Services",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Duraibabu has served as the Company’s principal accounting officer since June 2019 and as Vice President, Finance since March 2019."
+      }
+    ],
+    "impact_scope": [],
+    "entity_types": {
+      "Sangamo Therapeutics, Inc.": "company",
+      "Pacific Biosciences of California, Inc.": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "fb9fc26c5a9dab2858bc9776",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2021_03_17_management-change_biotechnology_sec.json",
+        "sha256": "f62fe778dd16869bae0e5be6b4debd4a566085d94d3ea1208e8e907be860a7d4",
+        "filename": "2021_03_17_management-change_biotechnology_sec.json"
+      }
+    ],
+    "original_record_hash": "fe40fef9bb0bd077055b901c0a40b3e35cf713888407ac66397e2634b0dcdd2e",
+    "input_hash": "7042a081ff56ce72c9e2259a723ca070f6251a671ec4df5ea14bf3a4b590494e",
+    "matching_audit_hash": "316110ca510fe57ebd95682f809b32c660062bc8c44468dba1f07519ea849fd6",
+    "legacy_security_evidence": [
+      {
+        "name": "Sangamo Therapeutics, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Sangamo Therapeutics, Inc."
+      }
+    ],
+    "record_hash": "319b44fcc603156ebe7d48d4488f476b84c972b73e569a751860e1d14a86cd7c",
+    "outputs": [
+      {
+        "path": "US\\2021_03_17_management-change_biotechnology_sec.json",
+        "sha256": "56ecc44c200bb14b4552e2383a16f99fd3a8c0b7d5a7aa7fd32a4007d678a1c1"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2021-03-17",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:28.586595+00:00",
+      "fetched_at": "2026-11-11T16:29:00.811062+00:00",
+      "feature_available_at": "2026-11-11T16:29:18.147979+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T09:55:23.944015+00:00",
+    "feature_available_at": "2026-11-19T09:55:23.955251+00:00",
+    "commit_verified_at": "2026-11-12T14:55:01.734644+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "industry_unknown",
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001233/0001628280-21-005022-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "319b44fcc603156ebe7d48d4488f476b84c972b73e569a751860e1d14a86cd7c",
+    "content_hash": "e48d69be0704831178ae618b6598fdb538a9953534ae530156edf1b29bd82cf9",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T09:55:23.944765+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/fb9fc26c5a9dab2858bc9776.json",
+      "sha256": "c4a8065c7e48112f9ab369c1486ca1328b6b316754a8d9e28749b4a3efb1f4cb",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 18.0
+}

@@ -1,0 +1,257 @@
+{
+  "source_id": "c52ef483d82e9ed6e5c11749",
+  "status": "completed",
+  "source_record_hash": "997f88ea517d01d9ec86fe1b96e48f208d926b603d0fac151d838c19e04e4ea3",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000275/0000950123-15-003889-index.html",
+    "attempted_at": "2026-11-19T07:30:47.263031+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "9e9909265fadddadf61a7f907f9c5be04f6e078bee9c2a5a48ae952b0764f67a"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/c52ef483d82e9ed6e5c11749.json",
+    "sha256": "a6a5b0949bc2832cd197c30e8cc41038fe89aa184488d2b2414d190243b95344",
+    "bundled_path": "legacy_audit/c52ef483d82e9ed6e5c11749.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "f75dd1cfe24af907c020e9fb3081961fdd9bcb902adc9099183254b1d93f6c83",
+      "llm_inferred_at": "2026-11-19T07:30:58.882683+00:00",
+      "model_duration_seconds": 9.1539766,
+      "prompt_tokens": 2004,
+      "completion_tokens": 447,
+      "selection": [
+        {
+          "source_id": "c52ef483d82e9ed6e5c11749",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The document is signed by Karen E.",
+              "rationale": "The document is related to the Royal Bank of Canada, which is a financial institution, and the filing is part of its regular reporting obligations to the SEC, indicating its involvement in the banking industry.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "The document is signed by Karen E.",
+              "rationale": "The document is filed by the Royal Bank of Canada, indicating that the company is involved in the reporting process to the SEC.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:e6342b6ec276df75",
+              "name": "Auto Parts:O.E.M.",
+              "basis": "explicit",
+              "quote": "The document is signed by Karen E."
+            },
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "The document is signed by Karen E."
+            },
+            {
+              "industry_key": "TRSR:d1f6321e37693929",
+              "name": "Major Banks",
+              "basis": "explicit",
+              "quote": "The document is signed by Karen E."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "7cd9d6d23fb2abf9a8f6471e53bc80b3b2d7ffd8d239d7c607bdf6bfde0363ba",
+      "llm_inferred_at": "2026-11-19T07:31:07.052218+00:00",
+      "model_duration_seconds": 8.16338,
+      "prompt_tokens": 2048,
+      "completion_tokens": 436,
+      "selection": [
+        {
+          "source_id": "c52ef483d82e9ed6e5c11749",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The document is signed by Karen E.",
+              "rationale": "The document is related to the Royal Bank of Canada, which is a financial institution, and the filing is part of its regular reporting obligations to the SEC, indicating its involvement in the banking industry.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "company",
+              "quote": "The document is signed by Karen E.",
+              "rationale": "The document is filed by the Royal Bank of Canada, which is a specific company, indicating its internal reporting obligations.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:e6342b6ec276df75",
+              "name": "Banks",
+              "basis": "explicit",
+              "quote": "The document is signed by Karen E."
+            },
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "The document is signed by Karen E."
+            },
+            {
+              "industry_key": "TRSR:d1f6321e37693929",
+              "name": "Major Banks",
+              "basis": "explicit",
+              "quote": "The document is signed by Karen E."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T07:31:07.063924+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "9e9909265fadddadf61a7f907f9c5be04f6e078bee9c2a5a48ae952b0764f67a",
+    "raw_sha256": null,
+    "date_quote": "Published=2015-03-10",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000275/000095012315003889/d837480d6k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Royal Bank of Canada",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Royal Bank of Canada"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "c52ef483d82e9ed6e5c11749",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2015_03_10_Financial_Banking_sec.json",
+        "sha256": "0a49722f292a31d16599ff845fc51ea6c78a9318bbff56a4e794bcfc341c54f6",
+        "filename": "2015_03_10_Financial_Banking_sec.json"
+      }
+    ],
+    "original_record_hash": "0bf315271eba7e2cd51c91cb15d78a861a358ee83dc572fb90d6f20ab497d8b4",
+    "input_hash": "5c1f929a2ab5e72f215f33bd22a6fff0f0aa12c33d1c71e549fdc9afa02944fe",
+    "matching_audit_hash": "a400be745ca76b92016245e859d1de6f5ff7ec4da871dd6138c114decc4c696a",
+    "legacy_security_evidence": [
+      {
+        "name": "Royal Bank of Canada",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Royal Bank of Canada"
+      }
+    ],
+    "record_hash": "997f88ea517d01d9ec86fe1b96e48f208d926b603d0fac151d838c19e04e4ea3",
+    "outputs": [
+      {
+        "path": "US\\2015_03_10_Financial_Banking_sec.json",
+        "sha256": "bb4c3bfa03d2a742503a0d112bdfb171e5f4af09f1e86245310d0b34359f15cb"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2015-03-10",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:00.824285+00:00",
+      "fetched_at": "2026-11-11T00:23:15.668457+00:00",
+      "feature_available_at": "2026-11-11T00:23:23.515029+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T07:31:07.052218+00:00",
+    "feature_available_at": "2026-11-19T07:31:07.063924+00:00",
+    "commit_verified_at": "2026-11-12T13:52:56.333221+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "The document is signed by Karen E.",
+        "rationale": "The document is filed by the Royal Bank of Canada, which is a specific company, indicating its internal reporting obligations.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The document is signed by Karen E."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000275/0000950123-15-003889-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "997f88ea517d01d9ec86fe1b96e48f208d926b603d0fac151d838c19e04e4ea3",
+    "content_hash": "9e9909265fadddadf61a7f907f9c5be04f6e078bee9c2a5a48ae952b0764f67a",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T07:31:07.053263+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/c52ef483d82e9ed6e5c11749.json",
+      "sha256": "cab9c604a337483c37ceabe6516dc5438b35a9f7f2d3a0267ddb3b2defc1e022",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 19.82799999997951
+}

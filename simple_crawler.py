@@ -30,7 +30,7 @@ from collection_progress import CollectionProgress
 from collection_scheduling import fair_pending,bucket,retry_unchanged,set_retry_guard,retry_condition
 from throughput_policy import ArticleWorkBudget,article_budget,work_order,prioritized_work_order
 from analysis_metadata import public_analysis
-from interface_schema import DataInterfaceConfig,MarketInformationConfig,RawContentConfig
+from interface_schema import DataInterfaceConfig,MarketInformationConfig,RawContentConfig,Phase2EnrichmentConfig
 from crawler_control import RunControl,PauseRequested,AlreadyPaused
 
 # 失败候选停试上限：确定性失败快速停止自动重试，瞬时失败保留更多机会。
@@ -211,6 +211,7 @@ class Config(Strict):
     ollama: Model = Field(default_factory=Model)
     fetch: Fetch = Field(default_factory=Fetch)
     output_dir: str = "data"
+    phase2_enrichment: Phase2EnrichmentConfig = Field(default_factory=Phase2EnrichmentConfig)
 
     @model_validator(mode="after")
     def valid(self):
@@ -311,6 +312,9 @@ def control_config_digest(cfg):
     for key,default in {'service_auto_recover':True,'service_recovery_interval_seconds':30,
                         'service_recovery_max_attempts':60}.items():
         if value['ollama'].get(key)==default:value['ollama'].pop(key,None)
+    # Phase 2 collectors are standalone & config-reversible; strip when disabled so Phase 1 pause descriptors stay identical.
+    if not value.get('phase2_enrichment',{}).get('enabled',False):
+        value.pop('phase2_enrichment',None)
     return digest(value)
 
 
@@ -326,7 +330,7 @@ class Crawler:
         from structured_export import ProjectionScheduler
         self.projection=ProjectionScheduler(root,cfg.output_dir,cfg.data_interface)
         from raw_cleanup import cleanup_transients
-        cleanup=cleanup_transients(root,cfg.raw_content.pending_cache_ttl_hours)
+        cleanup=cleanup_transients(root,cfg.raw_content.pending_cache_ttl_hours,state=self.state)
         if cleanup['deleted'] or cleanup['failed']:log('原文缓存',f"TTL/提交清理{cleanup['deleted']}条 | 失败{cleanup['failed']}条 | 不重写历史正式JSON")
         self.scope = collection_scope_digest(cfg)
         self._publication_days={}
@@ -771,7 +775,6 @@ class Crawler:
                 candidate["page_path"] = str(page_path.relative_to(self.root))
                 page=dict(page,collection_context={'mode':self.cfg.collection.mode,'date_range':[start,end],
                     'judgment_basis':'information_at_source_publication_not_today'})
-                self.persist()
                 resolved_id=source_id(canonical(page['url']))
                 if (not force and not reprocess and not candidate.get('reprocess') and resolved_id in self.dataset.rows
                         and verified_record(self.root,self.dataset.rows[resolved_id][1])):
@@ -803,6 +806,9 @@ class Crawler:
                         self.state['records'][identity]={'status':'rejected' if rejected else 'pending',
                             'reason':prepared_article['reason'],'scope':self.scope,'at':now()}
                         if rejected:self.state['pending'].pop(identity,None);report['skipped']+=1
+                        elif prepared_article['reason_code']=='publication_unconfirmed':
+                            try:set_retry_guard(self.root,candidate,self.cfg,self.model,'publication_unconfirmed',prepared_article['reason'])
+                            except (OSError,ValueError):pass
                         outcome(identity,'rejected' if rejected else 'deferred',prepared_article['reason_code'])
                         log('前置检查',('跳过本轮' if rejected else '保留待复核')+' | '+prepared_article['reason']+' | 正文提炼0次')
                         self.persist();continue
@@ -966,7 +972,7 @@ class Crawler:
         if report['source_paused_ids']:
             log('来源暂缓',f"保留{len(report['source_paused_ids'])}条，其中首次访问确认{report['source_policy_probes']}条，其余不占文档/Qwen额度；均不累计文章失败 | {report['source_paused_hosts']}")
         from raw_cleanup import cleanup_transients
-        cleanup_transients(self.root,self.cfg.raw_content.pending_cache_ttl_hours,due_only=True)
+        cleanup_transients(self.root,self.cfg.raw_content.pending_cache_ttl_hours,due_only=True,state=self.state)
         self.projection.mark(report['saved']+self.dataset.recovery_count)
         projection=self.projection.flush(force=batch_number is None)
         report['structured_export']=projection
@@ -1280,6 +1286,13 @@ def main(argv=None):
     parser.add_argument("--reprocess-saved", action="store_true")
     parser.add_argument("--force", action="store_true")
     parser.add_argument('--continue-paused',action='store_true',help='恢复已暂停任务的原运行方式（包含未完成的搜索），由resume_crawler.py使用')
+    parser.add_argument('--phase2-fred',action='store_true',help='按config.yaml运行二期FRED日度数值宏观冲击采集（只读正式库，配置可回退）')
+    parser.add_argument('--phase2-fomc-diff',action='store_true',help='按config.yaml运行二期FOMC相邻声明鹰鸽差分构建（只读正式库，配置可回退）')
+    parser.add_argument('--phase2-supply-chain',action='store_true',help='按config.yaml运行二期SEC 10-K主要客户供应链有向边采集（只读正式库，配置可回退）')
+    parser.add_argument('--phase2-adapt-4k',action='store_true',help='按config.yaml运行二期4000+既有新闻纯确定性I/M通道适配（0 LLM，不碰company通道与原始JSON）')
+    parser.add_argument('--phase2-all',action='store_true',help='按config.yaml顺序运行全部已启用的二期采集与适配任务')
+    parser.add_argument('--phase2-dataset',choices=['NASDAQ','SP500','NYSE'],default=None,help='仅与--phase2-supply-chain/--phase2-all连用：限定单个市场')
+    parser.add_argument('--phase2-limit',type=int,default=None,help='仅与--phase2-supply-chain/--phase2-all连用：限制CIK数量用于小样本探针')
     args = parser.parse_args(argv)
     try:
         cfg = load_config(args.config)
@@ -1288,6 +1301,22 @@ def main(argv=None):
             return 0
         if args.preview_history:
             return print_history_preview(cfg)
+        if args.phase2_fred or args.phase2_fomc_diff or args.phase2_supply_chain or args.phase2_adapt_4k or args.phase2_all:
+            res={}
+            if args.phase2_fred or args.phase2_all:
+                from collect_fred_macro import run_fred_from_config
+                res['fred_macro_shocks']=run_fred_from_config(cfg,ROOT)
+            if args.phase2_fomc_diff or args.phase2_all:
+                from collect_fred_macro import run_fomc_diff_from_config
+                res['fomc_policy_diff']=run_fomc_diff_from_config(cfg,ROOT)
+            if args.phase2_supply_chain or args.phase2_all:
+                from edgar_10k_supply_chain import run_from_config
+                res['edgar_10k_supply_chain']=run_from_config(cfg,ROOT,dataset=args.phase2_dataset,limit=args.phase2_limit)
+            if args.phase2_adapt_4k or args.phase2_all:
+                from adapt_4k_phase2_im import run_from_config as run_adapt_4k
+                res['legacy_4k_im_adapter']=run_adapt_4k(cfg,ROOT)
+            print(json.dumps(res,ensure_ascii=False,indent=2))
+            return 0
         with Lock(ROOT):
             if args.export_parquet:
                 from structured_export import export_or_defer

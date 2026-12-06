@@ -1,0 +1,409 @@
+{
+  "source_id": "61280a16ddd6f990d45264c3",
+  "status": "completed",
+  "source_record_hash": "d1e992a637d3bebb89b6eb052abb2eed460921ed124e156aa8ac0582a35cd557",
+  "source_trace": {
+    "requested_url": "https://www.cnbc.com/2012/06/01/Industries-Hit-Hardest-by-the-Recession.html",
+    "attempted_at": "2026-11-18T16:40:49.636628+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "27004e35ee51634ae728f25ede98eb1e75fc7baaaff016ed6686b00941e8eff5"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/61280a16ddd6f990d45264c3.json",
+    "sha256": "1daa1f53f83db0aed54a6db4f8d568848b91ac0c2884f4ce5c26209acf55c483",
+    "bundled_path": "legacy_audit/61280a16ddd6f990d45264c3.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "abf64f9193f817b9a3ca2555646d05300e84d275290a6d86a05154a8cd1f5039",
+      "llm_inferred_at": "2026-11-18T16:41:53.654724+00:00",
+      "model_duration_seconds": 18.9473773,
+      "prompt_tokens": 2197,
+      "completion_tokens": 1003,
+      "selection": [
+        {
+          "source_id": "61280a16ddd6f990d45264c3",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry",
+            "market"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The building material and supplies dealers industry was the hardest hit during the recession.",
+              "rationale": "The article explicitly states that the building material and supplies dealers industry experienced the most significant decline in sales during the 2009-2010 recession, indicating an industry-wide impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "market",
+              "quote": "Sageworks’ data indicates that tangential industries, such as lumber dealers, also experienced a decline in sales during both 2009 and 2010.",
+              "rationale": "The decline in sales across multiple industries during the recession is indicative of broader macroeconomic conditions affecting the US equity market.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "The building material and supplies dealers industry was the hardest hit during the recession.",
+              "rationale": "The decline in sales across multiple industries during the recession is indicative of broader macroeconomic conditions affecting the US equity market.",
+              "confidence": 0.85
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:5211",
+              "name": "RETAIL-LUMBER & OTHER BUILDING MATERIALS DEALERS",
+              "basis": "explicit",
+              "quote": "Lumber and Other Construction Materials Wholesalers saw a -3.07% sales drop, as construction projects slowed, reducing demand for building materials."
+            },
+            {
+              "industry_key": "TRSR:825f9ac1fd6c65d0",
+              "name": "RETAIL: Building Materials",
+              "basis": "explicit",
+              "quote": "Home Furnishings Stores also faced a -3.27% sales decline, as fewer home constructions led to decreased demand for home decor and goods."
+            },
+            {
+              "industry_key": "TRSR:5953c985dd2d6545",
+              "name": "Hotels/Resorts",
+              "basis": "explicit",
+              "quote": "During the 2009-2010 recession, the travel accommodation industry saw a -0.23% sales decline as consumers cut travel spending, leading to reduced hotel check-ins."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:5211",
+              "industry_scope_quote": "The reduction in construction projects led to contractors purchasing fewer supplies, which significantly impacted the industry.",
+              "industry_name_original": "RETAIL-LUMBER & OTHER BUILDING MATERIALS DEALERS",
+              "mechanism": "economic transmission",
+              "confidence": 0.9,
+              "quote": "The reduction in construction projects led to contractors purchasing fewer supplies, which significantly impacted the industry."
+            },
+            {
+              "industry_key": "TRSR:825f9ac1fd6c65d0",
+              "industry_scope_quote": "The reduction in construction projects led to contractors purchasing fewer supplies, which significantly impacted the industry.",
+              "industry_name_original": "RETAIL: Building Materials",
+              "mechanism": "economic transmission",
+              "confidence": 0.9,
+              "quote": "The reduction in construction projects led to contractors purchasing fewer supplies, which significantly impacted the industry."
+            },
+            {
+              "industry_key": "TRSR:5953c985dd2d6545",
+              "industry_scope_quote": "During the 2009-2010 recession, the travel accommodation industry saw a -0.23% sales decline as consumers cut travel spending, leading to reduced hotel check-ins.",
+              "industry_name_original": "Hotels/Resorts",
+              "mechanism": "economic transmission",
+              "confidence": 0.85,
+              "quote": "During the 2009-2010 recession, the travel accommodation industry saw a -0.23% sales decline as consumers cut travel spending, leading to reduced hotel check-ins."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "7c8f3749085a72afb495ceebb7a38b29a0ba8ef48f8dbc7c5acc5f44e98aba4a",
+      "llm_inferred_at": "2026-11-18T16:42:12.961813+00:00",
+      "model_duration_seconds": 19.2691272,
+      "prompt_tokens": 2241,
+      "completion_tokens": 1068,
+      "selection": [
+        {
+          "source_id": "61280a16ddd6f990d45264c3",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The building material and supplies dealers industry was the hardest hit during the recession.",
+              "rationale": "The article explicitly states that the building material and supplies dealers industry experienced the most significant decline in sales during the 2009-2010 recession, indicating an industry-wide impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The reduction in construction projects led to contractors purchasing fewer supplies, which significantly impacted the industry.",
+              "rationale": "This sentence directly links the decline in construction projects to a significant impact on the building materials and supplies industry, confirming an industry-wide effect.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Sageworks’ data indicates that tangential industries, such as lumber dealers, also experienced a decline in sales during both 2009 and 2010.",
+              "rationale": "This statement confirms that the lumber dealers industry, which is a tangential industry, also experienced a decline, indicating an industry-wide impact.",
+              "confidence": 0.9
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "The building material and supplies dealers industry was the hardest hit during the recession.",
+              "rationale": "The article discusses the impact of the 2009-2010 recession on various industries, including the building material and supplies dealers industry, which is a part of the broader US equity market.",
+              "confidence": 0.85
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:5211",
+              "name": "RETAIL-LUMBER & OTHER BUILDING MATERIALS DEALERS",
+              "basis": "explicit",
+              "quote": "Lumber and Other Construction Materials Wholesalers saw a -3.07% sales drop, as construction projects slowed, reducing demand for building materials."
+            },
+            {
+              "industry_key": "TRSR:825f9ac1fd6c65d0",
+              "name": "RETAIL: Building Materials",
+              "basis": "explicit",
+              "quote": "Home Furnishings Stores also faced a -3.27% sales decline, as fewer home constructions led to decreased demand for home decor and goods."
+            },
+            {
+              "industry_key": "TRSR:5953c985dd2d6545",
+              "name": "Hotels/Resorts",
+              "basis": "explicit",
+              "quote": "The office supplies, stationery, and gift stores sector also declined by -0.40% due to decreased business and consumer purchases."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:5211",
+              "industry_scope_quote": "The reduction in construction projects led to contractors purchasing fewer supplies, which significantly impacted the industry.",
+              "industry_name_original": "RETAIL-LUMBER & OTHER BUILDING MATERIALS DEALERS",
+              "mechanism": "economic transmission",
+              "confidence": 0.95,
+              "quote": "Lumber and Other Construction Materials Wholesalers saw a -3.07% sales drop, as construction projects slowed, reducing demand for building materials."
+            },
+            {
+              "industry_key": "TRSR:825f9ac1fd6c65d0",
+              "industry_scope_quote": "The reduction in construction projects led to contractors purchasing fewer supplies, which significantly impacted the industry.",
+              "industry_name_original": "RETAIL: Building Materials",
+              "mechanism": "economic transmission",
+              "confidence": 0.95,
+              "quote": "Home Furnishings Stores also faced a -3.27% sales decline, as fewer home constructions led to decreased demand for home decor and goods."
+            },
+            {
+              "industry_key": "TRSR:5953c985dd2d6545",
+              "industry_scope_quote": "The reduction in construction projects led to contractors purchasing fewer supplies, which significantly impacted the industry.",
+              "industry_name_original": "Hotels/Resorts",
+              "mechanism": "economic transmission",
+              "confidence": 0.9,
+              "quote": "The office supplies, stationery, and gift stores sector also declined by -0.40% due to decreased business and consumer purchases."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T16:42:12.994063+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "27004e35ee51634ae728f25ede98eb1e75fc7baaaff016ed6686b00941e8eff5",
+    "raw_sha256": null,
+    "date_quote": "article:published_time=2012-06-01T15:14:47+0000",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Travel Accommodation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Travel Accommodation"
+      },
+      {
+        "name": "Office Supplies, Stationery, and Gift Stores",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Office Supplies, Stationery, and Gift Stores"
+      },
+      {
+        "name": "Printing and Related Support Activities",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Printing and Related Support Activities"
+      },
+      {
+        "name": "Other Motor Vehicle Dealers",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Other Motor Vehicle Dealers"
+      },
+      {
+        "name": "Lumber and Other Construction Materials Wholesalers",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Lumber and Other Construction Materials Wholesalers"
+      },
+      {
+        "name": "Home Furnishings Stores",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Home Furnishings Stores"
+      },
+      {
+        "name": "Building Material and Supplies Dealers",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Building Material and Supplies Dealers"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:5211",
+        "name": "RETAIL-LUMBER & OTHER BUILDING MATERIALS DEALERS",
+        "basis": "inferred",
+        "quote": "Lumber and Other Construction Materials Wholesalers saw a -3.07% sales drop, as construction projects slowed, reducing demand for building materials.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "5211",
+        "industry_name_standard": "RETAIL-LUMBER & OTHER BUILDING MATERIALS DEALERS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Lumber and Other Construction Materials Wholesalers saw a -3.07% sales drop, as construction projects slowed, reducing demand for building materials."
+      }
+    ],
+    "impact_scope": [],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "61280a16ddd6f990d45264c3",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2012_06_01_economic-impact_Travel-Accommodation,-Office-Supplies,-P_cnbc.json",
+        "sha256": "967b366ca37039033ef6f5c2c1deb61af7abe3cbd439dc3816fca6c91ac1caaf",
+        "filename": "2012_06_01_economic-impact_Travel-Accommodation,-Office-Supplies,-P_cnbc.json"
+      }
+    ],
+    "original_record_hash": "f842471cdc6eb1917cdc0687fcc8db6612e8567bcd9d7a9f991f4a0494886459",
+    "input_hash": "e1de7edc129218312e9e3003aebf37024ba185015d1fdeadee403497897f601c",
+    "matching_audit_hash": "4efdc9f41ab41f360f37d16b2e9a030d7dfd57bd6ab49cc0e47f781e2dc75e0f",
+    "legacy_security_evidence": [
+      {
+        "name": "Travel Accommodation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Travel Accommodation"
+      },
+      {
+        "name": "Office Supplies, Stationery, and Gift Stores",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Office Supplies, Stationery, and Gift Stores"
+      },
+      {
+        "name": "Printing and Related Support Activities",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Printing and Related Support Activities"
+      },
+      {
+        "name": "Other Motor Vehicle Dealers",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Other Motor Vehicle Dealers"
+      },
+      {
+        "name": "Lumber and Other Construction Materials Wholesalers",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Lumber and Other Construction Materials Wholesalers"
+      },
+      {
+        "name": "Home Furnishings Stores",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Home Furnishings Stores"
+      },
+      {
+        "name": "Building Material and Supplies Dealers",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Building Material and Supplies Dealers"
+      }
+    ],
+    "record_hash": "d1e992a637d3bebb89b6eb052abb2eed460921ed124e156aa8ac0582a35cd557",
+    "outputs": [
+      {
+        "path": "US\\2012_06_01_economic-impact_Travel-Accommodation,-Office-Supplies,-P_cnbc.json",
+        "sha256": "0eb4574b67a791e6d9200ba4e2ff57f79818246d0e8bb22045883f3c7cdc0cf0"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2012-06-01",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:40:27.582352+00:00",
+      "fetched_at": "2026-11-10T21:40:03.226107+00:00",
+      "feature_available_at": "2026-11-11T09:09:30.471473+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T16:42:12.961813+00:00",
+    "feature_available_at": "2026-11-18T16:42:12.994063+00:00",
+    "commit_verified_at": "2026-11-12T13:52:40.767250+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_impact_unverified",
+      "industry_mention_unverified",
+      "industry_rejection_mechanism_label_only",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.cnbc.com/2012/06/01/Industries-Hit-Hardest-by-the-Recession.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "d1e992a637d3bebb89b6eb052abb2eed460921ed124e156aa8ac0582a35cd557",
+    "content_hash": "27004e35ee51634ae728f25ede98eb1e75fc7baaaff016ed6686b00941e8eff5",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T16:42:12.967462+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/61280a16ddd6f990d45264c3.json",
+      "sha256": "38ba435602da3b0ffe1e01c4b4c82652d1a246f022c21e4ad6d1169587eaa3ab",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 83.42199999999139
+}

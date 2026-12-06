@@ -76,6 +76,11 @@ def retry_condition(root,candidate,cfg,model,kind,previous=None):
     elif kind=='oversize':
         policy=[cfg.fetch.max_text_chars,source_parser_version(),
                 cfg.search.sec_edgar.include_exhibits,cfg.search.sec_edgar.max_exhibits_per_filing]
+    elif kind=='pdf':
+        policy=[cfg.fetch.allow_pdf,source_parser_version()]
+    elif kind=='publication':
+        policy=[source_parser_version(),getattr(model,'prompt_version',None),model_settings,
+                getattr(model,'model_digest',None) or previous.get('model_digest')]
     else:
         from market_relations import extraction_fingerprint
         policy=[getattr(model,'extraction_fingerprint',None) or extraction_fingerprint(),
@@ -87,7 +92,11 @@ def retry_condition(root,candidate,cfg,model,kind,previous=None):
 
 
 def set_retry_guard(root,candidate,cfg,model,reason_code,error):
-    kind='oversize' if 'max_text_chars' in str(error) else 'model' if reason_code=='model_error' else None
+    if 'max_text_chars' in str(error):kind='oversize'
+    elif reason_code=='pdf_error':kind='pdf'
+    elif reason_code=='publication_unconfirmed':kind='publication'
+    elif reason_code=='model_error':kind='model'
+    else:kind=None
     if kind is None:return
     guard=retry_condition(root,candidate,cfg,model,kind)
     candidate['retry_guard']=dict(guard,at=now(),reason_code=reason_code)

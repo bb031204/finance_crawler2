@@ -1,0 +1,436 @@
+{
+  "source_id": "abd5d404eb095f09df4e774a",
+  "status": "completed",
+  "source_record_hash": "c6330b13c795663e588950f2f616243e5b6cbce647f587d8f7f5ae67ca56049c",
+  "source_trace": {
+    "requested_url": "https://www.cnbc.com/2018/03/01/cramer-retail-reits-stocks-are-still-very-risky-to-own.html",
+    "attempted_at": "2026-11-19T06:15:43.110705+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "46d40564f79d23d8c703a92cfb5ad1b10596a62bb131e242c0c84cb5e74b1c52"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/abd5d404eb095f09df4e774a.json",
+    "sha256": "5f4d3e6edf74668f69ae94d02646e1452c6819f4d17c6effeffa696662bec7ac",
+    "bundled_path": "legacy_audit/abd5d404eb095f09df4e774a.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "efbd486ca01d4b3326baaff26d14efcfdbcc92fefd23bd238a3dad8d338bc61b",
+      "llm_inferred_at": "2026-11-19T06:16:03.861561+00:00",
+      "model_duration_seconds": 18.5200836,
+      "prompt_tokens": 2245,
+      "completion_tokens": 986,
+      "selection": [
+        {
+          "source_id": "abd5d404eb095f09df4e774a",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Cramer pointed out that rising interest rates could threaten REITs, as they are often seen as bond market equivalents.",
+              "rationale": "The article discusses the impact of rising interest rates on the real estate investment trusts (REITs) industry, indicating a sector-wide risk.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Cramer also noted that the retail industry is facing challenges from the rise of online shopping, with Credit Suisse predicting that 20-25% of U.S.",
+              "rationale": "The article highlights the challenges faced by the retail industry due to online shopping, which is an industry-wide issue.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "market",
+              "quote": "Cramer concluded that as interest rates rise again, these stocks are likely to decline.",
+              "rationale": "The article discusses the potential impact of rising interest rates on the broader market, particularly affecting REITs and the real estate sector.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "He emphasized that long-term interest rates must rise due to a booming economy and the Federal Reserve's tightening cycle, which could further hurt REITs, especially those focused on malls.",
+              "rationale": "The article references the Federal Reserve's tightening cycle and its impact on interest rates, which are macroeconomic factors affecting the U.S. equity market.",
+              "confidence": 0.8
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6798",
+              "name": "REAL ESTATE INVESTMENT TRUSTS",
+              "basis": "explicit",
+              "quote": "Jim Cramer, host of 'Mad Money,' warned investors about the risks of owning retail real estate investment trusts (REITs) due to the decline of brick-and-mortar retail."
+            },
+            {
+              "industry_key": "TRSR:0784e9faad7180ba",
+              "name": "Real Estate Investment Trusts",
+              "basis": "explicit",
+              "quote": "He highlighted that while retail REITs performed well on a day when the stock market was down, this rally should not be mistaken for a sustainable recovery."
+            },
+            {
+              "industry_key": "TRSR:5226954feafeae18",
+              "name": "Real Estate",
+              "basis": "explicit",
+              "quote": "Cramer also noted that the retail industry is facing challenges from the rise of online shopping, with Credit Suisse predicting that 20-25% of U.S."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:6798",
+              "industry_scope_quote": "Cramer also noted that the retail industry is facing challenges from the rise of online shopping, with Credit Suisse predicting that 20-25% of U.S.",
+              "industry_name_original": "Real Estate Investment Trusts",
+              "mechanism": "economic transmission",
+              "confidence": 0.85,
+              "quote": "Cramer also noted that the retail industry is facing challenges from the rise of online shopping, with Credit Suisse predicting that 20-25% of U.S."
+            },
+            {
+              "industry_key": "TRSR:5226954feafeae18",
+              "industry_scope_quote": "Cramer also noted that the retail industry is facing challenges from the rise of online shopping, with Credit Suisse predicting that 20-25% of U.S.",
+              "industry_name_original": "Real Estate",
+              "mechanism": "economic transmission",
+              "confidence": 0.85,
+              "quote": "Cramer also noted that the retail industry is facing challenges from the rise of online shopping, with Credit Suisse predicting that 20-25% of U.S."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "127d9a3b5feae53b7327b8d68557f3f7108dfd81cf75f9c0cb2dafe0336fd042",
+      "llm_inferred_at": "2026-11-19T06:16:23.857682+00:00",
+      "model_duration_seconds": 19.9873408,
+      "prompt_tokens": 2289,
+      "completion_tokens": 1115,
+      "selection": [
+        {
+          "source_id": "abd5d404eb095f09df4e774a",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Cramer pointed out that rising interest rates could threaten REITs, as they are often seen as bond market equivalents.",
+              "rationale": "The article discusses the impact of rising interest rates on the real estate investment trusts (REITs) industry, indicating a sector-wide effect.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Cramer also noted that the retail industry is facing challenges from the rise of online shopping, with Credit Suisse predicting that 20-25% of U.S.",
+              "rationale": "The article highlights the challenges faced by the retail industry due to online shopping, which is an industry-wide impact.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "industry",
+              "quote": "Cramer concluded that the retail REIT sector is over-stored and not a good business to be in, even though rising yields might make these stocks more attractive in the future.",
+              "rationale": "The article discusses the over-stored nature of the retail REIT sector, indicating an industry-wide impact.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "He emphasized that long-term interest rates must rise due to a booming economy and the Federal Reserve's tightening cycle, which could further hurt REITs, especially those focused on malls.",
+              "rationale": "The article discusses the impact of Federal Reserve policy on the U.S. equity market, particularly on REITs.",
+              "confidence": 0.9
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6798",
+              "name": "REAL ESTATE INVESTMENT TRUSTS",
+              "basis": "explicit",
+              "quote": "Jim Cramer, host of 'Mad Money,' warned investors about the risks of owning retail real estate investment trusts (REITs) due to the decline of brick-and-mortar retail."
+            },
+            {
+              "industry_key": "SEC-SIC:6500",
+              "name": "REAL ESTATE",
+              "basis": "explicit",
+              "quote": "Cramer pointed out that rising interest rates could threaten REITs, as they are often seen as bond market equivalents."
+            },
+            {
+              "industry_key": "SEC-SIC:5940",
+              "name": "RETAIL-MISCELLANEOUS SHOPPING GOODS STORES",
+              "basis": "explicit",
+              "quote": "Cramer also noted that the retail industry is facing challenges from the rise of online shopping, with Credit Suisse predicting that 20-25% of U.S."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:6798",
+              "industry_scope_quote": "Cramer also noted that the retail industry is facing challenges from the rise of online shopping, with Credit Suisse predicting that 20-25% of U.S.",
+              "industry_name_original": "REAL ESTATE INVESTMENT TRUSTS",
+              "mechanism": "economic transmission",
+              "confidence": 0.85,
+              "quote": "Cramer also noted that the retail industry is facing challenges from the rise of online shopping, with Credit Suisse predicting that 20-25% of U.S."
+            },
+            {
+              "industry_key": "SEC-SIC:6500",
+              "industry_scope_quote": "Cramer also noted that the retail industry is facing challenges from the rise of online shopping, with Credit Suisse predicting that 20-25% of U.S.",
+              "industry_name_original": "REAL ESTATE",
+              "mechanism": "economic transmission",
+              "confidence": 0.85,
+              "quote": "Cramer also noted that the retail industry is facing challenges from the rise of online shopping, with Credit Suisse predicting that 20-25% of U.S."
+            },
+            {
+              "industry_key": "SEC-SIC:5940",
+              "industry_scope_quote": "Cramer also noted that the retail industry is facing challenges from the rise of online shopping, with Credit Suisse predicting that 20-25% of U.S.",
+              "industry_name_original": "RETAIL-MISCELLANEOUS SHOPPING GOODS STORES",
+              "mechanism": "economic transmission",
+              "confidence": 0.85,
+              "quote": "Cramer also noted that the retail industry is facing challenges from the rise of online shopping, with Credit Suisse predicting that 20-25% of U.S."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T06:16:23.881454+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "46d40564f79d23d8c703a92cfb5ad1b10596a62bb131e242c0c84cb5e74b1c52",
+    "raw_sha256": null,
+    "date_quote": "article:published_time=2018-03-01T23:25:58+0000",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": null,
+    "useful": true,
+    "reason": "Analyzes risks of retail REITs amid retail decline and rising rates.",
+    "securities": [
+      {
+        "name": "Federal Realty",
+        "ticker": null,
+        "exchange": null,
+        "quote": "companies like Federal Realty"
+      },
+      {
+        "name": "Credit Suisse",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Credit Suisse predicting"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:6798",
+        "name": "REAL ESTATE INVESTMENT TRUSTS",
+        "basis": "explicit",
+        "quote": "Jim Cramer, host of 'Mad Money,' warned investors about the risks of owning retail real estate investment trusts (REITs) due to the decline of brick-and-mortar retail.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6798",
+        "industry_name_standard": "REAL ESTATE INVESTMENT TRUSTS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Jim Cramer, host of 'Mad Money,' warned investors about the risks of owning retail real estate investment trusts (REITs) due to the decline of brick-and-mortar retail."
+      },
+      {
+        "industry_key": "SEC-SIC:5940",
+        "name": "RETAIL-MISCELLANEOUS SHOPPING GOODS STORES",
+        "basis": "inferred",
+        "quote": "Cramer also noted that the retail industry is facing challenges from the rise of online shopping, with Credit Suisse predicting that 20-25% of U.S.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "5940",
+        "industry_name_standard": "RETAIL-MISCELLANEOUS SHOPPING GOODS STORES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Cramer also noted that the retail industry is facing challenges from the rise of online shopping, with Credit Suisse predicting that 20-25% of U.S."
+      }
+    ],
+    "impact_scope": [],
+    "company_scope_basis": "literal_corporate_entity_mention",
+    "entity_types": {
+      "Federal Realty": "company",
+      "Credit Suisse": "organization"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "abd5d404eb095f09df4e774a",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2018_03_01_Finance_Real-Estate_cnbc.json",
+        "sha256": "009b2bbb708300f31de68b051844baf0bfef03fe9096d9d1f6a0eca64491c58b",
+        "filename": "2018_03_01_Finance_Real-Estate_cnbc.json"
+      }
+    ],
+    "original_record_hash": "b590a10458342cc0a23422fc8a41bab0ba6b35581879530e08f598ff427d70da",
+    "input_hash": "b3128f5a325c6b73b02e63459992a031ca350e8c8a351f5af214f516dcc236e4",
+    "matching_audit_hash": "4052824032e5c658d50cc664dba88a5dba9b068b4d05d1f117d8444064d43012",
+    "legacy_security_evidence": [],
+    "record_hash": "c6330b13c795663e588950f2f616243e5b6cbce647f587d8f7f5ae67ca56049c",
+    "outputs": [
+      {
+        "path": "US\\2018_03_01_Finance_Real-Estate_cnbc.json",
+        "sha256": "f578383d256f63a55a4db9c2d26b8d184e00053b251e834f12366897aad50236"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2018-03-01",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T10:00:43.789064+00:00",
+      "fetched_at": "2026-11-10T12:53:15.337573+00:00",
+      "feature_available_at": "2026-11-10T17:53:19.980862+00:00",
+      "availability_basis": "migration"
+    },
+    "llm_inferred_at": "2026-11-19T06:16:23.857682+00:00",
+    "feature_available_at": "2026-11-19T06:16:23.881454+00:00",
+    "commit_verified_at": "2026-11-12T15:16:42.919808+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "refinement": {
+      "status": "completed",
+      "at": "2026-11-12T15:16:42.945043+00:00",
+      "code_version": "8cfb36cfeff19aabd7ac4f95f6043dd099faa42b07aff6d093c69c07630ec9b7",
+      "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+      "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+      "model": "qwen3:8b",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "llm_inferred_at": "2026-11-12T15:08:40.138854+00:00",
+      "prior_analysis": {
+        "useful": true,
+        "reason": "Analyzes risks of retail REITs amid retail decline and rising rates.",
+        "securities": [
+          {
+            "name": "Federal Realty",
+            "ticker": null,
+            "exchange": null,
+            "quote": "companies like Federal Realty"
+          },
+          {
+            "name": "Credit Suisse",
+            "ticker": null,
+            "exchange": null,
+            "quote": "Credit Suisse predicting"
+          }
+        ],
+        "industries": [
+          {
+            "name": "Retail",
+            "basis": "explicit",
+            "quote": "retail industry"
+          },
+          {
+            "name": "Real Estate Investment Trusts (REITs)",
+            "basis": "explicit",
+            "quote": "retail real estate investment trusts (REITs)"
+          },
+          {
+            "name": "Malls",
+            "basis": "inferred",
+            "quote": "malls"
+          }
+        ],
+        "impact_scope": [
+          "company",
+          "industry",
+          "market"
+        ],
+        "company_scope_basis": "literal_corporate_entity_mention",
+        "entity_types": {
+          "Federal Realty": "company",
+          "Credit Suisse": "organization"
+        },
+        "method": "local_qwen_legacy_summary"
+      },
+      "prior_feature_available_at": "2026-11-12T15:08:40.163040+00:00",
+      "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+      "chunks": 1,
+      "prior_refinement": {
+        "status": "completed",
+        "at": "2026-11-12T15:08:40.172591+00:00",
+        "code_version": "2654bf09be7d3f02aac3cfd2f2014a1551d6a59fc6c085afa85f00dd9315e7b4",
+        "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+        "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+        "model": "qwen3:8b",
+        "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "llm_inferred_at": "2026-11-12T15:08:40.154576+00:00",
+        "prior_analysis": {
+          "useful": true,
+          "reason": "The text discusses risks and performance of retail REITs, including challenges from online shopping, rising interest rates, potential mall closures, and the uns",
+          "securities": [],
+          "industries": [],
+          "impact_scope": [],
+          "entity_types": {},
+          "method": "local_qwen_legacy_summary"
+        },
+        "prior_feature_available_at": "2026-11-12T14:43:12.163601+00:00",
+        "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+        "chunks": 1
+      }
+    },
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_impact_unverified",
+      "industry_mention_unverified",
+      "industry_rejection_mechanism_label_only",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.cnbc.com/2018/03/01/cramer-retail-reits-stocks-are-still-very-risky-to-own.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "c6330b13c795663e588950f2f616243e5b6cbce647f587d8f7f5ae67ca56049c",
+    "content_hash": "46d40564f79d23d8c703a92cfb5ad1b10596a62bb131e242c0c84cb5e74b1c52",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T06:16:23.860545+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/abd5d404eb095f09df4e774a.json",
+      "sha256": "0b3267bb9c9dc201a8856b8dad65d60ab10796356d297cecfaf71aa27aecc42a",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 40.78200000000652
+}

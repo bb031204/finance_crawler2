@@ -1,0 +1,275 @@
+{
+  "source_id": "8d855f08d8d966826f444f4a",
+  "status": "completed",
+  "source_record_hash": "2668d339898da1f74367a6de18a3b507153c20134178d6df6058581912384fb1",
+  "source_trace": {
+    "requested_url": "https://www.cnbc.com/2022/03/01/kohls-kss-reports-q4-2021-earnings-.html",
+    "attempted_at": "2026-11-18T22:54:57.778113+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "3498a52a2998c413fe0df8394d11341fb1286bd6cc41023127dbe8161c2bb568"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/8d855f08d8d966826f444f4a.json",
+    "sha256": "449319ef89354d6e6eec2819a00a45e98d8f70bef556f69893185f99131e266b",
+    "bundled_path": "legacy_audit/8d855f08d8d966826f444f4a.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "a7d566278a5bd114265264b28cbcab2872767ea30c6fe05032d8893de0185028",
+      "llm_inferred_at": "2026-11-18T22:55:53.020303+00:00",
+      "model_duration_seconds": 10.1973061,
+      "prompt_tokens": 2010,
+      "completion_tokens": 501,
+      "selection": [
+        {
+          "source_id": "8d855f08d8d966826f444f4a",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Sephora shop-in-shops showed mid-single-digit sales growth compared to the rest of its chain.",
+              "rationale": "The expansion of Sephora shop-in-shops within Kohl's stores indicates a strategic move within the retail sector, specifically in the department/specialty retail stores industry, which is a key growth driver for the company.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Kohl's (KSS) reported Q4 2021 earnings, with sales below analysts' estimates.",
+              "rationale": "The article directly mentions Kohl's earnings and financial performance, which is a company-specific event.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:5311",
+              "name": "RETAIL-DEPARTMENT STORES",
+              "basis": "explicit",
+              "quote": "Kohl's (KSS) reported Q4 2021 earnings, with sales below analysts' estimates."
+            },
+            {
+              "industry_key": "TRSR:1d7239a1d1bfea11",
+              "name": "Department/Specialty Retail Stores",
+              "basis": "explicit",
+              "quote": "Sephora shop-in-shops showed mid-single-digit sales growth compared to the rest of its chain."
+            },
+            {
+              "industry_key": "TRSR:d4906bc839979866",
+              "name": "Food Chains",
+              "basis": "explicit",
+              "quote": "Kohl's also plans to double its annual dividend and buy back at least $1 billion of its stock."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "5b5b78942532d5579b35c88d9a374fb54c1dba2fc7a73fd2073440e3b33cda87",
+      "llm_inferred_at": "2026-11-18T22:56:01.877494+00:00",
+      "model_duration_seconds": 8.8512721,
+      "prompt_tokens": 2054,
+      "completion_tokens": 491,
+      "selection": [
+        {
+          "source_id": "8d855f08d8d966826f444f4a",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Kohl's (KSS) reported Q4 2021 earnings, with sales below analysts' estimates.",
+              "rationale": "The article discusses specific financial results and plans of Kohl's, a single company.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "Sephora shop-in-shops showed mid-single-digit sales growth compared to the rest of its chain.",
+              "rationale": "The article mentions the performance of Sephora within the retail sector, indicating an industry-wide impact.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:5311",
+              "name": "RETAIL-DEPARTMENT STORES",
+              "basis": "explicit",
+              "quote": "Kohl's (KSS) reported Q4 2021 earnings, with sales below analysts' estimates."
+            },
+            {
+              "industry_key": "TRSR:d4906bc839979866",
+              "name": "Food Chains",
+              "basis": "explicit",
+              "quote": "Net sales rose to $6.22 billion from $5.88 billion, but fell short of $6.54 billion estimates."
+            },
+            {
+              "industry_key": "TRSR:cc9b02c8c6d5702b",
+              "name": "Trucking Freight/Courier Services",
+              "basis": "explicit",
+              "quote": "Sephora will be a key growth driver in 2022, though margins may contract slightly due to higher freight costs and inflation."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T22:56:01.896180+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "3498a52a2998c413fe0df8394d11341fb1286bd6cc41023127dbe8161c2bb568",
+    "raw_sha256": null,
+    "date_quote": "article:published_time=2022-03-01T12:16:28+0000",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Kohl's",
+        "ticker": "KSS",
+        "exchange": null,
+        "quote": "Kohl's (KSS) reports Q4 2021 earnings"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:cc9b02c8c6d5702b",
+        "name": "Trucking Freight/Courier Services",
+        "basis": "inferred",
+        "quote": "Sephora will be a key growth driver in 2022, though margins may contract slightly due to higher freight costs and inflation.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "cc9b02c8c6d5702b",
+        "industry_name_standard": "Trucking Freight/Courier Services",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Sephora will be a key growth driver in 2022, though margins may contract slightly due to higher freight costs and inflation."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "8d855f08d8d966826f444f4a",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2022_03_01_12_16_Finance_Retail_cnbc.json",
+        "sha256": "c43409c208a7c24e922a04056bb4338654372e5d54bdbeef4f93198cc1dfdae5",
+        "filename": "2022_03_01_12_16_Finance_Retail_cnbc.json"
+      }
+    ],
+    "original_record_hash": "a0354c28787c595e6a440d137367a55d98b646bfef2908587aaa1afcff5c05c5",
+    "input_hash": "12ee3cdc4ee48c22c45fc8f22ff58db20a87a72c879702590ed583b7bd678090",
+    "matching_audit_hash": "7ecd34162707b3458814419f128cc7ee498331d10a8a63a3a6926a430442fae0",
+    "legacy_security_evidence": [
+      {
+        "name": "Kohl's",
+        "ticker": "KSS",
+        "exchange": null,
+        "quote": "Kohl's (KSS) reports Q4 2021 earnings"
+      }
+    ],
+    "record_hash": "2668d339898da1f74367a6de18a3b507153c20134178d6df6058581912384fb1",
+    "outputs": [
+      {
+        "path": "US\\2022_03_01_12_16_Finance_Retail_cnbc.json",
+        "sha256": "0e4acec8f03037da706dc0cb33d7fb31871bc282e2321287a6b5013cdba81208"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2022-03-01T12:16:28+00:00",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": "+00:00",
+    "original_time_information": {
+      "publication_precision": "second",
+      "first_seen_at": "2026-11-10T18:37:19.441771+00:00",
+      "fetched_at": "2026-11-10T20:21:48.160927+00:00",
+      "feature_available_at": "2026-11-11T06:57:08.772775+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T22:56:01.877494+00:00",
+    "feature_available_at": "2026-11-18T22:56:01.896180+00:00",
+    "commit_verified_at": "2026-11-12T13:53:39.999969+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Kohl's (KSS) reported Q4 2021 earnings, with sales below analysts' estimates.",
+        "rationale": "The article discusses specific financial results and plans of Kohl's, a single company.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Kohl's (KSS) reported Q4 2021 earnings, with sales below analysts' estimates."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.cnbc.com/2022/03/01/kohls-kss-reports-q4-2021-earnings-.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "2668d339898da1f74367a6de18a3b507153c20134178d6df6058581912384fb1",
+    "content_hash": "3498a52a2998c413fe0df8394d11341fb1286bd6cc41023127dbe8161c2bb568",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T22:56:01.877998+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/8d855f08d8d966826f444f4a.json",
+      "sha256": "b90ca5338703324cfccc0c3f7a587c73cd48e26d2705866c3d9908d2404d883c",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 64.14000000001397
+}

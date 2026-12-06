@@ -1,0 +1,245 @@
+{
+  "source_id": "9582239e8e28fcb0826d762a",
+  "status": "completed",
+  "source_record_hash": "34dca9cc5f539e979b93cc77714c92bae1fcf131a936e720c488500e01021c2c",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312512149905/d327268dex991.htm",
+    "attempted_at": "2026-11-19T00:07:05.524491+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "053f54a25f4ad2593653d41f38321d3d5851e674723849077b6bf4793ccd0b0f"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/9582239e8e28fcb0826d762a.json",
+    "sha256": "c77bde0600de1d1d055608b3fa01375e1dd1bcfca1da939439cc4cc823a4a7b2",
+    "bundled_path": "legacy_audit/9582239e8e28fcb0826d762a.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "3f617b9282cb6f0ae505de0f4d0ceb5f8c9ba9cb0bb5a2b0fa89796828364425",
+      "llm_inferred_at": "2026-11-19T00:08:01.182821+00:00",
+      "model_duration_seconds": 10.6201636,
+      "prompt_tokens": 2161,
+      "completion_tokens": 405,
+      "selection": [
+        {
+          "source_id": "9582239e8e28fcb0826d762a",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Phillips 66 has received approval for its common stock to be listed on the New York Stock Exchange under the symbol PSX.",
+              "rationale": "The spin-off of ConocoPhillips into Phillips 66 is an industry-specific event within the integrated oil companies sector, as it involves the restructuring of a major player in the oil and gas industry.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "ConocoPhillips [NYSE:COP] announced on April 4, 2012, that its board of directors had given final approval for the spin-off of its downstream businesses.",
+              "rationale": "The spin-off is a direct action by ConocoPhillips, a specific company, to restructure its operations into two separate entities.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:b116f51b6e6e3cfd",
+              "name": "Integrated oil Companies",
+              "basis": "explicit",
+              "quote": "ConocoPhillips [NYSE:COP] announced on April 4, 2012, that its board of directors had given final approval for the spin-off of its downstream businesses."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "9252a070ff2eb051ae0c5869128ba4a82a7000fc5d9294d59c53b08143214189",
+      "llm_inferred_at": "2026-11-19T00:08:08.151234+00:00",
+      "model_duration_seconds": 6.9629362,
+      "prompt_tokens": 2205,
+      "completion_tokens": 380,
+      "selection": [
+        {
+          "source_id": "9582239e8e28fcb0826d762a",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "ConocoPhillips [NYSE:COP] announced on April 4, 2012, that its board of directors had given final approval for the spin-off of its downstream businesses.",
+              "rationale": "The spin-off of downstream businesses is a company-specific event, not affecting the broader industry or market.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Phillips 66 has received approval for its common stock to be listed on the New York Stock Exchange under the symbol PSX.",
+              "rationale": "The spin-off and listing of Phillips 66, an integrated oil company, affects the broader integrated oil industry.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:b116f51b6e6e3cfd",
+              "name": "Integrated oil Companies",
+              "basis": "explicit",
+              "quote": "ConocoPhillips [NYSE:COP] announced on April 4, 2012, that its board of directors had given final approval for the spin-off of its downstream businesses."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T00:08:08.163871+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "053f54a25f4ad2593653d41f38321d3d5851e674723849077b6bf4793ccd0b0f",
+    "raw_sha256": null,
+    "date_quote": "HOUSTON, April 4, 2012ConocoPhillips [NYSE:COP] announced today that its board of directors has given final approval for the spin-off of its downstream businesses.",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": null,
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "ConocoPhillips",
+        "ticker": "COP",
+        "exchange": null,
+        "quote": "ConocoPhillips [NYSE:COP] announced today that its board of directors has given final approval for the spin-off of its downstream businesses."
+      },
+      {
+        "name": "Phillips 66",
+        "ticker": "PSX",
+        "exchange": null,
+        "quote": "Phillips 66 has received approval for the listing of its common stock on the New York Stock Exchange under the symbol PSX."
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "9582239e8e28fcb0826d762a",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2012_04_04_Corporate-Action_Energy_sec.json",
+        "sha256": "706276d45753dddc55aa4f5f0c5c5c2ef718e0e88051da99bc9ae037b4cd8856",
+        "filename": "2012_04_04_Corporate-Action_Energy_sec.json"
+      }
+    ],
+    "original_record_hash": "143a760899b78cd745f8b7b515f77313afd764a59c7f54e8b64da5f9a107bb4f",
+    "input_hash": "0d25af802cc519f5bc0cef35e96cba2f5fe640117cd394ad2dc43618d8db3936",
+    "matching_audit_hash": "2437ce5da50f4e601c4c64168718b614468e30a990478d816d2f05a2775c5d5f",
+    "legacy_security_evidence": [
+      {
+        "name": "ConocoPhillips",
+        "ticker": "COP",
+        "exchange": null,
+        "quote": "ConocoPhillips [NYSE:COP] announced today that its board of directors has given final approval for the spin-off of its downstream businesses."
+      },
+      {
+        "name": "Phillips 66",
+        "ticker": "PSX",
+        "exchange": null,
+        "quote": "Phillips 66 has received approval for the listing of its common stock on the New York Stock Exchange under the symbol PSX."
+      }
+    ],
+    "record_hash": "34dca9cc5f539e979b93cc77714c92bae1fcf131a936e720c488500e01021c2c",
+    "outputs": [
+      {
+        "path": "US\\2012_04_04_Corporate-Action_Energy_sec.json",
+        "sha256": "5d9af95ed2eaa2e53803895abf41f791f37970f65c3b0dc9b11dade5d62a4b0e"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2012-04-04",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T13:34:44.471087+00:00",
+      "fetched_at": "2026-11-10T14:32:43.207024+00:00",
+      "feature_available_at": "2026-11-10T17:53:12.487381+00:00",
+      "availability_basis": "migration"
+    },
+    "llm_inferred_at": "2026-11-19T00:08:08.151234+00:00",
+    "feature_available_at": "2026-11-19T00:08:08.163871+00:00",
+    "commit_verified_at": "2026-11-12T13:52:40.361742+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "ConocoPhillips [NYSE:COP] announced on April 4, 2012, that its board of directors had given final approval for the spin-off of its downstream businesses.",
+        "rationale": "The spin-off of downstream businesses is a company-specific event, not affecting the broader industry or market.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "ConocoPhillips [NYSE:COP] announced on April 4, 2012, that its board of directors had given final approval for the spin-off of its downstream businesses."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312512149905/d327268dex991.htm",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "34dca9cc5f539e979b93cc77714c92bae1fcf131a936e720c488500e01021c2c",
+    "content_hash": "053f54a25f4ad2593653d41f38321d3d5851e674723849077b6bf4793ccd0b0f",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T00:08:08.152019+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/9582239e8e28fcb0826d762a.json",
+      "sha256": "4148398986cdde3911008d110c28d4b48e9e26a63070578ac659cb489715cb40",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 62.65600000001723
+}

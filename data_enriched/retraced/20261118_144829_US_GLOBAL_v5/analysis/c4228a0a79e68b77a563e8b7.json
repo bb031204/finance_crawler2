@@ -1,0 +1,292 @@
+{
+  "source_id": "c4228a0a79e68b77a563e8b7",
+  "status": "completed",
+  "source_record_hash": "31b65edaa7f5ec234a213b4b75c1db26289f36a8ab717f9228033cd648d9b1c7",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000955/0001477932-15-001251-index.html",
+    "attempted_at": "2026-11-19T07:27:14.744936+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "b48ba44cba383e2ba9cf075b1481bbdb0b99a7912a7d75dd6dff25fa70b7c5c7"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/c4228a0a79e68b77a563e8b7.json",
+    "sha256": "10edacf5b7c065aeac7efd415dc4ca7f6c500df236837859d5d822f37b9f31e5",
+    "bundled_path": "legacy_audit/c4228a0a79e68b77a563e8b7.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "5bff7c380e18caa4441683138212be58b8338e5819bad086368a81a681c0781c",
+      "llm_inferred_at": "2026-11-19T07:27:27.105691+00:00",
+      "model_duration_seconds": 10.2707465,
+      "prompt_tokens": 2086,
+      "completion_tokens": 530,
+      "selection": [
+        {
+          "source_id": "c4228a0a79e68b77a563e8b7",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The building will be capable of producing up to 27 million cans per year, representing the initial phase of a factory capable of producing 50 million cans per year.",
+              "rationale": "The article discusses the production of cans, which directly relates to the 'METAL CANS' industry.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "SouthCorp Capital, Inc. filed for permits to begin construction on the initial buildings for its factory in Indiana. The building will be capable of producing up to 27 million cans",
+              "rationale": "The article specifically mentions SouthCorp Capital, Inc. and its activities, indicating a company-specific impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:3411",
+              "name": "METAL CANS",
+              "basis": "explicit",
+              "quote": "The building will be capable of producing up to 27 million cans per year, representing the initial phase of a factory capable of producing 50 million cans per year."
+            },
+            {
+              "industry_key": "TRSR:602300b7756e59c2",
+              "name": "Packaged Foods",
+              "basis": "explicit",
+              "quote": "The company has begun discussions with Nate’s Food Co."
+            },
+            {
+              "industry_key": "TRSR:6eb1c8f1ea586d37",
+              "name": "Engineering & Construction",
+              "basis": "explicit",
+              "quote": "SouthCorp Capital, Inc. filed for permits to begin construction on the initial buildings for its factory in Indiana. The building will be capable of producing up to 27 million cans"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "8a2ef07dfe893997de5d1fe4f0704af38477689f8415c9c3d16b61a6a7180a55",
+      "llm_inferred_at": "2026-11-19T07:27:37.153657+00:00",
+      "model_duration_seconds": 10.0418009,
+      "prompt_tokens": 2130,
+      "completion_tokens": 560,
+      "selection": [
+        {
+          "source_id": "c4228a0a79e68b77a563e8b7",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The building will be capable of producing up to 27 million cans per year, representing the initial phase of a factory capable of producing 50 million cans per year.",
+              "rationale": "The article discusses the production of cans, which aligns with the industry key 'METAL CANS' (SEC-SIC:3411). This indicates an industry-wide impact related to the production of metal cans.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "SouthCorp Capital, Inc. filed for permits to begin construction on the initial buildings for its factory in Indiana. The building will be capable of producing up to 27 million cans",
+              "rationale": "The article specifically mentions SouthCorp Capital, Inc. and its actions related to factory construction and production, indicating a company-specific impact.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:3411",
+              "name": "METAL CANS",
+              "basis": "explicit",
+              "quote": "The building will be capable of producing up to 27 million cans per year, representing the initial phase of a factory capable of producing 50 million cans per year."
+            },
+            {
+              "industry_key": "TRSR:6ec58c23670f495f",
+              "name": "Building operators",
+              "basis": "explicit",
+              "quote": "SouthCorp Capital currently owns industrial and commercial property in Indiana that will be used as the site for the factory and storage."
+            },
+            {
+              "industry_key": "TRSR:6eb1c8f1ea586d37",
+              "name": "Engineering & Construction",
+              "basis": "explicit",
+              "quote": "SouthCorp Capital, Inc. filed for permits to begin construction on the initial buildings for its factory in Indiana. The building will be capable of producing up to 27 million cans"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T07:27:37.164945+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "b48ba44cba383e2ba9cf075b1481bbdb0b99a7912a7d75dd6dff25fa70b7c5c7",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2015-02-18",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000955/000147793215001251/sthc_8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "SouthCorp Capital, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "SouthCorp Capital, Inc."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:3411",
+        "name": "METAL CANS",
+        "basis": "inferred",
+        "quote": "The building will be capable of producing up to 27 million cans per year, representing the initial phase of a factory capable of producing 50 million cans per year.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "3411",
+        "industry_name_standard": "METAL CANS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The building will be capable of producing up to 27 million cans per year, representing the initial phase of a factory capable of producing 50 million cans per year."
+      },
+      {
+        "industry_key": "TRSR:6eb1c8f1ea586d37",
+        "name": "Engineering & Construction",
+        "basis": "inferred",
+        "quote": "SouthCorp Capital, Inc. filed for permits to begin construction on the initial buildings for its factory in Indiana. The building will be capable of producing up to 27 million cans",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "6eb1c8f1ea586d37",
+        "industry_name_standard": "Engineering & Construction",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "SouthCorp Capital, Inc. filed for permits to begin construction on the initial buildings for its factory in Indiana. The building will be capable of producing up to 27 million cans"
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "c4228a0a79e68b77a563e8b7",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2015_02_18_Construction_Manufacturing_sec.json",
+        "sha256": "c1829920d425fa12fddd3e7892b51927e16f0e95823c2ed476aebd3e66e2dded",
+        "filename": "2015_02_18_Construction_Manufacturing_sec.json"
+      }
+    ],
+    "original_record_hash": "01b000e201e8fbe63af12fff1cdaf542cb6069f668709ac4b370716764e83772",
+    "input_hash": "a89d3bcc5ba05978ef9a28bf52f01aab0accebbb0a3043f8557c601f41c07e58",
+    "matching_audit_hash": "b7e6cfbe0e549833a01901a443f8cc026bf1f4be20a62516dc4a362d38660da7",
+    "legacy_security_evidence": [
+      {
+        "name": "SouthCorp Capital, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "SouthCorp Capital, Inc."
+      }
+    ],
+    "record_hash": "31b65edaa7f5ec234a213b4b75c1db26289f36a8ab717f9228033cd648d9b1c7",
+    "outputs": [
+      {
+        "path": "US\\2015_02_18_Construction_Manufacturing_sec.json",
+        "sha256": "2e2cdb262a799cb76016d420c976da2ccb0f118b7ee0014fb0f8ec7bbfcec7f4"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2015-02-18",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:00.825282+00:00",
+      "fetched_at": "2026-11-11T00:29:07.688036+00:00",
+      "feature_available_at": "2026-11-11T10:43:18.033605+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T07:27:37.153657+00:00",
+    "feature_available_at": "2026-11-19T07:27:37.164945+00:00",
+    "commit_verified_at": "2026-11-12T13:52:55.594770+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "SouthCorp Capital, Inc. filed for permits to begin construction on the initial buildings for its factory in Indiana. The building will be capable of producing up to 27 million cans",
+        "rationale": "The article specifically mentions SouthCorp Capital, Inc. and its actions related to factory construction and production, indicating a company-specific impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "SouthCorp Capital, Inc. filed for permits to begin construction on the initial buildings for its factory in Indiana. The building will be capable of producing up to 27 million cans"
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000955/0001477932-15-001251-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "31b65edaa7f5ec234a213b4b75c1db26289f36a8ab717f9228033cd648d9b1c7",
+    "content_hash": "b48ba44cba383e2ba9cf075b1481bbdb0b99a7912a7d75dd6dff25fa70b7c5c7",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T07:27:37.154812+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/c4228a0a79e68b77a563e8b7.json",
+      "sha256": "760e348db75f436e9d3155d1467997245b6968f941e989d2b304eb1e03e57fa0",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 22.43800000002375
+}

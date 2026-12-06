@@ -1,0 +1,332 @@
+{
+  "source_id": "f3185e89d706d93b4cc5fa0c",
+  "status": "completed",
+  "source_record_hash": "a8b5a3fa75872ed246e2b0560ae3408043151a1b5d8556044a06948c5a1cde27",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000683/0001307942-15-000002-index.html",
+    "attempted_at": "2026-11-19T09:31:55.849085+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "82483dcf8c10d93c5529c3a897aff79139e4b862e3d9f7f1f35642b7835a7262"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/f3185e89d706d93b4cc5fa0c.json",
+    "sha256": "d0aa91506e2104fb79a8c998701b74af1f0095ef3622b34daf44ec33fc7f01a2",
+    "bundled_path": "legacy_audit/f3185e89d706d93b4cc5fa0c.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "f33e213640e0c67ef4c3d81c34962704df74b7ead7e241cd446318c60a20f157",
+      "llm_inferred_at": "2026-11-19T09:32:08.159618+00:00",
+      "model_duration_seconds": 9.9450522,
+      "prompt_tokens": 2233,
+      "completion_tokens": 486,
+      "selection": [
+        {
+          "source_id": "f3185e89d706d93b4cc5fa0c",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The report discusses a financial amendment related to the Loan Agreement between Santander Bank, N.A.",
+              "rationale": "The amendment involves a financial agreement between a bank and a company, which is part of the financial services industry.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "The Company paid a $15,000 amendment fee to Santander in connection with the Seventh Amendment.",
+              "rationale": "The company (Blonder Tongue Laboratories, Inc.) directly engaged in the amendment and paid a fee, indicating a company-specific impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:0959e9bdd3051a41",
+              "name": "Banks",
+              "basis": "explicit",
+              "quote": "The report discusses a financial amendment related to the Loan Agreement between Santander Bank, N.A."
+            },
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "The report discusses a financial amendment related to the Loan Agreement between Santander Bank, N.A."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The report discusses a financial amendment related to the Loan Agreement between Santander Bank, N.A."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "b9d28d55130a65b1d7e9e8e04f0a95dc5fce7c27359160b1b0c7a741ecae9174",
+      "llm_inferred_at": "2026-11-19T09:32:17.522360+00:00",
+      "model_duration_seconds": 9.3536631,
+      "prompt_tokens": 2277,
+      "completion_tokens": 506,
+      "selection": [
+        {
+          "source_id": "f3185e89d706d93b4cc5fa0c",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On January 21, 2015, Blonder Tongue Laboratories, Inc. (the “Company”), R. L. Drake Holdings, LLC, a wholly-owned subsidiary of the Company (“RLD” and with the Company,",
+              "rationale": "The event is specific to the Company and its subsidiary, indicating a company-level impact.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The report discusses a financial amendment related to the Loan Agreement between Santander Bank, N.A.",
+              "rationale": "The amendment involves a financial institution (Santander Bank, N.A.) and a loan agreement, which is relevant to the financial services industry.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:0959e9bdd3051a41",
+              "name": "Banks",
+              "basis": "explicit",
+              "quote": "The report discusses a financial amendment related to the Loan Agreement between Santander Bank, N.A."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The report discusses a financial amendment related to the Loan Agreement between Santander Bank, N.A."
+            },
+            {
+              "industry_key": "SEC-SIC:6029",
+              "name": "COMMERCIAL BANKS, NEC",
+              "basis": "explicit",
+              "quote": "The report discusses a financial amendment related to the Loan Agreement between Santander Bank, N.A."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T09:32:17.536529+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "82483dcf8c10d93c5529c3a897aff79139e4b862e3d9f7f1f35642b7835a7262",
+    "raw_sha256": null,
+    "date_quote": "Date of Report (Date of earliest event reported): January 21, 2015",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000683/000130794215000002/blonder8k012115.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Blonder Tongue Laboratories, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Blonder Tongue Laboratories, Inc."
+      },
+      {
+        "name": "R. L. Drake Holdings, LLC",
+        "ticker": null,
+        "exchange": null,
+        "quote": "R. L. Drake Holdings, LLC"
+      },
+      {
+        "name": "Santander Bank, N.A.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Santander Bank, N.A."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:0959e9bdd3051a41",
+        "name": "Banks",
+        "basis": "inferred",
+        "quote": "The report discusses a financial amendment related to the Loan Agreement between Santander Bank, N.A.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "0959e9bdd3051a41",
+        "industry_name_standard": "Banks",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The report discusses a financial amendment related to the Loan Agreement between Santander Bank, N.A."
+      },
+      {
+        "industry_key": "TRSR:7d8172e8794ecf56",
+        "name": "Diversified Financial Services",
+        "basis": "inferred",
+        "quote": "The report discusses a financial amendment related to the Loan Agreement between Santander Bank, N.A.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "7d8172e8794ecf56",
+        "industry_name_standard": "Diversified Financial Services",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The report discusses a financial amendment related to the Loan Agreement between Santander Bank, N.A."
+      },
+      {
+        "industry_key": "SEC-SIC:6029",
+        "name": "COMMERCIAL BANKS, NEC",
+        "basis": "inferred",
+        "quote": "The report discusses a financial amendment related to the Loan Agreement between Santander Bank, N.A.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6029",
+        "industry_name_standard": "COMMERCIAL BANKS, NEC",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The report discusses a financial amendment related to the Loan Agreement between Santander Bank, N.A."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "f3185e89d706d93b4cc5fa0c",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2015_01_21_Financial-Amendment_Financial-Services_sec.json",
+        "sha256": "8374f2e50f5b1eaf180fafe72406a198235dc2ef162940082809ebc1ef344942",
+        "filename": "2015_01_21_Financial-Amendment_Financial-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "77becd6d95bba15bb182d368de7db96e349fa8ec21c8e0ab376bb337ed54487d",
+    "input_hash": "8f7b0625247fcc5aecab473093609ca2c2fcce5437d1e0979e7b696a158bec30",
+    "matching_audit_hash": "c0e985db5854435704de2afc51e4a64efb7e23e22a47a51b8ec550c9b8fc24d8",
+    "legacy_security_evidence": [
+      {
+        "name": "Blonder Tongue Laboratories, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Blonder Tongue Laboratories, Inc."
+      },
+      {
+        "name": "R. L. Drake Holdings, LLC",
+        "ticker": null,
+        "exchange": null,
+        "quote": "R. L. Drake Holdings, LLC"
+      },
+      {
+        "name": "Santander Bank, N.A.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Santander Bank, N.A."
+      }
+    ],
+    "record_hash": "a8b5a3fa75872ed246e2b0560ae3408043151a1b5d8556044a06948c5a1cde27",
+    "outputs": [
+      {
+        "path": "US\\2015_01_21_Financial-Amendment_Financial-Services_sec.json",
+        "sha256": "7690e5a385c3d4bd1b2bc71c6f961d032b16daa808fe2a14c94cdc9d8df9d402"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2015-01-21",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:00.825282+00:00",
+      "fetched_at": "2026-11-11T00:25:17.047906+00:00",
+      "feature_available_at": "2026-11-11T00:25:47.716746+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T09:32:17.522360+00:00",
+    "feature_available_at": "2026-11-19T09:32:17.536529+00:00",
+    "commit_verified_at": "2026-11-12T13:52:54.076132+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "On January 21, 2015, Blonder Tongue Laboratories, Inc. (the “Company”), R. L. Drake Holdings, LLC, a wholly-owned subsidiary of the Company (“RLD” and with the Company,",
+        "rationale": "The event is specific to the Company and its subsidiary, indicating a company-level impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On January 21, 2015, Blonder Tongue Laboratories, Inc. (the “Company”), R. L. Drake Holdings, LLC, a wholly-owned subsidiary of the Company (“RLD” and with the Company,"
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000683/0001307942-15-000002-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "a8b5a3fa75872ed246e2b0560ae3408043151a1b5d8556044a06948c5a1cde27",
+    "content_hash": "82483dcf8c10d93c5529c3a897aff79139e4b862e3d9f7f1f35642b7835a7262",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T09:32:17.524568+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/f3185e89d706d93b4cc5fa0c.json",
+      "sha256": "4f5726d423bb1dd236f9acd4508b98f42a0386ad528a25fbe171106295ab55f4",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 21.70300000003772
+}

@@ -25,7 +25,10 @@ import csv
 import json
 import re
 import sys
+import threading
+import time
 from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -234,29 +237,91 @@ def write_json(path, value):
 def read_jsonl(path):
     if not path.exists():
         return []
-    return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    # Iterate by '\n' rather than str.splitlines(), which splits on U+0085 (NEL) / U+2028 inside JSON strings.
+    with path.open(encoding="utf-8") as stream:
+        return [json.loads(line) for line in stream if line.strip()]
+
+
+class RateLimiter:
+    """Thread-safe global spacing so concurrent workers stay under SEC's 10 req/s limit."""
+    def __init__(self, interval):
+        self.interval = float(interval)
+        self._lock = threading.Lock()
+        self._next_at = 0.0
+
+    def acquire(self):
+        with self._lock:
+            now_mono = time.monotonic()
+            wait = max(0.0, self._next_at - now_mono)
+            self._next_at = max(now_mono, self._next_at) + self.interval
+        if wait > 0:
+            time.sleep(wait)
 
 
 class Edgar:
-    def __init__(self, interval):
+    RETRYABLE_STATUSES = {"network_error", "rate_limited"}
+
+    def __init__(self, interval, max_retries=3):
         from simple_crawler import load_config
-        from web_sources import Sources
         self.cfg = load_config()
-        self.sources = Sources(self.cfg, ROOT)
         if not 0.1 <= interval <= 5:
             raise ValueError("--interval must be 0.1..5 seconds (SEC allows at most 10 requests/second)")
-        self.sources.http.min_interval_seconds = interval
+        self.interval = interval
+        self.max_retries = max(1, int(max_retries))
+        self.limiter = RateLimiter(interval)
+        self._local = threading.local()
+        self._clients = []
+        self._clients_lock = threading.Lock()
+        self._req_lock = threading.Lock()
         self.cache = ROOT / ".runtime/edgar_8k/cache"
         self.cache.mkdir(parents=True, exist_ok=True)
         self.requests = 0
 
+    def _sources(self):
+        sources = getattr(self._local, "sources", None)
+        if sources is None:
+            from web_sources import Sources
+            sources = Sources(self.cfg, ROOT)
+            # Global RateLimiter enforces the cross-thread SEC spacing.
+            sources.http.min_interval_seconds = 0.0
+            self._local.sources = sources
+            with self._clients_lock:
+                self._clients.append(sources)
+        return sources
+
     def close(self):
-        self.sources.close()
+        with self._clients_lock:
+            clients, self._clients = self._clients, []
+        for sources in clients:
+            try:
+                sources.close()
+            except Exception:
+                pass
 
     def get(self, url):
-        self.requests += 1
-        raw, info = self.sources.sec_get(url)
-        return raw, info
+        import httpx
+        from finance_agent.safety import FetchError
+        sources = self._sources()
+        for attempt in range(self.max_retries):
+            self.limiter.acquire()
+            with self._req_lock:
+                self.requests += 1
+            try:
+                raw, info = sources.sec_get(url)
+                return raw, info
+            except FetchError as error:
+                if error.status not in self.RETRYABLE_STATUSES or attempt + 1 >= self.max_retries:
+                    raise
+                retry_after = 0.0
+                raw_after = str((error.info or {}).get("retry_after") or "").strip()
+                if raw_after.isdigit():
+                    retry_after = min(30.0, float(raw_after))
+                delay = min(30.0, max(retry_after, 1.5 * (2 ** attempt)))
+                time.sleep(delay)
+            except httpx.HTTPError:
+                if attempt + 1 >= self.max_retries:
+                    raise
+                time.sleep(min(30.0, 1.5 * (2 ** attempt)))
 
     def json_cached(self, url, name):
         path = self.cache / name
@@ -264,7 +329,9 @@ class Edgar:
             return json.loads(path.read_text(encoding="utf-8"))
         raw, _ = self.get(url)
         value = json.loads(raw)
-        path.write_text(json.dumps(value), encoding="utf-8")
+        tmp = path.with_name(f"{path.name}.{threading.get_ident()}.tmp")
+        tmp.write_text(json.dumps(value), encoding="utf-8")
+        tmp.replace(path)
         return value
 
     def submissions(self, cik):
@@ -373,11 +440,57 @@ def resolve(args):
     print(json.dumps({k: manifest[k] for k in ("pool_rows", "status", "reasons", "verified_unique_ciks")}, ensure_ascii=False))
 
 
-def collect(args):
+def _fetch_one_filing(edgar, cik, company_name, company_stocks, filing):
     from lxml import html as lh
     from sec_discovery import filing_identity
     from sec_documents import filing_documents, accession_document_url
     from record_files import source_id
+    crawler_url = filing_identity(cik, filing["accession"])  # crawler dedup identity
+    page_url = index_url(cik, filing["accession"])
+    raw, _ = edgar.get(page_url)
+    tree = lh.fromstring(raw)
+    def labeled(label):
+        values = tree.xpath("//*[contains(concat(' ',normalize-space(@class),' '),' infoHead ')]"
+                            "[normalize-space(.)=$label]/following-sibling::*[1]", label=label)
+        return " ".join(values[0].itertext()).strip() if values else ""
+    if labeled("Filing Date") != filing["filing_date"]:
+        raise ValueError("index filing date differs from submissions")
+    accepted = accepted_eastern(labeled("Accepted"))
+    sic = index_sic(tree)
+    main, exhibits = filing_documents(tree, filing["form"])
+    chosen, is_main = choose_document(main, exhibits, filing["items"])
+    url = accession_document_url(page_url, chosen.href, cik, filing["accession"])
+    if not url.lower().endswith((".htm", ".html", ".txt")):
+        raise ValueError("unsupported document type: " + url.rsplit(".", 1)[-1])
+    body, _ = edgar.get(url)
+    text = visible_text(body)
+    excerpt, excerpt_status = lead_excerpt(text, is_main)
+    if not is_main and excerpt and STATEMENT_LEAD.search(excerpt[:200]):
+        excerpt, excerpt_status = None, "exhibit_is_financial_statement"
+    if excerpt is None and not is_main:  # fall back to the main 8-K
+        chosen, is_main = main, True
+        url = accession_document_url(page_url, main.href, cik, filing["accession"])
+        body, _ = edgar.get(url)
+        text = visible_text(body)
+        excerpt, excerpt_status = lead_excerpt(text, True)
+    return {"schema": COLLECTOR_VERSION, "source_id": source_id(crawler_url), "url": crawler_url,
+            "index_page": page_url, "cik": cik,
+            "company": company_name, "stocks": company_stocks, "form": filing["form"],
+            "accession": filing["accession"], "filing_date": filing["filing_date"],
+            "accepted_at": accepted, "accepted_basis": "sec_index_accepted_us_eastern",
+            "submissions_acceptance_raw": filing["submissions_acceptance_raw"],
+            "acceptance_consistent": accepted_consistent(accepted, filing["submissions_acceptance_raw"]),
+            "items": filing["items"],
+            "index_sic": sic, "index_sic_basis": "filer SIC shown on this accession index page (dated observation)",
+            "document": {"url": url, "type": chosen.kind, "description": chosen.description,
+                         "main_8k": is_main, "raw_sha256": digest_bytes(body),
+                         "text_sha256": digest_bytes(text.encode("utf-8"))},
+            "lead_excerpt": excerpt, "excerpt_status": excerpt_status,
+            "excerpt_policy": f"first Item heading (main 8-K) or exhibit start; <= {EXCERPT_CHARS} chars",
+            "fetched_at": datetime.now(timezone.utc).isoformat()}
+
+
+def collect(args):
     out = output_dir(args.output)
     resolution = json.loads((out / "resolution_manifest.json").read_text(encoding="utf-8"))
     start, end = resolution["window"]
@@ -387,77 +500,74 @@ def collect(args):
             stocks[row["cik"]].append({k: row[k] for k in ("dataset", "array_index", "stock_uid", "ticker")})
     rows_path, errors_path = out / "filings_8k.jsonl", out / "errors.jsonl"
     done = {r["accession"] for r in read_jsonl(rows_path)}
+    permanent_404 = set()
+    if not getattr(args, "retry_errors", False):
+        permanent_404 = {e.get("accession") for e in read_jsonl(errors_path)
+                         if e.get("accession") and e.get("error") == "HTTP 404"} - done
+    workers = max(1, min(8, int(getattr(args, "workers", 4) or 1)))
     edgar = Edgar(args.interval)
-    written = failed = 0
+    written = failed = skipped_404 = 0
     try:
         ciks = sorted(stocks)[:args.limit_companies] if args.limit_companies else sorted(stocks)
-        for position, cik in enumerate(ciks, 1):
-            data = edgar.submissions(cik)
-            filings = submission_rows(data["filings"]["recent"], cik, start, end)
-            for item in data["filings"].get("files", []):
-                if (item.get("filingFrom") or "9999") <= end and (item.get("filingTo") or "0000") >= start:
-                    history = edgar.json_cached("https://data.sec.gov/submissions/" + item["name"], item["name"])
-                    filings += submission_rows(history, cik, start, end)
-            for filing in filings:
-                if filing["accession"] in done:
-                    continue
-                if args.limit_filings and written + failed >= args.limit_filings:
-                    break
+        pool = ThreadPoolExecutor(max_workers=workers) if workers > 1 else None
+        try:
+            for position, cik in enumerate(ciks, 1):
                 try:
-                    crawler_url = filing_identity(cik, filing["accession"])  # crawler dedup identity
-                    page_url = index_url(cik, filing["accession"])
-                    raw, _ = edgar.get(page_url)
-                    tree = lh.fromstring(raw)
-                    def labeled(label):
-                        values = tree.xpath("//*[contains(concat(' ',normalize-space(@class),' '),' infoHead ')]"
-                                            "[normalize-space(.)=$label]/following-sibling::*[1]", label=label)
-                        return " ".join(values[0].itertext()).strip() if values else ""
-                    if labeled("Filing Date") != filing["filing_date"]:
-                        raise ValueError("index filing date differs from submissions")
-                    accepted = accepted_eastern(labeled("Accepted"))
-                    sic = index_sic(tree)
-                    main, exhibits = filing_documents(tree, filing["form"])
-                    chosen, is_main = choose_document(main, exhibits, filing["items"])
-                    url = accession_document_url(page_url, chosen.href, cik, filing["accession"])
-                    if not url.lower().endswith((".htm", ".html", ".txt")):
-                        raise ValueError("unsupported document type: " + url.rsplit(".", 1)[-1])
-                    body, _ = edgar.get(url)
-                    text = visible_text(body)
-                    excerpt, excerpt_status = lead_excerpt(text, is_main)
-                    if not is_main and excerpt and STATEMENT_LEAD.search(excerpt[:200]):
-                        excerpt, excerpt_status = None, "exhibit_is_financial_statement"
-                    if excerpt is None and not is_main:  # fall back to the main 8-K
-                        chosen, is_main = main, True
-                        url = accession_document_url(page_url, main.href, cik, filing["accession"])
-                        body, _ = edgar.get(url)
-                        text = visible_text(body)
-                        excerpt, excerpt_status = lead_excerpt(text, True)
-                    record = {"schema": COLLECTOR_VERSION, "source_id": source_id(crawler_url), "url": crawler_url,
-                              "index_page": page_url, "cik": cik,
-                              "company": data.get("name"), "stocks": stocks[cik], "form": filing["form"],
-                              "accession": filing["accession"], "filing_date": filing["filing_date"],
-                              "accepted_at": accepted, "accepted_basis": "sec_index_accepted_us_eastern",
-                              "submissions_acceptance_raw": filing["submissions_acceptance_raw"],
-                              "acceptance_consistent": accepted_consistent(accepted, filing["submissions_acceptance_raw"]),
-                              "items": filing["items"],
-                              "index_sic": sic, "index_sic_basis": "filer SIC shown on this accession index page (dated observation)",
-                              "document": {"url": url, "type": chosen.kind, "description": chosen.description,
-                                           "main_8k": is_main, "raw_sha256": digest_bytes(body),
-                                           "text_sha256": digest_bytes(text.encode("utf-8"))},
-                              "lead_excerpt": excerpt, "excerpt_status": excerpt_status,
-                              "excerpt_policy": f"first Item heading (main 8-K) or exhibit start; <= {EXCERPT_CHARS} chars",
-                              "fetched_at": datetime.now(timezone.utc).isoformat()}
-                    with rows_path.open("a", encoding="utf-8") as stream:
-                        stream.write(json.dumps(record, ensure_ascii=False) + "\n")
-                    done.add(filing["accession"]); written += 1
+                    data = edgar.submissions(cik)
+                    filings = submission_rows(data["filings"]["recent"], cik, start, end)
+                    for item in data["filings"].get("files", []):
+                        if (item.get("filingFrom") or "9999") <= end and (item.get("filingTo") or "0000") >= start:
+                            history = edgar.json_cached("https://data.sec.gov/submissions/" + item["name"], item["name"])
+                            filings += submission_rows(history, cik, start, end)
                 except Exception as error:
                     failed += 1
                     with errors_path.open("a", encoding="utf-8") as stream:
-                        stream.write(json.dumps({"cik": cik, "accession": filing["accession"], "error_type": type(error).__name__,
-                                                 "error": str(error)[:200], "at": datetime.now(timezone.utc).isoformat()}) + "\n")
-            print(f"[collect] company {position}/{len(ciks)} | written {written} | failed {failed} | SEC requests {edgar.requests}", flush=True)
-            if args.limit_filings and written + failed >= args.limit_filings:
-                break
+                        stream.write(json.dumps({"cik": cik, "accession": "", "stage": "submissions",
+                                                 "error_type": type(error).__name__, "error": str(error)[:200],
+                                                 "at": datetime.now(timezone.utc).isoformat()}) + "\n")
+                    print(f"[collect] company {position}/{len(ciks)} | submissions error: {error}", flush=True)
+                    continue
+                pending = []
+                for filing in filings:
+                    if filing["accession"] in done:
+                        continue
+                    if filing["accession"] in permanent_404:
+                        skipped_404 += 1
+                        continue
+                    pending.append(filing)
+                if args.limit_filings:
+                    remaining = max(0, args.limit_filings - (written + failed))
+                    pending = pending[:remaining]
+                company_name = data.get("name")
+                company_stocks = stocks[cik]
+                def run_item(filing):
+                    try:
+                        return filing, _fetch_one_filing(edgar, cik, company_name, company_stocks, filing), None
+                    except Exception as error:
+                        return filing, None, error
+                results = list(pool.map(run_item, pending)) if (pool is not None and len(pending) > 1) else [run_item(f) for f in pending]
+                if results:
+                    row_lines, err_lines = [], []
+                    for filing, record, error in results:
+                        if error is None:
+                            row_lines.append(json.dumps(record, ensure_ascii=False) + "\n")
+                            done.add(filing["accession"]); written += 1
+                        else:
+                            failed += 1
+                            err_lines.append(json.dumps({"cik": cik, "accession": filing["accession"], "error_type": type(error).__name__,
+                                                         "error": str(error)[:200], "at": datetime.now(timezone.utc).isoformat()}) + "\n")
+                    if row_lines:
+                        with rows_path.open("a", encoding="utf-8") as stream:
+                            stream.writelines(row_lines)
+                    if err_lines:
+                        with errors_path.open("a", encoding="utf-8") as stream:
+                            stream.writelines(err_lines)
+                print(f"[collect] company {position}/{len(ciks)} | written {written} | failed {failed} | skipped_404 {skipped_404} | SEC requests {edgar.requests}", flush=True)
+                if args.limit_filings and written + failed >= args.limit_filings:
+                    break
+        finally:
+            if pool is not None:
+                pool.shutdown(wait=True)
     finally:
         edgar.close()
     rows = read_jsonl(rows_path)
@@ -489,7 +599,8 @@ def main(argv=None):
     one.add_argument("--interval", type=float, default=0.25)
     two = commands.add_parser("collect")
     two.add_argument("--output", required=True); two.add_argument("--limit-companies", type=int, default=0)
-    two.add_argument("--limit-filings", type=int, default=0); two.add_argument("--interval", type=float, default=0.25)
+    two.add_argument("--limit-filings", type=int, default=0); two.add_argument("--interval", type=float, default=0.15)
+    two.add_argument("--workers", type=int, default=4); two.add_argument("--retry-errors", action="store_true")
     args = parser.parse_args(argv)
     (resolve if args.command == "resolve" else collect)(args)
 

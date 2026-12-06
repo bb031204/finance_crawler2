@@ -1,0 +1,335 @@
+{
+  "source_id": "922812e9fb9b3294b6d8b499",
+  "status": "completed",
+  "source_record_hash": "f06deca693362de222f0c7ade0364df640d1571f0e70235435ee7416df4086b9",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001258/0001193125-15-292815-index.html",
+    "attempted_at": "2026-11-18T23:40:15.352810+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "5591d8d392529cd5c472cbad6b0899f761f2fd3936d90d4827d65a87c9c66cae"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": ".runtime/simple/audit/922812e9fb9b3294b6d8b499.json",
+    "sha256": "3b4b5c752c7ff922a1f21fe4a6503f50f2039157e3ae90afa12a377a959398e6",
+    "bundled_path": "legacy_audit/922812e9fb9b3294b6d8b499.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "da1351047860f536dfcb715f41d37a33f20ef6e3687b0b334f6066283aa31242",
+      "llm_inferred_at": "2026-11-18T23:41:15.676504+00:00",
+      "model_duration_seconds": 15.2913807,
+      "prompt_tokens": 1841,
+      "completion_tokens": 673,
+      "selection": [
+        {
+          "source_id": "922812e9fb9b3294b6d8b499",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The filing highlights potential risks for Asta Funding, Inc., including negative press affecting the debt collection industry, which could reduce debtors' willingness to pay.",
+              "rationale": "The article explicitly mentions the debt collection industry as being affected by negative press, which could impact the industry-wide willingness of debtors to pay.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "market",
+              "quote": "The filing highlights potential risks for Asta Funding, Inc., including negative press affecting the debt collection industry, which could reduce debtors' willingness to pay.",
+              "rationale": "The article discusses risks related to the debt collection industry, which is part of the broader US equity market, and the potential impact on the market is inferred through the mention of macroeconomic and regulatory factors.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "potential risks for Asta Funding, Inc., including negative press affecting the debt collection industry, which could reduce debtors' willingness to pay. Other risks include changes in credit markets, interest rates, economic conditions, and regulatory limitations on fees and interest.",
+              "rationale": "The article discusses risks related to the debt collection industry, which is part of the broader US equity market, and the potential impact on the market is inferred through the mention of macroeconomic and regulatory factors.",
+              "confidence": 0.85
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:7320",
+              "name": "SERVICES-CONSUMER CREDIT REPORTING, COLLECTION AGENCIES",
+              "basis": "explicit",
+              "quote": "The filing highlights potential risks for Asta Funding, Inc., including negative press affecting the debt collection industry, which could reduce debtors' willingness to pay."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:7320",
+              "industry_scope_quote": "The filing highlights potential risks for Asta Funding, Inc., including negative press affecting the debt collection industry, which could reduce debtors' willingness to pay.",
+              "industry_name_original": "SERVICES-CONSUMER CREDIT REPORTING, COLLECTION AGENCIES",
+              "mechanism": "negative press affecting the debt collection industry, which could reduce debtors' willingness to pay",
+              "confidence": 0.95,
+              "quote": "The filing highlights potential risks for Asta Funding, Inc., including negative press affecting the debt collection industry, which could reduce debtors' willingness to pay."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T23:41:15.689011+00:00",
+  "audit": {
+    "source_id": "922812e9fb9b3294b6d8b499",
+    "url": "https://www.sec.gov/Archives/edgar/data/1001258/0001193125-15-292815-index.html",
+    "canonical_market": "US",
+    "origin_market": "US",
+    "source_published_at": "2015-08-17",
+    "date_quote": "SEC filing datePublished=2015-08-17",
+    "date_kind": "published",
+    "publication_validation_version": 3,
+    "source_body_hash": "5591d8d392529cd5c472cbad6b0899f761f2fd3936d90d4827d65a87c9c66cae",
+    "raw_sha256": null,
+    "first_seen_at": "2026-11-11T19:19:57.875805+00:00",
+    "fetched_at": "2026-11-17T04:40:30.423428+00:00",
+    "first_extracted_at": "2026-11-17T04:41:30.022881+00:00",
+    "extracted_at": "2026-11-18T23:41:15.678012+00:00",
+    "feature_available_at": "2026-11-18T23:41:15.689011+00:00",
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "language": "en",
+    "securities": [
+      {
+        "name": "Asta Funding, Inc.",
+        "ticker": "ASFI",
+        "exchange": null,
+        "quote": "Asta Funding, Inc. (NASDAQ: ASFI) (the Company)"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:7320",
+        "name": "SERVICES-CONSUMER CREDIT REPORTING, COLLECTION AGENCIES",
+        "basis": "inferred",
+        "quote": "The filing highlights potential risks for Asta Funding, Inc., including negative press affecting the debt collection industry, which could reduce debtors' willingness to pay.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "7320",
+        "industry_name_standard": "SERVICES-CONSUMER CREDIT REPORTING, COLLECTION AGENCIES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The filing highlights potential risks for Asta Funding, Inc., including negative press affecting the debt collection industry, which could reduce debtors' willingness to pay."
+      }
+    ],
+    "impact_scope": [
+      "industry"
+    ],
+    "analysis_schema_version": 1,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "security_cleanup": [
+      {
+        "code": "ASTA",
+        "reason": "unsupported_company_code_label_removed"
+      }
+    ],
+    "record_hash": "f06deca693362de222f0c7ade0364df640d1571f0e70235435ee7416df4086b9",
+    "summary_cleanup": [],
+    "record_paths": [
+      "data\\US\\2015_08_17_financial_financial-services_sec.json"
+    ],
+    "raw_deleted": [
+      ".runtime\\simple\\model_cache\\0afa6e51aee590cf1206c0f774d7ad7ea6623ac0891be64db3033da5bf662c6f.json",
+      ".runtime\\simple\\model_cache\\0f5188f753fb846f15d75bcd0aa5679e0a6c57fdb0ad4657b71b1b4caf65daad.json",
+      ".runtime\\simple\\model_cache\\1a6f93a2e4b57fe083f2349b44796a76290379572a9c342ad924688355e7839b.json",
+      ".runtime\\simple\\model_cache\\1ef991befc84e0929ca709545178e6ed50dcea2f977610297d6c4785be904ff9.json",
+      ".runtime\\simple\\model_cache\\5aa975d09aa50325b4eed39b4818406b44e7ad1bae27937b8b2ac57d2a627533.json",
+      ".runtime\\simple\\model_cache\\6b8eeee06da49f2ee4d2ac704fd3168318aa42df4aece24512251bd9cb81464c.json",
+      ".runtime\\simple\\model_cache\\9d040ff2f190cd19e5742b4289db3e25e9e56895dbd57ea679f530953da4a428.json",
+      ".runtime\\simple\\model_cache\\a1c5c7022f02f7427178b059931ebdca8c8e2743935d2b9d8e1b8de396d68ae0.json",
+      ".runtime\\simple\\model_cache\\eaf436bf4403af8ff0dfd7928a571650caf081e422455f981a097bf65dc0b8e4.json",
+      ".runtime\\simple\\pages\\922812e9fb9b3294b6d8b499.json"
+    ],
+    "cleanup_errors": [],
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001258/000119312515292815/d140327d8k.htm",
+    "source_documents": [
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001258/000119312515292815/d140327d8k.htm",
+        "type": "8-K",
+        "description": "8-K",
+        "raw_sha256": "c9bc00624b6a23b10c30562b7c514c40273c866fb8147b74b4337e8f5e20700a",
+        "text_sha256": "6daad0953497aedfbdf6d413752fab61c2cb20a7222f79f39fba10d80c9efe84",
+        "text_start": 0,
+        "text_end": 3044
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001258/000119312515292815/d140327dex991.htm",
+        "type": "EX-99.1",
+        "description": "EX-99.1",
+        "raw_sha256": "3febae823690d202cee3aa9e8b55419b7955d9b68f5788c501cde0de293a61bb",
+        "text_sha256": "fcf83cebca022bb90b036da7724e37cfe072630f462769011c18ab37ad304cf0",
+        "text_start": 3046,
+        "text_end": 7253
+      }
+    ],
+    "sec_document_version": 3,
+    "sec_document_policy": {
+      "include_exhibits": true,
+      "max_exhibits_per_filing": 3
+    },
+    "sec_index_sha256": "573a7e70cc84ce83ca33e8bdc0b4ab7fbabc594a386c53c642f57947d40a95fd",
+    "sec_unread_exhibits": [],
+    "numeric_evidence_version": "numeric-evidence-1",
+    "request_url": "https://www.sec.gov/Archives/edgar/data/1001258/0001193125-15-292815-index.html",
+    "title": null,
+    "title_origin": "unknown",
+    "article_binding_version": 4,
+    "schema_version": "1.1",
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "extraction_fingerprint": "1dd9c1a50898339b04fd290dd9ce55233dcc4bad7e205251823c6819bf82d2d9",
+    "llm_inferred_at": "2026-11-18T23:41:15.676504+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "content_hash": "5591d8d392529cd5c472cbad6b0899f761f2fd3936d90d4827d65a87c9c66cae",
+    "source_type": "sec",
+    "entity_details": [
+      {
+        "name": "Asta Funding, Inc.",
+        "ticker": "ASFI",
+        "exchange": null,
+        "quote": "Asta Funding, Inc. (NASDAQ: ASFI) (the Company)",
+        "entity_type": "unknown",
+        "entity_role": "unknown",
+        "role_quote": null
+      }
+    ],
+    "events": [
+      {
+        "event_type": "corporate_action",
+        "subject": null,
+        "action": null,
+        "object": null,
+        "key_period": null,
+        "key_values": null,
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "Asta Funding, Inc. (NASDAQ: ASFI) (the Company), a consumer receivable asset management and financial services company, today announced that its board of directors has approved"
+      },
+      {
+        "event_type": "corporate_action",
+        "subject": null,
+        "action": null,
+        "object": null,
+        "key_period": null,
+        "key_values": null,
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "Repurchases are subject to SEC regulations as well as certain price, market volume and timing constraints specified in the plan."
+      },
+      {
+        "event_type": "corporate_action",
+        "subject": null,
+        "action": null,
+        "object": null,
+        "key_period": null,
+        "key_values": null,
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "The Company may terminate the plan at any time."
+      }
+    ],
+    "industry_impacts": [
+      {
+        "industry_key": "SEC-SIC:7320",
+        "industry_scope_quote": "The filing highlights potential risks for Asta Funding, Inc., including negative press affecting the debt collection industry, which could reduce debtors' willingness to pay.",
+        "industry_name_original": "SERVICES-CONSUMER CREDIT REPORTING, COLLECTION AGENCIES",
+        "event_index": null,
+        "impact_role": "unknown",
+        "direction": "uncertain",
+        "mechanism": "negative press affecting the debt collection industry, which could reduce debtors' willingness to pay",
+        "horizon": "unknown",
+        "evidence_type": "inferred",
+        "confidence": 0.95,
+        "quote": "The filing highlights potential risks for Asta Funding, Inc., including negative press affecting the debt collection industry, which could reduce debtors' willingness to pay.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "7320",
+        "industry_name_standard": "SERVICES-CONSUMER CREDIT REPORTING, COLLECTION AGENCIES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "original_evidence_quote": null,
+        "original_evidence_verified": false,
+        "evidence_basis": "stored_summary_only",
+        "summary_evidence_quote": "The filing highlights potential risks for Asta Funding, Inc., including negative press affecting the debt collection industry, which could reduce debtors' willingness to pay.",
+        "industry_scope_status": "automated_evidence_gate_passed_not_human_reviewed",
+        "propagation_approved": true
+      }
+    ],
+    "relation_quality_flags": [],
+    "event_cluster_id": null,
+    "extraction_version": "b43179dba08edc196a55c1757c35a48dc4b427d7b6224ec4d4d753659cf3fc99",
+    "commit_verified_at": "2026-11-17T04:41:30.115856+00:00",
+    "raw_cleanup_status": "deleted",
+    "raw_deleted_at": "2026-11-17T04:41:30.320050+00:00",
+    "raw_deleted_paths": [
+      ".runtime\\simple\\pages\\922812e9fb9b3294b6d8b499.json",
+      ".runtime\\simple\\model_cache\\eaf436bf4403af8ff0dfd7928a571650caf081e422455f981a097bf65dc0b8e4.json",
+      ".runtime\\simple\\model_cache\\0f5188f753fb846f15d75bcd0aa5679e0a6c57fdb0ad4657b71b1b4caf65daad.json",
+      ".runtime\\simple\\model_cache\\1ef991befc84e0929ca709545178e6ed50dcea2f977610297d6c4785be904ff9.json",
+      ".runtime\\simple\\model_cache\\a1c5c7022f02f7427178b059931ebdca8c8e2743935d2b9d8e1b8de396d68ae0.json",
+      ".runtime\\simple\\model_cache\\6b8eeee06da49f2ee4d2ac704fd3168318aa42df4aece24512251bd9cb81464c.json",
+      ".runtime\\simple\\model_cache\\5aa975d09aa50325b4eed39b4818406b44e7ad1bae27937b8b2ac57d2a627533.json",
+      ".runtime\\simple\\model_cache\\9d040ff2f190cd19e5742b4289db3e25e9e56895dbd57ea679f530953da4a428.json",
+      ".runtime\\simple\\model_cache\\0afa6e51aee590cf1206c0f774d7ad7ea6623ac0891be64db3033da5bf662c6f.json",
+      ".runtime\\simple\\model_cache\\1a6f93a2e4b57fe083f2349b44796a76290379572a9c342ad924688355e7839b.json"
+    ],
+    "raw_cleanup_errors": [],
+    "raw_cleanup_reason": "success",
+    "raw_policy_version": "raw-transient-1",
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "industry",
+        "quote": "The filing highlights potential risks for Asta Funding, Inc., including negative press affecting the debt collection industry, which could reduce debtors' willingness to pay.",
+        "rationale": "The article explicitly mentions the debt collection industry as being affected by negative press, which could impact the industry-wide willingness of debtors to pay.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The filing highlights potential risks for Asta Funding, Inc., including negative press affecting the debt collection industry, which could reduce debtors' willingness to pay."
+      }
+    ],
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "f06deca693362de222f0c7ade0364df640d1571f0e70235435ee7416df4086b9",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "classification_contract": "dictionary-scope-replacement-1",
+    "analysis_input": "legacy_summary",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "evidence_pack": {
+      "path": "evidence/922812e9fb9b3294b6d8b499.json",
+      "sha256": "adae9dbf2ae44aefb9211c438eb4cf3d28b446bb5c09e83259796178bb11dfd9",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 60.34399999998277
+}

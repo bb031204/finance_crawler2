@@ -161,17 +161,21 @@ def reconcile_missing_pages(root):
     return results
 
 
-def cleanup_transients(root,ttl_hours=24,clock=None,due_only=False):
+def cleanup_transients(root,ttl_hours=24,clock=None,due_only=False,state=None):
     """Called under project writer lock. No inference/network and no formal JSON rewrites."""
     if not 0<ttl_hours<=24:raise ValueError('原文TTL须大于0且不超过24小时')
     root=Path(root).resolve();clock=clock or datetime.now(timezone.utc)
     checkpoint=root/'.runtime/simple/raw_sweep_checkpoint.json'
-    if due_only and checkpoint.is_file():
-        previous=json.loads(checkpoint.read_text(encoding='utf-8'))
-        if (clock-datetime.fromisoformat(previous['at'])).total_seconds()<300:
+    previous_checkpoint=None
+    if checkpoint.is_file():
+        try:previous_checkpoint=json.loads(checkpoint.read_text(encoding='utf-8'))
+        except (OSError,ValueError):previous_checkpoint=None
+    if due_only and previous_checkpoint:
+        if (clock-datetime.fromisoformat(previous_checkpoint['at'])).total_seconds()<300:
             return dict(deleted=0,failed=0,skipped_until_next_sweep=True)
-    state_path=root/'.runtime/simple/state.json'
-    state=json.loads(state_path.read_text(encoding='utf-8')) if state_path.exists() else {}
+    if state is None:
+        state_path=root/'.runtime/simple/state.json'
+        state=json.loads(state_path.read_text(encoding='utf-8')) if state_path.exists() else {}
     folder=root/'.runtime/simple/pages';results=[]
     pages=list(folder.glob('*.json')) if folder.exists() else []
     validation=root/'.runtime/validation'
@@ -208,15 +212,17 @@ def cleanup_transients(root,ttl_hours=24,clock=None,due_only=False):
             results.append(dict(source_id=path.stem,raw_cleanup_status='failed',raw_cleanup_errors=[dict(code='unreadable_or_unverified')]))
     results.extend(reconcile_missing_pages(root))
     sanitized=0
+    already_sanitized=bool(due_only and previous_checkpoint and previous_checkpoint.get('legacy_errors_sanitized'))
     errors=root/'.runtime/simple/model_errors'
-    for path in errors.glob('*.json') if errors.exists() else []:
-        if not re.fullmatch(r'[a-f0-9]{64}_[01]',path.stem):continue
-        try:path=bounded(path,root);value=json.loads(path.read_text(encoding='utf-8'))
-        except (OSError,ValueError):continue
-        if isinstance(value,dict) and 'response' in value and 'purpose' in value and 'error' in value:
-            dump(path,dict(purpose=value['purpose'],error='legacy_error_redacted',response_hash=digest(value['response']),at=now(),raw_policy_version=POLICY_VERSION));sanitized+=1
+    if not already_sanitized and errors.exists():
+        for path in errors.glob('*.json'):
+            if not re.fullmatch(r'[a-f0-9]{64}_[01]',path.stem):continue
+            try:path=bounded(path,root);value=json.loads(path.read_text(encoding='utf-8'))
+            except (OSError,ValueError):continue
+            if isinstance(value,dict) and 'response' in value and 'purpose' in value and 'error' in value:
+                dump(path,dict(purpose=value['purpose'],error='legacy_error_redacted',response_hash=digest(value['response']),at=now(),raw_policy_version=POLICY_VERSION));sanitized+=1
     report=dict(policy_version=POLICY_VERSION,ttl_hours=ttl_hours,checked_at=now(),results=results,
         deleted=sum(x['raw_cleanup_status']=='deleted' for x in results),failed=sum(x['raw_cleanup_status']=='failed' for x in results),sanitized_error_logs=sanitized)
     dump(root/'logs/latest_raw_cleanup.json',report)
-    dump(checkpoint,dict(at=clock.isoformat(),policy_version=POLICY_VERSION))
+    dump(checkpoint,dict(at=clock.isoformat(),policy_version=POLICY_VERSION,legacy_errors_sanitized=True))
     return report

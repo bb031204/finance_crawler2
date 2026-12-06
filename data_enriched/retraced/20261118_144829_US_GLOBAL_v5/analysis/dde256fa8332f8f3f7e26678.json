@@ -1,0 +1,310 @@
+{
+  "source_id": "dde256fa8332f8f3f7e26678",
+  "status": "completed",
+  "source_record_hash": "f44c94043294473d52eac2dabfa80220ca5baf177b0ed2404b7d921d68dd8468",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000697/0001193125-18-016682-index.html",
+    "attempted_at": "2026-11-19T08:39:55.357898+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "0029a898e1f9dc6c83d2eacf82cee272ca2b88277bf5a9a9867ada15fd800c1e"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/dde256fa8332f8f3f7e26678.json",
+    "sha256": "c116bb6a6eaf6f2975baa3cc037d2245697fcb4978e0d8da17da43b011b1c3ae",
+    "bundled_path": "legacy_audit/dde256fa8332f8f3f7e26678.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "715d16a775c52958aaf5e8cd1e4088d2b22d3712ed6e08a39de0ea5b69ad4879",
+      "llm_inferred_at": "2026-11-19T08:40:05.212313+00:00",
+      "model_duration_seconds": 7.6159977,
+      "prompt_tokens": 1991,
+      "completion_tokens": 385,
+      "selection": [
+        {
+          "source_id": "dde256fa8332f8f3f7e26678",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Waters Corporation announced its results of operations for the quarter and year ended December 31, 2017.",
+              "rationale": "The announcement is specific to Waters Corporation and its financial performance, indicating a company-level impact.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:7948",
+              "name": "SERVICES-RACING, INCLUDING TRACK OPERATION",
+              "basis": "explicit",
+              "quote": "Waters Corporation announced its results of operations for the quarter and year ended December 31, 2017."
+            },
+            {
+              "industry_key": "TRSR:5a1ca96aff27fa15",
+              "name": "Water Supply",
+              "basis": "explicit",
+              "quote": "Waters Corporation announced its results of operations for the quarter and year ended December 31, 2017."
+            },
+            {
+              "industry_key": "SEC-SIC:4941",
+              "name": "WATER SUPPLY",
+              "basis": "explicit",
+              "quote": "Waters Corporation announced its results of operations for the quarter and year ended December 31, 2017."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T08:40:05.225926+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "0029a898e1f9dc6c83d2eacf82cee272ca2b88277bf5a9a9867ada15fd800c1e",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2018-01-23",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000697/000119312518016682/d529776d8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "Reports financial performance and compliance with GAAP",
+    "securities": [
+      {
+        "name": "Waters Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Waters Corporation"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:7948",
+        "name": "SERVICES-RACING, INCLUDING TRACK OPERATION",
+        "basis": "inferred",
+        "quote": "Waters Corporation announced its results of operations for the quarter and year ended December 31, 2017.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "7948",
+        "industry_name_standard": "SERVICES-RACING, INCLUDING TRACK OPERATION",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Waters Corporation announced its results of operations for the quarter and year ended December 31, 2017."
+      },
+      {
+        "industry_key": "TRSR:5a1ca96aff27fa15",
+        "name": "Water Supply",
+        "basis": "inferred",
+        "quote": "Waters Corporation announced its results of operations for the quarter and year ended December 31, 2017.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "5a1ca96aff27fa15",
+        "industry_name_standard": "Water Supply",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Waters Corporation announced its results of operations for the quarter and year ended December 31, 2017."
+      },
+      {
+        "industry_key": "SEC-SIC:4941",
+        "name": "WATER SUPPLY",
+        "basis": "inferred",
+        "quote": "Waters Corporation announced its results of operations for the quarter and year ended December 31, 2017.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "4941",
+        "industry_name_standard": "WATER SUPPLY",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Waters Corporation announced its results of operations for the quarter and year ended December 31, 2017."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "entity_types": {
+      "Waters Corporation": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "dde256fa8332f8f3f7e26678",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2018_01_23_Financial-Results_Biotechnology-&-Pharmaceuticals_sec.json",
+        "sha256": "cf2d71a77c57df0e7802ecd9046865e6635e152e19c2fb0891354b240682eed5",
+        "filename": "2018_01_23_Financial-Results_Biotechnology-&-Pharmaceuticals_sec.json"
+      }
+    ],
+    "original_record_hash": "c5483f341d01bd9632c0bd27e4f3e7f04ea29180e91f2b5193296b747386728b",
+    "input_hash": "decfaf543eef49301981dba3cb3bc8ea91f2e4aa60d34b6d259036b186b9673f",
+    "matching_audit_hash": "fc1ebe18e66f9eceaa9ce4e26b0b7190ceb1e0fc1470e4b8e3d6119d6f7d7c2e",
+    "legacy_security_evidence": [
+      {
+        "name": "Waters Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Waters Corporation"
+      }
+    ],
+    "record_hash": "f44c94043294473d52eac2dabfa80220ca5baf177b0ed2404b7d921d68dd8468",
+    "outputs": [
+      {
+        "path": "US\\2018_01_23_Financial-Results_Biotechnology-&-Pharmaceuticals_sec.json",
+        "sha256": "5bbe1adce4110eec8f371d98573b172dc74bb6e69f2bcd40c46aeed3a41926b9"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2018-01-23",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:15.046576+00:00",
+      "fetched_at": "2026-11-11T13:12:12.462536+00:00",
+      "feature_available_at": "2026-11-11T13:12:47.878132+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T08:40:05.212313+00:00",
+    "feature_available_at": "2026-11-19T08:40:05.225926+00:00",
+    "commit_verified_at": "2026-11-12T15:16:42.717711+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "refinement": {
+      "status": "completed",
+      "at": "2026-11-12T15:16:42.740536+00:00",
+      "code_version": "8cfb36cfeff19aabd7ac4f95f6043dd099faa42b07aff6d093c69c07630ec9b7",
+      "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+      "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+      "model": "qwen3:8b",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "llm_inferred_at": "2026-11-12T15:08:28.890304+00:00",
+      "prior_analysis": {
+        "useful": true,
+        "reason": "Reports financial performance and compliance with GAAP",
+        "securities": [
+          {
+            "name": "Waters Corporation",
+            "ticker": null,
+            "exchange": null,
+            "quote": "Waters Corporation"
+          }
+        ],
+        "industries": [
+          {
+            "name": "Financial Results",
+            "basis": "explicit",
+            "quote": "Financial Results"
+          }
+        ],
+        "impact_scope": [
+          "company"
+        ],
+        "entity_types": {
+          "Waters Corporation": "company"
+        },
+        "method": "local_qwen_legacy_summary"
+      },
+      "prior_feature_available_at": "2026-11-12T15:08:28.917502+00:00",
+      "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+      "chunks": 1,
+      "prior_refinement": {
+        "status": "completed",
+        "at": "2026-11-12T15:08:28.925911+00:00",
+        "code_version": "2654bf09be7d3f02aac3cfd2f2014a1551d6a59fc6c085afa85f00dd9315e7b4",
+        "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+        "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+        "model": "qwen3:8b",
+        "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "llm_inferred_at": "2026-11-12T15:08:28.908080+00:00",
+        "prior_analysis": {
+          "useful": true,
+          "reason": "The text contains financial results and operational performance details of Waters Corporation, including revenue, net income, and adherence to GAAP. It is part",
+          "securities": [],
+          "industries": [],
+          "impact_scope": [],
+          "entity_types": {},
+          "method": "local_qwen_legacy_summary"
+        },
+        "prior_feature_available_at": "2026-11-12T14:42:27.882510+00:00",
+        "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+        "chunks": 1
+      }
+    },
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Waters Corporation announced its results of operations for the quarter and year ended December 31, 2017.",
+        "rationale": "The announcement is specific to Waters Corporation and its financial performance, indicating a company-level impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Waters Corporation announced its results of operations for the quarter and year ended December 31, 2017."
+      }
+    ],
+    "relation_quality_flags": [],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000697/0001193125-18-016682-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "f44c94043294473d52eac2dabfa80220ca5baf177b0ed2404b7d921d68dd8468",
+    "content_hash": "0029a898e1f9dc6c83d2eacf82cee272ca2b88277bf5a9a9867ada15fd800c1e",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T08:40:05.213519+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/dde256fa8332f8f3f7e26678.json",
+      "sha256": "c0565c73cb4de676f594610bf71f358da980cad612e645a329f16baaadf45f3c",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 9.89000000001397
+}

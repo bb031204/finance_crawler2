@@ -1,0 +1,339 @@
+{
+  "source_id": "ba784d4cbeab498a1bdcb2fb",
+  "status": "completed",
+  "source_record_hash": "aa73e42434ea2ba3a6caaf1108c92d2efb5a335072e1fb9627f8977a83fed486",
+  "source_trace": {
+    "requested_url": "https://www.bloomberg.com/news/articles/2019-07-08/basf-cuts-2019-outlook-citing-trade-conflict-industrial-output",
+    "attempted_at": "2026-11-19T06:57:21.893781+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "eb3392ecd14c027cd4b7ef2d8cc4c7f2d6f495113f40dff4f3db143ba5ead4e0"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": ".runtime/simple/audit/ba784d4cbeab498a1bdcb2fb.json",
+    "sha256": "78a260974f6ec4fae451b521a7383da097575975fe0485131a8f6c96808d46bd",
+    "bundled_path": "legacy_audit/ba784d4cbeab498a1bdcb2fb.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "becf68c25da3baa3f846a41e5626b2806ba04841136c815f5dce5bf59817ad79",
+      "llm_inferred_at": "2026-11-19T06:57:42.938494+00:00",
+      "model_duration_seconds": 18.9689136,
+      "prompt_tokens": 1983,
+      "completion_tokens": 1039,
+      "selection": [
+        {
+          "source_id": "ba784d4cbeab498a1bdcb2fb",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "market"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The company stated that slowing markets across various sectors, including cars and crops, along with the impact of the U.S.-China trade war, could cut profits by 30% this year.",
+              "rationale": "The article indicates that BASF's profit warning is due to slowing markets across multiple sectors, including cars and crops, which are part of the broader chemical and manufacturing industries. This signals an industry-wide impact due to global economic conditions.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "market",
+              "quote": "The company stated that slowing markets across various sectors, including cars and crops, along with the impact of the U.S.-China trade war, could cut profits by 30% this year.",
+              "rationale": "The U.S.-China trade war and global economic slowdown are macroeconomic factors that affect the broader financial market, particularly impacting sectors like chemicals, manufacturing, and consumer goods. This indicates a market-wide impact.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:2800",
+              "name": "CHEMICALS & ALLIED PRODUCTS",
+              "basis": "explicit",
+              "quote": "BASF SE, the world’s largest chemical company, issued a profit warning, signaling a weakening global economy."
+            },
+            {
+              "industry_key": "TRSR:23a7de58be4c7b0d",
+              "name": "Auto Manufacturing",
+              "basis": "explicit",
+              "quote": "The company stated that slowing markets across various sectors, including cars and crops, along with the impact of the U.S.-China trade war, could cut profits by 30% this year."
+            },
+            {
+              "industry_key": "TRSR:1821f946c7639922",
+              "name": "Computer Manufacturing",
+              "basis": "explicit",
+              "quote": "The company stated that slowing markets across various sectors, including cars and crops, along with the impact of the U.S.-China trade war, could cut profits by 30% this year."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:2800",
+              "industry_scope_quote": "stock drop the most in two months, leading chemical peers lower. Given its extensive supply chain across industries such as autos, consumer products, and computer chips, investors",
+              "industry_name_original": "CHEMICALS & ALLIED PRODUCTS",
+              "mechanism": "economic slowdown and trade tensions affecting demand for chemical products and related industries.",
+              "confidence": 0.9,
+              "quote": "BASF, which produces plastics, pesticides, and lubricant additives, saw its stock drop the most in two months, leading chemical peers lower."
+            },
+            {
+              "industry_key": "TRSR:23a7de58be4c7b0d",
+              "industry_scope_quote": "stock drop the most in two months, leading chemical peers lower. Given its extensive supply chain across industries such as autos, consumer products, and computer chips, investors",
+              "industry_name_original": "Auto Manufacturing",
+              "mechanism": "economic slowdown and trade tensions affecting demand for automotive products and related industries.",
+              "confidence": 0.85,
+              "quote": "The company stated that slowing markets across various sectors, including cars and crops, along with the impact of the U.S.-China trade war, could cut profits by 30% this year."
+            },
+            {
+              "industry_key": "TRSR:1821f946c7639922",
+              "industry_scope_quote": "stock drop the most in two months, leading chemical peers lower. Given its extensive supply chain across industries such as autos, consumer products, and computer chips, investors",
+              "industry_name_original": "Computer Manufacturing",
+              "mechanism": "economic slowdown and trade tensions affecting demand for computer chips and related industries.",
+              "confidence": 0.8,
+              "quote": "The company stated that slowing markets across various sectors, including cars and crops, along with the impact of the U.S.-China trade war, could cut profits by 30% this year."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "e7551c7013bad8d15b4e5b4a206a1fa8eb36ea5a875b7c93943012012ae62ec3",
+      "llm_inferred_at": "2026-11-19T06:58:01.130636+00:00",
+      "model_duration_seconds": 18.1851146,
+      "prompt_tokens": 2027,
+      "completion_tokens": 1024,
+      "selection": [
+        {
+          "source_id": "ba784d4cbeab498a1bdcb2fb",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "market"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The company stated that slowing markets across various sectors, including cars and crops, along with the impact of the U.S.-China trade war, could cut profits by 30% this year.",
+              "rationale": "The article indicates that BASF's profit warning is due to slowing markets across multiple sectors, including cars and crops, which are part of the broader chemical and manufacturing industries.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "market",
+              "quote": "The company stated that slowing markets across various sectors, including cars and crops, along with the impact of the U.S.-China trade war, could cut profits by 30% this year.",
+              "rationale": "The U.S.-China trade war and global economic slowdown are macroeconomic factors that affect the broader financial market, which is why the article mentions the impact on the stock market and chemical peers.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:2800",
+              "name": "CHEMICALS & ALLIED PRODUCTS",
+              "basis": "explicit",
+              "quote": "BASF SE, the world’s largest chemical company, issued a profit warning, signaling a weakening global economy."
+            },
+            {
+              "industry_key": "TRSR:23a7de58be4c7b0d",
+              "name": "Auto Manufacturing",
+              "basis": "explicit",
+              "quote": "The company stated that slowing markets across various sectors, including cars and crops, along with the impact of the U.S.-China trade war, could cut profits by 30% this year."
+            },
+            {
+              "industry_key": "TRSR:1821f946c7639922",
+              "name": "Computer Manufacturing",
+              "basis": "explicit",
+              "quote": "The company stated that slowing markets across various sectors, including cars and crops, along with the impact of the U.S.-China trade war, could cut profits by 30% this year."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:2800",
+              "industry_scope_quote": "stock drop the most in two months, leading chemical peers lower. Given its extensive supply chain across industries such as autos, consumer products, and computer chips, investors",
+              "industry_name_original": "CHEMICALS & ALLIED PRODUCTS",
+              "mechanism": "economic slowdown and trade war affecting demand for chemical products and related industries",
+              "confidence": 0.9,
+              "quote": "BASF, which produces plastics, pesticides, and lubricant additives, saw its stock drop the most in two months, leading chemical peers lower."
+            },
+            {
+              "industry_key": "TRSR:23a7de58be4c7b0d",
+              "industry_scope_quote": "stock drop the most in two months, leading chemical peers lower. Given its extensive supply chain across industries such as autos, consumer products, and computer chips, investors",
+              "industry_name_original": "Auto Manufacturing",
+              "mechanism": "economic slowdown and trade war affecting demand for automotive products and related industries",
+              "confidence": 0.85,
+              "quote": "The company stated that slowing markets across various sectors, including cars and crops, along with the impact of the U.S.-China trade war, could cut profits by 30% this year."
+            },
+            {
+              "industry_key": "TRSR:1821f946c7639922",
+              "industry_scope_quote": "stock drop the most in two months, leading chemical peers lower. Given its extensive supply chain across industries such as autos, consumer products, and computer chips, investors",
+              "industry_name_original": "Computer Manufacturing",
+              "mechanism": "economic slowdown and trade war affecting demand for computer chips and related industries",
+              "confidence": 0.8,
+              "quote": "The company stated that slowing markets across various sectors, including cars and crops, along with the impact of the U.S.-China trade war, could cut profits by 30% this year."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T06:58:01.142827+00:00",
+  "audit": {
+    "source_id": "ba784d4cbeab498a1bdcb2fb",
+    "url": "https://www.bloomberg.com/news/articles/2019-07-08/basf-cuts-2019-outlook-citing-trade-conflict-industrial-output",
+    "canonical_market": "GLOBAL",
+    "origin_market": "US",
+    "source_published_at": "2019-07-08",
+    "date_quote": "By Andrew Marc Noel July 8, 2019 at 6:14 PM UTC",
+    "date_kind": "published",
+    "publication_validation_version": 3,
+    "source_body_hash": "eb3392ecd14c027cd4b7ef2d8cc4c7f2d6f495113f40dff4f3db143ba5ead4e0",
+    "raw_sha256": null,
+    "first_seen_at": "2026-11-10T10:01:28.632702+00:00",
+    "fetched_at": "2026-11-10T13:11:07.931127+00:00",
+    "first_extracted_at": "2026-11-10T13:11:14.375257+00:00",
+    "extracted_at": "2026-11-19T06:58:01.132162+00:00",
+    "feature_available_at": "2026-11-19T06:58:01.142827+00:00",
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "language": "en",
+    "securities": [],
+    "record_hash": "aa73e42434ea2ba3a6caaf1108c92d2efb5a335072e1fb9627f8977a83fed486",
+    "record_paths": [
+      "data\\GLOBAL\\2019_07_08_Chemicals_Chemicals_bloomberg.json",
+      "data\\CN\\2019_07_08_Chemicals_Chemicals_bloomberg.json",
+      "data\\US\\2019_07_08_Chemicals_Chemicals_bloomberg.json"
+    ],
+    "raw_deleted": [
+      ".runtime\\simple\\pages\\ba784d4cbeab498a1bdcb2fb.json"
+    ],
+    "cleanup_errors": [],
+    "analysis_schema_version": 1,
+    "analysis_migrated_at": "2026-11-10T17:53:09.789899+00:00",
+    "analysis_migration": {
+      "previous_record_hash": "adfb44fedeb11c3e57761ae4785ef67dd70a59dbddad8e16ad425065fe144bc4",
+      "entities_from_matching_audit": true,
+      "industry_basis": "legacy_metadata",
+      "ignored_unverified_entities": 0,
+      "scope_basis": "unknown"
+    },
+    "replica_reconciled_at": "2026-11-13T18:51:29.446074+00:00",
+    "commit_verified_at": "2026-11-13T18:51:31.877527+00:00",
+    "metadata_enrichment": {
+      "evidence_path": "data_enriched\\analysis\\ba784d4cbeab498a1bdcb2fb.json",
+      "evidence_sha256": "f96b8482f537c43c080abce8853352708709a1c679dbb1640f42464a685b4c9e",
+      "enriched_record_hash": "b84fbe6ca1d76408d5a5944f6d09d415cd4fdae0c2fa92843521f9fc1e728000",
+      "original_record_hash": "bfa8c5b612ea386a56ae3f1624362f2aa89cfd46321d481027f7454348468148",
+      "analysis_input": "legacy_summary",
+      "source_verification": "original_webpage_not_revisited",
+      "model": "qwen3:8b",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "code_version": "498435bc2f59c5e21b6eb0d9a496ccdc380df7ee0bbcd4b79ba1db9f628d33af",
+      "prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+      "llm_inferred_at": "2026-11-12T14:49:46.046309+00:00",
+      "prior_feature_available_at": "2026-11-12T14:49:46.057322+00:00"
+    },
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:2800",
+        "name": "CHEMICALS & ALLIED PRODUCTS",
+        "basis": "inferred",
+        "quote": "BASF SE, the world’s largest chemical company, issued a profit warning, signaling a weakening global economy.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "2800",
+        "industry_name_standard": "CHEMICALS & ALLIED PRODUCTS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "BASF SE, the world’s largest chemical company, issued a profit warning, signaling a weakening global economy."
+      }
+    ],
+    "industry_impacts": [
+      {
+        "industry_key": "SEC-SIC:2800",
+        "industry_scope_quote": "stock drop the most in two months, leading chemical peers lower. Given its extensive supply chain across industries such as autos, consumer products, and computer chips, investors",
+        "industry_name_original": "CHEMICALS & ALLIED PRODUCTS",
+        "event_index": null,
+        "impact_role": "unknown",
+        "direction": "uncertain",
+        "mechanism": "economic slowdown and trade war affecting demand for chemical products and related industries",
+        "horizon": "unknown",
+        "evidence_type": "inferred",
+        "confidence": 0.9,
+        "quote": "BASF, which produces plastics, pesticides, and lubricant additives, saw its stock drop the most in two months, leading chemical peers lower.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "2800",
+        "industry_name_standard": "CHEMICALS & ALLIED PRODUCTS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "original_evidence_quote": null,
+        "original_evidence_verified": false,
+        "evidence_basis": "stored_summary_only",
+        "summary_evidence_quote": "BASF, which produces plastics, pesticides, and lubricant additives, saw its stock drop the most in two months, leading chemical peers lower.",
+        "industry_scope_status": "automated_evidence_gate_passed_not_human_reviewed",
+        "propagation_approved": true
+      }
+    ],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope": [
+      "industry"
+    ],
+    "impact_scope_evidence": [
+      {
+        "scope": "industry",
+        "quote": "The company stated that slowing markets across various sectors, including cars and crops, along with the impact of the U.S.-China trade war, could cut profits by 30% this year.",
+        "rationale": "The article indicates that BASF's profit warning is due to slowing markets across multiple sectors, including cars and crops, which are part of the broader chemical and manufacturing industries.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The company stated that slowing markets across various sectors, including cars and crops, along with the impact of the U.S.-China trade war, could cut profits by 30% this year."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_dictionary_code_quote_conflict",
+      "industry_mechanism_semantic_not_literal_driver",
+      "industry_mention_unverified",
+      "market_scope_without_typed_scope"
+    ],
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "llm_inferred_at": "2026-11-19T06:58:01.130636+00:00",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "aa73e42434ea2ba3a6caaf1108c92d2efb5a335072e1fb9627f8977a83fed486",
+    "content_hash": "eb3392ecd14c027cd4b7ef2d8cc4c7f2d6f495113f40dff4f3db143ba5ead4e0",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "schema_version": "1.1",
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "analysis_input": "legacy_summary",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "evidence_pack": {
+      "path": "evidence/ba784d4cbeab498a1bdcb2fb.json",
+      "sha256": "d8f6a41f3798f8e37a23586dff690019647075eb2e8887f5936a917d1b32d2ac",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 39.26500000001397
+}

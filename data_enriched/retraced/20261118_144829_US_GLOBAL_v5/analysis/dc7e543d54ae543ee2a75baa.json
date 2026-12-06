@@ -1,0 +1,374 @@
+{
+  "source_id": "dc7e543d54ae543ee2a75baa",
+  "status": "completed",
+  "source_record_hash": "37b3f313b9114b4606ee22c20c76e311a5055c65bd4930ac827c6c53431bff03",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000275/0001193125-19-066649-index.html",
+    "attempted_at": "2026-11-19T08:36:56.867911+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "d19ce0f15ba313b4ce9bd3903875b3d13fd8e699fec1ad0630d6c1ed10d4f36c"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/dc7e543d54ae543ee2a75baa.json",
+    "sha256": "d795c5351da69a9028073c8fc0efe168028722841543fc28b75fabe4a29bbda2",
+    "bundled_path": "legacy_audit/dc7e543d54ae543ee2a75baa.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "bd3c54071acd276e0a3990fc971a55deae1c744469b7a64bb7e29efb3125862b",
+      "llm_inferred_at": "2026-11-19T08:37:08.841357+00:00",
+      "model_duration_seconds": 9.7127717,
+      "prompt_tokens": 2066,
+      "completion_tokens": 500,
+      "selection": [
+        {
+          "source_id": "dc7e543d54ae543ee2a75baa",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The company does not file annual reports under Form 20-F or Form 40-F.",
+              "rationale": "The statement indicates the company's filing practices, which are relevant to its industry's regulatory requirements.",
+              "confidence": 0.8
+            },
+            {
+              "scope": "company",
+              "quote": "Royal Bank of Canada announced the Notice of Annual Meeting of Common Shareholders and Management Proxy Circular dated February 11, 2019, and the Form of Proxy mailed to Common",
+              "rationale": "The announcement is specific to the company's corporate governance disclosures and shareholder processes.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "inferred",
+              "quote": "The company's principal executive offices are located in Toronto, Ontario, Canada, and Montreal, Quebec, Canada."
+            },
+            {
+              "industry_key": "TRSR:35045eff549e30b5",
+              "name": "Paper",
+              "basis": "inferred",
+              "quote": "The filings are submitted electronically and do not involve paper submissions under Regulation S-T Rule 101(b)(1) or (b)(7)."
+            },
+            {
+              "industry_key": "TRSR:63413103cd2e9419",
+              "name": "Office Equipment/Supplies/Services",
+              "basis": "inferred",
+              "quote": "The filings are made under the Securities Exchange Act of 1934 and are submitted in accordance with Regulation S-T rules."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "c50e9d3941b8512c7187141a8aa07068d6d0979f38c21b83229c4425a8d20e33",
+      "llm_inferred_at": "2026-11-19T08:37:18.620130+00:00",
+      "model_duration_seconds": 9.7720985,
+      "prompt_tokens": 2110,
+      "completion_tokens": 537,
+      "selection": [
+        {
+          "source_id": "dc7e543d54ae543ee2a75baa",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The filings are made under the Securities Exchange Act of 1934 and are submitted in accordance with Regulation S-T rules.",
+              "rationale": "The mention of the Securities Exchange Act of 1934 and Regulation S-T rules indicates a regulatory framework that applies to the financial services industry, which includes banks and other financial institutions.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "company",
+              "quote": "Royal Bank of Canada announced the Notice of Annual Meeting of Common Shareholders and Management Proxy Circular dated February 11, 2019, and the Form of Proxy mailed to Common",
+              "rationale": "The announcement is specific to Royal Bank of Canada, indicating a company-level event related to shareholder meetings and proxy voting.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "The filings are made under the Securities Exchange Act of 1934 and are submitted in accordance with Regulation S-T rules."
+            },
+            {
+              "industry_key": "TRSR:35045eff549e30b5",
+              "name": "Paper",
+              "basis": "explicit",
+              "quote": "The company does not file annual reports under Form 20-F or Form 40-F."
+            },
+            {
+              "industry_key": "TRSR:63413103cd2e9419",
+              "name": "Office Equipment/Supplies/Services",
+              "basis": "explicit",
+              "quote": "The filings are submitted electronically and do not involve paper submissions under Regulation S-T Rule 101(b)(1) or (b)(7)."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T08:37:18.644323+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "d19ce0f15ba313b4ce9bd3903875b3d13fd8e699fec1ad0630d6c1ed10d4f36c",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2019-03-07",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312519066649/d672198d6k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "Corporate governance disclosures and regulatory filings",
+    "securities": [
+      {
+        "name": "Royal Bank of Canada",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Royal Bank of Canada"
+      },
+      {
+        "name": "Regulation S-T",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Regulation S-T"
+      },
+      {
+        "name": "SEC",
+        "ticker": null,
+        "exchange": null,
+        "quote": "SEC"
+      },
+      {
+        "name": "Rule 13a-16 or 15d-16",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Rule 13a-16 or 15d-16"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "entity_types": {
+      "Royal Bank of Canada": "company",
+      "Regulation S-T": "organization",
+      "SEC": "organization",
+      "Rule 13a-16 or 15d-16": "organization"
+    },
+    "method": "local_qwen_legacy_summary",
+    "excluded_non_entity_mentions": [
+      "Securities Exchange Act of 1934"
+    ],
+    "source_id": "dc7e543d54ae543ee2a75baa",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2019_03_07_Corporate-Governance_Banking_sec.json",
+        "sha256": "1c666a6ea66f1884cb1f94ee6898e17fbb48a6f0f5ef3c34c0656180847a3b67",
+        "filename": "2019_03_07_Corporate-Governance_Banking_sec.json"
+      }
+    ],
+    "original_record_hash": "1c3ed77bdfb32053fa107fede6c3b80239e6eae0e95295cad880699178e697a0",
+    "input_hash": "a582c447f45e3c2979a8cd7875241ad4ad0e7b27a5c9a2fbf5d402a192be3e72",
+    "matching_audit_hash": "c4efc5e8fedad45c82bc72201add8c369dd585fc525cf1d0ddd0fed648a2ec48",
+    "legacy_security_evidence": [
+      {
+        "name": "Royal Bank of Canada",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Royal Bank of Canada"
+      }
+    ],
+    "record_hash": "37b3f313b9114b4606ee22c20c76e311a5055c65bd4930ac827c6c53431bff03",
+    "outputs": [
+      {
+        "path": "US\\2019_03_07_Corporate-Governance_Banking_sec.json",
+        "sha256": "a5a7d927b14be8c3a9a56e17d81c70a8b7e19a6f7e3bb52022aef25724e699f7"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2019-03-07",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:19.617623+00:00",
+      "fetched_at": "2026-11-11T13:48:16.327245+00:00",
+      "feature_available_at": "2026-11-11T13:48:50.502987+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T08:37:18.620130+00:00",
+    "feature_available_at": "2026-11-19T08:37:18.644323+00:00",
+    "commit_verified_at": "2026-11-12T15:16:45.083013+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "refinement": {
+      "status": "completed",
+      "at": "2026-11-12T15:16:45.102459+00:00",
+      "code_version": "8cfb36cfeff19aabd7ac4f95f6043dd099faa42b07aff6d093c69c07630ec9b7",
+      "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+      "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+      "model": "qwen3:8b",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "llm_inferred_at": "2026-11-12T15:10:52.136596+00:00",
+      "prior_analysis": {
+        "useful": true,
+        "reason": "Corporate governance disclosures and regulatory filings",
+        "securities": [
+          {
+            "name": "Royal Bank of Canada",
+            "ticker": null,
+            "exchange": null,
+            "quote": "Royal Bank of Canada"
+          },
+          {
+            "name": "Securities Exchange Act of 1934",
+            "ticker": null,
+            "exchange": null,
+            "quote": "Securities Exchange Act of 1934"
+          },
+          {
+            "name": "Regulation S-T",
+            "ticker": null,
+            "exchange": null,
+            "quote": "Regulation S-T"
+          },
+          {
+            "name": "SEC",
+            "ticker": null,
+            "exchange": null,
+            "quote": "SEC"
+          },
+          {
+            "name": "Rule 13a-16 or 15d-16",
+            "ticker": null,
+            "exchange": null,
+            "quote": "Rule 13a-16 or 15d-16"
+          }
+        ],
+        "industries": [
+          {
+            "name": "Financial Services",
+            "basis": "inferred",
+            "quote": "Royal Bank of Canada"
+          }
+        ],
+        "impact_scope": [
+          "company",
+          "market"
+        ],
+        "entity_types": {
+          "Royal Bank of Canada": "company",
+          "Securities Exchange Act of 1934": "organization",
+          "Regulation S-T": "organization",
+          "SEC": "organization",
+          "Rule 13a-16 or 15d-16": "organization"
+        },
+        "method": "local_qwen_legacy_summary"
+      },
+      "prior_feature_available_at": "2026-11-12T15:10:52.164166+00:00",
+      "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+      "chunks": 1,
+      "prior_refinement": {
+        "status": "completed",
+        "at": "2026-11-12T15:10:52.172167+00:00",
+        "code_version": "2654bf09be7d3f02aac3cfd2f2014a1551d6a59fc6c085afa85f00dd9315e7b4",
+        "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+        "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+        "model": "qwen3:8b",
+        "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "llm_inferred_at": "2026-11-12T15:10:52.155169+00:00",
+        "prior_analysis": {
+          "useful": true,
+          "reason": "The text contains corporate governance disclosures related to Royal Bank of Canada, including information about annual meetings, proxy voting processes, and SEC",
+          "securities": [],
+          "industries": [],
+          "impact_scope": [],
+          "entity_types": {},
+          "method": "local_qwen_legacy_summary"
+        },
+        "prior_feature_available_at": "2026-11-12T14:48:11.420882+00:00",
+        "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+        "chunks": 1
+      }
+    },
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Royal Bank of Canada announced the Notice of Annual Meeting of Common Shareholders and Management Proxy Circular dated February 11, 2019, and the Form of Proxy mailed to Common",
+        "rationale": "The announcement is specific to Royal Bank of Canada, indicating a company-level event related to shareholder meetings and proxy voting.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Royal Bank of Canada announced the Notice of Annual Meeting of Common Shareholders and Management Proxy Circular dated February 11, 2019, and the Form of Proxy mailed to Common"
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000275/0001193125-19-066649-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "37b3f313b9114b4606ee22c20c76e311a5055c65bd4930ac827c6c53431bff03",
+    "content_hash": "d19ce0f15ba313b4ce9bd3903875b3d13fd8e699fec1ad0630d6c1ed10d4f36c",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T08:37:18.621214+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/dc7e543d54ae543ee2a75baa.json",
+      "sha256": "927814ab146915486b81e29856bb70eb59ab95157e7df4b230b4c07a0bc639a1",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 21.79700000002049
+}

@@ -1,0 +1,281 @@
+{
+  "source_id": "8f5d9e7a3fcca5c8e5da9b12",
+  "status": "completed",
+  "source_record_hash": "1bc42b8f977a954108ee75525ab3bd7edc95475b50a6795cd44609c52370e0d2",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000694/0001104659-20-005603-index.html",
+    "attempted_at": "2026-11-18T23:20:25.551065+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "339877d8b3aaccedf70cb6545203f7338917d26647cd0087d8cc31daa76c4592"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/8f5d9e7a3fcca5c8e5da9b12.json",
+    "sha256": "a2738690f5dd4ff2c6bf151cda546ca33e614f070d719dc5536e78ed796c927b",
+    "bundled_path": "legacy_audit/8f5d9e7a3fcca5c8e5da9b12.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "d782e22f0287b39901100fcd42ab907415c95f078982cf1789aaa8a9a3f2e162",
+      "llm_inferred_at": "2026-11-18T23:21:21.084765+00:00",
+      "model_duration_seconds": 10.4897067,
+      "prompt_tokens": 1702,
+      "completion_tokens": 419,
+      "selection": [
+        {
+          "source_id": "8f5d9e7a3fcca5c8e5da9b12",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On January 21, 2020, Novavax, Inc. filed a prospectus supplement with the SEC, outlining the potential sale of up to $100 million in common stock through at-the-market offerings.",
+              "rationale": "The event is specific to Novavax, Inc., a company, and involves its financial activity related to stock offerings.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The offering is governed by an At Market Issuance Sales Agreement with B.",
+              "rationale": "The event involves the financial services industry, particularly legal and securities-related services, as it relates to SEC filings and stock offerings.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:8111",
+              "name": "SERVICES-LEGAL SERVICES",
+              "basis": "explicit",
+              "quote": "The filing also includes a legal opinion from Ropes & Gray LLP and a consent from the firm."
+            },
+            {
+              "industry_key": "SEC-SIC:6189",
+              "name": "ASSET-BACKED SECURITIES",
+              "basis": "explicit",
+              "quote": "The offering is governed by an At Market Issuance Sales Agreement with B."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "f52eba71e5b6899335ede2da1a246b5801b83cded28ce0b6a36093698217959a",
+      "llm_inferred_at": "2026-11-18T23:21:29.603225+00:00",
+      "model_duration_seconds": 8.5090459,
+      "prompt_tokens": 1746,
+      "completion_tokens": 468,
+      "selection": [
+        {
+          "source_id": "8f5d9e7a3fcca5c8e5da9b12",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On January 21, 2020, Novavax, Inc. filed a prospectus supplement with the SEC, outlining the potential sale of up to $100 million in common stock through at-the-market offerings.",
+              "rationale": "The event is specific to Novavax, Inc., and does not imply broader industry or market impact.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The offering is governed by an At Market Issuance Sales Agreement with B.",
+              "rationale": "The event is related to the financial services industry, as it involves securities offerings and legal compliance.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:8111",
+              "name": "SERVICES-LEGAL SERVICES",
+              "basis": "explicit",
+              "quote": "The filing also includes a legal opinion from Ropes & Gray LLP and a consent from the firm."
+            },
+            {
+              "industry_key": "SEC-SIC:6189",
+              "name": "ASSET-BACKED SECURITIES",
+              "basis": "explicit",
+              "quote": "The offering is governed by an At Market Issuance Sales Agreement with B."
+            },
+            {
+              "industry_key": "SEC-SIC:8062",
+              "name": "SERVICES-GENERAL MEDICAL & SURGICAL HOSPITALS, NEC",
+              "basis": "explicit",
+              "quote": "The report is a legal requirement under U.S."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T23:21:29.615059+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "339877d8b3aaccedf70cb6545203f7338917d26647cd0087d8cc31daa76c4592",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2020-01-21",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000694/000110465920005603/tm205476d1_8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Common Stock",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Common Stock"
+      },
+      {
+        "name": "Novavax, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Novavax, Inc."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:8111",
+        "name": "SERVICES-LEGAL SERVICES",
+        "basis": "inferred",
+        "quote": "The filing also includes a legal opinion from Ropes & Gray LLP and a consent from the firm.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "8111",
+        "industry_name_standard": "SERVICES-LEGAL SERVICES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The filing also includes a legal opinion from Ropes & Gray LLP and a consent from the firm."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "8f5d9e7a3fcca5c8e5da9b12",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2020_01_21_equity_Biotechnology_sec.json",
+        "sha256": "fe57899ec0ac58af89d591eb6b2561900c12ff183f0d0b67c287fb9bee0f3c62",
+        "filename": "2020_01_21_equity_Biotechnology_sec.json"
+      }
+    ],
+    "original_record_hash": "b2624cfa016ea8ee3b92d528ff6ad46c7ed56fc8a0460f0da998f9a9b9a49e99",
+    "input_hash": "33563a039bd0142bb5e6c2694b95323c053dc7b72b3f11b6b3465aedfa55ec77",
+    "matching_audit_hash": "a7261a52dff74b0920df23e60e43a48ec0ae1fed04438cdc8708563936df4628",
+    "legacy_security_evidence": [
+      {
+        "name": "Common Stock",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Common Stock"
+      },
+      {
+        "name": "Novavax, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Novavax, Inc."
+      }
+    ],
+    "record_hash": "1bc42b8f977a954108ee75525ab3bd7edc95475b50a6795cd44609c52370e0d2",
+    "outputs": [
+      {
+        "path": "US\\2020_01_21_equity_Biotechnology_sec.json",
+        "sha256": "c3fd2c40fb8ab6398c03954a763e0eb1d1b3c18ff63894c64ccf94ff3f3430fb"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2020-01-21",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:24.200963+00:00",
+      "fetched_at": "2026-11-11T15:06:39.204271+00:00",
+      "feature_available_at": "2026-11-11T15:07:29.175886+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T23:21:29.603225+00:00",
+    "feature_available_at": "2026-11-18T23:21:29.615059+00:00",
+    "commit_verified_at": "2026-11-12T13:53:31.459588+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "On January 21, 2020, Novavax, Inc. filed a prospectus supplement with the SEC, outlining the potential sale of up to $100 million in common stock through at-the-market offerings.",
+        "rationale": "The event is specific to Novavax, Inc., and does not imply broader industry or market impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On January 21, 2020, Novavax, Inc. filed a prospectus supplement with the SEC, outlining the potential sale of up to $100 million in common stock through at-the-market offerings."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000694/0001104659-20-005603-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "1bc42b8f977a954108ee75525ab3bd7edc95475b50a6795cd44609c52370e0d2",
+    "content_hash": "339877d8b3aaccedf70cb6545203f7338917d26647cd0087d8cc31daa76c4592",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T23:21:29.603885+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/8f5d9e7a3fcca5c8e5da9b12.json",
+      "sha256": "e4b3a53cc5f159d59a8158eb340975747473d203e6de31dbc3c895c8afe314b7",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 64.09399999998277
+}

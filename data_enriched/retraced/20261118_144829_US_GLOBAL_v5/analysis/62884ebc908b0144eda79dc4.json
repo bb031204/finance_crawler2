@@ -1,0 +1,281 @@
+{
+  "source_id": "62884ebc908b0144eda79dc4",
+  "status": "completed",
+  "source_record_hash": "b1300bd286960b1a2b6f7bd3bf877a7724ca3479b833864b861da1bfcd47bb64",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000694/0001104659-21-006716-index.html",
+    "attempted_at": "2026-11-18T16:57:52.881681+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "2fb3777cfeb36a89b614adee4bdf6d6ba4f9591e998045b49450a92522203532"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/62884ebc908b0144eda79dc4.json",
+    "sha256": "b2cb2723be01e9b4b04370267d465222c3fe0f93cf748df76ccd88470e9c38b6",
+    "bundled_path": "legacy_audit/62884ebc908b0144eda79dc4.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "7f5b936bfbed8a7eaf6f0fe034c20464237a78b7f60fd694a45475d9348285c4",
+      "llm_inferred_at": "2026-11-18T16:58:46.515112+00:00",
+      "model_duration_seconds": 8.564917,
+      "prompt_tokens": 1781,
+      "completion_tokens": 423,
+      "selection": [
+        {
+          "source_id": "62884ebc908b0144eda79dc4",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Novavax also filed a prospectus supplement for an at-the-market offering, contemplating up to $500 million in common stock sales.",
+              "rationale": "The company's stock offering is related to the pharmaceutical and biotechnology industry, which is involved in vaccine development and sales.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "company",
+              "quote": "Novavax also filed a prospectus supplement for an at-the-market offering, contemplating up to $500 million in common stock sales.",
+              "rationale": "The specific actions of Novavax, such as filing a prospectus supplement for an at-the-market offering, are directly related to the company's financial strategy and operations.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6324",
+              "name": "HOSPITAL & MEDICAL SERVICE PLANS",
+              "basis": "explicit",
+              "quote": "Novavax also filed a prospectus supplement for an at-the-market offering, contemplating up to $500 million in common stock sales."
+            },
+            {
+              "industry_key": "SEC-SIC:8111",
+              "name": "SERVICES-LEGAL SERVICES",
+              "basis": "explicit",
+              "quote": "Legal opinions on the shares were also filed as exhibits."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "e1373922aa4dd1ad646890f73748365fae480cbeab6f9dedaea20bbac0eb3c9f",
+      "llm_inferred_at": "2026-11-18T16:58:55.091115+00:00",
+      "model_duration_seconds": 8.5529928,
+      "prompt_tokens": 1825,
+      "completion_tokens": 466,
+      "selection": [
+        {
+          "source_id": "62884ebc908b0144eda79dc4",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Novavax also filed a prospectus supplement for an at-the-market offering, contemplating up to $500 million in common stock sales.",
+              "rationale": "The company is directly involved in the stock offering, which is a company-specific event.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "Novavax also filed a prospectus supplement for an at-the-market offering, contemplating up to $500 million in common stock sales.",
+              "rationale": "The stock offering is part of the broader financial services industry, which includes securities offerings.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:8111",
+              "name": "SERVICES-LEGAL SERVICES",
+              "basis": "explicit",
+              "quote": "Legal opinions on the shares were also filed as exhibits."
+            },
+            {
+              "industry_key": "SEC-SIC:6324",
+              "name": "HOSPITAL & MEDICAL SERVICE PLANS",
+              "basis": "explicit",
+              "quote": "Novavax also filed a prospectus supplement for an at-the-market offering, contemplating up to $500 million in common stock sales."
+            },
+            {
+              "industry_key": "SEC-SIC:2711",
+              "name": "NEWSPAPERS: PUBLISHING OR PUBLISHING & PRINTING",
+              "basis": "explicit",
+              "quote": "Legal opinions on the shares were also filed as exhibits."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T16:58:55.130556+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "2fb3777cfeb36a89b614adee4bdf6d6ba4f9591e998045b49450a92522203532",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2021-01-22",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000694/000110465921006716/tm213813d2_8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "NVAX",
+        "ticker": null,
+        "exchange": null,
+        "quote": "NVAX"
+      },
+      {
+        "name": "Novavax, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Novavax, Inc."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:8111",
+        "name": "SERVICES-LEGAL SERVICES",
+        "basis": "inferred",
+        "quote": "Legal opinions on the shares were also filed as exhibits.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "8111",
+        "industry_name_standard": "SERVICES-LEGAL SERVICES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Legal opinions on the shares were also filed as exhibits."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "62884ebc908b0144eda79dc4",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2021_01_22_stock_Biotechnology_sec.json",
+        "sha256": "5f52e71b1b1c9eed147618f3b5eae86fe58828be84bcd2ed5b6b05a84009dff1",
+        "filename": "2021_01_22_stock_Biotechnology_sec.json"
+      }
+    ],
+    "original_record_hash": "6a808d81517766404615e8ca07188bd5f35e712fb0a7307bd075db48e10de694",
+    "input_hash": "783172bcf2a5828f3f2e4584cf59747f82cca975474b65cfbe4b334893624a07",
+    "matching_audit_hash": "ee08497aeebfba9350ea5fe0f78399ab4b028e22ff162652db3d9d1c92301922",
+    "legacy_security_evidence": [
+      {
+        "name": "NVAX",
+        "ticker": null,
+        "exchange": null,
+        "quote": "NVAX"
+      },
+      {
+        "name": "Novavax, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Novavax, Inc."
+      }
+    ],
+    "record_hash": "b1300bd286960b1a2b6f7bd3bf877a7724ca3479b833864b861da1bfcd47bb64",
+    "outputs": [
+      {
+        "path": "US\\2021_01_22_stock_Biotechnology_sec.json",
+        "sha256": "755281b075e97cde72a740d9797a8d4628e120d179284c04d9367cb83939f85f"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2021-01-22",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:28.584595+00:00",
+      "fetched_at": "2026-11-11T16:02:10.990288+00:00",
+      "feature_available_at": "2026-11-11T16:02:55.240403+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T16:58:55.091115+00:00",
+    "feature_available_at": "2026-11-18T16:58:55.130556+00:00",
+    "commit_verified_at": "2026-11-12T13:53:35.829527+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Novavax also filed a prospectus supplement for an at-the-market offering, contemplating up to $500 million in common stock sales.",
+        "rationale": "The company is directly involved in the stock offering, which is a company-specific event.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Novavax also filed a prospectus supplement for an at-the-market offering, contemplating up to $500 million in common stock sales."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000694/0001104659-21-006716-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "b1300bd286960b1a2b6f7bd3bf877a7724ca3479b833864b861da1bfcd47bb64",
+    "content_hash": "2fb3777cfeb36a89b614adee4bdf6d6ba4f9591e998045b49450a92522203532",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T16:58:55.093519+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/62884ebc908b0144eda79dc4.json",
+      "sha256": "ee581885dbd216ca51210ca65fd8637eeb846020f3d9ecf96e4a9d5059d98090",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 62.312999999994645
+}

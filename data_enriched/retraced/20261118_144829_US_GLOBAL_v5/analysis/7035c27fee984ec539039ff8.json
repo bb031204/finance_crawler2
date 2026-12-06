@@ -1,0 +1,281 @@
+{
+  "source_id": "7035c27fee984ec539039ff8",
+  "status": "completed",
+  "source_record_hash": "945f11a46b2318637e5968aecf0be9048bbd680be8fbc13c3f41a0de88e69008",
+  "source_trace": {
+    "requested_url": "https://www.cnbc.com/2022/03/01/nordstrom-jwn-reports-q4-2021-earnings.html",
+    "attempted_at": "2026-11-18T19:05:25.042536+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "430d16e45b20f4c1051ba12e330bfb5e18cf31c470c06685d817f0ff79706184"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/7035c27fee984ec539039ff8.json",
+    "sha256": "51831795454ae6e20f76df641373ce36f4a6ff6f673b905fb4e287ca2a2d3e62",
+    "bundled_path": "legacy_audit/7035c27fee984ec539039ff8.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "90d64ba6d77ddd2551381aa2db687daf2a8e8ef1ea2a5e5afedaab91a8508525",
+      "llm_inferred_at": "2026-11-18T19:06:22.675121+00:00",
+      "model_duration_seconds": 12.5442805,
+      "prompt_tokens": 2323,
+      "completion_tokens": 633,
+      "selection": [
+        {
+          "source_id": "7035c27fee984ec539039ff8",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Nordstrom's net income for the quarter ended Jan.",
+              "rationale": "The article discusses Nordstrom's performance in the retail sector, specifically in women's clothing stores, and its impact on the broader retail industry.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Nordstrom (JWN) reported better-than-expected profits and sales for the holiday quarter, prompting the retailer to offer an optimistic outlook for the coming year.",
+              "rationale": "The article directly references Nordstrom's financial performance and strategic outlook, indicating a company-specific impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "Nordstrom (JWN) reported better-than-expected profits and sales for the holiday quarter, prompting the retailer to offer an optimistic outlook for the coming year. The company highlighted improvements in its off-price business, Nordstrom Rack, amid a report that it has been reviewing a potential spinoff of the segment. For fiscal 2022, Nordstrom",
+              "rationale": "The article discusses Nordstrom's financial performance and strategic outlook, which are relevant to the US equity market as it is a publicly traded company.",
+              "confidence": 0.9
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:5621",
+              "name": "RETAIL-WOMEN'S CLOTHING STORES",
+              "basis": "explicit",
+              "quote": "Nordstrom (JWN) reported better-than-expected profits and sales for the holiday quarter, prompting the retailer to offer an optimistic outlook for the coming year."
+            },
+            {
+              "industry_key": "TRSR:d4906bc839979866",
+              "name": "Food Chains",
+              "basis": "explicit",
+              "quote": "Suburban stores outperformed urban locations, partly due to the absence of international tourists."
+            },
+            {
+              "industry_key": "TRSR:7c50f8a38a76f3e1",
+              "name": "Advertising",
+              "basis": "explicit",
+              "quote": "The company also emphasized balancing inventory with demand and investing in a media advertising platform to enhance customer experience and financial outcomes."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "8d9beadc3ed168e96ac759c1e0880f3258a0a73f6e1ade70ff3528926ca036e1",
+      "llm_inferred_at": "2026-11-18T19:06:35.828306+00:00",
+      "model_duration_seconds": 13.1201465,
+      "prompt_tokens": 2367,
+      "completion_tokens": 725,
+      "selection": [
+        {
+          "source_id": "7035c27fee984ec539039ff8",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Nordstrom (JWN) reported better-than-expected profits and sales for the holiday quarter, prompting the retailer to offer an optimistic outlook for the coming year.",
+              "rationale": "The article discusses Nordstrom's financial performance and future outlook, which is specific to the company.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The company highlighted strong performance in home, active, designer, beauty, and kids categories, driven by consumer demand for comfortable clothing and home decor.",
+              "rationale": "The article discusses consumer demand in categories that are part of the retail and consumer goods industry, indicating an industry-wide impact.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "market",
+              "quote": "Nordstrom expects continued growth as consumers return to social activities, which will boost spending on wardrobe refreshes.",
+              "rationale": "The article discusses consumer behavior and spending trends that could affect the broader US equity market.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "Nordstrom (JWN) reported better-than-expected profits and sales for the holiday quarter, prompting the retailer to offer an optimistic outlook for the coming year. The company highlighted improvements in its off-price business, Nordstrom Rack, amid a report that it has been reviewing a potential spinoff of the segment. For fiscal 2022, Nordstrom",
+              "rationale": "The article discusses Nordstrom's financial performance and future outlook, which is specific to the company and could have an impact on the broader US equity market.",
+              "confidence": 0.8
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:5621",
+              "name": "RETAIL-WOMEN'S CLOTHING STORES",
+              "basis": "explicit",
+              "quote": "Nordstrom (JWN) reported better-than-expected profits and sales for the holiday quarter, prompting the retailer to offer an optimistic outlook for the coming year."
+            },
+            {
+              "industry_key": "TRSR:d4906bc839979866",
+              "name": "Food Chains",
+              "basis": "explicit",
+              "quote": "Digital sales fell 1% year-over-year but rose 23% on a two-year basis, contributing 44% of total revenue."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "Nordstrom expects continued growth as consumers return to social activities, which will boost spending on wardrobe refreshes."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T19:06:35.849909+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "430d16e45b20f4c1051ba12e330bfb5e18cf31c470c06685d817f0ff79706184",
+    "raw_sha256": null,
+    "date_quote": "article:published_time=2022-03-01T21:07:41+0000",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Nordstrom",
+        "ticker": "JWN",
+        "exchange": null,
+        "quote": "Nordstrom (JWN) reports Q4 2021 earnings beat"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "7035c27fee984ec539039ff8",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2022_03_01_Finance_Retail_cnbc.json",
+        "sha256": "8a53d90985450c4e07387b877784b9683fe997ef1b7c7bdbd0f90a194d89faff",
+        "filename": "2022_03_01_Finance_Retail_cnbc.json"
+      }
+    ],
+    "original_record_hash": "6442831d7d74ddb4ad711f53023ec5d0d7a3104736fcd3befe9575819cd7c991",
+    "input_hash": "e1f4be18c527a9f1fcaf80d6d878c3a0fcdf01430c5d0aadafb7f9b56588ed2b",
+    "matching_audit_hash": "cef49a983bdb6691cbca064c3868f54372e9c5bfb127a58fbd8f5049bb7736a7",
+    "legacy_security_evidence": [
+      {
+        "name": "Nordstrom",
+        "ticker": "JWN",
+        "exchange": null,
+        "quote": "Nordstrom (JWN) reports Q4 2021 earnings beat"
+      }
+    ],
+    "record_hash": "945f11a46b2318637e5968aecf0be9048bbd680be8fbc13c3f41a0de88e69008",
+    "outputs": [
+      {
+        "path": "US\\2022_03_01_Finance_Retail_cnbc.json",
+        "sha256": "c4f389c53e48f655ccef56edc409c423a2dddf0af80f105647abee5831c7616d"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2022-03-01",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:37:19.442325+00:00",
+      "fetched_at": "2026-11-10T20:23:35.195753+00:00",
+      "feature_available_at": "2026-11-10T20:24:14.466534+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T19:06:35.828306+00:00",
+    "feature_available_at": "2026-11-18T19:06:35.849909+00:00",
+    "commit_verified_at": "2026-11-12T13:53:40.103338+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Nordstrom (JWN) reported better-than-expected profits and sales for the holiday quarter, prompting the retailer to offer an optimistic outlook for the coming year.",
+        "rationale": "The article discusses Nordstrom's financial performance and future outlook, which is specific to the company.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Nordstrom (JWN) reported better-than-expected profits and sales for the holiday quarter, prompting the retailer to offer an optimistic outlook for the coming year."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.cnbc.com/2022/03/01/nordstrom-jwn-reports-q4-2021-earnings.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "945f11a46b2318637e5968aecf0be9048bbd680be8fbc13c3f41a0de88e69008",
+    "content_hash": "430d16e45b20f4c1051ba12e330bfb5e18cf31c470c06685d817f0ff79706184",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T19:06:35.831528+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/7035c27fee984ec539039ff8.json",
+      "sha256": "b832f63781848dcf3bdc93580e642c884153851cbbc3357887843be3363053e1",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 70.82800000000861
+}

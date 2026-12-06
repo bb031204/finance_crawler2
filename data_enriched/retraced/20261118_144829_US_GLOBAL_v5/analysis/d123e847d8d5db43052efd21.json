@@ -1,0 +1,446 @@
+{
+  "source_id": "d123e847d8d5db43052efd21",
+  "status": "completed",
+  "source_record_hash": "990d539ec97262ada0e6af7ab04c17ffaa5c7e6cf8ab543f1fa4b27535b7ada8",
+  "source_trace": {
+    "requested_url": "https://www.bea.gov/news/2012/revised-statistics-gross-domestic-product-industry-2009-2011",
+    "attempted_at": "2026-11-19T08:04:26.198309+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "28982b0e605fda95f189ffd8abc27187f204274c3d55f373bdb2c22bee205364"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/d123e847d8d5db43052efd21.json",
+    "sha256": "36624452284b9a24e83b9a62ad341362c4fdf41c372988f992786b24551564e8",
+    "bundled_path": "legacy_audit/d123e847d8d5db43052efd21.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "45723dc0bd1deecc994d8b1befe7e008cdacfc348d943d56a389be3df47e8978",
+      "llm_inferred_at": "2026-11-19T08:04:51.756650+00:00",
+      "model_duration_seconds": 23.1469243,
+      "prompt_tokens": 2466,
+      "completion_tokens": 1219,
+      "selection": [
+        {
+          "source_id": "d123e847d8d5db43052efd21",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry",
+            "market"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Retail trade real value added rose 0.2 percent in 2011, after increasing 7.0 percent in 2010.",
+              "rationale": "The article discusses the performance of the retail trade industry, indicating its contribution to the deceleration in U.S. economic growth in 2011.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Durable goods manufacturing increased 6.8 percent, after increasing 13.3 percent in 2010, primarily reflecting a slowdown in computer and electronic products manufacturing.",
+              "rationale": "The article highlights the performance of durable goods manufacturing, indicating its contribution to the slowdown in real GDP.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Nondurable goods manufacturing turned down in 2011, decreasing 2.1 percent after increasing 0.4 percent in 2010, primarily reflecting a downturn in food, beverage, and tobacco",
+              "rationale": "The article discusses the performance of nondurable goods manufacturing, indicating its contribution to the slowdown in real GDP.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "The U.S. Bureau of Economic Analysis (BEA) released revised statistics on the breakout of real gross domestic product (GDP) by industry for the years 2009-2011. According to the data, retail trade and durable goods manufacturing were the leading contributors to the deceleration in U.S. economic growth in 2011. Real GDP growth slowed in 2011,",
+              "rationale": "The article discusses the U.S. economic growth and GDP statistics, which are broad macroeconomic indicators affecting the U.S. equity market.",
+              "confidence": 0.9
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:8742",
+              "name": "SERVICES-MANAGEMENT CONSULTING SERVICES",
+              "basis": "explicit",
+              "quote": "Retail trade real value added rose 0.2 percent in 2011, after increasing 7.0 percent in 2010."
+            },
+            {
+              "industry_key": "TRSR:b975926e17dded7e",
+              "name": "Motor Vehicles",
+              "basis": "explicit",
+              "quote": "Durable goods manufacturing—reflecting strong growth in motor vehicle manufacturing, and professional, scientific, and technical services were the leading contributors to growth."
+            },
+            {
+              "industry_key": "SEC-SIC:2990",
+              "name": "MISCELLANEOUS PRODUCTS OF PETROLEUM & COAL",
+              "basis": "explicit",
+              "quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:8742",
+              "industry_scope_quote": "Value added prices for the services-producing sector also accelerated, increasing 1.5 percent after increasing 1.0 percent in 2010.",
+              "industry_name_original": "SERVICES-MANAGEMENT CONSULTING SERVICES",
+              "mechanism": "economic transmission",
+              "confidence": 0.95,
+              "quote": "Value added prices for the services-producing sector also accelerated, increasing 1.5 percent after increasing 1.0 percent in 2010."
+            },
+            {
+              "industry_key": "TRSR:b975926e17dded7e",
+              "industry_scope_quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010.",
+              "industry_name_original": "Motor Vehicles",
+              "mechanism": "economic transmission",
+              "confidence": 0.95,
+              "quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010."
+            },
+            {
+              "industry_key": "SEC-SIC:2990",
+              "industry_scope_quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010.",
+              "industry_name_original": "MISCELLANEOUS PRODUCTS OF PETROLEUM & COAL",
+              "mechanism": "economic transmission",
+              "confidence": 0.95,
+              "quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "107fc8e2a29b64436b647f2a1b208e35529a944213737008f5cbe2442eb6ae72",
+      "llm_inferred_at": "2026-11-19T08:05:15.517288+00:00",
+      "model_duration_seconds": 23.7500686,
+      "prompt_tokens": 2510,
+      "completion_tokens": 1308,
+      "selection": [
+        {
+          "source_id": "d123e847d8d5db43052efd21",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Retail trade real value added rose 0.2 percent in 2011, after increasing 7.0 percent in 2010.",
+              "rationale": "The article discusses the performance of the retail trade industry, indicating its contribution to the deceleration in U.S. economic growth in 2011.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Durable goods manufacturing increased 6.8 percent, after increasing 13.3 percent in 2010, primarily reflecting a slowdown in computer and electronic products manufacturing.",
+              "rationale": "The article highlights the performance of the durable goods manufacturing industry, showing its contribution to the slowdown in real GDP.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Nondurable goods manufacturing turned down in 2011, decreasing 2.1 percent after increasing 0.4 percent in 2010, primarily reflecting a downturn in food, beverage, and tobacco",
+              "rationale": "The article discusses the performance of the nondurable goods manufacturing industry, indicating its contribution to the slowdown in real GDP.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "The U.S. Bureau of Economic Analysis (BEA) released revised statistics on the breakout of real gross domestic product (GDP) by industry for the years 2009-2011. According to the data, retail trade and durable goods manufacturing were the leading contributors to the deceleration in U.S. economic growth in 2011. Real GDP growth slowed in 2011,",
+              "rationale": "The article discusses the U.S. economic data, which is relevant to the U.S. equity market as it reflects macroeconomic conditions affecting various industries.",
+              "confidence": 0.9
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:5000",
+              "name": "WHOLESALE-DURABLE GOODS",
+              "basis": "explicit",
+              "quote": "Retail trade real value added rose 0.2 percent in 2011, after increasing 7.0 percent in 2010."
+            },
+            {
+              "industry_key": "SEC-SIC:5190",
+              "name": "WHOLESALE-MISCELLANEOUS NONDURABLE GOODS",
+              "basis": "explicit",
+              "quote": "Nondurable goods manufacturing turned down in 2011, decreasing 2.1 percent after increasing 0.4 percent in 2010, primarily reflecting a downturn in food, beverage, and tobacco"
+            },
+            {
+              "industry_key": "TRSR:1821f946c7639922",
+              "name": "Computer Manufacturing",
+              "basis": "explicit",
+              "quote": "Durable goods manufacturing increased 6.8 percent, after increasing 13.3 percent in 2010, primarily reflecting a slowdown in computer and electronic products manufacturing."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:5000",
+              "industry_scope_quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010.",
+              "industry_name_original": "WHOLESALE-DURABLE GOODS",
+              "mechanism": "Price acceleration in the goods-producing sector, which includes wholesale-durable goods, reflects an industry-wide impact on economic growth.",
+              "confidence": 0.95,
+              "quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010."
+            },
+            {
+              "industry_key": "SEC-SIC:5190",
+              "industry_scope_quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010.",
+              "industry_name_original": "WHOLESALE-MISCELLANEOUS NONDURABLE GOODS",
+              "mechanism": "Price acceleration in the goods-producing sector, which includes wholesale-miscellaneous non-durable goods, reflects an industry-wide impact on economic growth.",
+              "confidence": 0.95,
+              "quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010."
+            },
+            {
+              "industry_key": "TRSR:1821f946c7639922",
+              "industry_scope_quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010.",
+              "industry_name_original": "Computer Manufacturing",
+              "mechanism": "Price acceleration in the goods-producing sector, which includes computer manufacturing, reflects an industry-wide impact on economic growth.",
+              "confidence": 0.95,
+              "quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T08:05:15.541290+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "28982b0e605fda95f189ffd8abc27187f204274c3d55f373bdb2c22bee205364",
+    "raw_sha256": null,
+    "date_quote": "EMBARGOED UNTIL RELEASE AT 8:30 A.M. EST, TUESDAY, NOVEMBER 13, 2012",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": true,
+    "reason": "The text provides detailed information on the U.S. economic growth, including contributions from various industry groups and changes in GDP statistics.",
+    "securities": [
+      {
+        "name": "U.S. Bureau of Economic Analysis (BEA)",
+        "ticker": null,
+        "exchange": null,
+        "quote": "U.S. Bureau of Economic Analysis (BEA)"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:5190",
+        "name": "WHOLESALE-MISCELLANEOUS NONDURABLE GOODS",
+        "basis": "inferred",
+        "quote": "Nondurable goods manufacturing turned down in 2011, decreasing 2.1 percent after increasing 0.4 percent in 2010, primarily reflecting a downturn in food, beverage, and tobacco",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "5190",
+        "industry_name_standard": "WHOLESALE-MISCELLANEOUS NONDURABLE GOODS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Nondurable goods manufacturing turned down in 2011, decreasing 2.1 percent after increasing 0.4 percent in 2010, primarily reflecting a downturn in food, beverage, and tobacco"
+      },
+      {
+        "industry_key": "TRSR:1821f946c7639922",
+        "name": "Computer Manufacturing",
+        "basis": "inferred",
+        "quote": "Durable goods manufacturing increased 6.8 percent, after increasing 13.3 percent in 2010, primarily reflecting a slowdown in computer and electronic products manufacturing.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "1821f946c7639922",
+        "industry_name_standard": "Computer Manufacturing",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Durable goods manufacturing increased 6.8 percent, after increasing 13.3 percent in 2010, primarily reflecting a slowdown in computer and electronic products manufacturing."
+      },
+      {
+        "industry_key": "SEC-SIC:5000",
+        "industry_scope_quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010.",
+        "industry_name_original": "WHOLESALE-DURABLE GOODS",
+        "event_index": null,
+        "impact_role": "unknown",
+        "direction": "uncertain",
+        "mechanism": "Price acceleration in the goods-producing sector, which includes wholesale-durable goods, reflects an industry-wide impact on economic growth.",
+        "horizon": "unknown",
+        "evidence_type": "inferred",
+        "confidence": 0.95,
+        "quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "5000",
+        "industry_name_standard": "WHOLESALE-DURABLE GOODS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "original_evidence_quote": null,
+        "original_evidence_verified": false,
+        "evidence_basis": "stored_summary_only",
+        "summary_evidence_quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010.",
+        "industry_scope_status": "automated_evidence_gate_passed_not_human_reviewed",
+        "propagation_approved": true,
+        "name": "WHOLESALE-DURABLE GOODS",
+        "basis": "inferred",
+        "mapping_status": "dictionary_selected_not_stock_membership"
+      }
+    ],
+    "impact_scope": [
+      "industry"
+    ],
+    "entity_types": {
+      "U.S. Bureau of Economic Analysis (BEA)": "organization"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "d123e847d8d5db43052efd21",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2012_11_13_Economic_Retail-Trade,-Durable-Goods-Manufacturin_bea.json",
+        "sha256": "ddf00d3381f4838945ad439e661465fd453060ad06171c2037eff6bc2f19267b",
+        "filename": "2012_11_13_Economic_Retail-Trade,-Durable-Goods-Manufacturin_bea.json"
+      }
+    ],
+    "original_record_hash": "ab8dcd2c56a33ed81a57901475dadfb5bf971138e986d588237f7cbc29ed0eda",
+    "input_hash": "3d497a2dd91b73949578a41e49aef009e02e489a4c8a83533b78d22096286cd4",
+    "matching_audit_hash": "85fc3a90289963dba297352db680c83f39af143f0bb021a632ee5a52e1a1a662",
+    "legacy_security_evidence": [],
+    "record_hash": "990d539ec97262ada0e6af7ab04c17ffaa5c7e6cf8ab543f1fa4b27535b7ada8",
+    "outputs": [
+      {
+        "path": "US\\2012_11_13_Economic_Retail-Trade,-Durable-Goods-Manufacturin_bea.json",
+        "sha256": "cbd470f9b4da22da5ecd39665448f0b7d16bed36ec2c7aa4bd5d0af7e6037204"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2012-11-13",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T16:08:13.432448+00:00",
+      "fetched_at": "2026-11-10T19:00:23.594240+00:00",
+      "feature_available_at": "2026-11-10T19:01:11.793700+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T08:05:15.517288+00:00",
+    "feature_available_at": "2026-11-19T08:05:15.541290+00:00",
+    "commit_verified_at": "2026-11-12T13:58:40.041348+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [
+      {
+        "industry_key": "SEC-SIC:5000",
+        "industry_scope_quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010.",
+        "industry_name_original": "WHOLESALE-DURABLE GOODS",
+        "event_index": null,
+        "impact_role": "unknown",
+        "direction": "uncertain",
+        "mechanism": "Price acceleration in the goods-producing sector, which includes wholesale-durable goods, reflects an industry-wide impact on economic growth.",
+        "horizon": "unknown",
+        "evidence_type": "inferred",
+        "confidence": 0.95,
+        "quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "5000",
+        "industry_name_standard": "WHOLESALE-DURABLE GOODS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "original_evidence_quote": null,
+        "original_evidence_verified": false,
+        "evidence_basis": "stored_summary_only",
+        "summary_evidence_quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010.",
+        "industry_scope_status": "automated_evidence_gate_passed_not_human_reviewed",
+        "propagation_approved": true
+      },
+      {
+        "industry_key": "SEC-SIC:5190",
+        "industry_scope_quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010.",
+        "industry_name_original": "WHOLESALE-MISCELLANEOUS NONDURABLE GOODS",
+        "event_index": null,
+        "impact_role": "unknown",
+        "direction": "uncertain",
+        "mechanism": "Price acceleration in the goods-producing sector, which includes wholesale-miscellaneous non-durable goods, reflects an industry-wide impact on economic growth.",
+        "horizon": "unknown",
+        "evidence_type": "inferred",
+        "confidence": 0.95,
+        "quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "5190",
+        "industry_name_standard": "WHOLESALE-MISCELLANEOUS NONDURABLE GOODS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "original_evidence_quote": null,
+        "original_evidence_verified": false,
+        "evidence_basis": "stored_summary_only",
+        "summary_evidence_quote": "Value added prices for the goods-producing sector accelerated in 2011, increasing 5.6 percent after increasing 1.8 percent in 2010.",
+        "industry_scope_status": "automated_evidence_gate_passed_not_human_reviewed",
+        "propagation_approved": true
+      }
+    ],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "industry",
+        "quote": "Durable goods manufacturing increased 6.8 percent, after increasing 13.3 percent in 2010, primarily reflecting a slowdown in computer and electronic products manufacturing.",
+        "rationale": "The article highlights the performance of the durable goods manufacturing industry, showing its contribution to the slowdown in real GDP.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Durable goods manufacturing increased 6.8 percent, after increasing 13.3 percent in 2010, primarily reflecting a slowdown in computer and electronic products manufacturing."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_dictionary_code_quote_conflict",
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.bea.gov/news/2012/revised-statistics-gross-domestic-product-industry-2009-2011",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "990d539ec97262ada0e6af7ab04c17ffaa5c7e6cf8ab543f1fa4b27535b7ada8",
+    "content_hash": "28982b0e605fda95f189ffd8abc27187f204274c3d55f373bdb2c22bee205364",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T08:05:15.522017+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/d123e847d8d5db43052efd21.json",
+      "sha256": "a15242f6cce93728d491f7f5660a07d1d21eaf5fca9372a028371a7ffc8261a6",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 49.36000000004424
+}

@@ -126,3 +126,91 @@ class MarketScopeEvidence(Strict):
     summary_evidence_quote:str|None=None
     scope_status:str|None=None
     confidence_interpretation:str|None=None
+
+
+# ---------- Phase 2 config-reversible enrichment schemas ----------
+
+class SupplyChainWindowConfig(Strict):
+    start:str
+    end:str
+    resolution_dir:str
+
+
+def _default_supply_chain_windows():
+    return {
+        'NASDAQ':SupplyChainWindowConfig(start='2012-01-01',end='2017-12-08',resolution_dir='NASDAQ_2013_2017'),
+        'SP500':SupplyChainWindowConfig(start='2015-01-01',end='2022-05-25',resolution_dir='SP500_2016_2022'),
+        'NYSE':SupplyChainWindowConfig(start='2012-01-01',end='2017-12-08',resolution_dir='NYSE_2013_2017'),
+    }
+
+
+class Edgar10KSupplyChainConfig(Strict):
+    enabled:bool=False
+    datasets:list[Literal['NASDAQ','SP500','NYSE']]=Field(default_factory=lambda:['NASDAQ','SP500','NYSE'],min_length=1)
+    resolution_root:str='data_enriched/edgar_8k'
+    output_root:str='data_enriched/supply_chain_10k'
+    interval_seconds:float=Field(default=0.25,ge=0.1,le=5.0)
+    max_retries:int=Field(default=3,ge=1,le=6)
+    max_filings_per_cik:int=Field(default=10,ge=1,le=30)
+    min_revenue_pct:float=Field(default=10.0,ge=1.0,le=100.0)
+    use_local_qwen:bool=False
+    window_overrides:dict[str,SupplyChainWindowConfig]=Field(default_factory=_default_supply_chain_windows)
+
+
+class FredSeriesConfig(Strict):
+    id:str=Field(min_length=1,max_length=40)
+    name:str=Field(min_length=1,max_length=60)
+    kind:Literal['rate_diff','log_diff','level']='rate_diff'
+
+
+def _default_fred_series():
+    return [
+        FredSeriesConfig(id='DGS2',name='treasury_2y',kind='rate_diff'),
+        FredSeriesConfig(id='DGS10',name='treasury_10y',kind='rate_diff'),
+        FredSeriesConfig(id='T10Y2Y',name='yield_curve_10y2y',kind='rate_diff'),
+        FredSeriesConfig(id='T10YIE',name='breakeven_inflation_10y',kind='rate_diff'),
+        FredSeriesConfig(id='BAA10Y',name='baa_credit_spread_10y',kind='rate_diff'),
+        FredSeriesConfig(id='VIXCLS',name='vix_close',kind='log_diff'),
+        FredSeriesConfig(id='DCOILWTICO',name='wti_crude',kind='log_diff'),
+        FredSeriesConfig(id='DTWEXBGS',name='usd_broad_index',kind='log_diff'),
+    ]
+
+
+class FredMacroShocksConfig(Strict):
+    enabled:bool=False
+    output_dir:str='data_enriched/fred_macro/US_daily_2012_2022'
+    start_date:str='2012-01-01'
+    end_date:str='2022-05-31'
+    zscore_window_days:int=Field(default=60,ge=5,le=504)
+    timeout_seconds:int=Field(default=30,ge=5,le=120)
+    use_proxy:bool=True
+    series:list[FredSeriesConfig]=Field(default_factory=_default_fred_series,min_length=1)
+
+
+class FomcPolicyDiffConfig(Strict):
+    enabled:bool=False
+    official_events_path:str='data_enriched/official_events/US_macro_2013_2022/official_events.jsonl'
+    output_dir:str='data_enriched/official_events/US_fomc_diff_2013_2022'
+    use_local_qwen:bool=False
+
+
+class Legacy4kIMAdapterConfig(Strict):
+    enabled:bool=False
+    raw_regions:list[Literal['US','GLOBAL']]=Field(default_factory=lambda:['US','GLOBAL'],min_length=1)
+    output_dir:str='data_enriched/phase2_im_adapted/US_GLOBAL_im_v1'
+    exclude_sec_from_im:bool=True
+    prefer_sec_sic_over_sp500_sector:bool=True
+    edgar_8k_root:str='data_enriched/edgar_8k'
+    supply_chain_root:str='data_enriched/supply_chain_10k'
+    fred_daily_path:str='data_enriched/fred_macro/US_daily_2012_2022/fred_macro_daily.jsonl'
+    fomc_diff_path:str='data_enriched/official_events/US_fomc_diff_2013_2022/fomc_policy_diff.jsonl'
+    industry_dictionary_path:str='industry_data_semantic_20261120/industry_dictionary.jsonl'
+    macro_surprise_z_threshold:float=Field(default=1.5,ge=0.5,le=5.0)
+
+
+class Phase2EnrichmentConfig(Strict):
+    enabled:bool=False
+    edgar_10k_supply_chain:Edgar10KSupplyChainConfig=Field(default_factory=Edgar10KSupplyChainConfig)
+    fred_macro_shocks:FredMacroShocksConfig=Field(default_factory=FredMacroShocksConfig)
+    fomc_policy_diff:FomcPolicyDiffConfig=Field(default_factory=FomcPolicyDiffConfig)
+    legacy_4k_im_adapter:Legacy4kIMAdapterConfig=Field(default_factory=Legacy4kIMAdapterConfig)

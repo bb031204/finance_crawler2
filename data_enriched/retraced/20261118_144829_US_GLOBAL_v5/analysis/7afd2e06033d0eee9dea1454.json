@@ -1,0 +1,352 @@
+{
+  "source_id": "7afd2e06033d0eee9dea1454",
+  "status": "completed",
+  "source_record_hash": "ab05b1d11f7a21c09cf8ac78346036f84734b3ef620932889796d76a3d33d39b",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000229/0001564590-20-032606-index.html",
+    "attempted_at": "2026-11-18T20:20:34.907140+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "a75a47c57f55b965ff2e11b4f790e73c899ab6065f1da34b912ce3c3f403a55e"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": ".runtime/simple/audit/7afd2e06033d0eee9dea1454.json",
+    "sha256": "8ae3dcb7419dc6b18e00093244995a5ca8f0347fa795e729ef9c5c23c7910ad7",
+    "bundled_path": "legacy_audit/7afd2e06033d0eee9dea1454.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "631940f9be12ffa0aba4b1c393f0ea2c01decee669056585470697ecfd5e0e2f",
+      "llm_inferred_at": "2026-11-18T20:21:30.534781+00:00",
+      "model_duration_seconds": 10.5844899,
+      "prompt_tokens": 1986,
+      "completion_tokens": 520,
+      "selection": [
+        {
+          "source_id": "7afd2e06033d0eee9dea1454",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The company's outlook is subject to risks related to the oil and natural gas industry, business conditions, international markets, and political climates.",
+              "rationale": "The article explicitly mentions that the company's outlook is subject to risks related to the oil and natural gas industry, indicating an industry-wide impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Core Laboratories N.V. announced a quarterly cash dividend of $0.01 per share for the third quarter of 2020. The dividend will be paid on August 10, 2020, to shareholders of record",
+              "rationale": "The article discusses a specific company's dividend announcement, which is a company-specific event.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:1389",
+              "name": "OIL & GAS FIELD SERVICES, NEC",
+              "basis": "explicit",
+              "quote": "The company's outlook is subject to risks related to the oil and natural gas industry, business conditions, international markets, and political climates."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:1389",
+              "industry_scope_quote": "The company's outlook is subject to risks related to the oil and natural gas industry, business conditions, international markets, and political climates.",
+              "industry_name_original": "OIL & GAS FIELD SERVICES, NEC",
+              "mechanism": "The company's financial outlook is tied to the oil and natural gas industry, indicating an industry-wide impact due to the sector's risks and conditions.",
+              "confidence": 0.95,
+              "quote": "The company's outlook is subject to risks related to the oil and natural gas industry, business conditions, international markets, and political climates."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T20:21:30.547437+00:00",
+  "audit": {
+    "source_id": "7afd2e06033d0eee9dea1454",
+    "url": "https://www.sec.gov/Archives/edgar/data/1000229/0001564590-20-032606-index.html",
+    "canonical_market": "US",
+    "origin_market": "US",
+    "source_published_at": "2020-07-17",
+    "date_quote": "SEC filing datePublished=2020-07-17",
+    "date_kind": "published",
+    "publication_validation_version": 3,
+    "source_body_hash": "a75a47c57f55b965ff2e11b4f790e73c899ab6065f1da34b912ce3c3f403a55e",
+    "raw_sha256": null,
+    "first_seen_at": "2026-11-12T02:43:15.794004+00:00",
+    "fetched_at": "2026-11-14T08:44:08.219407+00:00",
+    "first_extracted_at": "2026-11-14T08:45:07.221990+00:00",
+    "extracted_at": "2026-11-18T20:21:30.535842+00:00",
+    "feature_available_at": "2026-11-18T20:21:30.547437+00:00",
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "language": "en",
+    "securities": [
+      {
+        "name": "Core Laboratories N.V.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Core Laboratories N.V."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:1389",
+        "name": "OIL & GAS FIELD SERVICES, NEC",
+        "basis": "inferred",
+        "quote": "The company's outlook is subject to risks related to the oil and natural gas industry, business conditions, international markets, and political climates.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "1389",
+        "industry_name_standard": "OIL & GAS FIELD SERVICES, NEC",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The company's outlook is subject to risks related to the oil and natural gas industry, business conditions, international markets, and political climates."
+      }
+    ],
+    "impact_scope": [
+      "company",
+      "industry"
+    ],
+    "analysis_schema_version": 1,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "security_cleanup": [
+      {
+        "code": "CLB",
+        "reason": "unsupported_company_code_label_removed"
+      }
+    ],
+    "record_hash": "ab05b1d11f7a21c09cf8ac78346036f84734b3ef620932889796d76a3d33d39b",
+    "summary_cleanup": [],
+    "record_paths": [
+      "data\\US\\2020_07_17_Dividend_Oil-&-Gas-Services_sec.json"
+    ],
+    "raw_deleted": [
+      ".runtime\\simple\\model_cache\\1120d45789a3c9151dc8d7595205d15fb533a30a8300e32db57b3618a30418ce.json",
+      ".runtime\\simple\\model_cache\\2af3b8fe22150df378597c8cbefd3d867fde69f7ae939acbf58adbee9eb7fcc5.json",
+      ".runtime\\simple\\model_cache\\32c6abc4c92d1cf5812db9c48d53be1ccc495a48451bd19032f382bf139c2369.json",
+      ".runtime\\simple\\model_cache\\5d44a618e4b633a43715c7eb96b2e6316dca4edd5514ea98d836267abddb7c27.json",
+      ".runtime\\simple\\model_cache\\61bd559709eb749393a69dad7be2bef142caf1b5d6222e546e7841380080695a.json",
+      ".runtime\\simple\\model_cache\\64bae4c5647bb7c85bb3acd3898901de55fb6ef10d33a62626b8e07d550373dc.json",
+      ".runtime\\simple\\model_cache\\87c9d2975f4bb33e201cd13e48a4c86a8deb9db3f6cff4096fb2cd628e2863c0.json",
+      ".runtime\\simple\\model_cache\\c6c5ff86dec05e03912fb67e4ad2d4df37530aef304b96fa15a6549bdb8d9d44.json",
+      ".runtime\\simple\\model_cache\\d2c242362f06a955fb587dfb4f5dd7e3214e2abe2fd5a5bc65a08fd6eca4603b.json",
+      ".runtime\\simple\\pages\\7afd2e06033d0eee9dea1454.json"
+    ],
+    "cleanup_errors": [],
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000229/000156459020032606/clb-8k_20200717.htm",
+    "source_documents": [
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000229/000156459020032606/clb-8k_20200717.htm",
+        "type": "8-K",
+        "description": "8-K",
+        "raw_sha256": "2984af28f0417864c4eba96963a08481dfd23740dd1226ed21e74f6447df6ee7",
+        "text_sha256": "955dab413dc317a1ed794c052f779ab8698d78a2e116e89a438e44a9bb5b7255",
+        "text_start": 0,
+        "text_end": 3709
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000229/000156459020032606/clb-ex991_6.htm",
+        "type": "EX-99.1",
+        "description": "EX-99.1",
+        "raw_sha256": "f0a753d0b34a1539387b00976843832dbf55d3622fd52df350897128d6a7513d",
+        "text_sha256": "c64550cb37fede0609fe1cff3fcba22147b4f848994a3ea94bf863cbd9c11bb9",
+        "text_start": 3711,
+        "text_end": 7054
+      }
+    ],
+    "sec_document_version": 3,
+    "sec_document_policy": {
+      "include_exhibits": true,
+      "max_exhibits_per_filing": 3
+    },
+    "sec_index_sha256": "54fbb47711c0ffe2053e2bbb898d0385dbb49d9cfcf6654011950c843f1af6e7",
+    "sec_unread_exhibits": [],
+    "numeric_evidence_version": "numeric-evidence-1",
+    "request_url": "https://www.sec.gov/Archives/edgar/data/1000229/0001564590-20-032606-index.html",
+    "title": "clb-8k_20200717.htm",
+    "title_origin": "html_title",
+    "article_binding_version": 4,
+    "source_cleaning": {
+      "removed_nonvisible_inline_xbrl_headers": 1
+    },
+    "schema_version": "1.1",
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "extraction_fingerprint": "1dd9c1a50898339b04fd290dd9ce55233dcc4bad7e205251823c6819bf82d2d9",
+    "llm_inferred_at": "2026-11-18T20:21:30.534781+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "content_hash": "a75a47c57f55b965ff2e11b4f790e73c899ab6065f1da34b912ce3c3f403a55e",
+    "source_type": "sec",
+    "entity_details": [
+      {
+        "name": "Core Laboratories N.V.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Core Laboratories N.V.",
+        "entity_type": "unknown",
+        "entity_role": "unknown",
+        "role_quote": null
+      }
+    ],
+    "events": [
+      {
+        "event_type": "corporate_action",
+        "subject": null,
+        "action": "dividend",
+        "object": "common stock",
+        "key_period": null,
+        "key_values": "0.01 per share",
+        "conditions": "shareholders of record on July 27, 2020",
+        "evidence_type": "explicit",
+        "quote": "Core Laboratories N.V. issued a press release announcing a quarterly cash dividend of $0.01 per share of common stock for shareholders of record on July 27, 2020 and payable August"
+      },
+      {
+        "event_type": "corporate_action",
+        "subject": null,
+        "action": "announced a cash dividend",
+        "object": "common stock",
+        "key_period": null,
+        "key_values": null,
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "has announced a cash dividend of $0.01 per share of common stock payable in the third quarter of 2020"
+      },
+      {
+        "event_type": "corporate_action",
+        "subject": null,
+        "action": "payable",
+        "object": null,
+        "key_period": null,
+        "key_values": null,
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "will be payable on Monday, 10 August 2020, to shareholders of record on Monday, 27 July 2020"
+      },
+      {
+        "event_type": "corporate_action",
+        "subject": null,
+        "action": null,
+        "object": "dividend",
+        "key_period": null,
+        "key_values": null,
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "Dutch withholding tax will be deducted from the dividend at a rate of 15%"
+      }
+    ],
+    "industry_impacts": [
+      {
+        "industry_key": "SEC-SIC:1389",
+        "industry_scope_quote": "The company's outlook is subject to risks related to the oil and natural gas industry, business conditions, international markets, and political climates.",
+        "industry_name_original": "OIL & GAS FIELD SERVICES, NEC",
+        "event_index": null,
+        "impact_role": "unknown",
+        "direction": "uncertain",
+        "mechanism": "The company's financial outlook is tied to the oil and natural gas industry, indicating an industry-wide impact due to the sector's risks and conditions.",
+        "horizon": "unknown",
+        "evidence_type": "inferred",
+        "confidence": 0.95,
+        "quote": "The company's outlook is subject to risks related to the oil and natural gas industry, business conditions, international markets, and political climates.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "1389",
+        "industry_name_standard": "OIL & GAS FIELD SERVICES, NEC",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "original_evidence_quote": null,
+        "original_evidence_verified": false,
+        "evidence_basis": "stored_summary_only",
+        "summary_evidence_quote": "The company's outlook is subject to risks related to the oil and natural gas industry, business conditions, international markets, and political climates.",
+        "industry_scope_status": "automated_evidence_gate_passed_not_human_reviewed",
+        "propagation_approved": true
+      }
+    ],
+    "relation_quality_flags": [],
+    "event_cluster_id": null,
+    "extraction_version": "cc81068988d403b8424b652c2dfda47bb9c1ae6fbdfc0435ced7b3edba68c428",
+    "commit_verified_at": "2026-11-14T08:45:07.281769+00:00",
+    "raw_cleanup_status": "deleted",
+    "raw_deleted_at": "2026-11-14T08:45:07.381248+00:00",
+    "raw_deleted_paths": [
+      ".runtime\\simple\\pages\\7afd2e06033d0eee9dea1454.json",
+      ".runtime\\simple\\model_cache\\64bae4c5647bb7c85bb3acd3898901de55fb6ef10d33a62626b8e07d550373dc.json",
+      ".runtime\\simple\\model_cache\\32c6abc4c92d1cf5812db9c48d53be1ccc495a48451bd19032f382bf139c2369.json",
+      ".runtime\\simple\\model_cache\\61bd559709eb749393a69dad7be2bef142caf1b5d6222e546e7841380080695a.json",
+      ".runtime\\simple\\model_cache\\c6c5ff86dec05e03912fb67e4ad2d4df37530aef304b96fa15a6549bdb8d9d44.json",
+      ".runtime\\simple\\model_cache\\d2c242362f06a955fb587dfb4f5dd7e3214e2abe2fd5a5bc65a08fd6eca4603b.json",
+      ".runtime\\simple\\model_cache\\5d44a618e4b633a43715c7eb96b2e6316dca4edd5514ea98d836267abddb7c27.json",
+      ".runtime\\simple\\model_cache\\2af3b8fe22150df378597c8cbefd3d867fde69f7ae939acbf58adbee9eb7fcc5.json",
+      ".runtime\\simple\\model_cache\\1120d45789a3c9151dc8d7595205d15fb533a30a8300e32db57b3618a30418ce.json",
+      ".runtime\\simple\\model_cache\\87c9d2975f4bb33e201cd13e48a4c86a8deb9db3f6cff4096fb2cd628e2863c0.json"
+    ],
+    "raw_cleanup_errors": [],
+    "raw_cleanup_reason": "success",
+    "raw_policy_version": "raw-transient-1",
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Core Laboratories N.V. announced a quarterly cash dividend of $0.01 per share for the third quarter of 2020. The dividend will be paid on August 10, 2020, to shareholders of record",
+        "rationale": "The article discusses a specific company's dividend announcement, which is a company-specific event.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Core Laboratories N.V. announced a quarterly cash dividend of $0.01 per share for the third quarter of 2020. The dividend will be paid on August 10, 2020, to shareholders of record"
+      },
+      {
+        "scope": "industry",
+        "quote": "The company's outlook is subject to risks related to the oil and natural gas industry, business conditions, international markets, and political climates.",
+        "rationale": "The article explicitly mentions that the company's outlook is subject to risks related to the oil and natural gas industry, indicating an industry-wide impact.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The company's outlook is subject to risks related to the oil and natural gas industry, business conditions, international markets, and political climates."
+      }
+    ],
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "ab05b1d11f7a21c09cf8ac78346036f84734b3ef620932889796d76a3d33d39b",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "classification_contract": "dictionary-scope-replacement-1",
+    "analysis_input": "legacy_summary",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "evidence_pack": {
+      "path": "evidence/7afd2e06033d0eee9dea1454.json",
+      "sha256": "49efb8b384974bcf86b9759702e006b8167907b9da070d1d01b27c9f04902c31",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 55.64100000000326
+}

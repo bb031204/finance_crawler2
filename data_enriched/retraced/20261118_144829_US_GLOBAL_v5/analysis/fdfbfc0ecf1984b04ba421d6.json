@@ -1,0 +1,341 @@
+{
+  "source_id": "fdfbfc0ecf1984b04ba421d6",
+  "status": "completed",
+  "source_record_hash": "d5cc66171a9c41188be38c6cd26f4069d6917337bc723c3432db1881ac71f48a",
+  "source_trace": {
+    "requested_url": "https://www.bls.gov/opub/mlr/2015/article/evaluation-of-bls-employment-labor-force-and-macroeconomic-projections.htm",
+    "attempted_at": "2026-11-19T10:05:35.232970+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "537ddbdfc6fea5430a2da8c84b833bbf4136759edf83c15184eab31460f525be"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/fdfbfc0ecf1984b04ba421d6.json",
+    "sha256": "a55d2b3ae281be970624b7e887b32b9f94c4114fdd9694e5dbd0d1fff5451334",
+    "bundled_path": "legacy_audit/fdfbfc0ecf1984b04ba421d6.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "7b5b15e38f92ee6628392a2f01cac3577692ebedb4deb352f89686865df7beab",
+      "llm_inferred_at": "2026-11-19T10:06:00.340159+00:00",
+      "model_duration_seconds": 22.0007971,
+      "prompt_tokens": 2548,
+      "completion_tokens": 1162,
+      "selection": [
+        {
+          "source_id": "fdfbfc0ecf1984b04ba421d6",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The BLS projections process begins with population size and composition forecasts, using U.S.",
+              "rationale": "The article discusses the BLS's employment and macroeconomic projections, which are industry-wide in nature as they relate to the broader economic sectors such as manufacturing, construction, and energy.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The mean absolute error for EIA's nonfarm payroll employment projections was smaller than BLS's.",
+              "rationale": "The article compares the accuracy of BLS and EIA projections across various industry sectors, including manufacturing and construction, indicating industry-wide impacts.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "industry",
+              "quote": "The BLS projected a slightly higher margin of error in GDP growth to 2010 due to the low unemployment rate assumption.",
+              "rationale": "The article discusses the BLS's GDP growth projections, which are influenced by industry-wide factors such as employment and labor force trends.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "The article also discusses the impact of the housing bubble and bust on construction employment and the unexpected rise in oil prices due to increased global demand and the commercial viability of fracking.",
+              "rationale": "The article discusses macroeconomic factors that affect the broader U.S. equity market, including construction and energy sectors.",
+              "confidence": 0.8
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "TRSR:19801e128f3455fa",
+              "name": "Oil & Gas Production",
+              "basis": "explicit",
+              "quote": "The BLS projected a slightly higher margin of error in GDP growth to 2010 due to the low unemployment rate assumption."
+            },
+            {
+              "industry_key": "SEC-SIC:1600",
+              "name": "HEAVY CONSTRUCTION OTHER THAN BLDG CONST - CONTRACTORS",
+              "basis": "explicit",
+              "quote": "The BLS projected a slightly higher margin of error in GDP growth to 2010 due to the low unemployment rate assumption."
+            },
+            {
+              "industry_key": "TRSR:6eb1c8f1ea586d37",
+              "name": "Engineering & Construction",
+              "basis": "explicit",
+              "quote": "The BLS projected a slightly higher margin of error in GDP growth to 2010 due to the low unemployment rate assumption."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:19801e128f3455fa",
+              "industry_scope_quote": "It highlights that while BLS generally steered customers toward the correct industry sectors, the magnitude of the decline in manufacturing was underestimated.",
+              "industry_name_original": "Oil & Gas Production",
+              "mechanism": "The article discusses the impact of the housing bubble and bust on construction employment and the unexpected rise in oil prices due to increased global demand and the commercial viability of fracking.",
+              "confidence": 0.85,
+              "quote": "The BLS projected a slightly higher margin of error in GDP growth to 2010 due to the low unemployment rate assumption."
+            },
+            {
+              "industry_key": "SEC-SIC:1600",
+              "industry_scope_quote": "It highlights that while BLS generally steered customers toward the correct industry sectors, the magnitude of the decline in manufacturing was underestimated.",
+              "industry_name_original": "HEAVY CONSTRUCTION OTHER THAN BLDG CONST - CONTRACTORS",
+              "mechanism": "The article discusses the impact of the housing bubble and bust on construction employment and the unexpected rise in oil prices due to increased global demand and the commercial viability of fracking.",
+              "confidence": 0.85,
+              "quote": "The BLS projected a slightly higher margin of error in GDP growth to 2010 due to the low unemployment rate assumption."
+            },
+            {
+              "industry_key": "TRSR:6eb1c8f1ea586d37",
+              "industry_scope_quote": "It highlights that while BLS generally steered customers toward the correct industry sectors, the magnitude of the decline in manufacturing was underestimated.",
+              "industry_name_original": "Engineering & Construction",
+              "mechanism": "The article discusses the impact of the housing bubble and bust on construction employment and the unexpected rise in oil prices due to increased global demand and the commercial viability of fracking.",
+              "confidence": 0.85,
+              "quote": "The BLS projected a slightly higher margin of error in GDP growth to 2010 due to the low unemployment rate assumption."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "db3c1ba74e0b45a119eaaabc215a9531ad465ba8ec3a7296a8c7d68baaccdc4d",
+      "llm_inferred_at": "2026-11-19T10:06:21.608777+00:00",
+      "model_duration_seconds": 21.2568645,
+      "prompt_tokens": 2592,
+      "completion_tokens": 1159,
+      "selection": [
+        {
+          "source_id": "fdfbfc0ecf1984b04ba421d6",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The BLS projections process begins with population size and composition forecasts, using U.S.",
+              "rationale": "The article discusses the BLS's employment and macroeconomic projections, which are industry-wide in nature as they relate to labor force and employment across various sectors.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The mean absolute error in GDP growth projections was nearly equivalent to other agencies.",
+              "rationale": "The article discusses the BLS's GDP growth projections, which are industry-wide in nature as they relate to macroeconomic indicators affecting multiple sectors.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "industry",
+              "quote": "The BLS projected a slightly higher margin of error in GDP growth to 2010 due to the low unemployment rate assumption.",
+              "rationale": "The article discusses the BLS's GDP growth projections, which are industry-wide in nature as they relate to macroeconomic indicators affecting multiple sectors.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "The article also discusses the impact of the housing bubble and bust on construction employment and the unexpected rise in oil prices due to increased global demand and the commercial viability of fracking.",
+              "rationale": "The article discusses the impact of macroeconomic events on employment and prices, which are relevant to the U.S. equity market.",
+              "confidence": 0.8
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "TRSR:19801e128f3455fa",
+              "name": "Oil & Gas Production",
+              "basis": "explicit",
+              "quote": "The BLS projected a slightly higher margin of error in GDP growth to 2010 due to the low unemployment rate assumption."
+            },
+            {
+              "industry_key": "SEC-SIC:1600",
+              "name": "HEAVY CONSTRUCTION OTHER THAN BLDG CONST - CONTRACTORS",
+              "basis": "explicit",
+              "quote": "The BLS projected a slightly higher margin of error in GDP growth to 2010 due to the low unemployment rate assumption."
+            },
+            {
+              "industry_key": "TRSR:63413103cd2e9419",
+              "name": "Office Equipment/Supplies/Services",
+              "basis": "explicit",
+              "quote": "The BLS projected a slightly higher margin of error in GDP growth to 2010 due to the low unemployment rate assumption."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:19801e128f3455fa",
+              "industry_scope_quote": "It highlights that while BLS generally steered customers toward the correct industry sectors, the magnitude of the decline in manufacturing was underestimated.",
+              "industry_name_original": "Oil & Gas Production",
+              "mechanism": "The article discusses the impact of the housing bubble and bust on construction employment and the unexpected rise in oil prices due to increased global demand and the commercial viability of fracking.",
+              "confidence": 0.85,
+              "quote": "The BLS projected a slightly higher margin of error in GDP growth to 2010 due to the low unemployment rate assumption."
+            },
+            {
+              "industry_key": "SEC-SIC:1600",
+              "industry_scope_quote": "It highlights that while BLS generally steered customers toward the correct industry sectors, the magnitude of the decline in manufacturing was underestimated.",
+              "industry_name_original": "HEAVY CONSTRUCTION OTHER THAN BLDG CONST - CONTRACTORS",
+              "mechanism": "The article discusses the impact of the housing bubble and bust on construction employment and the unexpected rise in oil prices due to increased global demand and the commercial viability of fracking.",
+              "confidence": 0.85,
+              "quote": "The BLS projected a slightly higher margin of error in GDP growth to 2010 due to the low unemployment rate assumption."
+            },
+            {
+              "industry_key": "TRSR:63413103cd2e9419",
+              "industry_scope_quote": "It highlights that while BLS generally steered customers toward the correct industry sectors, the magnitude of the decline in manufacturing was underestimated.",
+              "industry_name_original": "Office Equipment/Supplies/Services",
+              "mechanism": "The article discusses the impact of the housing bubble and bust on construction employment and the unexpected rise in oil prices due to increased global demand and the commercial viability of fracking.",
+              "confidence": 0.85,
+              "quote": "The BLS projected a slightly higher margin of error in GDP growth to 2010 due to the low unemployment rate assumption."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T10:06:21.623407+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "537ddbdfc6fea5430a2da8c84b833bbf4136759edf83c15184eab31460f525be",
+    "raw_sha256": null,
+    "date_quote": "This article was corrected on December 10, 2015.",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": null,
+    "useful": true,
+    "reason": "The text discusses the accuracy of BLS projections and compares them with other agencies, providing insights into macroeconomic indicators and their errors.",
+    "securities": [
+      {
+        "name": "U.S. Bureau of Labor Statistics (BLS)",
+        "ticker": null,
+        "exchange": null,
+        "quote": "U.S. Bureau of Labor Statistics (BLS)"
+      },
+      {
+        "name": "Congressional Budget Office (CBO)",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Congressional Budget Office (CBO)"
+      },
+      {
+        "name": "Office of Management and Budget (OMB)",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Office of Management and Budget (OMB)"
+      },
+      {
+        "name": "Energy Information Administration (EIA)",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Energy Information Administration (EIA)"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "entity_types": {
+      "U.S. Bureau of Labor Statistics (BLS)": "organization",
+      "Congressional Budget Office (CBO)": "organization",
+      "Office of Management and Budget (OMB)": "organization",
+      "Energy Information Administration (EIA)": "organization"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "fdfbfc0ecf1984b04ba421d6",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2015_12_10_Economic_Government_bls.json",
+        "sha256": "9fa3b37d4d77eeac254e02b3181598ec9441f8e15848dcd58c074b4861c76499",
+        "filename": "2015_12_10_Economic_Government_bls.json"
+      }
+    ],
+    "original_record_hash": "a45082ad9f6a2be28a4eb9e1fa916859cce294148b3a6621943f11092fbe7710",
+    "input_hash": "c458386f6c820214b3b37ceac9344f58eeae1050daa48a495e8907a0c6fe2649",
+    "matching_audit_hash": "8043c53f7b3eb40492ec2ee48c375cfdf68cdbec63ec5b1c6575a5bc2253da11",
+    "legacy_security_evidence": [],
+    "record_hash": "d5cc66171a9c41188be38c6cd26f4069d6917337bc723c3432db1881ac71f48a",
+    "outputs": [
+      {
+        "path": "US\\2015_12_10_Economic_Government_bls.json",
+        "sha256": "0e2ce324390d9aab4bd6cee814ccd776c12dd6c1cdc1021071ffb668e9525271"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2015-12-10",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T09:58:56.454118+00:00",
+      "fetched_at": "2026-11-10T11:33:20.751571+00:00",
+      "feature_available_at": "2026-11-10T17:53:16.882314+00:00",
+      "availability_basis": "migration"
+    },
+    "llm_inferred_at": "2026-11-19T10:06:21.608777+00:00",
+    "feature_available_at": "2026-11-19T10:06:21.623407+00:00",
+    "commit_verified_at": "2026-11-12T14:29:36.442395+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_dictionary_code_quote_conflict",
+      "industry_mechanism_semantic_not_literal_driver",
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.bls.gov/opub/mlr/2015/article/evaluation-of-bls-employment-labor-force-and-macroeconomic-projections.htm",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "d5cc66171a9c41188be38c6cd26f4069d6917337bc723c3432db1881ac71f48a",
+    "content_hash": "537ddbdfc6fea5430a2da8c84b833bbf4136759edf83c15184eab31460f525be",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T10:06:21.613082+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/fdfbfc0ecf1984b04ba421d6.json",
+      "sha256": "9135550bbd4bdb4b79bf3acaadf96b6c3e808c3949cc32b50cd00ea989cdafb4",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 46.39100000000326
+}

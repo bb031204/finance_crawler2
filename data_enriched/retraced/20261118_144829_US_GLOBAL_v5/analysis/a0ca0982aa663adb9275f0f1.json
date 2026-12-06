@@ -1,0 +1,223 @@
+{
+  "source_id": "a0ca0982aa663adb9275f0f1",
+  "status": "completed",
+  "source_record_hash": "2679cbef48cd6c015c4c70928bf4fab6d17c4496346269dbf4e6eba3b9b5098a",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000275/0001214659-16-008813-index.html",
+    "attempted_at": "2026-11-19T05:38:21.113984+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "334d8cabf4033f85866005dd5eb56b9ba626fd408d76c97b42dd3fea7c73427e"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/a0ca0982aa663adb9275f0f1.json",
+    "sha256": "e2fa1f5ae0ed13349a0cd62334ee33a643227c2aa1f8570f38b6b718502098be",
+    "bundled_path": "legacy_audit/a0ca0982aa663adb9275f0f1.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "c1f0328baa628565847288698f495ec6231b3c7b074e5d288ce5ba3919d6667b",
+      "llm_inferred_at": "2026-11-19T05:38:31.202154+00:00",
+      "model_duration_seconds": 7.8143836,
+      "prompt_tokens": 2030,
+      "completion_tokens": 364,
+      "selection": [
+        {
+          "source_id": "a0ca0982aa663adb9275f0f1",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "The document titled 's181606k.htm' is a Form 6-K filing by Royal Bank of Canada, published on January 8, 2016.",
+              "rationale": "The filing is specifically related to Royal Bank of Canada and its agreements with agents, indicating a company-specific event.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "The document titled 's181606k.htm' is a Form 6-K filing by Royal Bank of Canada, published on January 8, 2016."
+            },
+            {
+              "industry_key": "SEC-SIC:6029",
+              "name": "COMMERCIAL BANKS, NEC",
+              "basis": "explicit",
+              "quote": "The document titled 's181606k.htm' is a Form 6-K filing by Royal Bank of Canada, published on January 8, 2016."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T05:38:31.227063+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "334d8cabf4033f85866005dd5eb56b9ba626fd408d76c97b42dd3fea7c73427e",
+    "raw_sha256": null,
+    "date_quote": "Published=2016-01-08",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000275/000121465916008813/s181606k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Royal Bank of Canada",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Royal Bank of Canada"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:5cb1f4aac7515026",
+        "name": "Commercial Banks",
+        "basis": "inferred",
+        "quote": "The document titled 's181606k.htm' is a Form 6-K filing by Royal Bank of Canada, published on January 8, 2016.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "5cb1f4aac7515026",
+        "industry_name_standard": "Commercial Banks",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The document titled 's181606k.htm' is a Form 6-K filing by Royal Bank of Canada, published on January 8, 2016."
+      },
+      {
+        "industry_key": "SEC-SIC:6029",
+        "name": "COMMERCIAL BANKS, NEC",
+        "basis": "inferred",
+        "quote": "The document titled 's181606k.htm' is a Form 6-K filing by Royal Bank of Canada, published on January 8, 2016.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6029",
+        "industry_name_standard": "COMMERCIAL BANKS, NEC",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The document titled 's181606k.htm' is a Form 6-K filing by Royal Bank of Canada, published on January 8, 2016."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "a0ca0982aa663adb9275f0f1",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2016_01_08_Financial-Services_Banking_sec.json",
+        "sha256": "ba63810584f8244495aafc3dddf37dd4c7549801740f7f41e625092b584861ee",
+        "filename": "2016_01_08_Financial-Services_Banking_sec.json"
+      }
+    ],
+    "original_record_hash": "b7933dbb0fd4053ba43940a5dd3bd298112db5fae21944e8f21b2085e0d8a711",
+    "input_hash": "9d01b55492b2a69f670fb255d71e2c69e949106a57f982f5e34b179b0199959c",
+    "matching_audit_hash": "acf96e41ac2a85ddafe0ec61d3fd1631941196cb4cce234380a684fb94825ae9",
+    "legacy_security_evidence": [
+      {
+        "name": "Royal Bank of Canada",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Royal Bank of Canada"
+      }
+    ],
+    "record_hash": "2679cbef48cd6c015c4c70928bf4fab6d17c4496346269dbf4e6eba3b9b5098a",
+    "outputs": [
+      {
+        "path": "US\\2016_01_08_Financial-Services_Banking_sec.json",
+        "sha256": "2739f162666ced2636858e6d6f960b196546df1c291849a602552aeb6ed963da"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2016-01-08",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:04.847853+00:00",
+      "fetched_at": "2026-11-11T01:02:07.893160+00:00",
+      "feature_available_at": "2026-11-11T01:02:18.336513+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T05:38:31.202154+00:00",
+    "feature_available_at": "2026-11-19T05:38:31.227063+00:00",
+    "commit_verified_at": "2026-11-12T13:53:02.203772+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "The document titled 's181606k.htm' is a Form 6-K filing by Royal Bank of Canada, published on January 8, 2016.",
+        "rationale": "The filing is specifically related to Royal Bank of Canada and its agreements with agents, indicating a company-specific event.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The document titled 's181606k.htm' is a Form 6-K filing by Royal Bank of Canada, published on January 8, 2016."
+      }
+    ],
+    "relation_quality_flags": [],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000275/0001214659-16-008813-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "2679cbef48cd6c015c4c70928bf4fab6d17c4496346269dbf4e6eba3b9b5098a",
+    "content_hash": "334d8cabf4033f85866005dd5eb56b9ba626fd408d76c97b42dd3fea7c73427e",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T05:38:31.202915+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/a0ca0982aa663adb9275f0f1.json",
+      "sha256": "c88fd40e3b6324c3957e711757496e210922d73c4d618c0f92cf010926a8b7f1",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 10.125
+}

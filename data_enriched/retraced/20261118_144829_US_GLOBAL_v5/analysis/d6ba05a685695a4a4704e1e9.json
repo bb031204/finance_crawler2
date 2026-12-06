@@ -1,0 +1,196 @@
+{
+  "source_id": "d6ba05a685695a4a4704e1e9",
+  "status": "completed",
+  "source_record_hash": "4988e3809aac58393e43fcc45c1dc337ba444f11c0d358cc02f13ea160e5e4f9",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000683/0001213900-20-000262-index.html",
+    "attempted_at": "2026-11-19T08:21:00.413179+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "4dc21d0ba41404eeece69898cf3411e3597c248a17f353a3c3616edcb7c09e85"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/d6ba05a685695a4a4704e1e9.json",
+    "sha256": "575c60e9491804cc8a8d2572369c632fb6c64200f7aa1425f2dd5d581590baa6",
+    "bundled_path": "legacy_audit/d6ba05a685695a4a4704e1e9.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "3a639500cda073dae42ea0c937002083b1fea946c535a8bde7eae55c747fa461",
+      "llm_inferred_at": "2026-11-19T08:21:08.569877+00:00",
+      "model_duration_seconds": 5.858801,
+      "prompt_tokens": 1840,
+      "completion_tokens": 272,
+      "selection": [
+        {
+          "source_id": "d6ba05a685695a4a4704e1e9",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Blonder Tongue Laboratories, Inc. and Edward R. Grauch, the Company’s President and Chief Executive Officer, have entered into a Deferred Compensation Agreement dated December 29,",
+              "rationale": "The agreement is specific to the company and its executive, indicating a company-level event.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:7389",
+              "name": "SERVICES-BUSINESS SERVICES, NEC",
+              "basis": "explicit",
+              "quote": "Blonder Tongue Laboratories, Inc. and Edward R. Grauch, the Company’s President and Chief Executive Officer, have entered into a Deferred Compensation Agreement dated December 29,"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "8f2105812e9febed6b68c5e538f41ada400ee2b9a593fe6e90b29f5704f24b11",
+      "llm_inferred_at": "2026-11-19T08:21:11.978232+00:00",
+      "model_duration_seconds": 3.4018694,
+      "prompt_tokens": 1884,
+      "completion_tokens": 178,
+      "selection": [
+        {
+          "source_id": "d6ba05a685695a4a4704e1e9",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:7389",
+              "name": "SERVICES-BUSINESS SERVICES, NEC",
+              "basis": "explicit",
+              "quote": "Blonder Tongue Laboratories, Inc. and Edward R. Grauch, the Company’s President and Chief Executive Officer, have entered into a Deferred Compensation Agreement dated December 29,"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T08:21:11.989551+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "4dc21d0ba41404eeece69898cf3411e3597c248a17f353a3c3616edcb7c09e85",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2020-01-06",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000683/000121390020000262/f8k122919_blondertongue.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Common Stock",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Common Stock"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "d6ba05a685695a4a4704e1e9",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2020_01_06_Compensation-Arrangement_Technology_sec.json",
+        "sha256": "e34174f17696c755c400cfa0ea5ead246eea859b8f6cf44dbceacf23ca7ef5e1",
+        "filename": "2020_01_06_Compensation-Arrangement_Technology_sec.json"
+      }
+    ],
+    "original_record_hash": "6aee4b11c39f1a89cb4e5e6c31e6973d5922b707241cb089bbeea3d28b547e79",
+    "input_hash": "3ecafb55f654bd9255f684cc9e70e711df9dc7857f66fcbb1d6bb9cd729f88ac",
+    "matching_audit_hash": "007d3457af53667376669be677ab320af726771a13d99c7df2772551c57c594b",
+    "legacy_security_evidence": [
+      {
+        "name": "Common Stock",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Common Stock"
+      }
+    ],
+    "record_hash": "4988e3809aac58393e43fcc45c1dc337ba444f11c0d358cc02f13ea160e5e4f9",
+    "outputs": [
+      {
+        "path": "US\\2020_01_06_Compensation-Arrangement_Technology_sec.json",
+        "sha256": "e1e71a84efefd0a9c880cf25bac079b043d3c160962e33bdaea4878ad02a4c3f"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2020-01-06",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:24.200963+00:00",
+      "fetched_at": "2026-11-11T15:04:35.263044+00:00",
+      "feature_available_at": "2026-11-11T15:04:50.318276+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T08:21:11.978232+00:00",
+    "feature_available_at": "2026-11-19T08:21:11.989551+00:00",
+    "commit_verified_at": "2026-11-12T13:53:31.169537+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000683/0001213900-20-000262-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "4988e3809aac58393e43fcc45c1dc337ba444f11c0d358cc02f13ea160e5e4f9",
+    "content_hash": "4dc21d0ba41404eeece69898cf3411e3597c248a17f353a3c3616edcb7c09e85",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T08:21:11.978232+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/d6ba05a685695a4a4704e1e9.json",
+      "sha256": "2d2cf8ae04f81acaa7cf984d1efb620b9a96063ba41ac247af525be8bb0e9d3d",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 11.59399999998277
+}

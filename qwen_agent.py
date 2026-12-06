@@ -495,18 +495,25 @@ class Qwen:
                     collective=scope_quotes if semantic else [quote for quote in scope_quotes if industry_scope_candidate(quote)]
                     if collective:
                         response_schema['$defs']['IndustryImpactNote']['properties']['industry_scope_quote']={'type':'string','enum':collective}
-                        original=response_schema['$defs']['IndustryImpactNote']
-                        variants=[]
-                        for candidate in payload.get('industry_dictionary_candidates',[]):
-                            key=candidate['key']
-                            matching=scope_quotes if semantic else [quote for quote in scope_quotes if dictionary.evidence_matches(key,quote)]
-                            if not matching:continue
-                            variant=deepcopy(original)
-                            variant['properties']['industry_key']={'type':'string','enum':[key]}
-                            variant['properties']['quote']={'type':'string','enum':matching}
-                            variants.append(variant)
-                        if variants:response_schema['$defs']['IndustryImpactNote']={'oneOf':variants}
-                        else:response_schema['properties']['industry_impacts']['maxItems']=0
+                        if semantic:
+                            # Under semantic_evidence_v2 every offered industry_key shares the exact same
+                            # scope_quotes enum; duplicating 24 identical oneOf variants bloats the grammar
+                            # from ~15KB to ~357KB with identical decoding constraints.
+                            if not keys:
+                                response_schema['properties']['industry_impacts']['maxItems']=0
+                        else:
+                            original=response_schema['$defs']['IndustryImpactNote']
+                            variants=[]
+                            for candidate in payload.get('industry_dictionary_candidates',[]):
+                                key=candidate['key']
+                                matching=[quote for quote in scope_quotes if dictionary.evidence_matches(key,quote)]
+                                if not matching:continue
+                                variant=deepcopy(original)
+                                variant['properties']['industry_key']={'type':'string','enum':[key]}
+                                variant['properties']['quote']={'type':'string','enum':matching}
+                                variants.append(variant)
+                            if variants:response_schema['$defs']['IndustryImpactNote']={'oneOf':variants}
+                            else:response_schema['properties']['industry_impacts']['maxItems']=0
                     else:response_schema['properties']['industry_impacts']['maxItems']=0
             constrain_market_schema(response_schema,payload['text'],response_schema['$defs']['MarketScopeEvidence'],getattr(self,'grounding_policy','lexical_v1'))
             if getattr(self,'grounding_policy','lexical_v1')=='semantic_evidence_v2':
@@ -796,7 +803,8 @@ class Qwen:
             sample=text[start:start+2400]
             numbers=len(re.findall(r'\d+(?:[,.]\d+)*',sample))
             dense=sample.count('\n')>=4 and numbers>=12 and numbers/max(1,len(re.findall(r'\S+',sample)))>=0.2
-            block_budget=min(budget,600 if dense else 900)
+            prose_cap=1500 if self.cfg.num_ctx>=8192 else 900
+            block_budget=min(budget,600 if dense else prose_cap)
             end=start;spent=0.0
             while end<len(text) and spent+(1.5 if ord(text[end])>127 else .35)<block_budget:
                 spent+=1.5 if ord(text[end])>127 else .35;end+=1

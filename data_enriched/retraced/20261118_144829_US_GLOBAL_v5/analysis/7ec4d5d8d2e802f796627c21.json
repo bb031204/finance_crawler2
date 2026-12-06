@@ -1,0 +1,299 @@
+{
+  "source_id": "7ec4d5d8d2e802f796627c21",
+  "status": "completed",
+  "source_record_hash": "2f0549b2221f981edb97b1d52e2ccc4925d1c1a660699baaf0038e0384da289d",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000275/0001193125-13-084754-index.html",
+    "attempted_at": "2026-11-18T20:51:44.245966+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "250d3048484d317165e9d5f4e2b63397c0bbf84150e268b6ab272ffe82dfde72"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/7ec4d5d8d2e802f796627c21.json",
+    "sha256": "4c75fc18b39d36c67237e63c388c71c85b5a90589397af3fbd2b42d270920abd",
+    "bundled_path": "legacy_audit/7ec4d5d8d2e802f796627c21.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "d527e0f9117f56df2fb6d034d66f4a44a61d80ec97e1e1d063cbe7cedf2c2988",
+      "llm_inferred_at": "2026-11-18T20:52:39.080225+00:00",
+      "model_duration_seconds": 9.795209,
+      "prompt_tokens": 2023,
+      "completion_tokens": 492,
+      "selection": [
+        {
+          "source_id": "7ec4d5d8d2e802f796627c21",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S.",
+              "rationale": "The text explicitly identifies the Royal Bank of Canada as a financial institution, which falls under the broader financial industry category.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S.",
+              "rationale": "The text directly refers to the Royal Bank of Canada as a specific entity, indicating a company-level impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S."
+            },
+            {
+              "industry_key": "SEC-SIC:6029",
+              "name": "COMMERCIAL BANKS, NEC",
+              "basis": "explicit",
+              "quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "64b9cbcc956a732b163f014dbb0479bcdb46e4c2da4c9513563af29ee56e7dc5",
+      "llm_inferred_at": "2026-11-18T20:52:45.870354+00:00",
+      "model_duration_seconds": 6.7811828,
+      "prompt_tokens": 2067,
+      "completion_tokens": 380,
+      "selection": [
+        {
+          "source_id": "7ec4d5d8d2e802f796627c21",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S.",
+              "rationale": "The text explicitly mentions the Royal Bank of Canada as the subject of the filing, indicating a company-specific event.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S."
+            },
+            {
+              "industry_key": "SEC-SIC:6029",
+              "name": "COMMERCIAL BANKS, NEC",
+              "basis": "explicit",
+              "quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T20:52:45.881811+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "250d3048484d317165e9d5f4e2b63397c0bbf84150e268b6ab272ffe82dfde72",
+    "raw_sha256": null,
+    "date_quote": "Published=2013-02-28",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312513084754/d491046d6k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Royal Bank of Canada",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Royal Bank of Canada"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:5cb1f4aac7515026",
+        "name": "Commercial Banks",
+        "basis": "inferred",
+        "quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "5cb1f4aac7515026",
+        "industry_name_standard": "Commercial Banks",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S."
+      },
+      {
+        "industry_key": "SEC-SIC:6029",
+        "name": "COMMERCIAL BANKS, NEC",
+        "basis": "inferred",
+        "quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6029",
+        "industry_name_standard": "COMMERCIAL BANKS, NEC",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S."
+      },
+      {
+        "industry_key": "TRSR:7d8172e8794ecf56",
+        "name": "Diversified Financial Services",
+        "basis": "inferred",
+        "quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "7d8172e8794ecf56",
+        "industry_name_standard": "Diversified Financial Services",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "7ec4d5d8d2e802f796627c21",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2013_02_28_Financial_Banking_sec.json",
+        "sha256": "ce5afb766e86f8935daee6c03d9d31ddab66e55f807b772b832443569d159df4",
+        "filename": "2013_02_28_Financial_Banking_sec.json"
+      }
+    ],
+    "original_record_hash": "b26e9075169597286b79813e91921ed829d760f6fd2ec4f6d925826e1686bc2d",
+    "input_hash": "dc2d8bc4ee3940b776e4582809640a5d16a05342b97ef9c8a477c65cb4f7c97f",
+    "matching_audit_hash": "876d37721d2ebe4b3dbf55633d50cfae7399e2778cacc92b3e82fcc260a5cc87",
+    "legacy_security_evidence": [
+      {
+        "name": "Royal Bank of Canada",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Royal Bank of Canada"
+      }
+    ],
+    "record_hash": "2f0549b2221f981edb97b1d52e2ccc4925d1c1a660699baaf0038e0384da289d",
+    "outputs": [
+      {
+        "path": "US\\2013_02_28_Financial_Banking_sec.json",
+        "sha256": "cb016ce7c6699041f0e9735f566ecb518e61317250b559efbe0484fdecfec4c9"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2013-02-28",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:53.189896+00:00",
+      "fetched_at": "2026-11-10T23:18:54.278714+00:00",
+      "feature_available_at": "2026-11-10T23:19:01.898743+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T20:52:45.870354+00:00",
+    "feature_available_at": "2026-11-18T20:52:45.881811+00:00",
+    "commit_verified_at": "2026-11-12T13:52:45.283038+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S.",
+        "rationale": "The text explicitly mentions the Royal Bank of Canada as the subject of the filing, indicating a company-specific event.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The Royal Bank of Canada is a major Canadian financial institution, and this filing reflects its compliance with U.S."
+      }
+    ],
+    "relation_quality_flags": [],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000275/0001193125-13-084754-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "2f0549b2221f981edb97b1d52e2ccc4925d1c1a660699baaf0038e0384da289d",
+    "content_hash": "250d3048484d317165e9d5f4e2b63397c0bbf84150e268b6ab272ffe82dfde72",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T20:52:45.871165+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/7ec4d5d8d2e802f796627c21.json",
+      "sha256": "1071fc3bfc0275dfb45882710a638fb08e4ed2c9db363a8a4960fe137df05408",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 61.65700000000652
+}

@@ -1,0 +1,308 @@
+{
+  "source_id": "6468b51d22f2e7c9f9b21b7e",
+  "status": "completed",
+  "source_record_hash": "5164b1fb45f1a4cc0bb3ae707443c832db03473cea6eed8a04dfa60afd3397a1",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000683/0001307942-16-000044-index.html",
+    "attempted_at": "2026-11-18T17:19:19.555000+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "d3f6eadcca1d99e9777cd07582708a65408677814951ff609fa228d9bbe92ffc"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/6468b51d22f2e7c9f9b21b7e.json",
+    "sha256": "86fd8eeb8ede1c07dcdef7a74e1cfe18eb6f34097ff3853273be8bf0127383d7",
+    "bundled_path": "legacy_audit/6468b51d22f2e7c9f9b21b7e.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "d4e15a36ecd3781875c68c32614dedc71040dc6e1179918e1af7ecf455f13714",
+      "llm_inferred_at": "2026-11-18T17:20:24.826361+00:00",
+      "model_duration_seconds": 20.2258695,
+      "prompt_tokens": 2261,
+      "completion_tokens": 1021,
+      "selection": [
+        {
+          "source_id": "6468b51d22f2e7c9f9b21b7e",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The conversion price of $0.54 per share was mistakenly characterized as a 'floor' price.",
+              "rationale": "The article discusses the conversion terms of a loan agreement, which is a financial instrument, and the conversion price is tied to the company's stock price on the NYSE MKT. This indicates an impact on the financial services industry.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "On March 30, 2016, Blonder Tongue Laboratories, Inc. held its previously-announced conference call to discuss its financial results for the fourth quarter and year ended December",
+              "rationale": "The article is about a specific company, Blonder Tongue Laboratories, Inc., and its financial results and loan agreement terms. This indicates a direct impact on the company.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6163",
+              "name": "LOAN BROKERS",
+              "basis": "explicit",
+              "quote": "The conversion price of $0.54 per share was mistakenly characterized as a 'floor' price."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The conversion price of $0.54 per share was mistakenly characterized as a 'floor' price."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "The conversion price of $0.54 per share was mistakenly characterized as a 'floor' price."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:6163",
+              "industry_scope_quote": "The conversion price for the $150,000 commitment by Supplemental Lenders was determined similarly.",
+              "industry_name_original": "LOAN BROKERS",
+              "mechanism": "The article discusses the conversion terms of a loan agreement, which is a financial instrument, and the conversion price is tied to the company's stock price on the NYSE MKT. This indicates an impact on the financials,貸",
+              "confidence": 0.95,
+              "quote": "The conversion price of $0.54 per share was mistakenly characterized as a 'floor' price."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "industry_scope_quote": "The conversion price for the $150,000 commitment by Supplemental Lenders was determined similarly.",
+              "industry_name_original": "Diversified Financial Services",
+              "mechanism": "The article discusses the conversion terms of a loan agreement, which is a financial instrument, and the conversion price is tied to the company's stock price on the NYSE MKT. This indicates an impact on the financials,貸",
+              "confidence": 0.95,
+              "quote": "The conversion price of $0.54 per share was mistakenly characterized as a 'floor' price."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "industry_scope_quote": "The conversion price for the $150,000 commitment by Supplemental Lenders was determined similarly.",
+              "industry_name_original": "Financials",
+              "mechanism": "The article discusses the conversion terms of a loan agreement, which is a financial instrument, and the conversion price is tied to the company's stock price on the NYSE MKT. This indicates an impact on the financials,貸",
+              "confidence": 0.95,
+              "quote": "The conversion price of $0.54 per share was mistakenly characterized as a 'floor' price."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "9811f0471b483ff14ba2abd3b47a8e26509b172e8c9ff3cdd34405382fc414b1",
+      "llm_inferred_at": "2026-11-18T17:20:42.328399+00:00",
+      "model_duration_seconds": 17.4937616,
+      "prompt_tokens": 2305,
+      "completion_tokens": 963,
+      "selection": [
+        {
+          "source_id": "6468b51d22f2e7c9f9b21b7e",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The conversion price of $0.54 per share was mistakenly characterized as a 'floor' price.",
+              "rationale": "The article discusses the conversion terms of a loan agreement, which is a financial instrument, and the conversion price is tied to the stock price of the company. This is relevant to the financial services industry.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "company",
+              "quote": "On March 30, 2016, Blonder Tongue Laboratories, Inc. held its previously-announced conference call to discuss its financial results for the fourth quarter and year ended December",
+              "rationale": "The article is about Blonder Tongue Laboratories, Inc., and the specific event is related to its financial results and loan agreement terms.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6163",
+              "name": "LOAN BROKERS",
+              "basis": "explicit",
+              "quote": "The conversion price of $0.54 per share was mistakenly characterized as a 'floor' price."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The conversion price of $0.54 per share was mistakenly characterized as a 'floor' price."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "The conversion price of $0.54 per share was mistakenly characterized as a 'floor' price."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:6163",
+              "industry_scope_quote": "The conversion price for the $150,000 commitment by Supplemental Lenders was determined similarly.",
+              "industry_name_original": "LOAN BROKERS",
+              "mechanism": "The article discusses the conversion terms of a loan agreement, which is relevant to the loan brokers industry as it involves the terms of a loan and its conversion into shares.",
+              "confidence": 0.85,
+              "quote": "The conversion price for the $150,000 commitment by Supplemental Lenders was determined similarly."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "industry_scope_quote": "The conversion price for the $150,000 commitment by Supplemental Lenders was determined similarly.",
+              "industry_name_original": "Diversified Financial Services",
+              "mechanism": "The article discusses the conversion terms of a loan agreement, which is relevant to diversified financial services as it involves financial instruments and their terms.",
+              "confidence": 0.85,
+              "quote": "The conversion price for the $150,000 commitment by Supplemental Lenders was determined similarly."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "industry_scope_quote": "The conversion price for the $150,000 commitment by Supplemental Lenders was determined similarly.",
+              "industry_name_original": "Financials",
+              "mechanism": "The article discusses the conversion terms of a loan agreement, which is relevant to the financials sector as it involves financial instruments and their terms.",
+              "confidence": 0.85,
+              "quote": "The conversion price for the $150,000 commitment by Supplemental Lenders was determined similarly."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T17:20:42.340915+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "d3f6eadcca1d99e9777cd07582708a65408677814951ff609fa228d9bbe92ffc",
+    "raw_sha256": null,
+    "date_quote": "Date of Report (Date of earliest event reported): March 30, 2016",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000683/000130794216000044/blonder8k033016a.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Blonder Tongue Laboratories, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Blonder Tongue Laboratories, Inc."
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "6468b51d22f2e7c9f9b21b7e",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2016_03_30_Financial-Disclosure_Financial-Services_sec.json",
+        "sha256": "6491f69349ebc7f1fd34e0d524f4e187d6a24458cff943f9041175cef506a32c",
+        "filename": "2016_03_30_Financial-Disclosure_Financial-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "e5933628bff59aebc2cb1fa9e5d931638b081d6f90edf0d3c1d547cd62e94d14",
+    "input_hash": "dd3b0348a4a6859ddc75aa4371e106dd0f65865fda8662d01e7eb5d8042e8d7f",
+    "matching_audit_hash": "a9eb3709a8bf6029adf37b3978fe354a707904934bfc831f0a78da374a9c4e75",
+    "legacy_security_evidence": [
+      {
+        "name": "Blonder Tongue Laboratories, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Blonder Tongue Laboratories, Inc."
+      }
+    ],
+    "record_hash": "5164b1fb45f1a4cc0bb3ae707443c832db03473cea6eed8a04dfa60afd3397a1",
+    "outputs": [
+      {
+        "path": "US\\2016_03_30_Financial-Disclosure_Financial-Services_sec.json",
+        "sha256": "cc5aecffd780523b70ee75ec07daf89c78b652eb0832a39e261a654e4ce76021"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2016-03-30",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:04.848931+00:00",
+      "fetched_at": "2026-11-11T01:06:57.469582+00:00",
+      "feature_available_at": "2026-11-11T01:07:28.001767+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T17:20:42.328399+00:00",
+    "feature_available_at": "2026-11-18T17:20:42.340915+00:00",
+    "commit_verified_at": "2026-11-12T13:53:07.504446+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "On March 30, 2016, Blonder Tongue Laboratories, Inc. held its previously-announced conference call to discuss its financial results for the fourth quarter and year ended December",
+        "rationale": "The article is about Blonder Tongue Laboratories, Inc., and the specific event is related to its financial results and loan agreement terms.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On March 30, 2016, Blonder Tongue Laboratories, Inc. held its previously-announced conference call to discuss its financial results for the fourth quarter and year ended December"
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_dictionary_code_quote_conflict",
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000683/0001307942-16-000044-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "5164b1fb45f1a4cc0bb3ae707443c832db03473cea6eed8a04dfa60afd3397a1",
+    "content_hash": "d3f6eadcca1d99e9777cd07582708a65408677814951ff609fa228d9bbe92ffc",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T17:20:42.330257+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/6468b51d22f2e7c9f9b21b7e.json",
+      "sha256": "5266148019235410b582e1799014f548df57d5ffccdcf9b2f4c51728c60a8a0f",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 82.79699999999139
+}

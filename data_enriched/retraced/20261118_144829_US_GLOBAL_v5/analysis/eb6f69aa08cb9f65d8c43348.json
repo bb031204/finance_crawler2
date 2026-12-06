@@ -1,0 +1,238 @@
+{
+  "source_id": "eb6f69aa08cb9f65d8c43348",
+  "status": "completed",
+  "source_record_hash": "9e70b474c4a8fe8dfb5b01f127f40b1377f97115e7b8195c61f6be62d8fcf0ce",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1024305/0001024305-20-000048-index.html",
+    "attempted_at": "2026-11-19T09:12:55.897948+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "a64f3abc1e5d0674276f22ced2795858f915406fcdb451311330d110e514cab3"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/eb6f69aa08cb9f65d8c43348.json",
+    "sha256": "33c30cda8285abd7b8022c81c5c2686184d4791200ce2e06e61345a91600f169",
+    "bundled_path": "legacy_audit/eb6f69aa08cb9f65d8c43348.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "0c97b566230ba690bc41f22fe9c015ef00771c5f15ec89e02e385071ea87c20a",
+      "llm_inferred_at": "2026-11-19T09:13:08.381111+00:00",
+      "model_duration_seconds": 10.4143397,
+      "prompt_tokens": 1484,
+      "completion_tokens": 555,
+      "selection": [
+        {
+          "source_id": "eb6f69aa08cb9f65d8c43348",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Coty Inc. filed a report on May 11, 2020, under the Securities Exchange Act of 1934. The report was signed by Pierre-André Terisse, the Chief Financial Officer of Coty Inc. The",
+              "rationale": "The report is specifically about Coty Inc.'s financial results and its compliance with the Securities Exchange Act of 1934, indicating a company-specific event.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6189",
+              "name": "ASSET-BACKED SECURITIES",
+              "basis": "explicit",
+              "quote": "Coty Inc. filed a report on May 11, 2020, under the Securities Exchange Act of 1934. The report was signed by Pierre-André Terisse, the Chief Financial Officer of Coty Inc. The"
+            },
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "explicit",
+              "quote": "Coty Inc. filed a report on May 11, 2020, under the Securities Exchange Act of 1934. The report was signed by Pierre-André Terisse, the Chief Financial Officer of Coty Inc. The"
+            },
+            {
+              "industry_key": "SEC-SIC:7374",
+              "name": "SERVICES-COMPUTER PROCESSING & DATA PREPARATION",
+              "basis": "explicit",
+              "quote": "Coty Inc. filed a report on May 11, 2020, under the Securities Exchange Act of 1934. The report was signed by Pierre-André Terisse, the Chief Financial Officer of Coty Inc. The"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "1d913a24ebaaa8ca31f330841bdfb34a13427f591e65ee57f2e043c12a833c94",
+      "llm_inferred_at": "2026-11-19T09:13:14.405290+00:00",
+      "model_duration_seconds": 6.0173831,
+      "prompt_tokens": 1528,
+      "completion_tokens": 334,
+      "selection": [
+        {
+          "source_id": "eb6f69aa08cb9f65d8c43348",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6189",
+              "name": "ASSET-BACKED SECURITIES",
+              "basis": "explicit",
+              "quote": "Coty Inc. filed a report on May 11, 2020, under the Securities Exchange Act of 1934. The report was signed by Pierre-André Terisse, the Chief Financial Officer of Coty Inc. The"
+            },
+            {
+              "industry_key": "SEC-SIC:7374",
+              "name": "SERVICES-COMPUTER PROCESSING & DATA PREPARATION",
+              "basis": "explicit",
+              "quote": "The filing includes a press release regarding the company's financial results dated May 11, 2020."
+            },
+            {
+              "industry_key": "SEC-SIC:2330",
+              "name": "WOMEN'S, MISSES', AND JUNIORS OUTERWEAR",
+              "basis": "explicit",
+              "quote": "The report is accompanied by an Interactive Data File embedded within the Inline XBRL document."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T09:13:14.416865+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "a64f3abc1e5d0674276f22ced2795858f915406fcdb451311330d110e514cab3",
+    "raw_sha256": null,
+    "date_quote": "Date of Report (Date of earliest event reported): May 11, 2020",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1024305/000102430520000048/coty-20200511.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Coty Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Coty Inc. (Registrant)"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:6189",
+        "name": "ASSET-BACKED SECURITIES",
+        "basis": "inferred",
+        "quote": "Coty Inc. filed a report on May 11, 2020, under the Securities Exchange Act of 1934. The report was signed by Pierre-André Terisse, the Chief Financial Officer of Coty Inc. The",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6189",
+        "industry_name_standard": "ASSET-BACKED SECURITIES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Coty Inc. filed a report on May 11, 2020, under the Securities Exchange Act of 1934. The report was signed by Pierre-André Terisse, the Chief Financial Officer of Coty Inc. The"
+      }
+    ],
+    "impact_scope": [],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "eb6f69aa08cb9f65d8c43348",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2020_05_11_Finance_Beauty-and-Personal-Care_sec.json",
+        "sha256": "32d898089c81b21601da8e78302a3c1df615d957af80336f0cb8d2aaecc36222",
+        "filename": "2020_05_11_Finance_Beauty-and-Personal-Care_sec.json"
+      }
+    ],
+    "original_record_hash": "335625691efe1fe986e9953fc4980b53e21cad4305db80320bb35ca7d73cc2a8",
+    "input_hash": "0d14fe7ef60072217d380f12da0c45e55f54569c1dc411e9adcf85f29f74ebb8",
+    "matching_audit_hash": "0439056788967920c44e4f8bf75eae394061ea2ef6cd1189abae57d55843274c",
+    "legacy_security_evidence": [
+      {
+        "name": "Coty Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Coty Inc. (Registrant)"
+      }
+    ],
+    "record_hash": "9e70b474c4a8fe8dfb5b01f127f40b1377f97115e7b8195c61f6be62d8fcf0ce",
+    "outputs": [
+      {
+        "path": "US\\2020_05_11_Finance_Beauty-and-Personal-Care_sec.json",
+        "sha256": "9aebe814ce5ec2b0ea22a04600fa66229c93a5d821dc043f198ee056f76b1d7f"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2020-05-11",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:37:12.457175+00:00",
+      "fetched_at": "2026-11-10T20:08:45.147146+00:00",
+      "feature_available_at": "2026-11-10T20:08:59.966975+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T09:13:14.405290+00:00",
+    "feature_available_at": "2026-11-19T09:13:14.416865+00:00",
+    "commit_verified_at": "2026-11-12T13:53:33.576254+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1024305/0001024305-20-000048-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "9e70b474c4a8fe8dfb5b01f127f40b1377f97115e7b8195c61f6be62d8fcf0ce",
+    "content_hash": "a64f3abc1e5d0674276f22ced2795858f915406fcdb451311330d110e514cab3",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T09:13:14.405822+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/eb6f69aa08cb9f65d8c43348.json",
+      "sha256": "b5414dde1f1bced4f21e2f9223cd180c7fb085fe79d2c5a673f5e4f6671b8cd2",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 18.53100000001723
+}

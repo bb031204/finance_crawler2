@@ -1,0 +1,425 @@
+{
+  "source_id": "5d578ab62f09b0c4578a20e8",
+  "status": "completed",
+  "source_record_hash": "94a398d677aa5b9d4f08b0fc571df8a20a2250f3f25790fc98b948abdefbb70c",
+  "source_trace": {
+    "requested_url": "https://home.treasury.gov/news/press-releases/tg1437",
+    "attempted_at": "2026-11-18T16:13:47.519018+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "7514420f1ac77f24a3964d4cc00ed6b0eb065e61521f75055f39d7da34770751"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/5d578ab62f09b0c4578a20e8.json",
+    "sha256": "d2e875501f82c08a9543a833c697e13f58a52ba374281aa0bc04ca39099de9c9",
+    "bundled_path": "legacy_audit/5d578ab62f09b0c4578a20e8.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "93e862c580fde62d0098761e891785c3bd12f8271eecc1fb129ce6df9cb556d1",
+      "llm_inferred_at": "2026-11-18T16:14:45.205782+00:00",
+      "model_duration_seconds": 12.6318947,
+      "prompt_tokens": 2105,
+      "completion_tokens": 638,
+      "selection": [
+        {
+          "source_id": "5d578ab62f09b0c4578a20e8",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "market"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "market",
+              "quote": "The total foreign holdings were reported at $12,520 billion, with $3,906 billion in U.S.",
+              "rationale": "The data reflects the total holdings of U.S. securities by foreign entities, indicating a broad market impact on U.S. equity and debt markets.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "On February 29, 2012, the U.S. Department of the Treasury released preliminary data on foreign holdings of U.S. securities as of June 30, 2011. The total foreign holdings were reported at $12,520 billion, with $3,906 billion in U.S. equities, $7,733 billion in long-term debt securities (including $1,141 billion in asset-backed securities and $6,593",
+              "rationale": "The data includes U.S. equities and debt securities, which are part of the U.S. equity market, indicating a broad market impact.",
+              "confidence": 0.95
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6189",
+              "name": "ASSET-BACKED SECURITIES",
+              "basis": "explicit",
+              "quote": "and note holdings as of September and December 2011, improving the accuracy of country attribution for foreign holdings. The new data collection method, which tracks monthly"
+            },
+            {
+              "industry_key": "SEC-SIC:6153",
+              "name": "SHORT-TERM BUSINESS CREDIT INSTITUTIONS",
+              "basis": "explicit",
+              "quote": "and note holdings as of September and December 2011, improving the accuracy of country attribution for foreign holdings. The new data collection method, which tracks monthly"
+            },
+            {
+              "industry_key": "SEC-SIC:5013",
+              "name": "WHOLESALE-MOTOR VEHICLE SUPPLIES & NEW PARTS",
+              "basis": "explicit",
+              "quote": "and note holdings as of September and December 2011, improving the accuracy of country attribution for foreign holdings. The new data collection method, which tracks monthly"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "227a20c930254ad8fa78c5f26fb2690a59e00d23b8764beddf9c4336a932ab1d",
+      "llm_inferred_at": "2026-11-18T16:14:56.592961+00:00",
+      "model_duration_seconds": 11.3792044,
+      "prompt_tokens": 2149,
+      "completion_tokens": 619,
+      "selection": [
+        {
+          "source_id": "5d578ab62f09b0c4578a20e8",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "market"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "market",
+              "quote": "The total foreign holdings were reported at $12,520 billion, with $3,906 billion in U.S.",
+              "rationale": "The data reflects the total holdings of U.S. securities by foreign entities, indicating a broad market impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "On February 29, 2012, the U.S. Department of the Treasury released preliminary data on foreign holdings of U.S. securities as of June 30, 2011. The total foreign holdings were reported at $12,520 billion, with $3,906 billion in U.S. equities, $7,733 billion in long-term debt securities (including $1,141 billion in asset-backed securities and $6,593",
+              "rationale": "The data includes U.S. equities, which are part of the broader U.S. equity market, indicating a market-wide impact.",
+              "confidence": 0.95
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6189",
+              "name": "ASSET-BACKED SECURITIES",
+              "basis": "explicit",
+              "quote": "and note holdings as of September and December 2011, improving the accuracy of country attribution for foreign holdings. The new data collection method, which tracks monthly"
+            },
+            {
+              "industry_key": "SEC-SIC:6153",
+              "name": "SHORT-TERM BUSINESS CREDIT INSTITUTIONS",
+              "basis": "explicit",
+              "quote": "and note holdings as of September and December 2011, improving the accuracy of country attribution for foreign holdings. The new data collection method, which tracks monthly"
+            },
+            {
+              "industry_key": "SEC-SIC:5013",
+              "name": "WHOLESALE-MOTOR VEHICLE SUPPLIES & NEW PARTS",
+              "basis": "explicit",
+              "quote": "and note holdings as of September and December 2011, improving the accuracy of country attribution for foreign holdings. The new data collection method, which tracks monthly"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T16:14:56.605350+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "7514420f1ac77f24a3964d4cc00ed6b0eb065e61521f75055f39d7da34770751",
+    "raw_sha256": null,
+    "date_quote": "February 29, 2012 (Archived Content) WASHINGTON - Preliminary data from a survey of foreign portfolio holdings of U.S. securities at the end of June 2011 were released today on the",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": null,
+    "useful": true,
+    "reason": "Provides insights into foreign holdings of U.S. securities.",
+    "securities": [
+      {
+        "name": "U.S. Department of the Treasury",
+        "ticker": null,
+        "exchange": null,
+        "quote": "U.S. Department of the Treasury"
+      },
+      {
+        "name": "Federal Reserve Bank of New York",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Federal Reserve Bank of New York"
+      },
+      {
+        "name": "Board of Governors of the Federal Reserve System",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Board of Governors of the Federal Reserve System"
+      },
+      {
+        "name": "China (Mainland)",
+        "ticker": null,
+        "exchange": null,
+        "quote": "China (Mainland)"
+      },
+      {
+        "name": "Japan",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Japan"
+      },
+      {
+        "name": "United Kingdom",
+        "ticker": null,
+        "exchange": null,
+        "quote": "United Kingdom"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:5013",
+        "name": "WHOLESALE-MOTOR VEHICLE SUPPLIES & NEW PARTS",
+        "basis": "inferred",
+        "quote": "and note holdings as of September and December 2011, improving the accuracy of country attribution for foreign holdings. The new data collection method, which tracks monthly",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "5013",
+        "industry_name_standard": "WHOLESALE-MOTOR VEHICLE SUPPLIES & NEW PARTS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "and note holdings as of September and December 2011, improving the accuracy of country attribution for foreign holdings. The new data collection method, which tracks monthly"
+      }
+    ],
+    "impact_scope": [
+      "market"
+    ],
+    "entity_types": {
+      "U.S. Department of the Treasury": "organization",
+      "Federal Reserve Bank of New York": "organization",
+      "Board of Governors of the Federal Reserve System": "organization",
+      "China (Mainland)": "organization",
+      "Japan": "organization",
+      "United Kingdom": "organization"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "5d578ab62f09b0c4578a20e8",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2012_02_29_Economic_Finance_treasury.json",
+        "sha256": "55c619c15cc8da56bcbd9e08e120759409ec9a5d569c1f0749e97ef95d87baa9",
+        "filename": "2012_02_29_Economic_Finance_treasury.json"
+      }
+    ],
+    "original_record_hash": "c864c5508a557927f9c40860d197e00531620c9558d8e23d5539fdfd85bff383",
+    "input_hash": "982ff824f750dea3d97886881a03e1ddca0eea1eae186e63beacf42f0176f0ca",
+    "matching_audit_hash": "e9fd51a00bf69b04350484c9a3461ff6005c46b1545df2485049d04f4e774159",
+    "legacy_security_evidence": [],
+    "record_hash": "94a398d677aa5b9d4f08b0fc571df8a20a2250f3f25790fc98b948abdefbb70c",
+    "outputs": [
+      {
+        "path": "US\\2012_02_29_Economic_Finance_treasury.json",
+        "sha256": "e06322e5263d584bb5c806cedbccaeb3324a0b69996d5ba5f68d9d4cfd74792d"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2012-02-29",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T09:57:59.652976+00:00",
+      "fetched_at": "2026-11-10T10:46:58.087969+00:00",
+      "feature_available_at": "2026-11-10T17:53:12.400546+00:00",
+      "availability_basis": "migration"
+    },
+    "llm_inferred_at": "2026-11-18T16:14:56.592961+00:00",
+    "feature_available_at": "2026-11-18T16:14:56.605350+00:00",
+    "commit_verified_at": "2026-11-12T15:16:33.162570+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "refinement": {
+      "status": "completed",
+      "at": "2026-11-12T15:16:33.179098+00:00",
+      "code_version": "8cfb36cfeff19aabd7ac4f95f6043dd099faa42b07aff6d093c69c07630ec9b7",
+      "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+      "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+      "model": "qwen3:8b",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "llm_inferred_at": "2026-11-12T14:58:48.938437+00:00",
+      "prior_analysis": {
+        "useful": true,
+        "reason": "Provides insights into foreign holdings of U.S. securities.",
+        "securities": [
+          {
+            "name": "U.S. Department of the Treasury",
+            "ticker": null,
+            "exchange": null,
+            "quote": "U.S. Department of the Treasury"
+          },
+          {
+            "name": "Federal Reserve Bank of New York",
+            "ticker": null,
+            "exchange": null,
+            "quote": "Federal Reserve Bank of New York"
+          },
+          {
+            "name": "Board of Governors of the Federal Reserve System",
+            "ticker": null,
+            "exchange": null,
+            "quote": "Board of Governors of the Federal Reserve System"
+          },
+          {
+            "name": "China (Mainland)",
+            "ticker": null,
+            "exchange": null,
+            "quote": "China (Mainland)"
+          },
+          {
+            "name": "Japan",
+            "ticker": null,
+            "exchange": null,
+            "quote": "Japan"
+          },
+          {
+            "name": "United Kingdom",
+            "ticker": null,
+            "exchange": null,
+            "quote": "United Kingdom"
+          }
+        ],
+        "industries": [
+          {
+            "name": "Financial Services",
+            "basis": "inferred",
+            "quote": "U.S. Department of the Treasury"
+          },
+          {
+            "name": "Economic Data Collection",
+            "basis": "inferred",
+            "quote": "annual survey"
+          }
+        ],
+        "impact_scope": [
+          "market"
+        ],
+        "entity_types": {
+          "U.S. Department of the Treasury": "organization",
+          "Federal Reserve Bank of New York": "organization",
+          "Board of Governors of the Federal Reserve System": "organization",
+          "China (Mainland)": "organization",
+          "Japan": "organization",
+          "United Kingdom": "organization"
+        },
+        "method": "local_qwen_legacy_summary"
+      },
+      "prior_feature_available_at": "2026-11-12T14:58:48.965006+00:00",
+      "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+      "chunks": 1,
+      "prior_refinement": {
+        "status": "completed",
+        "at": "2026-11-12T14:58:48.973549+00:00",
+        "code_version": "2654bf09be7d3f02aac3cfd2f2014a1551d6a59fc6c085afa85f00dd9315e7b4",
+        "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+        "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+        "model": "qwen3:8b",
+        "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "llm_inferred_at": "2026-11-12T14:58:48.954618+00:00",
+        "prior_analysis": {
+          "useful": true,
+          "reason": "The summary provides data on foreign holdings of U.S. securities, including breakdowns by country and security types, which is relevant for understanding macroe",
+          "securities": [],
+          "industries": [],
+          "impact_scope": [],
+          "entity_types": {},
+          "method": "local_qwen_legacy_summary"
+        },
+        "prior_feature_available_at": "2026-11-12T13:56:39.889981+00:00",
+        "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+        "chunks": 1
+      }
+    },
+    "industry_impacts": [],
+    "market_scope": [
+      "US_EQUITY"
+    ],
+    "scope_evidence": [
+      {
+        "scope": "US_EQUITY",
+        "evidence_quote": "On February 29, 2012, the U.S. Department of the Treasury released preliminary data on foreign holdings of U.S. securities as of June 30, 2011. The total foreign holdings were reported at $12,520 billion, with $3,906 billion in U.S. equities, $7,733 billion in long-term debt securities (including $1,141 billion in asset-backed securities and $6,593",
+        "rationale": "The data includes U.S. equities, which are part of the broader U.S. equity market, indicating a market-wide impact.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On February 29, 2012, the U.S. Department of the Treasury released preliminary data on foreign holdings of U.S. securities as of June 30, 2011. The total foreign holdings were reported at $12,520 billion, with $3,906 billion in U.S. equities, $7,733 billion in long-term debt securities (including $1,141 billion in asset-backed securities and $6,593",
+        "scope_status": "automated_evidence_gate_passed_not_human_reviewed",
+        "confidence_interpretation": "uncalibrated_model_self_assessment"
+      }
+    ],
+    "impact_scope_evidence": [
+      {
+        "scope": "market",
+        "quote": "The total foreign holdings were reported at $12,520 billion, with $3,906 billion in U.S.",
+        "rationale": "The data reflects the total holdings of U.S. securities by foreign entities, indicating a broad market impact.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The total foreign holdings were reported at $12,520 billion, with $3,906 billion in U.S."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://home.treasury.gov/news/press-releases/tg1437",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "94a398d677aa5b9d4f08b0fc571df8a20a2250f3f25790fc98b948abdefbb70c",
+    "content_hash": "7514420f1ac77f24a3964d4cc00ed6b0eb065e61521f75055f39d7da34770751",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T16:14:56.594346+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/5d578ab62f09b0c4578a20e8.json",
+      "sha256": "7704646ca1b456cf57f2151bee00b94eb8058234b493d14f524124002dc2d416",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 69.10899999999674
+}

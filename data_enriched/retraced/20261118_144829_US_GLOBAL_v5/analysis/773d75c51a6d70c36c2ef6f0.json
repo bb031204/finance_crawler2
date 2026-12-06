@@ -1,0 +1,366 @@
+{
+  "source_id": "773d75c51a6d70c36c2ef6f0",
+  "status": "completed",
+  "source_record_hash": "662ea197463a75cb577bd2d7c63167a91196a51c62cdef76694a855c1c21a6e2",
+  "source_trace": {
+    "requested_url": "https://www.bloomberg.com/news/articles/2015-07-17/a-new-study-suggests-private-companies-outperform-public-utilities-when-it-comes-to-meeting-regulations",
+    "attempted_at": "2026-11-18T19:52:36.390245+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "66f3e76bca37b1bbc13cfe62409ece62483bc7f73c6e04d422a297c527465222"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/773d75c51a6d70c36c2ef6f0.json",
+    "sha256": "49dec9fef7bb6cb49e93fac8702312f78e1047b6f98fe7e8145b6e14ad5bc0a6",
+    "bundled_path": "legacy_audit/773d75c51a6d70c36c2ef6f0.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "1af89ffdd5c4ce8f786549d7d9aaf793b4d16dcf7d0f20b22c179a7846173fbf",
+      "llm_inferred_at": "2026-11-18T19:53:35.415450+00:00",
+      "model_duration_seconds": 13.9698509,
+      "prompt_tokens": 2018,
+      "completion_tokens": 614,
+      "selection": [
+        {
+          "source_id": "773d75c51a6d70c36c2ef6f0",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "A new study suggests that private companies outperform public utilities in meeting regulations.",
+              "rationale": "The study compares private and public utilities, indicating an industry-wide impact on the utility sector.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "The study also notes that private utilities can set rates based on investment costs, potentially impacting low-income consumers.",
+              "rationale": "The statement refers to private utilities as entities that can set rates, indicating a company-level impact.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:580c48ccabbeef7a",
+              "name": "Electric Utilities: Central",
+              "basis": "explicit",
+              "quote": "A new study suggests that private companies outperform public utilities in meeting regulations."
+            },
+            {
+              "industry_key": "TRSR:49486f0e20b712e1",
+              "name": "Finance: Consumer Services",
+              "basis": "explicit",
+              "quote": "The study also notes that private utilities can set rates based on investment costs, potentially impacting low-income consumers."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:580c48ccabbeef7a",
+              "industry_scope_quote": "A new study suggests that private companies outperform public utilities in meeting regulations.",
+              "industry_name_original": "Electric Utilities: Central",
+              "mechanism": "regulatory performance and financial sustainability",
+              "confidence": 0.95,
+              "quote": "A new study suggests that private companies outperform public utilities in meeting regulations."
+            },
+            {
+              "industry_key": "TRSR:49486f0e20b712e1",
+              "industry_scope_quote": "The study also notes that private utilities can set rates based on investment costs, potentially impacting low-income consumers.",
+              "industry_name_original": "Finance: Consumer Services",
+              "mechanism": "rate-setting and financial sustainability",
+              "confidence": 0.85,
+              "quote": "The study also notes that private utilities can set rates based on investment costs, potentially impacting low-income consumers."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T19:53:35.427489+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "66f3e76bca37b1bbc13cfe62409ece62483bc7f73c6e04d422a297c527465222",
+    "raw_sha256": null,
+    "date_quote": "By Laura Bliss July 17, 2015 at 7:03 PM UTC",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": null,
+    "useful": true,
+    "reason": "Compares public and private utility regulatory performance.",
+    "securities": [
+      {
+        "name": "American Journal of Political Science",
+        "ticker": null,
+        "exchange": null,
+        "quote": "American Journal of Political Science"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:580c48ccabbeef7a",
+        "name": "Electric Utilities: Central",
+        "basis": "inferred",
+        "quote": "A new study suggests that private companies outperform public utilities in meeting regulations.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "580c48ccabbeef7a",
+        "industry_name_standard": "Electric Utilities: Central",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "A new study suggests that private companies outperform public utilities in meeting regulations."
+      },
+      {
+        "industry_key": "TRSR:49486f0e20b712e1",
+        "name": "Finance: Consumer Services",
+        "basis": "inferred",
+        "quote": "The study also notes that private utilities can set rates based on investment costs, potentially impacting low-income consumers.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "49486f0e20b712e1",
+        "industry_name_standard": "Finance: Consumer Services",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The study also notes that private utilities can set rates based on investment costs, potentially impacting low-income consumers."
+      }
+    ],
+    "impact_scope": [
+      "company",
+      "industry"
+    ],
+    "entity_types": {
+      "American Journal of Political Science": "organization"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "773d75c51a6d70c36c2ef6f0",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2015_07_17_Utilities_Energy_bloomberg.json",
+        "sha256": "aa32039e5715ca55512f7d74a8f517beb9e8c312ad0213e16e7af3831c29aebe",
+        "filename": "2015_07_17_Utilities_Energy_bloomberg.json"
+      }
+    ],
+    "original_record_hash": "8355c5b5300d0f548089725d5cf41df6cc3f4ce262e8cd035313556e256c76c0",
+    "input_hash": "d0793a2136502dece0a85ed628ddc2cb3ec2ce020aa89762202661a1202402ea",
+    "matching_audit_hash": "49e51c27ea9a1098a519bbb34188df06950bb33f189eea4a27d24bed736ca3cd",
+    "legacy_security_evidence": [],
+    "record_hash": "662ea197463a75cb577bd2d7c63167a91196a51c62cdef76694a855c1c21a6e2",
+    "outputs": [
+      {
+        "path": "US\\2015_07_17_Utilities_Energy_bloomberg.json",
+        "sha256": "6f4c301dcbe802028bfcbd1ab4f129a1d5fb8ab9c2950391b1ba1130f90e0d45"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2015-07-17",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T13:34:17.364469+00:00",
+      "fetched_at": "2026-11-10T14:11:19.435900+00:00",
+      "feature_available_at": "2026-11-10T17:53:16.443787+00:00",
+      "availability_basis": "migration"
+    },
+    "llm_inferred_at": "2026-11-18T19:53:35.415450+00:00",
+    "feature_available_at": "2026-11-18T19:53:35.427489+00:00",
+    "commit_verified_at": "2026-11-12T15:16:38.106360+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "refinement": {
+      "status": "completed",
+      "at": "2026-11-12T15:16:38.120183+00:00",
+      "code_version": "8cfb36cfeff19aabd7ac4f95f6043dd099faa42b07aff6d093c69c07630ec9b7",
+      "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+      "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+      "model": "qwen3:8b",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "llm_inferred_at": "2026-11-12T15:03:45.379345+00:00",
+      "prior_analysis": {
+        "useful": true,
+        "reason": "Compares public and private utility regulatory performance.",
+        "securities": [
+          {
+            "name": "American Journal of Political Science",
+            "ticker": null,
+            "exchange": null,
+            "quote": "American Journal of Political Science"
+          }
+        ],
+        "industries": [
+          {
+            "name": "Utilities",
+            "basis": "explicit",
+            "quote": "Utilities"
+          }
+        ],
+        "impact_scope": [
+          "industry"
+        ],
+        "entity_types": {
+          "American Journal of Political Science": "organization"
+        },
+        "method": "local_qwen_legacy_summary"
+      },
+      "prior_feature_available_at": "2026-11-12T15:03:45.406372+00:00",
+      "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+      "chunks": 1,
+      "prior_refinement": {
+        "status": "completed",
+        "at": "2026-11-12T15:03:45.414372+00:00",
+        "code_version": "2654bf09be7d3f02aac3cfd2f2014a1551d6a59fc6c085afa85f00dd9315e7b4",
+        "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+        "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+        "model": "qwen3:8b",
+        "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "llm_inferred_at": "2026-11-12T15:03:45.396743+00:00",
+        "prior_analysis": {
+          "useful": true,
+          "reason": "The text discusses the performance of private companies versus public utilities in regulatory compliance and financial sustainability, which is relevant to the ",
+          "securities": [],
+          "industries": [],
+          "impact_scope": [],
+          "entity_types": {},
+          "method": "local_qwen_legacy_summary"
+        },
+        "prior_feature_available_at": "2026-11-12T14:27:49.238267+00:00",
+        "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+        "chunks": 1
+      }
+    },
+    "industry_impacts": [
+      {
+        "industry_key": "TRSR:580c48ccabbeef7a",
+        "industry_scope_quote": "A new study suggests that private companies outperform public utilities in meeting regulations.",
+        "industry_name_original": "Electric Utilities: Central",
+        "event_index": null,
+        "impact_role": "unknown",
+        "direction": "uncertain",
+        "mechanism": "regulatory performance and financial sustainability",
+        "horizon": "unknown",
+        "evidence_type": "inferred",
+        "confidence": 0.95,
+        "quote": "A new study suggests that private companies outperform public utilities in meeting regulations.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "580c48ccabbeef7a",
+        "industry_name_standard": "Electric Utilities: Central",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "original_evidence_quote": null,
+        "original_evidence_verified": false,
+        "evidence_basis": "stored_summary_only",
+        "summary_evidence_quote": "A new study suggests that private companies outperform public utilities in meeting regulations.",
+        "industry_scope_status": "automated_evidence_gate_passed_not_human_reviewed",
+        "propagation_approved": true
+      },
+      {
+        "industry_key": "TRSR:49486f0e20b712e1",
+        "industry_scope_quote": "The study also notes that private utilities can set rates based on investment costs, potentially impacting low-income consumers.",
+        "industry_name_original": "Finance: Consumer Services",
+        "event_index": null,
+        "impact_role": "unknown",
+        "direction": "uncertain",
+        "mechanism": "rate-setting and financial sustainability",
+        "horizon": "unknown",
+        "evidence_type": "inferred",
+        "confidence": 0.85,
+        "quote": "The study also notes that private utilities can set rates based on investment costs, potentially impacting low-income consumers.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "49486f0e20b712e1",
+        "industry_name_standard": "Finance: Consumer Services",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "original_evidence_quote": null,
+        "original_evidence_verified": false,
+        "evidence_basis": "stored_summary_only",
+        "summary_evidence_quote": "The study also notes that private utilities can set rates based on investment costs, potentially impacting low-income consumers.",
+        "industry_scope_status": "automated_evidence_gate_passed_not_human_reviewed",
+        "propagation_approved": true
+      }
+    ],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "The study also notes that private utilities can set rates based on investment costs, potentially impacting low-income consumers.",
+        "rationale": "The statement refers to private utilities as entities that can set rates, indicating a company-level impact.",
+        "confidence": 0.85,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The study also notes that private utilities can set rates based on investment costs, potentially impacting low-income consumers."
+      },
+      {
+        "scope": "industry",
+        "quote": "A new study suggests that private companies outperform public utilities in meeting regulations.",
+        "rationale": "The study compares private and public utilities, indicating an industry-wide impact on the utility sector.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "A new study suggests that private companies outperform public utilities in meeting regulations."
+      }
+    ],
+    "relation_quality_flags": [],
+    "url": "https://www.bloomberg.com/news/articles/2015-07-17/a-new-study-suggests-private-companies-outperform-public-utilities-when-it-comes-to-meeting-regulations",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "662ea197463a75cb577bd2d7c63167a91196a51c62cdef76694a855c1c21a6e2",
+    "content_hash": "66f3e76bca37b1bbc13cfe62409ece62483bc7f73c6e04d422a297c527465222",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T19:53:35.417051+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/773d75c51a6d70c36c2ef6f0.json",
+      "sha256": "5758b0bc5da8ed0eab6d706bb774a25a3be1403818e691caa73a1c9e5fedfe8e",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 59.062999999994645
+}

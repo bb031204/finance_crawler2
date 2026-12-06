@@ -1,0 +1,280 @@
+{
+  "source_id": "f6f9de4022f7c4ee20cc98c5",
+  "status": "completed",
+  "source_record_hash": "51f10529d464fd8d3457332ff90322147c8e85a54044597f8072e250e24ae1be",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000229/0001564590-20-011216-index.html",
+    "attempted_at": "2026-11-19T09:41:13.285290+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "5e360a420651ad3d2fe810e1d5d9622092a73683646dd7a888ecdc9f6e6d2748"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/f6f9de4022f7c4ee20cc98c5.json",
+    "sha256": "9c30c1c16bfa7b265f73345fc4c3740fd6f62eca2a925f00f3a40bb60b6d59b1",
+    "bundled_path": "legacy_audit/f6f9de4022f7c4ee20cc98c5.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "40b6d3afc3521c88b8bcde2f45b76092313896b85140cda8f3fe6f74ff2268df",
+      "llm_inferred_at": "2026-11-19T09:41:22.985791+00:00",
+      "model_duration_seconds": 7.4101257,
+      "prompt_tokens": 1972,
+      "completion_tokens": 364,
+      "selection": [
+        {
+          "source_id": "f6f9de4022f7c4ee20cc98c5",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "These actions are intended to support long-term financial stability and shareholder value.",
+              "rationale": "The company's actions are part of its financial strategy and are aimed at supporting long-term financial stability, which has industry-wide implications for financial services.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "company",
+              "quote": "Core Laboratories N.V. announced on March 16, 2020, a reduction in its quarterly dividend and an expansion of cost reduction initiatives. The company issued a press release",
+              "rationale": "The specific actions taken by Core Laboratories N.V. are company-specific and relate to its financial strategy and operational efficiency.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "inferred",
+              "quote": "The company issued a press release detailing these changes, which are part of its ongoing efforts to manage financial performance amid market conditions."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "6b507f647560a7cb62f973f2d36e083767ab634d796a30f0f1585a4cbc222392",
+      "llm_inferred_at": "2026-11-19T09:41:33.017155+00:00",
+      "model_duration_seconds": 10.0264621,
+      "prompt_tokens": 2016,
+      "completion_tokens": 550,
+      "selection": [
+        {
+          "source_id": "f6f9de4022f7c4ee20cc98c5",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "These actions are intended to support long-term financial stability and shareholder value.",
+              "rationale": "The actions taken by Core Laboratories N.V. are part of its ongoing efforts to manage financial performance amid market conditions, which indicates an industry-wide impact on financial strategies and operational efficiency.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "company",
+              "quote": "Core Laboratories N.V. announced on March 16, 2020, a reduction in its quarterly dividend and an expansion of cost reduction initiatives. The company issued a press release",
+              "rationale": "The specific actions taken by Core Laboratories N.V. are directly related to its own financial strategy and operational efficiency, indicating a company-specific impact.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:7384",
+              "name": "SERVICES-PHOTOFINISHING LABORATORIES",
+              "basis": "explicit",
+              "quote": "Core Laboratories N.V. announced on March 16, 2020, a reduction in its quarterly dividend and an expansion of cost reduction initiatives. The company issued a press release"
+            },
+            {
+              "industry_key": "SEC-SIC:8734",
+              "name": "SERVICES-TESTING LABORATORIES",
+              "basis": "explicit",
+              "quote": "Core Laboratories N.V. announced on March 16, 2020, a reduction in its quarterly dividend and an expansion of cost reduction initiatives. The company issued a press release"
+            },
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "explicit",
+              "quote": "The changes were disclosed in a Form 8-K filing with the U.S."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T09:41:33.030865+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "5e360a420651ad3d2fe810e1d5d9622092a73683646dd7a888ecdc9f6e6d2748",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2020-03-16",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000229/000156459020011216/clb-8k_20200316.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Core Laboratories N.V.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Core Laboratories N.V."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:7384",
+        "name": "SERVICES-PHOTOFINISHING LABORATORIES",
+        "basis": "inferred",
+        "quote": "Core Laboratories N.V. announced on March 16, 2020, a reduction in its quarterly dividend and an expansion of cost reduction initiatives. The company issued a press release",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "7384",
+        "industry_name_standard": "SERVICES-PHOTOFINISHING LABORATORIES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Core Laboratories N.V. announced on March 16, 2020, a reduction in its quarterly dividend and an expansion of cost reduction initiatives. The company issued a press release"
+      },
+      {
+        "industry_key": "SEC-SIC:8734",
+        "name": "SERVICES-TESTING LABORATORIES",
+        "basis": "inferred",
+        "quote": "Core Laboratories N.V. announced on March 16, 2020, a reduction in its quarterly dividend and an expansion of cost reduction initiatives. The company issued a press release",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "8734",
+        "industry_name_standard": "SERVICES-TESTING LABORATORIES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Core Laboratories N.V. announced on March 16, 2020, a reduction in its quarterly dividend and an expansion of cost reduction initiatives. The company issued a press release"
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "f6f9de4022f7c4ee20cc98c5",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2020_03_16_dividend_oil-and-gas-services_sec.json",
+        "sha256": "ba218c0b7c90363081c21933e94033e37043241f86a0f995afc338ce0ccfa183",
+        "filename": "2020_03_16_dividend_oil-and-gas-services_sec.json"
+      }
+    ],
+    "original_record_hash": "9425eb4e9850272bdfaae9f8b30a14afe0c83cae75ff14ff72291cb3a5ecfdfa",
+    "input_hash": "be2456544957a5cb79837726104bd4abb1990bc96f20503b77ea57c4bae6a88f",
+    "matching_audit_hash": "835babf90c579c3ee4fd09f19233e2a3759f50f3f285495ce15e46dc499a03b8",
+    "legacy_security_evidence": [
+      {
+        "name": "Core Laboratories N.V.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Core Laboratories N.V."
+      }
+    ],
+    "record_hash": "51f10529d464fd8d3457332ff90322147c8e85a54044597f8072e250e24ae1be",
+    "outputs": [
+      {
+        "path": "US\\2020_03_16_dividend_oil-and-gas-services_sec.json",
+        "sha256": "9af1728fde51d66c23a2c49676fd9befed728b3fac2ad38558363ebf48983ce3"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2020-03-16",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:24.199957+00:00",
+      "fetched_at": "2026-11-11T14:32:09.181300+00:00",
+      "feature_available_at": "2026-11-11T14:32:22.103179+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T09:41:33.017155+00:00",
+    "feature_available_at": "2026-11-19T09:41:33.030865+00:00",
+    "commit_verified_at": "2026-11-12T13:53:32.890385+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Core Laboratories N.V. announced on March 16, 2020, a reduction in its quarterly dividend and an expansion of cost reduction initiatives. The company issued a press release",
+        "rationale": "The specific actions taken by Core Laboratories N.V. are directly related to its own financial strategy and operational efficiency, indicating a company-specific impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Core Laboratories N.V. announced on March 16, 2020, a reduction in its quarterly dividend and an expansion of cost reduction initiatives. The company issued a press release"
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000229/0001564590-20-011216-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "51f10529d464fd8d3457332ff90322147c8e85a54044597f8072e250e24ae1be",
+    "content_hash": "5e360a420651ad3d2fe810e1d5d9622092a73683646dd7a888ecdc9f6e6d2748",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T09:41:33.018736+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/f6f9de4022f7c4ee20cc98c5.json",
+      "sha256": "8c4e14f18fa68f4f12746b59e07c60460a80e510d36851bcf7e2e2b431822bcb",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 19.76600000000326
+}

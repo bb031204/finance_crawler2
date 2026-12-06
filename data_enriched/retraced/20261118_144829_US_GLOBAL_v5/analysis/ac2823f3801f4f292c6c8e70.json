@@ -1,0 +1,281 @@
+{
+  "source_id": "ac2823f3801f4f292c6c8e70",
+  "status": "completed",
+  "source_record_hash": "4073dc1ca07f205c0487ea2bebd948827da155d6f6540cbbb2895cb49e846309",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001085/0001199073-13-000242-index.html",
+    "attempted_at": "2026-11-19T06:16:39.756022+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "0dbcf69fda652d58246c00a56ee6377e5dbde4c8fc225329f6199e3c0165eeeb"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/ac2823f3801f4f292c6c8e70.json",
+    "sha256": "b2ed5843a32c385b7d8e1eaa9250b4bff7507bd7f7d4a65143111809468d20ea",
+    "bundled_path": "legacy_audit/ac2823f3801f4f292c6c8e70.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "9fa010a02672d4b05a2b2a86ab3860e43c164356f54819c1446cc3f468b9c61d",
+      "llm_inferred_at": "2026-11-19T06:16:50.666026+00:00",
+      "model_duration_seconds": 8.3852004,
+      "prompt_tokens": 2031,
+      "completion_tokens": 425,
+      "selection": [
+        {
+          "source_id": "ac2823f3801f4f292c6c8e70",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Brookfield Asset Management Inc. announced the redemption price for its 8.95% notes. The Form 6-K filing, dated March 1, 2013, incorporated by reference into the registration",
+              "rationale": "The article discusses a specific corporate action (redemption price for notes) and a filing by Brookfield Asset Management Inc., indicating a company-specific event.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6799",
+              "name": "INVESTORS, NEC",
+              "basis": "inferred",
+              "quote": "The filing indicates the company is submitting the Form 6-K in paper as permitted by Regulation S-T Rule 101(b)(1)."
+            },
+            {
+              "industry_key": "SEC-SIC:8741",
+              "name": "SERVICES-MANAGEMENT SERVICES",
+              "basis": "inferred",
+              "quote": "The report was signed by B."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "inferred",
+              "quote": "The filing is related to the redemption price information for the 8.95% notes, which is a corporate action affecting the company's financial obligations and investor holdings."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "4ee36811c7f0e729166956121faface5af8e92fecce0db8a93bec88fc276a96c",
+      "llm_inferred_at": "2026-11-19T06:16:58.733114+00:00",
+      "model_duration_seconds": 8.0610227,
+      "prompt_tokens": 2075,
+      "completion_tokens": 450,
+      "selection": [
+        {
+          "source_id": "ac2823f3801f4f292c6c8e70",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Brookfield Asset Management Inc. announced the redemption price for its 8.95% notes. The Form 6-K filing, dated March 1, 2013, incorporated by reference into the registration",
+              "rationale": "The event is specific to Brookfield Asset Management Inc. and its financial obligations, indicating a company-level impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6799",
+              "name": "INVESTORS, NEC",
+              "basis": "explicit",
+              "quote": "The filing indicates the company is submitting the Form 6-K in paper as permitted by Regulation S-T Rule 101(b)(1)."
+            },
+            {
+              "industry_key": "TRSR:35045eff549e30b5",
+              "name": "Paper",
+              "basis": "explicit",
+              "quote": "The filing indicates the company is submitting the Form 6-K in paper as permitted by Regulation S-T Rule 101(b)(1)."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "The filing is related to the redemption price information for the 8.95% notes, which is a corporate action affecting the company's financial obligations and investor holdings."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T06:16:58.744314+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "0dbcf69fda652d58246c00a56ee6377e5dbde4c8fc225329f6199e3c0165eeeb",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2013-03-01",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001085/000119907313000242/brookfield6k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "The summary discusses a corporate action related to the redemption price of notes, which affects the company's financial obligations and investor holdings.",
+    "securities": [
+      {
+        "name": "Brookfield Asset Management Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Brookfield Asset Management Inc."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:35045eff549e30b5",
+        "name": "Paper",
+        "basis": "explicit",
+        "quote": "The filing indicates the company is submitting the Form 6-K in paper as permitted by Regulation S-T Rule 101(b)(1).",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "35045eff549e30b5",
+        "industry_name_standard": "Paper",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The filing indicates the company is submitting the Form 6-K in paper as permitted by Regulation S-T Rule 101(b)(1)."
+      },
+      {
+        "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+        "name": "Financials",
+        "basis": "inferred",
+        "quote": "The filing is related to the redemption price information for the 8.95% notes, which is a corporate action affecting the company's financial obligations and investor holdings.",
+        "industry_standard": "SP500-SECTOR",
+        "industry_version": "released-reference-v1",
+        "industry_code": "4e4f1565fb7c9f2a",
+        "industry_name_standard": "Financials",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The filing is related to the redemption price information for the 8.95% notes, which is a corporate action affecting the company's financial obligations and investor holdings."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "entity_types": {
+      "Brookfield Asset Management Inc.": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "ac2823f3801f4f292c6c8e70",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2013_03_01_Corporate-Action_Financial-Services_sec.json",
+        "sha256": "5884fc6be5dea217390bf07783f99f8ce39227129defd9007cf0e0514ba68654",
+        "filename": "2013_03_01_Corporate-Action_Financial-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "fa7c630c7de85c0ce287fdd2953b13e124fff04373e7c00130558c828bed8d5a",
+    "input_hash": "5a0ef763795bdc9b8f0f8bf050aab5469893da646382e2bd1b02cf08e095f5be",
+    "matching_audit_hash": "605c94f78abbf968de7d6bb6aa87f85d073098577b5af9dae38bed1d9f13cdeb",
+    "legacy_security_evidence": [
+      {
+        "name": "Brookfield Asset Management Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Brookfield Asset Management Inc."
+      }
+    ],
+    "record_hash": "4073dc1ca07f205c0487ea2bebd948827da155d6f6540cbbb2895cb49e846309",
+    "outputs": [
+      {
+        "path": "US\\2013_03_01_Corporate-Action_Financial-Services_sec.json",
+        "sha256": "dc7895aec52b32584de3e31fe6577dd8e7f587dededd5eeb9c84a33038b77602"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2013-03-01",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:53.190893+00:00",
+      "fetched_at": "2026-11-10T23:34:45.084898+00:00",
+      "feature_available_at": "2026-11-11T09:56:20.665517+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T06:16:58.733114+00:00",
+    "feature_available_at": "2026-11-19T06:16:58.744314+00:00",
+    "commit_verified_at": "2026-11-12T14:04:21.994295+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "industry_unknown",
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Brookfield Asset Management Inc. announced the redemption price for its 8.95% notes. The Form 6-K filing, dated March 1, 2013, incorporated by reference into the registration",
+        "rationale": "The event is specific to Brookfield Asset Management Inc. and its financial obligations, indicating a company-level impact.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Brookfield Asset Management Inc. announced the redemption price for its 8.95% notes. The Form 6-K filing, dated March 1, 2013, incorporated by reference into the registration"
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001085/0001199073-13-000242-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "4073dc1ca07f205c0487ea2bebd948827da155d6f6540cbbb2895cb49e846309",
+    "content_hash": "0dbcf69fda652d58246c00a56ee6377e5dbde4c8fc225329f6199e3c0165eeeb",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T06:16:58.733724+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/ac2823f3801f4f292c6c8e70.json",
+      "sha256": "5dddd03d102c5aa67266c6404afd4afca7466a06122332afd84e61522a58b813",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 19.0
+}

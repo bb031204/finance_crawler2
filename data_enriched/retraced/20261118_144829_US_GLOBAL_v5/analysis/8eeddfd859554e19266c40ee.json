@@ -1,0 +1,292 @@
+{
+  "source_id": "8eeddfd859554e19266c40ee",
+  "status": "completed",
+  "source_record_hash": "1147a5a6107479056bd8bd59a7212db70f25ba7657883ea4298a1adb0460c037",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000275/0001214659-12-000267-index.html",
+    "attempted_at": "2026-11-18T23:15:08.567115+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "b08ae9fdac8b49157e8fcd5b81e85d36ad3fd935ab3ca1b37fdacdcf5e35d6c2"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/8eeddfd859554e19266c40ee.json",
+    "sha256": "a00a8766f79d449f975cdb3417f598b5539c02f53b340c62e25e841308cb6247",
+    "bundled_path": "legacy_audit/8eeddfd859554e19266c40ee.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "e82de5e3423593debf5f2495a1bad860b1ccaf55aad4f1f277b91af6617f6239",
+      "llm_inferred_at": "2026-11-18T23:16:06.210159+00:00",
+      "model_duration_seconds": 12.6015909,
+      "prompt_tokens": 2027,
+      "completion_tokens": 536,
+      "selection": [
+        {
+          "source_id": "8eeddfd859554e19266c40ee",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "This report is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, detailing the issuance of various senior global medium-term notes.",
+              "rationale": "The report is related to the financial services industry, specifically the issuance of notes by a major financial institution, which is a common activity within the financial services sector.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "The report also includes legal opinions from Norton Rose Canada LLP and Morrison & Foerster LLP regarding the validity of the notes under Canadian and New York law.",
+              "rationale": "The legal opinions are specific to the Royal Bank of Canada's filing, indicating a company-specific event.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "This report is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, detailing the issuance of various senior global medium-term notes."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The report also includes legal opinions from Norton Rose Canada LLP and Morrison & Foerster LLP regarding the validity of the notes under Canadian and New York law."
+            },
+            {
+              "industry_key": "SP500-SECTOR:222a36f3f602dee0",
+              "name": "Information Technology",
+              "basis": "explicit",
+              "quote": "The filing is part of the Bank’s shelf registration statement on Form F-3 (File No."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "c5cdd780669372880a2c8849004b8fb271f4adde33d60cfec56f9ea00887f7f3",
+      "llm_inferred_at": "2026-11-18T23:16:15.843405+00:00",
+      "model_duration_seconds": 9.6283746,
+      "prompt_tokens": 2071,
+      "completion_tokens": 529,
+      "selection": [
+        {
+          "source_id": "8eeddfd859554e19266c40ee",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The report also includes legal opinions from Norton Rose Canada LLP and Morrison & Foerster LLP regarding the validity of the notes under Canadian and New York law.",
+              "rationale": "The legal opinions pertain to the validity of financial instruments, which is a sector-wide activity within the financial services industry.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "company",
+              "quote": "This report is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, detailing the issuance of various senior global medium-term notes.",
+              "rationale": "The report is specifically about Royal Bank of Canada, a single company, and its financial instruments.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "This report is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, detailing the issuance of various senior global medium-term notes."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The report also includes legal opinions from Norton Rose Canada LLP and Morrison & Foerster LLP regarding the validity of the notes under Canadian and New York law."
+            },
+            {
+              "industry_key": "SEC-SIC:6029",
+              "name": "COMMERCIAL BANKS, NEC",
+              "basis": "explicit",
+              "quote": "This report is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, detailing the issuance of various senior global medium-term notes."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T23:16:15.854440+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "b08ae9fdac8b49157e8fcd5b81e85d36ad3fd935ab3ca1b37fdacdcf5e35d6c2",
+    "raw_sha256": null,
+    "date_quote": "Published=2012-01-25",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000275/000121465912000267/f1241206k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Royal Bank of Canada",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Royal Bank of Canada"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:5cb1f4aac7515026",
+        "name": "Commercial Banks",
+        "basis": "inferred",
+        "quote": "This report is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, detailing the issuance of various senior global medium-term notes.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "5cb1f4aac7515026",
+        "industry_name_standard": "Commercial Banks",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "This report is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, detailing the issuance of various senior global medium-term notes."
+      },
+      {
+        "industry_key": "SEC-SIC:6029",
+        "name": "COMMERCIAL BANKS, NEC",
+        "basis": "inferred",
+        "quote": "This report is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, detailing the issuance of various senior global medium-term notes.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6029",
+        "industry_name_standard": "COMMERCIAL BANKS, NEC",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "This report is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, detailing the issuance of various senior global medium-term notes."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "8eeddfd859554e19266c40ee",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2012_01_25_Financial_Banking_sec.json",
+        "sha256": "72dd78eeb651d2bdad4cbb0e985432074729ad0b4afc355d75ecc40f116c9cf8",
+        "filename": "2012_01_25_Financial_Banking_sec.json"
+      }
+    ],
+    "original_record_hash": "06e6560d5f85006da6ee3b3303e4d0ddf40561230faf1e981270d4566d6287b7",
+    "input_hash": "654bfcb2a24bd193ec59b930b165a94880b91a22a75aa94560898b1f5dabbda5",
+    "matching_audit_hash": "ab9690ef4747d25262e49b4bbf717d451ab1298132c1a71953e350d8858f3474",
+    "legacy_security_evidence": [
+      {
+        "name": "Royal Bank of Canada",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Royal Bank of Canada"
+      }
+    ],
+    "record_hash": "1147a5a6107479056bd8bd59a7212db70f25ba7657883ea4298a1adb0460c037",
+    "outputs": [
+      {
+        "path": "US\\2012_01_25_Financial_Banking_sec.json",
+        "sha256": "9e07188d4b3430d2b08de7f4bee54a784ce60f2bcfefee3383d2f927386cd500"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2012-01-25",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:49.194878+00:00",
+      "fetched_at": "2026-11-10T22:41:18.585373+00:00",
+      "feature_available_at": "2026-11-10T22:41:32.187263+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T23:16:15.843405+00:00",
+    "feature_available_at": "2026-11-18T23:16:15.854440+00:00",
+    "commit_verified_at": "2026-11-12T13:52:37.641324+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "This report is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, detailing the issuance of various senior global medium-term notes.",
+        "rationale": "The report is specifically about Royal Bank of Canada, a single company, and its financial instruments.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "This report is a Form 6-K filing by Royal Bank of Canada, a Canadian financial institution, detailing the issuance of various senior global medium-term notes."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000275/0001214659-12-000267-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "1147a5a6107479056bd8bd59a7212db70f25ba7657883ea4298a1adb0460c037",
+    "content_hash": "b08ae9fdac8b49157e8fcd5b81e85d36ad3fd935ab3ca1b37fdacdcf5e35d6c2",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T23:16:15.844535+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/8eeddfd859554e19266c40ee.json",
+      "sha256": "85c015dd9042f24363681b0982b8682ef4ff70f90d9ea6780c209f143eb28355",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 67.29599999997299
+}

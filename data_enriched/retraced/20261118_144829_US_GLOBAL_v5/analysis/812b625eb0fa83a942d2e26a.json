@@ -1,0 +1,372 @@
+{
+  "source_id": "812b625eb0fa83a942d2e26a",
+  "status": "completed",
+  "source_record_hash": "2ec6dcae863ac3dc492029c06da8ca9d0293ed84cce5c291312dac7b1d646518",
+  "source_trace": {
+    "requested_url": "https://www.bloomberg.com/graphics/2017-trump-mexico-auto-jobs/",
+    "attempted_at": "2026-11-18T21:14:24.289703+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "588ef79fbb591739e9b53151edeb93a8599c1415b322b671e59f3af04b6cea77"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/812b625eb0fa83a942d2e26a.json",
+    "sha256": "05f9aaa71d0c266d40926e4614be52b062b3683e9b65b07e91cc78f11555b9d0",
+    "bundled_path": "legacy_audit/812b625eb0fa83a942d2e26a.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "03a3ca5128571f6ebbd5aa4e9bfcf6015626799846efd85fa1169f14b561ae15",
+      "llm_inferred_at": "2026-11-18T21:15:33.992412+00:00",
+      "model_duration_seconds": 24.6547675,
+      "prompt_tokens": 2284,
+      "completion_tokens": 1187,
+      "selection": [
+        {
+          "source_id": "812b625eb0fa83a942d2e26a",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Mexico's appeal lies in its trade agreements with 44 countries, giving automakers access to half the global car market tariff-free, compared to the U.S.'s 20 countries.",
+              "rationale": "The article discusses how trade agreements significantly influence the decision of U.S. automakers to produce vehicles in Mexico, indicating an industry-wide impact on the automotive sector.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Automakers can save significant costs by producing vehicles in Mexico due to lower labor costs and favorable trade agreements.",
+              "rationale": "This statement highlights the cost advantages and trade agreements affecting the entire automotive industry, not just individual companies.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "industry",
+              "quote": "The cost advantages from Mexico’s trade agreements are significant, with automakers avoiding about $770 million in tariffs in 2014.",
+              "rationale": "This provides a concrete example of how trade agreements impact the industry-wide cost structure of automakers.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "agreements as Mexico, leading to higher costs for some parts if produced in the U.S. The cost advantages from Mexico’s trade agreements are significant, with automakers avoiding about $770 million in tariffs in 2014. Mexico sends 2 million cars a year to the U.S., more than half its total production, but by 2018, 28 percent of Mexico’s production",
+              "rationale": "The article discusses the impact of trade agreements on the U.S. automotive industry, which is a significant part of the U.S. equity market.",
+              "confidence": 0.8
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "TRSR:2c7efa2df04b9379",
+              "name": "Finance Companies",
+              "basis": "inferred",
+              "quote": "Automakers can save significant costs by producing vehicles in Mexico due to lower labor costs and favorable trade agreements."
+            },
+            {
+              "industry_key": "TRSR:23a7de58be4c7b0d",
+              "name": "Auto Manufacturing",
+              "basis": "explicit",
+              "quote": "U.S. automakers moving production to Mexico. Despite Trump's criticism of General Motors for building the Chevrolet Cruze in Mexico, Ford announced it would scrap plans to build a"
+            },
+            {
+              "industry_key": "TRSR:17c0779058f2abbe",
+              "name": "Multi-Sector Companies",
+              "basis": "inferred",
+              "quote": "U.S. automakers moving production to Mexico. Despite Trump's criticism of General Motors for building the Chevrolet Cruze in Mexico, Ford announced it would scrap plans to build a"
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:23a7de58be4c7b0d",
+              "industry_scope_quote": "Mexico's appeal lies in its trade agreements with 44 countries, giving automakers access to half the global car market tariff-free, compared to the U.S.'s 20 countries.",
+              "industry_name_original": "Auto Manufacturing",
+              "mechanism": "Trade agreements and cost advantages influence production decisions across the industry.",
+              "confidence": 0.95,
+              "quote": "Mexico's appeal lies in its trade agreements with 44 countries, giving automakers access to half the global car market tariff-free, compared to the U.S.'s 20 countries."
+            },
+            {
+              "industry_key": "TRSR:23a7de58be4c7b0d",
+              "industry_scope_quote": "Automakers can save significant costs by producing vehicles in Mexico due to lower labor costs and favorable trade agreements.",
+              "industry_name_original": "Auto Manufacturing",
+              "mechanism": "Lower labor costs and trade agreements reduce production costs for the entire industry.",
+              "confidence": 0.9,
+              "quote": "Automakers can save significant costs by producing vehicles in Mexico due to lower labor costs and favorable trade agreements."
+            },
+            {
+              "industry_key": "TRSR:23a7de58be4c7b0d",
+              "industry_scope_quote": "The cost advantages from Mexico’s trade agreements are significant, with automakers avoiding about $770 million in tariffs in 2014.",
+              "industry_name_original": "Auto Manufacturing",
+              "mechanism": "Trade agreements reduce tariffs and costs, impacting the industry-wide financial structure.",
+              "confidence": 0.85,
+              "quote": "The cost advantages from Mexico’s trade agreements are significant, with automakers avoiding about $770 million in tariffs in 2014."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "435cc5ec383ee7fe4631b790a153d006db23179b0800a48c1e4275d02362c923",
+      "llm_inferred_at": "2026-11-18T21:15:55.927247+00:00",
+      "model_duration_seconds": 21.9235342,
+      "prompt_tokens": 2328,
+      "completion_tokens": 1213,
+      "selection": [
+        {
+          "source_id": "812b625eb0fa83a942d2e26a",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Mexico's appeal lies in its trade agreements with 44 countries, giving automakers access to half the global car market tariff-free, compared to the U.S.'s 20 countries.",
+              "rationale": "The article discusses how trade agreements influence the decision of U.S. automakers to produce vehicles in Mexico, which affects the entire motor vehicle manufacturing industry.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Automakers can save significant costs by producing vehicles in Mexico due to lower labor costs and favorable trade agreements.",
+              "rationale": "This statement highlights the cost advantages and trade agreements that impact the motor vehicle manufacturing industry as a whole.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "industry",
+              "quote": "The cost advantages from Mexico’s trade agreements are significant, with automakers avoiding about $770 million in tariffs in 2014.",
+              "rationale": "This provides evidence of the industry-wide impact of trade agreements and cost savings in the motor vehicle manufacturing sector.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "agreements as Mexico, leading to higher costs for some parts if produced in the U.S. The cost advantages from Mexico’s trade agreements are significant, with automakers avoiding about $770 million in tariffs in 2014. Mexico sends 2 million cars a year to the U.S., more than half its total production, but by 2018, 28 percent of Mexico’s production",
+              "rationale": "The article discusses the impact of trade agreements on the U.S. automakers and the broader U.S. equity market, as these agreements affect the cost structure and operations of companies in the motor vehicle manufacturing industry.",
+              "confidence": 0.8
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "TRSR:2c7efa2df04b9379",
+              "name": "Finance Companies",
+              "basis": "inferred",
+              "quote": "Automakers save $1,500 per car on cheaper Mexican auto parts and that the U.S."
+            },
+            {
+              "industry_key": "TRSR:23a7de58be4c7b0d",
+              "name": "Auto Manufacturing",
+              "basis": "explicit",
+              "quote": "U.S. automakers moving production to Mexico. Despite Trump's criticism of General Motors for building the Chevrolet Cruze in Mexico, Ford announced it would scrap plans to build a"
+            },
+            {
+              "industry_key": "TRSR:23a7de58be4c7b0d",
+              "name": "Auto Manufacturing",
+              "basis": "explicit",
+              "quote": "Mexico's appeal lies in its trade agreements with 44 countries, giving automakers access to half the global car market tariff-free, compared to the U.S.'s 20 countries."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:23a7de58be4c7b0d",
+              "industry_scope_quote": "Mexico's appeal lies in its trade agreements with 44 countries, giving automakers access to half the global car market tariff-free, compared to the U.S.'s 20 countries.",
+              "industry_name_original": "Auto Manufacturing",
+              "mechanism": "Trade agreements and cost advantages influence the production decisions of automakers, affecting the entire industry.",
+              "confidence": 0.95,
+              "quote": "Mexico's appeal lies in its trade agreements with 44 countries, giving automakers access to half the global car market tariff-free, compared to the U.S.'s 20 countries."
+            },
+            {
+              "industry_key": "TRSR:23a7de58be4c7b0d",
+              "industry_scope_quote": "Automakers can save significant costs by producing vehicles in Mexico due to lower labor costs and favorable trade agreements.",
+              "industry_name_original": "Auto Manufacturing",
+              "mechanism": "Lower labor costs and favorable trade agreements lead to cost savings for the entire industry.",
+              "confidence": 0.9,
+              "quote": "Automakers can save significant costs by producing vehicles in Mexico due to lower labor costs and favorable trade agreements."
+            },
+            {
+              "industry_key": "TRSR:23a7de58be4c7b0d",
+              "industry_scope_quote": "The cost advantages from Mexico’s trade agreements are significant, with automakers avoiding about $770 million in tariffs in 2014.",
+              "industry_name_original": "Auto Manufacturing",
+              "mechanism": "Trade agreements reduce tariffs and provide cost advantages, impacting the industry-wide operations and savings.",
+              "confidence": 0.85,
+              "quote": "The cost advantages from Mexico’s trade agreements are significant, with automakers avoiding about $770 million in tariffs in 2014."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T21:15:55.940091+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "588ef79fbb591739e9b53151edeb93a8599c1415b322b671e59f3af04b6cea77",
+    "raw_sha256": null,
+    "date_quote": "parsely-pub-date=2017-01-04T05:00:00-05:00",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "General Motors",
+        "ticker": null,
+        "exchange": null,
+        "quote": "General Motors for building the Chevrolet Cruze hatchback in Mexico."
+      },
+      {
+        "name": "Ford",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Ford"
+      },
+      {
+        "name": "Fiat Chrysler",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Fiat Chrysler"
+      },
+      {
+        "name": "Chevrolet",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Chevrolet"
+      },
+      {
+        "name": "Audi",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Audi opened a brand new plant in Mexico to build its Q5 luxury SUV in September, with executives talking up the country’s free trade deals when it announced the start of production."
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "812b625eb0fa83a942d2e26a",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2017_01_04_Industry_Automotive_bloomberg.json",
+        "sha256": "31a05237d7f9659e8b1527e95c583916fe6df4534ed688900e291aa52e3df7c4",
+        "filename": "2017_01_04_Industry_Automotive_bloomberg.json"
+      }
+    ],
+    "original_record_hash": "fe2d852aa4c3c91bd3c9861ff54ed7b5ab737f89b7ecf92025494bd0c0dbe918",
+    "input_hash": "935779b94b33a103fe4c51e3b390cba6cacd6f2060041d48c44d6a8559f8fb20",
+    "matching_audit_hash": "8bca7b9e7164e874de5495392fa6f1259cd909749fcc9f796bc9fd3821108046",
+    "legacy_security_evidence": [
+      {
+        "name": "General Motors",
+        "ticker": null,
+        "exchange": null,
+        "quote": "General Motors for building the Chevrolet Cruze hatchback in Mexico."
+      },
+      {
+        "name": "Ford",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Ford"
+      },
+      {
+        "name": "Fiat Chrysler",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Fiat Chrysler"
+      },
+      {
+        "name": "Chevrolet",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Chevrolet"
+      },
+      {
+        "name": "Audi",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Audi opened a brand new plant in Mexico to build its Q5 luxury SUV in September, with executives talking up the country’s free trade deals when it announced the start of production."
+      }
+    ],
+    "record_hash": "2ec6dcae863ac3dc492029c06da8ca9d0293ed84cce5c291312dac7b1d646518",
+    "outputs": [
+      {
+        "path": "US\\2017_01_04_Industry_Automotive_bloomberg.json",
+        "sha256": "00bc95050be7c62cea639b033906c5514f7128179a076ff2cdd2f44b5b21c287"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2017-01-04",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:40:09.891390+00:00",
+      "fetched_at": "2026-11-10T21:27:47.878204+00:00",
+      "feature_available_at": "2026-11-10T21:28:31.075410+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T21:15:55.927247+00:00",
+    "feature_available_at": "2026-11-18T21:15:55.940091+00:00",
+    "commit_verified_at": "2026-11-12T13:53:11.170042+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_dictionary_code_quote_conflict",
+      "industry_mechanism_semantic_not_literal_driver",
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.bloomberg.com/graphics/2017-trump-mexico-auto-jobs/",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "2ec6dcae863ac3dc492029c06da8ca9d0293ed84cce5c291312dac7b1d646518",
+    "content_hash": "588ef79fbb591739e9b53151edeb93a8599c1415b322b671e59f3af04b6cea77",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T21:15:55.930090+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/812b625eb0fa83a942d2e26a.json",
+      "sha256": "c08f31df8beaf5c249a034c167b1bcc58e5aade01b5f36f4b682a115e8d8dcfe",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 91.65700000000652
+}

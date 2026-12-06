@@ -1,0 +1,264 @@
+{
+  "source_id": "61c61384c5eb171e1c59fd62",
+  "status": "completed",
+  "source_record_hash": "c2257ff4f50cde4030945f1993caec1b2d27be4e0e991d5acd45452e1b91af5a",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/100122/0001193125-13-116041-index.html",
+    "attempted_at": "2026-11-18T16:48:36.106751+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "c50a59186a8985f2d50d923248c5396f27a26f376d865b2ca97610d6bb88a8a2"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/61c61384c5eb171e1c59fd62.json",
+    "sha256": "c850ca234527f611cb2d8182f29e5c5122e10772d2f35a49f84f3814bdd5da15",
+    "bundled_path": "legacy_audit/61c61384c5eb171e1c59fd62.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "215c727c473cb2c1a6c2d29cb68c315ccb2849ab865b8c0278212ca3834cb155",
+      "llm_inferred_at": "2026-11-18T16:49:37.558406+00:00",
+      "model_duration_seconds": 16.3828706,
+      "prompt_tokens": 1998,
+      "completion_tokens": 865,
+      "selection": [
+        {
+          "source_id": "61c61384c5eb171e1c59fd62",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "UNS Energy Corporation and Tucson Electric Power Company have announced that they will be making a presentation in Las Vegas, NV on March 20, 2013.",
+              "rationale": "The companies are part of the electric services industry, and their presentation is related to their operations in the sector.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "The filing is signed by Kevin P.",
+              "rationale": "The filing is made by the company's senior executive, indicating a company-specific disclosure.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:4911",
+              "name": "ELECTRIC SERVICES",
+              "basis": "explicit",
+              "quote": "UNS Energy Corporation and Tucson Electric Power Company have announced that they will be making a presentation in Las Vegas, NV on March 20, 2013."
+            },
+            {
+              "industry_key": "TRSR:58ceba4958e0415d",
+              "name": "Power Generation",
+              "basis": "explicit",
+              "quote": "UNS Energy Corporation and Tucson Electric Power Company have announced that they will be making a presentation in Las Vegas, NV on March 20, 2013."
+            },
+            {
+              "industry_key": "SEC-SIC:4900",
+              "name": "ELECTRIC, GAS & SANITARY SERVICES",
+              "basis": "explicit",
+              "quote": "UNS Energy Corporation and Tucson Electric Power Company have announced that they will be making a presentation in Las Vegas, NV on March 20, 2013."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:4911",
+              "industry_scope_quote": "This disclosure is made under Regulation FD, which requires companies to disclose material information to all investors simultaneously.",
+              "industry_name_original": "ELECTRIC SERVICES",
+              "mechanism": "Regulatory disclosure requirements affect the transparency and communication practices within the industry.",
+              "confidence": 0.85,
+              "quote": "This disclosure is made under Regulation FD, which requires companies to disclose material information to all investors simultaneously."
+            },
+            {
+              "industry_key": "TRSR:58ceba4958e0415d",
+              "industry_scope_quote": "This disclosure is made under Regulation FD, which requires companies to disclose material information to all investors simultaneously.",
+              "industry_name_original": "Power Generation",
+              "mechanism": "Regulatory disclosure requirements affect the transparency and communication practices within the industry.",
+              "confidence": 0.85,
+              "quote": "This disclosure is made under Regulation FD, which requires companies to disclose material information to all investors simultaneously."
+            },
+            {
+              "industry_key": "SEC-SIC:4900",
+              "industry_scope_quote": "This disclosure is made under Regulation FD, which requires companies to disclose material information to all investors simultaneously.",
+              "industry_name_original": "ELECTRIC, GAS & SANITARY SERVICES",
+              "mechanism": "Regulatory disclosure requirements affect the transparency and communication practices within the industry.",
+              "confidence": 0.85,
+              "quote": "This disclosure is made under Regulation FD, which requires companies to disclose material information to all investors simultaneously."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "648ae8c1792b3b762605c49377e44f0e2a6a0a531ab8c393e7bc7124f721a665",
+      "llm_inferred_at": "2026-11-18T16:49:43.110198+00:00",
+      "model_duration_seconds": 5.5378188,
+      "prompt_tokens": 2042,
+      "completion_tokens": 307,
+      "selection": [
+        {
+          "source_id": "61c61384c5eb171e1c59fd62",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:4911",
+              "name": "ELECTRIC SERVICES",
+              "basis": "explicit",
+              "quote": "The presentation will be available at http://ir.uns.com/events.cfm starting on March 20, 2013."
+            },
+            {
+              "industry_key": "TRSR:58ceba4958e0415d",
+              "name": "Power Generation",
+              "basis": "explicit",
+              "quote": "The presentation will be available at http://ir.uns.com/events.cfm starting on March 20, 2013."
+            },
+            {
+              "industry_key": "SEC-SIC:4900",
+              "name": "ELECTRIC, GAS & SANITARY SERVICES",
+              "basis": "explicit",
+              "quote": "The presentation will be available at http://ir.uns.com/events.cfm starting on March 20, 2013."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T16:49:43.155608+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "c50a59186a8985f2d50d923248c5396f27a26f376d865b2ca97610d6bb88a8a2",
+    "raw_sha256": null,
+    "date_quote": "DATE OF REPORT (DATE OF EARLIEST EVENT REPORTED): March 20, 2013",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/100122/000119312513116041/d506808d8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "UNS Energy Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "UNS Energy Corporation"
+      },
+      {
+        "name": "Tucson Electric Power Company",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Tucson Electric Power Company"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "61c61384c5eb171e1c59fd62",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2013_03_20_Financial-Disclosure_Energy_sec.json",
+        "sha256": "dfe775518f311d66f6d6cb90b97cf129f5aad1e1a41498363c179cf130607b24",
+        "filename": "2013_03_20_Financial-Disclosure_Energy_sec.json"
+      }
+    ],
+    "original_record_hash": "b2811eb32441459ec0ee462fcac9ee00aaf9e2afd0a86cd3c17ea580723fa76f",
+    "input_hash": "eecf52cec6fc52dffc9c407f3c733ccd87d28d9fc977f036b2d2e8013f8eca27",
+    "matching_audit_hash": "f65764152a06367d7ff4724004fcc3b2beacc5c2597fcae4b09fbb4fc6f80822",
+    "legacy_security_evidence": [
+      {
+        "name": "UNS Energy Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "UNS Energy Corporation"
+      },
+      {
+        "name": "Tucson Electric Power Company",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Tucson Electric Power Company"
+      }
+    ],
+    "record_hash": "c2257ff4f50cde4030945f1993caec1b2d27be4e0e991d5acd45452e1b91af5a",
+    "outputs": [
+      {
+        "path": "US\\2013_03_20_Financial-Disclosure_Energy_sec.json",
+        "sha256": "8ec33380ed639ad2b332980f8e0ebc3cf25a9ae101a38a41c14684c7f370f2b7"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2013-03-20",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:53.191892+00:00",
+      "fetched_at": "2026-11-10T23:40:29.986596+00:00",
+      "feature_available_at": "2026-11-10T23:40:39.293427+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T16:49:43.110198+00:00",
+    "feature_available_at": "2026-11-18T16:49:43.155608+00:00",
+    "commit_verified_at": "2026-11-12T13:52:46.030809+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/100122/0001193125-13-116041-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "c2257ff4f50cde4030945f1993caec1b2d27be4e0e991d5acd45452e1b91af5a",
+    "content_hash": "c50a59186a8985f2d50d923248c5396f27a26f376d865b2ca97610d6bb88a8a2",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T16:49:43.113210+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/61c61384c5eb171e1c59fd62.json",
+      "sha256": "73109b5651663d6f395cb403d6d4edac599fcb2b3224a951c63daa98e135ce9f",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 67.07799999997951
+}

@@ -43,6 +43,28 @@ def extraction_fingerprint(root=None):
     return digest({name:digest((root/name).read_bytes()) for name in EXTRACTION_DEPENDENCIES})
 
 
+def _align_source_quote(quote, source, max_len=400):
+    """Return an exact whitespace-normalized substring of source when compact text matches.
+
+    Prevents post-save evidence_pack failures when a model quote differs only by
+    ASCII whitespace from the source text, without relaxing substring grounding.
+    """
+    if not isinstance(quote, str) or not quote.strip():
+        return None
+    norm_source = re.sub(r'\s+', ' ', source).strip()
+    norm_quote = re.sub(r'\s+', ' ', quote).strip()
+    if norm_quote in norm_source:
+        return norm_quote if len(norm_quote) <= max_len else None
+    compact_quote = re.sub(r'\s+', '', quote)
+    if not compact_quote or compact_quote not in re.sub(r'\s+', '', norm_source):
+        return None
+    pattern = r'\s*'.join(re.escape(ch) for ch in compact_quote)
+    match = re.search(pattern, norm_source)
+    if match and len(match[0]) <= max_len:
+        return match[0]
+    return None
+
+
 def ground_relations(note, source, raw_entities=None, policy='lexical_v1',minimum=.75):
     """Invalid optional relations are omitted, with machine-readable reasons."""
     from record_quality import compact
@@ -55,15 +77,18 @@ def ground_relations(note, source, raw_entities=None, policy='lexical_v1',minimu
     entities=[]
     for item in note.get('securities',[]):
         detail=dict(item,entity_type='unknown',entity_role='unknown',role_quote=None)
+        if detail.get('quote'):
+            aligned=_align_source_quote(detail['quote'],source,350)
+            if aligned:detail['quote']=aligned
         matches=[r for r in raw_entities if r.get('name')==item.get('name') and r.get('ticker')==item.get('ticker')]
         for candidate in matches:
             quote=candidate.get('role_quote') or ''
-            if (quote and len(quote)<=180 and compact(quote) in compact(source)
-                    and item.get('name') and re.search(name_pattern(item['name']),quote,re.I)):
+            aligned_role=_align_source_quote(quote,source,180)
+            if (aligned_role and item.get('name') and re.search(name_pattern(item['name']),aligned_role,re.I)):
                 detail.update(entity_type=candidate.get('entity_type','unknown'),
-                    entity_role=candidate.get('entity_role','unknown'),role_quote=quote)
+                    entity_role=candidate.get('entity_role','unknown'),role_quote=aligned_role)
                 role=detail['entity_role']
-                if role in role_cues and not re.search(role_cues[role],quote,re.I):
+                if role in role_cues and not re.search(role_cues[role],aligned_role,re.I):
                     detail['entity_role']='unknown';flags.append('entity_role_unverified')
                 break
         if detail not in entities:entities.append(detail)
@@ -71,7 +96,9 @@ def ground_relations(note, source, raw_entities=None, policy='lexical_v1',minimu
     for index, item in enumerate(note.get('events',[])):
         try:
             event=EventNote.model_validate(item).model_dump()
-            if compact(event['quote']) not in compact(source):raise ValueError('quote')
+            aligned_quote=_align_source_quote(event['quote'],source,220)
+            if not aligned_quote:raise ValueError('quote')
+            event['quote']=aligned_quote
             if event.get('subject') and compact(event['subject']) not in compact(source):raise ValueError('subject')
             # Reject unsupported high-consequence labels without replacing them with a guess.
             required={'regulation_policy':r'\b(?:regulat\w*|policy|policies|law|rules?|SEC|commission)\b|监管|政策|条例|规定|证监',
@@ -90,7 +117,12 @@ def ground_relations(note, source, raw_entities=None, policy='lexical_v1',minimu
     for item in note.get('industry_impacts',[]):
         try:
             impact=IndustryImpactNote.model_validate(item).model_dump()
-            if compact(impact['quote']) not in compact(source):raise ValueError('quote')
+            aligned_impact=_align_source_quote(impact['quote'],source,220)
+            if not aligned_impact:raise ValueError('quote')
+            impact['quote']=aligned_impact
+            if impact.get('industry_scope_quote'):
+                aligned_scope=_align_source_quote(impact['industry_scope_quote'],source,180)
+                if aligned_scope:impact['industry_scope_quote']=aligned_scope
             if impact['industry_name_original'].casefold() not in sector_names and not impact.get('industry_key'):raise ValueError('industry')
             mechanism=impact['mechanism']
             if len(re.sub(r'\s+','',mechanism))<8 or (not re.search(r'[\u4e00-\u9fff]',mechanism) and len(re.findall(r'[A-Za-z]+',mechanism))<4):raise ValueError('mechanism_label_only')

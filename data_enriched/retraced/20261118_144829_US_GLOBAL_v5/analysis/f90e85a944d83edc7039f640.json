@@ -1,0 +1,256 @@
+{
+  "source_id": "f90e85a944d83edc7039f640",
+  "status": "completed",
+  "source_record_hash": "8f014d6d31281920a04342f1f9f28d6dd16dedaaf647cbc63fc45b9c1498fdc6",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000045/0001193125-14-034732-index.html",
+    "attempted_at": "2026-11-19T09:47:45.557134+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "12756c7c21bc5bee7177025301c0159447d736c286651cfd69919f1210b3eac4"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/f90e85a944d83edc7039f640.json",
+    "sha256": "bafa3bdd9fc9ff05598ee5b6fe6ba6f6dff933b3baca723fcab07181a05a8f4f",
+    "bundled_path": "legacy_audit/f90e85a944d83edc7039f640.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "b933ec9a2aec73280412055c411a8fb6aeda88a800b12d533af7a297abdbf5c7",
+      "llm_inferred_at": "2026-11-19T09:47:54.607956+00:00",
+      "model_duration_seconds": 6.9962995,
+      "prompt_tokens": 1936,
+      "completion_tokens": 341,
+      "selection": [
+        {
+          "source_id": "f90e85a944d83edc7039f640",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Nicholas Financial, Inc. (NASDAQ: NICK) reported its financial results for the three months ended December 31, 2013. The company announced that net earnings decreased by 17% to $3,",
+              "rationale": "The article discusses the financial results of Nicholas Financial, Inc., a specific company, and its earnings and revenue changes. This is a company-specific event and does not indicate an industry or market-wide impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "explicit",
+              "quote": "Nicholas Financial, Inc. (NASDAQ: NICK) reported its financial results for the three months ended December 31, 2013. The company announced that net earnings decreased by 17% to $3,"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "3f94a5dbfb3a6672a7e4647dd3f68204fd54062573a714beabbba765e5f34017",
+      "llm_inferred_at": "2026-11-19T09:48:05.608817+00:00",
+      "model_duration_seconds": 10.994741,
+      "prompt_tokens": 1980,
+      "completion_tokens": 605,
+      "selection": [
+        {
+          "source_id": "f90e85a944d83edc7039f640",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Nicholas Financial, Inc. (NASDAQ: NICK) reported its financial results for the three months ended December 31, 2013. The company announced that net earnings decreased by 17% to $3,",
+              "rationale": "The article specifically discusses the financial results of Nicholas Financial, Inc., indicating a company-level impact.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "Diluted net earnings per share also declined by 18% to $0.31, down from $0.38 in the prior-year period.",
+              "rationale": "The financial performance of Nicholas Financial, Inc., which is part of the financial services industry, indicates an industry-level impact.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:e6342b6ec276df75",
+              "name": "Auto Parts:O.E.M.",
+              "basis": "explicit",
+              "quote": "Diluted net earnings per share also declined by 18% to $0.31, down from $0.38 in the prior-year period."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "Nicholas Financial, Inc. (NASDAQ: NICK) reported its financial results for the three months ended December 31, 2013. The company announced that net earnings decreased by 17% to $3,"
+            },
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "explicit",
+              "quote": "Nicholas Financial, Inc. (NASDAQ: NICK) reported its financial results for the three months ended December 31, 2013. The company announced that net earnings decreased by 17% to $3,"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T09:48:05.619622+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "12756c7c21bc5bee7177025301c0159447d736c286651cfd69919f1210b3eac4",
+    "raw_sha256": null,
+    "date_quote": "Date of Report (Date of earliest event reported) February 4, 2014",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000045/000119312514034732/d669901d8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Nicholas Financial, Inc.",
+        "ticker": "NICK",
+        "exchange": null,
+        "quote": "Nicholas Financial, Inc. (NASDAQ: NICK)"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+        "name": "Financials",
+        "basis": "inferred",
+        "quote": "Nicholas Financial, Inc. (NASDAQ: NICK) reported its financial results for the three months ended December 31, 2013. The company announced that net earnings decreased by 17% to $3,",
+        "industry_standard": "SP500-SECTOR",
+        "industry_version": "released-reference-v1",
+        "industry_code": "4e4f1565fb7c9f2a",
+        "industry_name_standard": "Financials",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Nicholas Financial, Inc. (NASDAQ: NICK) reported its financial results for the three months ended December 31, 2013. The company announced that net earnings decreased by 17% to $3,"
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "f90e85a944d83edc7039f640",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2014_02_04_Financial-Services_Financial-Services_sec.json",
+        "sha256": "2ae3aaad83ec65f820ce6ce141da72ef3532464a546d1ae273b7bbb6bde44c2a",
+        "filename": "2014_02_04_Financial-Services_Financial-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "4eb1ee18d9f68a0bba48fd1717fb30989c9d936745868a34c0711596aba2d123",
+    "input_hash": "219c5c4d342fed42c039327f46b00c685d1a12ee64b72042ce91bc10cf2ea6f1",
+    "matching_audit_hash": "df970b6868e807f743d162fa8df41b8aa900a18e707c276a2f433e0e7c2df9fe",
+    "legacy_security_evidence": [
+      {
+        "name": "Nicholas Financial, Inc.",
+        "ticker": "NICK",
+        "exchange": null,
+        "quote": "Nicholas Financial, Inc. (NASDAQ: NICK)"
+      }
+    ],
+    "record_hash": "8f014d6d31281920a04342f1f9f28d6dd16dedaaf647cbc63fc45b9c1498fdc6",
+    "outputs": [
+      {
+        "path": "US\\2014_02_04_Financial-Services_Financial-Services_sec.json",
+        "sha256": "00e2676ada36fac68a4dc24d0c39f5407499901a8ff2c0cf6b3a1abc9681e190"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2014-02-04",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:56.918277+00:00",
+      "fetched_at": "2026-11-10T23:41:28.241031+00:00",
+      "feature_available_at": "2026-11-10T23:41:37.212071+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T09:48:05.608817+00:00",
+    "feature_available_at": "2026-11-19T09:48:05.619622+00:00",
+    "commit_verified_at": "2026-11-12T13:52:49.164861+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Nicholas Financial, Inc. (NASDAQ: NICK) reported its financial results for the three months ended December 31, 2013. The company announced that net earnings decreased by 17% to $3,",
+        "rationale": "The article specifically discusses the financial results of Nicholas Financial, Inc., indicating a company-level impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Nicholas Financial, Inc. (NASDAQ: NICK) reported its financial results for the three months ended December 31, 2013. The company announced that net earnings decreased by 17% to $3,"
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000045/0001193125-14-034732-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "8f014d6d31281920a04342f1f9f28d6dd16dedaaf647cbc63fc45b9c1498fdc6",
+    "content_hash": "12756c7c21bc5bee7177025301c0159447d736c286651cfd69919f1210b3eac4",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T09:48:05.609889+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/f90e85a944d83edc7039f640.json",
+      "sha256": "f540aa6c2713d0bd3fb9d37c02c674cb43e1dd256d0a5de415bee4ebb1cfc728",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 20.07799999997951
+}

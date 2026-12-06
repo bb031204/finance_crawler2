@@ -1,0 +1,240 @@
+{
+  "source_id": "62d7af2037423ae18de87458",
+  "status": "completed",
+  "source_record_hash": "8e3c70c1f97a7a81a610449261576c720d69012d025bec3a13251e400ce567b3",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000285/0001144204-12-051439-index.html",
+    "attempted_at": "2026-11-18T17:03:08.396264+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "358003becc10027a249bd1bcc7e750d1817d2020c4049bcb3c1d979f36aee0a3"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": ".runtime/simple/audit/62d7af2037423ae18de87458.json",
+    "sha256": "54a4fe6a00fed3b9d61693d97f5b04136df207f82e0d2d2d164feeaaa7012281",
+    "bundled_path": "legacy_audit/62d7af2037423ae18de87458.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "7e77bca56d387d5c065b964dd2e0d8d6cd481e4bb1eadc6677a08388b5e1735e",
+      "llm_inferred_at": "2026-11-18T17:03:59.719438+00:00",
+      "model_duration_seconds": 6.2334022,
+      "prompt_tokens": 849,
+      "completion_tokens": 282,
+      "selection": [
+        {
+          "source_id": "62d7af2037423ae18de87458",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "SOLUTION TECHNOLOGY INTERNATIONAL INC amended the Merger Agreement with ReTech Solutions, Inc. and Ludvik Holdings, Inc., extending the due diligence period for Ludvik from June 30",
+              "rationale": "The event is specific to the company's merger agreement and due diligence process, indicating a company-level impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SP500-SECTOR:222a36f3f602dee0",
+              "name": "Information Technology",
+              "basis": "explicit",
+              "quote": "SOLUTION TECHNOLOGY INTERNATIONAL INC amended the Merger Agreement with ReTech Solutions, Inc. and Ludvik Holdings, Inc., extending the due diligence period for Ludvik from June 30"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T17:03:59.728638+00:00",
+  "audit": {
+    "source_id": "62d7af2037423ae18de87458",
+    "url": "https://www.sec.gov/Archives/edgar/data/1000285/0001144204-12-051439-index.html",
+    "canonical_market": "US",
+    "origin_market": "US",
+    "source_published_at": "2012-09-14",
+    "date_quote": "SEC filing datePublished=2012-09-14",
+    "date_kind": "published",
+    "publication_validation_version": 3,
+    "source_body_hash": "358003becc10027a249bd1bcc7e750d1817d2020c4049bcb3c1d979f36aee0a3",
+    "raw_sha256": null,
+    "first_seen_at": "2026-11-11T17:44:54.920284+00:00",
+    "fetched_at": "2026-11-14T09:23:25.001144+00:00",
+    "first_extracted_at": "2026-11-14T09:23:49.126497+00:00",
+    "extracted_at": "2026-11-18T17:03:59.720128+00:00",
+    "feature_available_at": "2026-11-18T17:03:59.728638+00:00",
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "language": "en",
+    "securities": [
+      {
+        "name": "ReTech Solutions, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "ReTech Solutions, Inc."
+      },
+      {
+        "name": "Ludvik Holdings, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Ludvik Holdings, Inc."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SP500-SECTOR:222a36f3f602dee0",
+        "name": "Information Technology",
+        "basis": "inferred",
+        "quote": "SOLUTION TECHNOLOGY INTERNATIONAL INC amended the Merger Agreement with ReTech Solutions, Inc. and Ludvik Holdings, Inc., extending the due diligence period for Ludvik from June 30",
+        "industry_standard": "SP500-SECTOR",
+        "industry_version": "released-reference-v1",
+        "industry_code": "222a36f3f602dee0",
+        "industry_name_standard": "Information Technology",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "SOLUTION TECHNOLOGY INTERNATIONAL INC amended the Merger Agreement with ReTech Solutions, Inc. and Ludvik Holdings, Inc., extending the due diligence period for Ludvik from June 30"
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "analysis_schema_version": 1,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "security_cleanup": [],
+    "record_hash": "8e3c70c1f97a7a81a610449261576c720d69012d025bec3a13251e400ce567b3",
+    "summary_cleanup": [],
+    "record_paths": [
+      "data\\US\\2012_09_14_corporate-action_Technology_sec.json"
+    ],
+    "raw_deleted": [
+      ".runtime\\simple\\model_cache\\65cfbb50466635cbae7fb26f0fcd96b68eef0ab6007229c9cdc4e6486fe64d1e.json",
+      ".runtime\\simple\\model_cache\\c7fe5f352a92767cd1128d45b6c54f946b0b6bdcfa0db0e552023d1955fe5934.json",
+      ".runtime\\simple\\model_cache\\e64d9e33609f61748a83d8a06b24409c324678515455ac77fddbc6c7cd494f59.json",
+      ".runtime\\simple\\pages\\62d7af2037423ae18de87458.json"
+    ],
+    "cleanup_errors": [],
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000285/000114420412051439/v323831_8k.htm",
+    "source_documents": [
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000285/000114420412051439/v323831_8k.htm",
+        "type": "8-K",
+        "description": "8-K",
+        "raw_sha256": "c414a6c509c3b654f7c6ebe845703d1216fe3f96d95f358b31325fc9ee8dc0fb",
+        "text_sha256": "c023361df6e2e8607db9be1f08737773f361531c12231ece51c6b5f7f1d281b3",
+        "text_start": 0,
+        "text_end": 2052
+      }
+    ],
+    "sec_document_version": 3,
+    "sec_document_policy": {
+      "include_exhibits": true,
+      "max_exhibits_per_filing": 3
+    },
+    "sec_index_sha256": "a36bed4764020fce1d67ed426773c36d332ef0efbf9a970fa4dc242972597fe2",
+    "sec_unread_exhibits": [],
+    "numeric_evidence_version": "numeric-evidence-1",
+    "request_url": "https://www.sec.gov/Archives/edgar/data/1000285/0001144204-12-051439-index.html",
+    "title": null,
+    "title_origin": "unknown",
+    "article_binding_version": 4,
+    "schema_version": "1.1",
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "extraction_fingerprint": "1dd9c1a50898339b04fd290dd9ce55233dcc4bad7e205251823c6819bf82d2d9",
+    "llm_inferred_at": "2026-11-18T17:03:59.719438+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "content_hash": "358003becc10027a249bd1bcc7e750d1817d2020c4049bcb3c1d979f36aee0a3",
+    "source_type": "sec",
+    "entity_details": [
+      {
+        "name": "ReTech Solutions, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "ReTech Solutions, Inc.",
+        "entity_type": "unknown",
+        "entity_role": "unknown",
+        "role_quote": null
+      },
+      {
+        "name": "Ludvik Holdings, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Ludvik Holdings, Inc.",
+        "entity_type": "unknown",
+        "entity_role": "unknown",
+        "role_quote": null
+      }
+    ],
+    "events": [],
+    "industry_impacts": [],
+    "relation_quality_flags": [],
+    "event_cluster_id": null,
+    "extraction_version": "aaecc3b473bdc700365c88414223a2d1da351d672629c6bb5fd050697b260569",
+    "commit_verified_at": "2026-11-14T09:23:49.171837+00:00",
+    "raw_cleanup_status": "deleted",
+    "raw_deleted_at": "2026-11-14T09:23:49.257291+00:00",
+    "raw_deleted_paths": [
+      ".runtime\\simple\\pages\\62d7af2037423ae18de87458.json",
+      ".runtime\\simple\\model_cache\\65cfbb50466635cbae7fb26f0fcd96b68eef0ab6007229c9cdc4e6486fe64d1e.json",
+      ".runtime\\simple\\model_cache\\c7fe5f352a92767cd1128d45b6c54f946b0b6bdcfa0db0e552023d1955fe5934.json",
+      ".runtime\\simple\\model_cache\\e64d9e33609f61748a83d8a06b24409c324678515455ac77fddbc6c7cd494f59.json"
+    ],
+    "raw_cleanup_errors": [],
+    "raw_cleanup_reason": "success",
+    "raw_policy_version": "raw-transient-1",
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "SOLUTION TECHNOLOGY INTERNATIONAL INC amended the Merger Agreement with ReTech Solutions, Inc. and Ludvik Holdings, Inc., extending the due diligence period for Ludvik from June 30",
+        "rationale": "The event is specific to the company's merger agreement and due diligence process, indicating a company-level impact.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "SOLUTION TECHNOLOGY INTERNATIONAL INC amended the Merger Agreement with ReTech Solutions, Inc. and Ludvik Holdings, Inc., extending the due diligence period for Ludvik from June 30"
+      }
+    ],
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "8e3c70c1f97a7a81a610449261576c720d69012d025bec3a13251e400ce567b3",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "classification_contract": "dictionary-scope-replacement-1",
+    "analysis_input": "legacy_summary",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "evidence_pack": {
+      "path": "evidence/62d7af2037423ae18de87458.json",
+      "sha256": "5f0287f111c557639e4b0fdbd6caf3f2ddac0bfb13d4723b9751ec43d319b8f0",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 51.39000000001397
+}

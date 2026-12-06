@@ -1,0 +1,251 @@
+{
+  "source_id": "ace8cfc1e1624f154c42d69f",
+  "status": "completed",
+  "source_record_hash": "34aec28237e415ca29d0b3db5c8c5933c762965c7f0eb82718be9dac63240092",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000045/0001193125-18-007253-index.html",
+    "attempted_at": "2026-11-19T06:18:16.685495+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "5b15fa4b0b0deb5e50ad68426f5f7c3dcd2d904e6090511da8734914095da88a"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/ace8cfc1e1624f154c42d69f.json",
+    "sha256": "68d153727803a4ec16b5c70785d5c735ec6037d4efaa62bd5f5be125912ab46e",
+    "bundled_path": "legacy_audit/ace8cfc1e1624f154c42d69f.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "86580b9b58cbb119223cce01abbf6edd1f15802c5548358135101b754456a5f6",
+      "llm_inferred_at": "2026-11-19T06:18:29.528990+00:00",
+      "model_duration_seconds": 10.59643,
+      "prompt_tokens": 1667,
+      "completion_tokens": 561,
+      "selection": [
+        {
+          "source_id": "ace8cfc1e1624f154c42d69f",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On January 5, 2018, Kevin D. Bates resigned from the Board of Directors of Nicholas Financial, Inc. (NICHOLAS) to focus on his role as Senior Vice President – Branch Operations.",
+              "rationale": "The event describes a change in the board composition of a specific company, which is a company-level impact.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The report includes forward-looking statements regarding the Company’s future expectations, which involve risks and uncertainties and may differ from projections.",
+              "rationale": "The forward-looking statements and mention of risks and uncertainties suggest an industry-wide impact on financial services, as the company operates in the financial sector.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The report includes forward-looking statements regarding the Company’s future expectations, which involve risks and uncertainties and may differ from projections."
+            },
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "explicit",
+              "quote": "On January 5, 2018, Kevin D. Bates resigned from the Board of Directors of Nicholas Financial, Inc. (NICHOLAS) to focus on his role as Senior Vice President – Branch Operations."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "The report includes forward-looking statements regarding the Company’s future expectations, which involve risks and uncertainties and may differ from projections."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "f2ecf83989d18781a9631e1b6978e149e0dd98dd7920325b444fd7a10365a6ed",
+      "llm_inferred_at": "2026-11-19T06:18:38.200361+00:00",
+      "model_duration_seconds": 8.6648866,
+      "prompt_tokens": 1711,
+      "completion_tokens": 478,
+      "selection": [
+        {
+          "source_id": "ace8cfc1e1624f154c42d69f",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The report includes forward-looking statements regarding the Company’s future expectations, which involve risks and uncertainties and may differ from projections.",
+              "rationale": "The forward-looking statements pertain to the Company's future expectations, which are relevant to the financial services industry as a whole, indicating potential industry-wide implications.",
+              "confidence": 0.8
+            },
+            {
+              "scope": "company",
+              "quote": "On January 5, 2018, Kevin D. Bates resigned from the Board of Directors of Nicholas Financial, Inc. (NICHOLAS) to focus on his role as Senior Vice President – Branch Operations.",
+              "rationale": "This event is specific to Nicholas Financial, Inc., indicating a company-level impact.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The report includes forward-looking statements regarding the Company’s future expectations, which involve risks and uncertainties and may differ from projections."
+            },
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "explicit",
+              "quote": "On January 5, 2018, Kevin D. Bates resigned from the Board of Directors of Nicholas Financial, Inc. (NICHOLAS) to focus on his role as Senior Vice President – Branch Operations."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T06:18:38.212833+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "5b15fa4b0b0deb5e50ad68426f5f7c3dcd2d904e6090511da8734914095da88a",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2018-01-09",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000045/000119312518007253/d521358d8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Nicholas Financial, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Nicholas Financial, Inc."
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "ace8cfc1e1624f154c42d69f",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2018_01_09_Corporate-Governance_Financial-Services_sec.json",
+        "sha256": "eaac89757de32cc283208bd636cdf812d85bc9fcf729eeb9e246dd88a53a263e",
+        "filename": "2018_01_09_Corporate-Governance_Financial-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "826c2ccee47be154e0d75293caf952c3615c14761514ef5a0e5275ce1fd1c46b",
+    "input_hash": "ab59a9db7e500f45b56cdb01a8f85d09e3359e23d026c1023e17bc2b7706fd32",
+    "matching_audit_hash": "7e3b6743fd95ee199ef6d7c66948268bdb9c5a0b6f5ef0c1a071720d2eed72f9",
+    "legacy_security_evidence": [
+      {
+        "name": "Nicholas Financial, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Nicholas Financial, Inc."
+      }
+    ],
+    "record_hash": "34aec28237e415ca29d0b3db5c8c5933c762965c7f0eb82718be9dac63240092",
+    "outputs": [
+      {
+        "path": "US\\2018_01_09_Corporate-Governance_Financial-Services_sec.json",
+        "sha256": "e0f87268317312df9bc8747b03c68648b403148faf7e374d850bf9acb8834eac"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2018-01-09",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:15.045565+00:00",
+      "fetched_at": "2026-11-11T12:47:21.717310+00:00",
+      "feature_available_at": "2026-11-11T12:48:07.629184+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T06:18:38.200361+00:00",
+    "feature_available_at": "2026-11-19T06:18:38.212833+00:00",
+    "commit_verified_at": "2026-11-12T13:53:18.802414+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "On January 5, 2018, Kevin D. Bates resigned from the Board of Directors of Nicholas Financial, Inc. (NICHOLAS) to focus on his role as Senior Vice President – Branch Operations.",
+        "rationale": "This event is specific to Nicholas Financial, Inc., indicating a company-level impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On January 5, 2018, Kevin D. Bates resigned from the Board of Directors of Nicholas Financial, Inc. (NICHOLAS) to focus on his role as Senior Vice President – Branch Operations."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000045/0001193125-18-007253-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "34aec28237e415ca29d0b3db5c8c5933c762965c7f0eb82718be9dac63240092",
+    "content_hash": "5b15fa4b0b0deb5e50ad68426f5f7c3dcd2d904e6090511da8734914095da88a",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T06:18:38.201408+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/ace8cfc1e1624f154c42d69f.json",
+      "sha256": "5e8e33152ff603021d119b696aee9600b42f181a23e941c080f011e010fd7fc3",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 21.54699999996228
+}

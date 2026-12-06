@@ -1,0 +1,228 @@
+{
+  "source_id": "9986e1c1b3102c63090fe5ec",
+  "status": "completed",
+  "source_record_hash": "035d7e345013beefe34b13bb626b92f202daf60dcec25569dc07c8f8c0719945",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000229/0001000229-12-000002-index.html",
+    "attempted_at": "2026-11-19T05:17:24.557033+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "8f2b15dceac956345a16eeeb82ec57b4a0d4d1d84a0989bc78d62c829d69e5d0"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/9986e1c1b3102c63090fe5ec.json",
+    "sha256": "f4c63b7e814d2881e46f9df22dfbb6fb305906b95c6c44e4ef59e470dd3a868c",
+    "bundled_path": "legacy_audit/9986e1c1b3102c63090fe5ec.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "2f7051458a6f25776b84a0a881d64f68ee3ee289f507761c23da558471628469",
+      "llm_inferred_at": "2026-11-19T05:17:37.878850+00:00",
+      "model_duration_seconds": 11.0789616,
+      "prompt_tokens": 2049,
+      "completion_tokens": 548,
+      "selection": [
+        {
+          "source_id": "9986e1c1b3102c63090fe5ec",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The dividend was payable to shareholders of record on January 24, 2012, and the payment was scheduled for February 24, 2012.",
+              "rationale": "The dividend announcement is related to the financial activities of Core Laboratories N.V., which operates in the oil and gas services industry.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "company",
+              "quote": "This announcement was made through a press release, which is included as Exhibit 99.1 in the Form 8-K filing.",
+              "rationale": "The press release is issued by Core Laboratories N.V., indicating a company-specific event.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:1389",
+              "name": "OIL & GAS FIELD SERVICES, NEC",
+              "basis": "explicit",
+              "quote": "The dividend was payable to shareholders of record on January 24, 2012, and the payment was scheduled for February 24, 2012."
+            },
+            {
+              "industry_key": "SEC-SIC:1381",
+              "name": "DRILLING OIL & GAS WELLS",
+              "basis": "explicit",
+              "quote": "The dividend was payable to shareholders of record on January 24, 2012, and the payment was scheduled for February 24, 2012."
+            },
+            {
+              "industry_key": "SEC-SIC:1382",
+              "name": "OIL & GAS FIELD EXPLORATION SERVICES",
+              "basis": "explicit",
+              "quote": "The dividend was payable to shareholders of record on January 24, 2012, and the payment was scheduled for February 24, 2012."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "6fc743bdb846abc686750a766ae28f8f09474bb28ec05704dc1ebc9de11f49f5",
+      "llm_inferred_at": "2026-11-19T05:17:43.227876+00:00",
+      "model_duration_seconds": 5.3424799,
+      "prompt_tokens": 2093,
+      "completion_tokens": 275,
+      "selection": [
+        {
+          "source_id": "9986e1c1b3102c63090fe5ec",
+          "market_scope": [],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "the Securities Act of 1933, unless explicitly stated. The press release was issued by Core Laboratories N.V., a company based in the Netherlands, and the announcement reflects its",
+              "rationale": "The announcement explicitly mentions the oil and gas services industry, which is the primary sector in which Core Laboratories N.V. operates.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:1389",
+              "name": "OIL & GAS FIELD SERVICES, NEC",
+              "basis": "explicit",
+              "quote": "the Securities Act of 1933, unless explicitly stated. The press release was issued by Core Laboratories N.V., a company based in the Netherlands, and the announcement reflects its"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T05:17:43.237940+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "8f2b15dceac956345a16eeeb82ec57b4a0d4d1d84a0989bc78d62c829d69e5d0",
+    "raw_sha256": null,
+    "date_quote": "Date of report (date of earliest event reported): January 13, 2012",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000229/000100022912000002/clb-8k_dividend12012.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": true,
+    "reason": "The summary contains a dividend announcement with details about the dividend amount, payment schedule, and the company's industry.",
+    "securities": [
+      {
+        "name": "Core Laboratories N.V.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Core Laboratories N.V."
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "entity_types": {
+      "Core Laboratories N.V.": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "9986e1c1b3102c63090fe5ec",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2012_01_13_Dividend-Announcement_Oil-and-Gas-Services_sec.json",
+        "sha256": "524d428071b726153acc3c15b37031d56f2383c1b57aaa9bfe7d8354c37e2fdd",
+        "filename": "2012_01_13_Dividend-Announcement_Oil-and-Gas-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "cba3255846282f6c2a267747709352e5a62ee6109acbe5d4fc18ab1e2d7701d9",
+    "input_hash": "2db318d37fc5d9744c4122f09b4591c30489c02b7be13e6dbdabc5cfa36d1803",
+    "matching_audit_hash": "b3ef7c0134f7943cd3a8e0ce42aa6ae6f12a5da729ce326e0db4136524c2dad7",
+    "legacy_security_evidence": [
+      {
+        "name": "Core Laboratories N.V.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Core Laboratories N.V. issued a press release announcing a quarterly cash dividend of $0.28 per share of common stock for shareholders of record on January 24, 2012 and payable February 24, 2012."
+      }
+    ],
+    "record_hash": "035d7e345013beefe34b13bb626b92f202daf60dcec25569dc07c8f8c0719945",
+    "outputs": [
+      {
+        "path": "US\\2012_01_13_Dividend-Announcement_Oil-and-Gas-Services_sec.json",
+        "sha256": "8e5393db3e5f0c0a4d8d6d9319fed4a13e2b8d95513154a86dd247d95d6a2831"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2012-01-13",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:49.193880+00:00",
+      "fetched_at": "2026-11-10T22:33:53.919387+00:00",
+      "feature_available_at": "2026-11-10T22:34:04.557213+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T05:17:43.227876+00:00",
+    "feature_available_at": "2026-11-19T05:17:43.237940+00:00",
+    "commit_verified_at": "2026-11-12T13:53:52.135726+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000229/0001000229-12-000002-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "035d7e345013beefe34b13bb626b92f202daf60dcec25569dc07c8f8c0719945",
+    "content_hash": "8f2b15dceac956345a16eeeb82ec57b4a0d4d1d84a0989bc78d62c829d69e5d0",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T05:17:43.227876+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/9986e1c1b3102c63090fe5ec.json",
+      "sha256": "37f94d2c03cf864b051037804b5b9744aaf062b4047b9819a6c4a8602b26ef5b",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 18.70299999997951
+}

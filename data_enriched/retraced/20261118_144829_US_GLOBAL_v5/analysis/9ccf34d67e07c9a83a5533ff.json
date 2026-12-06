@@ -1,0 +1,406 @@
+{
+  "source_id": "9ccf34d67e07c9a83a5533ff",
+  "status": "completed",
+  "source_record_hash": "ae17c8683afd8b7517f1e582e7d4a766effd8a50c2af23fc8309e0a32f34eff5",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001171/0001104659-18-028358-index.html",
+    "attempted_at": "2026-11-19T05:26:28.681599+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "2898eee693111642c67bff6f5513cb8d11d5b1901693ceb2fde28f1682a1ede4"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": ".runtime/simple/audit/9ccf34d67e07c9a83a5533ff.json",
+    "sha256": "6496b3077a2377a645905b218d9c717dd693a69970c74b22881e85f936ce3ff8",
+    "bundled_path": "legacy_audit/9ccf34d67e07c9a83a5533ff.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "8cbd05270e46a4fd3ae667f73d00788d759d328538a4d39655e50b4a6228431d",
+      "llm_inferred_at": "2026-11-19T05:26:56.763062+00:00",
+      "model_duration_seconds": 23.2988714,
+      "prompt_tokens": 2083,
+      "completion_tokens": 1189,
+      "selection": [
+        {
+          "source_id": "9ccf34d67e07c9a83a5533ff",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Broadway Financial Corp (US) disclosed its loan policy for directors and executive officers, requiring loans to be on substantially the same terms as those for non-related parties.",
+              "rationale": "The article discusses loan policies for directors and executive officers, which is a common practice in the financial services industry, indicating an industry-wide impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The audit committee approved engagements for Moss Adams LLP, with no non-audit services provided for the years indicated.",
+              "rationale": "This indicates internal governance practices typical of financial institutions, which are industry-specific.",
+              "confidence": 0.85
+            },
+            {
+              "scope": "industry",
+              "quote": "Broadway Financial Corp (US) disclosed its loan policy for directors and executive officers, requiring loans to be on substantially the same terms as those for non-related parties.",
+              "rationale": "The loan policy for directors and executive officers is a standard practice in the financial services industry, indicating an industry-wide impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "to Bradshaw under the Long-Term Incentive Plan as a substitute for a cash bonus, due to restrictions applicable to companies that participated in the U.S. Treasury Department’s Capital Assistance Program. The awarded shares vest two years after the grant date for 100,000 shares and three years after the grant date for 20,483 shares, subject to",
+              "rationale": "The mention of the U.S. Treasury Department’s Capital Assistance Program indicates a U.S. equity market impact.",
+              "confidence": 0.9
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "TRSR:2c7efa2df04b9379",
+              "name": "Finance Companies",
+              "basis": "inferred",
+              "quote": "Broadway Financial Corp (US) disclosed its loan policy for directors and executive officers, requiring loans to be on substantially the same terms as those for non-related parties."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "inferred",
+              "quote": "Broadway Financial Corp (US) disclosed its loan policy for directors and executive officers, requiring loans to be on substantially the same terms as those for non-related parties."
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "inferred",
+              "quote": "Broadway Financial Corp (US) disclosed its loan policy for directors and executive officers, requiring loans to be on substantially the same terms as those for non-related parties."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:2c7efa2df04b9379",
+              "industry_scope_quote": "under the Long-Term Incentive Plan as a substitute for a cash bonus, due to restrictions applicable to companies that participated in the U.S. Treasury Department’s Capital",
+              "industry_name_original": "Finance Companies",
+              "mechanism": "Conditional economic transmission",
+              "confidence": 0.85,
+              "quote": "under the Long-Term Incentive Plan as a substitute for a cash bonus, due to restrictions applicable to companies that participated in the U.S. Treasury Department’s Capital"
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "industry_scope_quote": "under the Long-Term Incentive Plan as a substitute for a cash bonus, due to restrictions applicable to companies that participated in the U.S. Treasury Department’s Capital",
+              "industry_name_original": "Financials",
+              "mechanism": "Conditional economic transmission",
+              "confidence": 0.85,
+              "quote": "under the Long-Term Incentive Plan as a substitute for a cash bonus, due to restrictions applicable to companies that participated in the U.S. Treasury Department’s Capital"
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "industry_scope_quote": "under the Long-Term Incentive Plan as a substitute for a cash bonus, due to restrictions applicable to companies that participated in the U.S. Treasury Department’s Capital",
+              "industry_name_original": "Diversified Financial Services",
+              "mechanism": "Conditional economic transmission",
+              "confidence": 0.85,
+              "quote": "under the Long-Term Incentive Plan as a substitute for a cash bonus, due to restrictions applicable to companies that participated in the U.S. Treasury Department’s Capital"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "65137167e5826dc5cb2fbc4e33a65bb7b725cab4b0a37234273b7b0bcd3a71e4",
+      "llm_inferred_at": "2026-11-19T05:27:10.597253+00:00",
+      "model_duration_seconds": 13.8266341,
+      "prompt_tokens": 2127,
+      "completion_tokens": 737,
+      "selection": [
+        {
+          "source_id": "9ccf34d67e07c9a83a5533ff",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Broadway Financial Corp (US) disclosed its loan policy for directors and executive officers, requiring loans to be on substantially the same terms as those for non-related parties.",
+              "rationale": "The article discusses specific policies and actions related to Broadway Financial Corp, indicating a company-level impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "The board determined all non-employee directors are independent under Nasdaq standards.",
+              "rationale": "This statement is specific to the company's governance structure and does not imply broader industry or market impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Broadway Financial Corp (US) disclosed its loan policy for directors and executive officers, requiring loans to be on substantially the same terms as those for non-related parties.",
+              "rationale": "The article discusses specific policies and actions related to Broadway Financial Corp, indicating a company-level impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "to Bradshaw under the Long-Term Incentive Plan as a substitute for a cash bonus, due to restrictions applicable to companies that participated in the U.S. Treasury Department’s Capital Assistance Program. The awarded shares vest two years after the grant date for 100,000 shares and three years after the grant date for 20,483 shares, subject to",
+              "rationale": "The article mentions the U.S. Treasury Department’s Capital Assistance Program, which is a federal financial policy affecting companies, thus indicating a US equity market impact.",
+              "confidence": 0.85
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "TRSR:2c7efa2df04b9379",
+              "name": "Finance Companies",
+              "basis": "explicit",
+              "quote": "Broadway Financial Corp (US) disclosed its loan policy for directors and executive officers, requiring loans to be on substantially the same terms as those for non-related parties."
+            },
+            {
+              "industry_key": "SEC-SIC:6153",
+              "name": "SHORT-TERM BUSINESS CREDIT INSTITUTIONS",
+              "basis": "explicit",
+              "quote": "Broadway Financial Corp (US) disclosed its loan policy for directors and executive officers, requiring loans to be on substantially the same terms as those for non-related parties."
+            },
+            {
+              "industry_key": "TRSR:1a6cc151cbaf00f5",
+              "name": "Biotechnology: Biological Products (No Diagnostic Substances)",
+              "basis": "explicit",
+              "quote": "Broadway Financial Corp (US) disclosed its loan policy for directors and executive officers, requiring loans to be on substantially the same terms as those for non-related parties."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T05:27:10.609374+00:00",
+  "audit": {
+    "source_id": "9ccf34d67e07c9a83a5533ff",
+    "url": "https://www.sec.gov/Archives/edgar/data/1001171/0001104659-18-028358-index.html",
+    "canonical_market": "US",
+    "origin_market": "US",
+    "source_published_at": "2018-04-30",
+    "date_quote": "SEC filing datePublished=2018-04-30",
+    "date_kind": "published",
+    "publication_validation_version": 3,
+    "source_body_hash": "2898eee693111642c67bff6f5513cb8d11d5b1901693ceb2fde28f1682a1ede4",
+    "raw_sha256": null,
+    "first_seen_at": "2026-11-11T05:11:51.881899+00:00",
+    "fetched_at": "2026-11-12T22:55:22.890153+00:00",
+    "first_extracted_at": "2026-11-12T22:58:04.423488+00:00",
+    "extracted_at": "2026-11-19T05:27:10.598358+00:00",
+    "feature_available_at": "2026-11-19T05:27:10.609374+00:00",
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "language": "en",
+    "securities": [],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:6153",
+        "name": "SHORT-TERM BUSINESS CREDIT INSTITUTIONS",
+        "basis": "inferred",
+        "quote": "Broadway Financial Corp (US) disclosed its loan policy for directors and executive officers, requiring loans to be on substantially the same terms as those for non-related parties.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6153",
+        "industry_name_standard": "SHORT-TERM BUSINESS CREDIT INSTITUTIONS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Broadway Financial Corp (US) disclosed its loan policy for directors and executive officers, requiring loans to be on substantially the same terms as those for non-related parties."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "analysis_schema_version": 1,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "security_cleanup": [
+      {
+        "code": "BFC",
+        "reason": "unsupported_company_code_label_removed"
+      }
+    ],
+    "record_hash": "ae17c8683afd8b7517f1e582e7d4a766effd8a50c2af23fc8309e0a32f34eff5",
+    "summary_cleanup": [],
+    "record_paths": [
+      "data\\US\\2018_04_30_Finance_Banking_sec.json"
+    ],
+    "raw_deleted": [
+      ".runtime\\simple\\model_cache\\0345f56f27582ce4d40dad08fb40d51514a47d4b30f24cf1563166ec5066cd15.json",
+      ".runtime\\simple\\model_cache\\03f1b9ee38de293b2618283f0c14da61427131f900f2e5453f0d8e35f01b27b2.json",
+      ".runtime\\simple\\model_cache\\040f7d88538122b552b33fa7715ef97737882faadda71225ee7b1d4ed0a74dee.json",
+      ".runtime\\simple\\model_cache\\0ae6725750370289e044832388aac0b72a7e2212cea2520c7e4892f2d4ae7aa0.json",
+      ".runtime\\simple\\model_cache\\1a2422f0968b0ad2d50ad6b1333c20792249eacd47472e4523e327bf97629a6e.json",
+      ".runtime\\simple\\model_cache\\242dd7531cca7df9c3cb886bf18f767d1c2f1886ee89bc367a97fca4ba9de221.json",
+      ".runtime\\simple\\model_cache\\2c9e1071aa9e4cd410210c9962d2283023d2a6d76d489f90d788a9e0a3e82ec7.json",
+      ".runtime\\simple\\model_cache\\31442dd0caba478baec434e848d9f325610e464e3a67758b3edebefa50074c2d.json",
+      ".runtime\\simple\\model_cache\\3384aa4185ad2204a7b11c74b4fd57f6139031526914c9c61a687037246745b4.json",
+      ".runtime\\simple\\model_cache\\376b123a59f4c8477fee9584320f339a0d89654a9d94b3e32440ba5758788c92.json",
+      ".runtime\\simple\\model_cache\\3af6ee4e1326055aee9864afa1a9dfcc6f27a81b6f43748e00af545ee1b5b75d.json",
+      ".runtime\\simple\\model_cache\\3ec8d157c12786c731990ce3c857b81516967ac8eb4dce4e1d403e88eb4c7d1f.json",
+      ".runtime\\simple\\model_cache\\4321bc2395bf3188364d8d71f08cc6095ff924825a40176d527f4aebccb4d068.json",
+      ".runtime\\simple\\model_cache\\7f0a0fc234c6db2665770f3a7310fcbd8bf6f750d5d591011e2d7a4a2d466732.json",
+      ".runtime\\simple\\model_cache\\9f3852c2d08c45194abfcccffc001da0cf6603481b15a65b657085ff592b036f.json",
+      ".runtime\\simple\\model_cache\\a3280f27d9f130d244c7aec497903de21883b601c47af42a1a5f23786d294a8f.json",
+      ".runtime\\simple\\model_cache\\be86f74272f4b8f597afb24aa352a9ae29dfb78a992e3280130dadd1387e6f8e.json",
+      ".runtime\\simple\\model_cache\\c56547b5d2c769e9efcd3c992f8223d21ae9699f6be215b9457b95a95b1b95bf.json",
+      ".runtime\\simple\\model_cache\\c70b8d10ec55d2ba231659c3b14638ee9f78579b3adffbf540eead34ebe83ece.json",
+      ".runtime\\simple\\model_cache\\c94970c0e6df69a2258713d9e68930e7f0c77fa8ea352e9ee91841243a2b0621.json",
+      ".runtime\\simple\\model_cache\\c99253b6d40c16c554499d10bef3b93893059a67e9f4a526ae18dfb65642381e.json",
+      ".runtime\\simple\\model_cache\\cdd664c675fb7f88eb115f4d93159734cf0fcc08cee3f9d93ac3595ed03cb053.json",
+      ".runtime\\simple\\model_cache\\d6301794fd0da395a92b77dee3d33f780b2899b68c8354f7c6073edb1a76b504.json",
+      ".runtime\\simple\\model_cache\\f000acd713a05ec31275e8bb0d3dae7e7f15d6842e8f30380ee8e5b9752d47d2.json",
+      ".runtime\\simple\\model_cache\\f44ac411d65ea650a9c9b8a622ea95f3fa6a761d604ad5a1702f34b9273bd2b7.json",
+      ".runtime\\simple\\pages\\9ccf34d67e07c9a83a5533ff.json"
+    ],
+    "cleanup_errors": [],
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001171/000110465918028358/a18-1100_410ka.htm",
+    "source_documents": [
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1001171/000110465918028358/a18-1100_410ka.htm",
+        "type": "10-K/A",
+        "description": "10-K/A",
+        "raw_sha256": "7135920f0f072089c589c89e68151424aac754b48083621936d9ef045be26907",
+        "text_sha256": "3954a3f2426d3745849dd3f17a334bf756499c89188af9189b033a015e6640ff",
+        "text_start": 0,
+        "text_end": 32568
+      }
+    ],
+    "sec_document_version": 2,
+    "sec_document_policy": {
+      "include_exhibits": true,
+      "max_exhibits_per_filing": 3
+    },
+    "sec_index_sha256": "73392925def80db1726cccaf14bc1fb4b5c540353d8dc9f8c596bf98feed7e08",
+    "sec_unread_exhibits": [],
+    "numeric_evidence_version": "numeric-evidence-1",
+    "request_url": "https://www.sec.gov/Archives/edgar/data/1001171/0001104659-18-028358-index.html",
+    "title": null,
+    "title_origin": "unknown",
+    "article_binding_version": 4,
+    "schema_version": "1.1",
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "llm_inferred_at": "2026-11-19T05:27:10.597253+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "content_hash": "2898eee693111642c67bff6f5513cb8d11d5b1901693ceb2fde28f1682a1ede4",
+    "source_type": "sec",
+    "entity_details": [],
+    "events": [
+      {
+        "event_type": "corporate_action",
+        "subject": null,
+        "action": null,
+        "object": "Related Parties",
+        "key_period": null,
+        "key_values": null,
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "As of December 31, 2017, the Company did not have any loans to related parties or affiliates."
+      },
+      {
+        "event_type": "corporate_action",
+        "subject": null,
+        "action": null,
+        "object": "Non-employee Directors",
+        "key_period": null,
+        "key_values": null,
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "The Board has considered relationships, transactions and/or arrangements with each of its directors and has determined that all the Companys non-employee directors are independen"
+      }
+    ],
+    "industry_impacts": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "event_cluster_id": null,
+    "extraction_version": "b5aab8a002ede7270c7bc3850a6f28d4192fc87e092e9eabe419998359a35acb",
+    "commit_verified_at": "2026-11-12T22:58:04.496281+00:00",
+    "raw_cleanup_status": "deleted",
+    "raw_deleted_at": "2026-11-12T22:58:04.608741+00:00",
+    "raw_deleted_paths": [
+      ".runtime\\simple\\pages\\9ccf34d67e07c9a83a5533ff.json",
+      ".runtime\\simple\\model_cache\\03f1b9ee38de293b2618283f0c14da61427131f900f2e5453f0d8e35f01b27b2.json",
+      ".runtime\\simple\\model_cache\\4321bc2395bf3188364d8d71f08cc6095ff924825a40176d527f4aebccb4d068.json",
+      ".runtime\\simple\\model_cache\\be86f74272f4b8f597afb24aa352a9ae29dfb78a992e3280130dadd1387e6f8e.json",
+      ".runtime\\simple\\model_cache\\7f0a0fc234c6db2665770f3a7310fcbd8bf6f750d5d591011e2d7a4a2d466732.json",
+      ".runtime\\simple\\model_cache\\2c9e1071aa9e4cd410210c9962d2283023d2a6d76d489f90d788a9e0a3e82ec7.json",
+      ".runtime\\simple\\model_cache\\d6301794fd0da395a92b77dee3d33f780b2899b68c8354f7c6073edb1a76b504.json",
+      ".runtime\\simple\\model_cache\\f44ac411d65ea650a9c9b8a622ea95f3fa6a761d604ad5a1702f34b9273bd2b7.json",
+      ".runtime\\simple\\model_cache\\c94970c0e6df69a2258713d9e68930e7f0c77fa8ea352e9ee91841243a2b0621.json",
+      ".runtime\\simple\\model_cache\\3ec8d157c12786c731990ce3c857b81516967ac8eb4dce4e1d403e88eb4c7d1f.json",
+      ".runtime\\simple\\model_cache\\0345f56f27582ce4d40dad08fb40d51514a47d4b30f24cf1563166ec5066cd15.json",
+      ".runtime\\simple\\model_cache\\31442dd0caba478baec434e848d9f325610e464e3a67758b3edebefa50074c2d.json",
+      ".runtime\\simple\\model_cache\\040f7d88538122b552b33fa7715ef97737882faadda71225ee7b1d4ed0a74dee.json",
+      ".runtime\\simple\\model_cache\\0ae6725750370289e044832388aac0b72a7e2212cea2520c7e4892f2d4ae7aa0.json",
+      ".runtime\\simple\\model_cache\\cdd664c675fb7f88eb115f4d93159734cf0fcc08cee3f9d93ac3595ed03cb053.json",
+      ".runtime\\simple\\model_cache\\a3280f27d9f130d244c7aec497903de21883b601c47af42a1a5f23786d294a8f.json",
+      ".runtime\\simple\\model_cache\\376b123a59f4c8477fee9584320f339a0d89654a9d94b3e32440ba5758788c92.json",
+      ".runtime\\simple\\model_cache\\c99253b6d40c16c554499d10bef3b93893059a67e9f4a526ae18dfb65642381e.json",
+      ".runtime\\simple\\model_cache\\3384aa4185ad2204a7b11c74b4fd57f6139031526914c9c61a687037246745b4.json",
+      ".runtime\\simple\\model_cache\\3af6ee4e1326055aee9864afa1a9dfcc6f27a81b6f43748e00af545ee1b5b75d.json",
+      ".runtime\\simple\\model_cache\\9f3852c2d08c45194abfcccffc001da0cf6603481b15a65b657085ff592b036f.json",
+      ".runtime\\simple\\model_cache\\242dd7531cca7df9c3cb886bf18f767d1c2f1886ee89bc367a97fca4ba9de221.json",
+      ".runtime\\simple\\model_cache\\f000acd713a05ec31275e8bb0d3dae7e7f15d6842e8f30380ee8e5b9752d47d2.json",
+      ".runtime\\simple\\model_cache\\1a2422f0968b0ad2d50ad6b1333c20792249eacd47472e4523e327bf97629a6e.json",
+      ".runtime\\simple\\model_cache\\c56547b5d2c769e9efcd3c992f8223d21ae9699f6be215b9457b95a95b1b95bf.json",
+      ".runtime\\simple\\model_cache\\c70b8d10ec55d2ba231659c3b14638ee9f78579b3adffbf540eead34ebe83ece.json"
+    ],
+    "raw_cleanup_errors": [],
+    "raw_cleanup_reason": "success",
+    "raw_policy_version": "raw-transient-1",
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Broadway Financial Corp (US) disclosed its loan policy for directors and executive officers, requiring loans to be on substantially the same terms as those for non-related parties.",
+        "rationale": "The article discusses specific policies and actions related to Broadway Financial Corp, indicating a company-level impact.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Broadway Financial Corp (US) disclosed its loan policy for directors and executive officers, requiring loans to be on substantially the same terms as those for non-related parties."
+      }
+    ],
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "ae17c8683afd8b7517f1e582e7d4a766effd8a50c2af23fc8309e0a32f34eff5",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "classification_contract": "dictionary-scope-replacement-1",
+    "analysis_input": "legacy_summary",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "evidence_pack": {
+      "path": "evidence/9ccf34d67e07c9a83a5533ff.json",
+      "sha256": "89e331623ada4db1600baa15279ec9e7a1ff45d8d411ebef3e1d707582df2ec6",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 41.95299999997951
+}

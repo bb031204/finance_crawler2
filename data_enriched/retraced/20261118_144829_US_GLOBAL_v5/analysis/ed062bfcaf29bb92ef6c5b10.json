@@ -1,0 +1,312 @@
+{
+  "source_id": "ed062bfcaf29bb92ef6c5b10",
+  "status": "completed",
+  "source_record_hash": "7d784ea18bb420557e0d676782456d039503e59367bb74bac20fbc632286ab4c",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/newsroom/press-releases/2013-2013-58htm",
+    "attempted_at": "2026-11-19T09:18:01.651669+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "8502b70cce98670d1d62da7058e510512ac7d4560c50c7bb050dac3454187148"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/ed062bfcaf29bb92ef6c5b10.json",
+    "sha256": "3f5c8d21107596229e0fd7c3ada2293af9e4646091bb258798759a0f4776d78d",
+    "bundled_path": "legacy_audit/ed062bfcaf29bb92ef6c5b10.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "eaac2802e8dfa94e5a533de6ca3f15a547bd13421d1f3a8942e5ac3f41262036",
+      "llm_inferred_at": "2026-11-19T09:18:14.025421+00:00",
+      "model_duration_seconds": 10.1165206,
+      "prompt_tokens": 2202,
+      "completion_tokens": 501,
+      "selection": [
+        {
+          "source_id": "ed062bfcaf29bb92ef6c5b10",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "The U.S. Securities and Exchange Commission (SEC) has charged Scott London, a former KPMG partner, and his friend Bryan Shaw with insider trading. London, who was in charge of KPMG",
+              "rationale": "The article specifically mentions Scott London and Bryan Shaw as individuals involved in insider trading, indicating a company-level impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "London allegedly provided the information to help Shaw overcome financial struggles after his family-run jewelry business faltered.",
+              "rationale": "The article mentions the jewelry business, which falls under the 'JEWELRY, PRECIOUS METAL' industry, indicating an industry-level impact.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:3911",
+              "name": "JEWELRY, PRECIOUS METAL",
+              "basis": "explicit",
+              "quote": "London allegedly provided the information to help Shaw overcome financial struggles after his family-run jewelry business faltered."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:3911",
+              "industry_scope_quote": "'s Office for the Central District of California and the Federal Bureau of Investigation (FBI). The SEC also acknowledged the assistance of the Financial Industry Regulatory",
+              "industry_name_original": "JEWELRY, PRECIOUS METAL",
+              "mechanism": "The article discusses the impact of insider trading on the jewelry industry, which is a sector-specific event.",
+              "confidence": 0.75,
+              "quote": "London allegedly provided the information to help Shaw overcome financial struggles after his family-run jewelry business faltered."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T09:18:14.038517+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "8502b70cce98670d1d62da7058e510512ac7d4560c50c7bb050dac3454187148",
+    "raw_sha256": null,
+    "date_quote": "For Immediate Release 2013-58 Washington, D.C., April 11, 2013 —",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": null,
+    "useful": true,
+    "reason": "The summary contains information about insider trading allegations involving individuals and companies, including specific entities and industries.",
+    "securities": [
+      {
+        "name": "U.S. Securities and Exchange Commission",
+        "ticker": null,
+        "exchange": null,
+        "quote": "U.S. Securities and Exchange Commission (SEC)"
+      },
+      {
+        "name": "KPMG",
+        "ticker": null,
+        "exchange": null,
+        "quote": "KPMG"
+      },
+      {
+        "name": "Herbalife",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Herbalife"
+      },
+      {
+        "name": "Skechers",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Skechers"
+      },
+      {
+        "name": "Deckers",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Deckers"
+      },
+      {
+        "name": "RSC Holdings",
+        "ticker": null,
+        "exchange": null,
+        "quote": "RSC Holdings"
+      },
+      {
+        "name": "Pacific Capital",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Pacific Capital"
+      },
+      {
+        "name": "Federal Bureau of Investigation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Federal Bureau of Investigation (FBI)"
+      },
+      {
+        "name": "Financial Industry Regulatory Authority",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Financial Industry Regulatory Authority (FINRA)"
+      },
+      {
+        "name": "Options Regulatory Surveillance Authority",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Options Regulatory Surveillance Authority (ORSA)"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:3911",
+        "name": "JEWELRY, PRECIOUS METAL",
+        "basis": "inferred",
+        "quote": "London allegedly provided the information to help Shaw overcome financial struggles after his family-run jewelry business faltered.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "3911",
+        "industry_name_standard": "JEWELRY, PRECIOUS METAL",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "London allegedly provided the information to help Shaw overcome financial struggles after his family-run jewelry business faltered."
+      }
+    ],
+    "impact_scope": [
+      "company",
+      "industry"
+    ],
+    "entity_types": {
+      "U.S. Securities and Exchange Commission": "organization",
+      "KPMG": "company",
+      "Herbalife": "company",
+      "Skechers": "company",
+      "Deckers": "company",
+      "RSC Holdings": "company",
+      "Pacific Capital": "company",
+      "Federal Bureau of Investigation": "organization",
+      "Financial Industry Regulatory Authority": "organization",
+      "Options Regulatory Surveillance Authority": "organization"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "ed062bfcaf29bb92ef6c5b10",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2013_04_11_Regulatory_Financial-Services_sec.json",
+        "sha256": "aecdc0d2b327d29332f0ea6f4c356dd3086bb442191cb657d19901f9fa780654",
+        "filename": "2013_04_11_Regulatory_Financial-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "aae63bdec0de4b82a1464210eff3b6e44f11609477ac60b4e7e39a6879f98a91",
+    "input_hash": "bfa784d889d4065036b017f925180565966a989d3390fedfd953a6a5b2b038f9",
+    "matching_audit_hash": "daf4f9a592ed78d38dbd7e6d578ca11d8a0e694d2c556250f5f9df1d8135bf4f",
+    "legacy_security_evidence": [],
+    "record_hash": "7d784ea18bb420557e0d676782456d039503e59367bb74bac20fbc632286ab4c",
+    "outputs": [
+      {
+        "path": "US\\2013_04_11_Regulatory_Financial-Services_sec.json",
+        "sha256": "8f63414bf7b373e08aedb697715d82a8d11bb528e769a8843e1f7bb730842be0"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2013-04-11",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T13:34:48.344816+00:00",
+      "fetched_at": "2026-11-10T14:43:36.245265+00:00",
+      "feature_available_at": "2026-11-10T17:53:14.023985+00:00",
+      "availability_basis": "migration"
+    },
+    "llm_inferred_at": "2026-11-19T09:18:14.025421+00:00",
+    "feature_available_at": "2026-11-19T09:18:14.038517+00:00",
+    "commit_verified_at": "2026-11-12T14:07:08.220590+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [
+      {
+        "industry_key": "SEC-SIC:3911",
+        "industry_scope_quote": "'s Office for the Central District of California and the Federal Bureau of Investigation (FBI). The SEC also acknowledged the assistance of the Financial Industry Regulatory",
+        "industry_name_original": "JEWELRY, PRECIOUS METAL",
+        "event_index": null,
+        "impact_role": "unknown",
+        "direction": "uncertain",
+        "mechanism": "The article discusses the impact of insider trading on the jewelry industry, which is a sector-specific event.",
+        "horizon": "unknown",
+        "evidence_type": "inferred",
+        "confidence": 0.75,
+        "quote": "London allegedly provided the information to help Shaw overcome financial struggles after his family-run jewelry business faltered.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "3911",
+        "industry_name_standard": "JEWELRY, PRECIOUS METAL",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "original_evidence_quote": null,
+        "original_evidence_verified": false,
+        "evidence_basis": "stored_summary_only",
+        "summary_evidence_quote": "London allegedly provided the information to help Shaw overcome financial struggles after his family-run jewelry business faltered.",
+        "industry_scope_status": "automated_evidence_gate_passed_not_human_reviewed",
+        "propagation_approved": true
+      }
+    ],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "The U.S. Securities and Exchange Commission (SEC) has charged Scott London, a former KPMG partner, and his friend Bryan Shaw with insider trading. London, who was in charge of KPMG",
+        "rationale": "The article specifically mentions Scott London and Bryan Shaw as individuals involved in insider trading, indicating a company-level impact.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The U.S. Securities and Exchange Commission (SEC) has charged Scott London, a former KPMG partner, and his friend Bryan Shaw with insider trading. London, who was in charge of KPMG"
+      },
+      {
+        "scope": "industry",
+        "quote": "London allegedly provided the information to help Shaw overcome financial struggles after his family-run jewelry business faltered.",
+        "rationale": "The article mentions the jewelry business, which falls under the 'JEWELRY, PRECIOUS METAL' industry, indicating an industry-level impact.",
+        "confidence": 0.85,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "London allegedly provided the information to help Shaw overcome financial struggles after his family-run jewelry business faltered."
+      }
+    ],
+    "relation_quality_flags": [],
+    "url": "https://www.sec.gov/newsroom/press-releases/2013-2013-58htm",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "7d784ea18bb420557e0d676782456d039503e59367bb74bac20fbc632286ab4c",
+    "content_hash": "8502b70cce98670d1d62da7058e510512ac7d4560c50c7bb050dac3454187148",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T09:18:14.027788+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/ed062bfcaf29bb92ef6c5b10.json",
+      "sha256": "06fc649b9ecc7000e303b5e0c0f06a88176c22331a10cc3e9e7ecae6ef166474",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 12.40600000001723
+}

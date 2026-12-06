@@ -1,0 +1,346 @@
+{
+  "source_id": "bea8c091e3efb8bafe84f74f",
+  "status": "completed",
+  "source_record_hash": "3a976d99fe9bfb4129b952d2f243afefd883b8f7539c08a7b600c3b07f316d44",
+  "source_trace": {
+    "requested_url": "https://www.federalreserve.gov/econresdata/notes/feds-notes/2013/dealer-balance-sheet-capacity-and-market-liquidity-during-the-2013-selloff-in-fixed-income-markets-20131016.html",
+    "attempted_at": "2026-11-19T07:11:51.182958+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "533b247aa7ed3fe611cbc0769cf92890825e40d50a92c50919fd80088c27fb2e"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/bea8c091e3efb8bafe84f74f.json",
+    "sha256": "2f84b2c748e9d15a6de592d65bdfddb59efd596b844202c362271b5088312600",
+    "bundled_path": "legacy_audit/bea8c091e3efb8bafe84f74f.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "03cfd048dbfb56c50eb16f7edba26a5702c0a44b182aeab59150802023e98ae5",
+      "llm_inferred_at": "2026-11-19T07:12:13.668255+00:00",
+      "model_duration_seconds": 20.4087996,
+      "prompt_tokens": 2322,
+      "completion_tokens": 1095,
+      "selection": [
+        {
+          "source_id": "bea8c091e3efb8bafe84f74f",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "market"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "market",
+              "quote": "The Federal Reserve's FEDS Notes from October 16, 2013, analyze the impact of dealer balance sheet capacity on market liquidity during the 2013 fixed income selloff.",
+              "rationale": "The analysis discusses the effect of dealer balance sheet capacity on market liquidity, which is a broad market-level impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "market",
+              "quote": "Long-term interest rates, which hit record lows in 2012, rose significantly between May and July 2013, with the 10-year Treasury yield increasing from 1.63% to 2.74%.",
+              "rationale": "This indicates a shift in macroeconomic conditions affecting the broader market, not just individual companies.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "market",
+              "quote": "The report highlights the importance of dealer balance sheet capacity in maintaining market stability during periods of financial stress.",
+              "rationale": "This suggests a market-wide mechanism for stability, not limited to a specific industry or company.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "The Federal Reserve's FEDS Notes from October 16, 2013, analyze the impact of dealer balance sheet capacity on market liquidity during the 2013 fixed income selloff.",
+              "rationale": "The analysis discusses the effect of dealer balance sheet capacity on market liquidity, which is a broad market-level impact.",
+              "confidence": 0.95
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "inferred",
+              "quote": "The Federal Reserve's FEDS Notes from October 16, 2013, analyze the impact of dealer balance sheet capacity on market liquidity during the 2013 fixed income selloff."
+            },
+            {
+              "industry_key": "SEC-SIC:6189",
+              "name": "ASSET-BACKED SECURITIES",
+              "basis": "inferred",
+              "quote": "Dealers reduced their net positions in U.S."
+            },
+            {
+              "industry_key": "SEC-SIC:6111",
+              "name": "FEDERAL & FEDERALLY-SPONSORED CREDIT AGENCIES",
+              "basis": "inferred",
+              "quote": "Dealers reduced their net positions in U.S."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "industry_scope_quote": "These findings suggest that dealers actively managed their risk exposures to insulate their firms from price volatility.",
+              "industry_name_original": "Financials",
+              "mechanism": "The report discusses how dealers managed their risk exposures, which is a sector-wide impact on the financial industry.",
+              "confidence": 0.85,
+              "quote": "The analysis shows that dealers reduced their market-making activities during the selloff, as indicated by the decline in their net positions."
+            },
+            {
+              "industry_key": "SEC-SIC:6189",
+              "industry_scope_quote": "These findings suggest that dealers actively managed their risk exposures to insulate their firms from price volatility.",
+              "industry_name_original": "ASSET-BACKED SECURITIES",
+              "mechanism": "The report discusses how dealers managed their risk exposures, which is a sector-wide impact on the asset-backed securities industry.",
+              "confidence": 0.85,
+              "quote": "Dealers reduced their net positions in U.S."
+            },
+            {
+              "industry_key": "SEC-SIC:6111",
+              "industry_scope_quote": "These findings suggest that dealers actively managed their risk exposures to insulate their firms from price volatility.",
+              "industry_name_original": "FEDERAL & FEDERALLY-SPONSORED CREDIT AGENCIES",
+              "mechanism": "The report discusses how dealers managed their risk exposures, which is a sector-wide impact on the federal and federally-sponsored credit agencies industry.",
+              "confidence": 0.85,
+              "quote": "Dealers reduced their net positions in U.S."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "146c1edad0dbb3d39fc890b84718c3fe855132c1643b2a765bdf63ad2c07ad6b",
+      "llm_inferred_at": "2026-11-19T07:12:33.209913+00:00",
+      "model_duration_seconds": 19.531092,
+      "prompt_tokens": 2366,
+      "completion_tokens": 1082,
+      "selection": [
+        {
+          "source_id": "bea8c091e3efb8bafe84f74f",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "market"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "market",
+              "quote": "The Federal Reserve's FEDS Notes from October 16, 2013, analyze the impact of dealer balance sheet capacity on market liquidity during the 2013 fixed income selloff.",
+              "rationale": "The analysis discusses the effect of dealer balance sheet capacity on market liquidity, which is a broad market-level impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "market",
+              "quote": "Long-term interest rates, which hit record lows in 2012, rose significantly between May and July 2013, with the 10-year Treasury yield increasing from 1.63% to 2.74%.",
+              "rationale": "This indicates a change in the broader market conditions affecting interest rates, which is a market-level impact.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "market",
+              "quote": "The report highlights the importance of dealer balance sheet capacity in maintaining market stability during periods of financial stress.",
+              "rationale": "This statement emphasizes the role of dealer balance sheet capacity in market stability, which is a market-level impact.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "The Federal Reserve's FEDS Notes from October 16, 2013, analyze the impact of dealer balance sheet capacity on market liquidity during the 2013 fixed income selloff.",
+              "rationale": "The analysis discusses the effect of dealer balance sheet capacity on market liquidity, which is a broad market-level impact.",
+              "confidence": 0.95
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "inferred",
+              "quote": "The Federal Reserve's FEDS Notes from October 16, 2013, analyze the impact of dealer balance sheet capacity on market liquidity during the 2013 fixed income selloff."
+            },
+            {
+              "industry_key": "SEC-SIC:6189",
+              "name": "ASSET-BACKED SECURITIES",
+              "basis": "inferred",
+              "quote": "Dealers reduced their net positions in U.S."
+            },
+            {
+              "industry_key": "SEC-SIC:6153",
+              "name": "SHORT-TERM BUSINESS CREDIT INSTITUTIONS",
+              "basis": "inferred",
+              "quote": "Dealers reduced their net positions in U.S."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "industry_scope_quote": "These findings suggest that dealers actively managed their risk exposures to insulate their firms from price volatility.",
+              "industry_name_original": "Financials",
+              "mechanism": "The report discusses how dealers managed their risk exposures, which is a sector-wide impact on the financial industry.",
+              "confidence": 0.85,
+              "quote": "The analysis shows that dealers reduced their market-making activities during the selloff, as indicated by the decline in their net positions."
+            },
+            {
+              "industry_key": "SEC-SIC:6189",
+              "industry_scope_quote": "These findings suggest that dealers actively managed their risk exposures to insulate their firms from price volatility.",
+              "industry_name_original": "ASSET-BACKED SECURITIES",
+              "mechanism": "The report discusses how dealers managed their risk exposures, which is a sector-wide impact on the asset-backed securities industry.",
+              "confidence": 0.85,
+              "quote": "Dealers reduced their net positions in U.S."
+            },
+            {
+              "industry_key": "SEC-SIC:6153",
+              "industry_scope_quote": "These findings suggest that dealers actively managed their risk exposures to insulate their firms from price volatility.",
+              "industry_name_original": "SHORT-TERM BUSINESS CREDIT INSTITUTIONS",
+              "mechanism": "The report discusses how dealers managed their risk exposures, which is a sector-wide impact on the short-term business credit institutions industry.",
+              "confidence": 0.85,
+              "quote": "Dealers reduced their net positions in U.S."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T07:12:33.223423+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "533b247aa7ed3fe611cbc0769cf92890825e40d50a92c50919fd80088c27fb2e",
+    "raw_sha256": null,
+    "date_quote": "October 16, 2013",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": null,
+    "useful": true,
+    "reason": "The text discusses the impact of dealer balance sheet capacity on market liquidity during the 2013 fixed income selloff, including changes in dealer behavior,风险",
+    "securities": [
+      {
+        "name": "Federal Reserve",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Federal Reserve"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "market"
+    ],
+    "entity_types": {
+      "Federal Reserve": "organization"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "bea8c091e3efb8bafe84f74f",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2013_10_16_Financial_Banking_federalreserve.json",
+        "sha256": "d981454ea58e719caaad3bdea999b179d37fec832961f489f8f92856e0f823b8",
+        "filename": "2013_10_16_Financial_Banking_federalreserve.json"
+      }
+    ],
+    "original_record_hash": "6cdced844b4036f140c49119c98649dd5195c660bde011706b75bfd85b727c7a",
+    "input_hash": "8e98ddc416350402b4c5e74d8e1a9284edee982b588530a1cc36663b9082ea08",
+    "matching_audit_hash": "d044fd81cf47c08ee35c592e83339f7630b7d938ccf6430a3b92582d17d2b824",
+    "legacy_security_evidence": [],
+    "record_hash": "3a976d99fe9bfb4129b952d2f243afefd883b8f7539c08a7b600c3b07f316d44",
+    "outputs": [
+      {
+        "path": "US\\2013_10_16_Financial_Banking_federalreserve.json",
+        "sha256": "cbf9ba4629d5765664c83af4eb964399b92122684a8b9a8c20b1ac1d34d538ef"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2013-10-16",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T09:59:25.174125+00:00",
+      "fetched_at": "2026-11-10T12:12:37.319459+00:00",
+      "feature_available_at": "2026-11-10T17:53:14.998994+00:00",
+      "availability_basis": "migration"
+    },
+    "llm_inferred_at": "2026-11-19T07:12:33.209913+00:00",
+    "feature_available_at": "2026-11-19T07:12:33.223423+00:00",
+    "commit_verified_at": "2026-11-12T14:10:31.163391+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [
+      "US_EQUITY"
+    ],
+    "scope_evidence": [
+      {
+        "scope": "US_EQUITY",
+        "evidence_quote": "The Federal Reserve's FEDS Notes from October 16, 2013, analyze the impact of dealer balance sheet capacity on market liquidity during the 2013 fixed income selloff.",
+        "rationale": "The analysis discusses the effect of dealer balance sheet capacity on market liquidity, which is a broad market-level impact.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The Federal Reserve's FEDS Notes from October 16, 2013, analyze the impact of dealer balance sheet capacity on market liquidity during the 2013 fixed income selloff.",
+        "scope_status": "automated_evidence_gate_passed_not_human_reviewed",
+        "confidence_interpretation": "uncalibrated_model_self_assessment"
+      }
+    ],
+    "impact_scope_evidence": [
+      {
+        "scope": "market",
+        "quote": "The Federal Reserve's FEDS Notes from October 16, 2013, analyze the impact of dealer balance sheet capacity on market liquidity during the 2013 fixed income selloff.",
+        "rationale": "The analysis discusses the effect of dealer balance sheet capacity on market liquidity, which is a broad market-level impact.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The Federal Reserve's FEDS Notes from October 16, 2013, analyze the impact of dealer balance sheet capacity on market liquidity during the 2013 fixed income selloff."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_dictionary_code_quote_conflict",
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.federalreserve.gov/econresdata/notes/feds-notes/2013/dealer-balance-sheet-capacity-and-market-liquidity-during-the-2013-selloff-in-fixed-income-markets-20131016.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "3a976d99fe9bfb4129b952d2f243afefd883b8f7539c08a7b600c3b07f316d44",
+    "content_hash": "533b247aa7ed3fe611cbc0769cf92890825e40d50a92c50919fd80088c27fb2e",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T07:12:33.211925+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/bea8c091e3efb8bafe84f74f.json",
+      "sha256": "6e3909e2cff363a1445ba852cad6a132ce50e5716cd3d1ac348c291b6464ac0f",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 42.06199999997625
+}

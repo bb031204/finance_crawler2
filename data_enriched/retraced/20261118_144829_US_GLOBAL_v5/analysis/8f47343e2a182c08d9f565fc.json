@@ -1,0 +1,262 @@
+{
+  "source_id": "8f47343e2a182c08d9f565fc",
+  "status": "completed",
+  "source_record_hash": "0c31e2b783796bffb71d5bf9baf94d5756ee79a62409334fc88ebd86b21a337e",
+  "source_trace": {
+    "requested_url": "https://www.cnbc.com/2018/09/05/its-better-to-rent-than-to-buy-in-todays-housing-market.html",
+    "attempted_at": "2026-11-18T23:18:12.209287+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "3feb4cd2b1ea01498e8bd4675252f58f781e9c0d9c262218f8ae92503c8b1a67"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/8f47343e2a182c08d9f565fc.json",
+    "sha256": "58c825d61b03c939bad917b9f35be4994ab6623ee1efbb585508b53d1a34bd71",
+    "bundled_path": "legacy_audit/8f47343e2a182c08d9f565fc.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "6dc5c6a3dda567c5a850535ecbc6fa90abc991c087c27a05d2e6e30dcef70756",
+      "llm_inferred_at": "2026-11-18T23:19:10.128263+00:00",
+      "model_duration_seconds": 12.8772885,
+      "prompt_tokens": 2183,
+      "completion_tokens": 528,
+      "selection": [
+        {
+          "source_id": "8f47343e2a182c08d9f565fc",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "market"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "In today's housing market, renting has become a more attractive option compared to buying.",
+              "rationale": "The article discusses the housing market and the shift from buying to renting, which directly relates to the real estate industry.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The shift in demand from buying to renting is expected to cool overheated home prices.",
+              "rationale": "This indicates a broader industry impact on the real estate market, affecting home prices and demand.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "market",
+              "quote": "The shift in demand from buying to renting is expected to cool overheated home prices.",
+              "rationale": "This statement suggests a market-wide impact on home prices and demand, indicating a broader trend in the housing market.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6500",
+              "name": "REAL ESTATE",
+              "basis": "explicit",
+              "quote": "In today's housing market, renting has become a more attractive option compared to buying."
+            },
+            {
+              "industry_key": "SEC-SIC:6531",
+              "name": "REAL ESTATE AGENTS & MANAGERS (FOR OTHERS)",
+              "basis": "explicit",
+              "quote": "The shift in demand from buying to renting is expected to cool overheated home prices."
+            },
+            {
+              "industry_key": "SEC-SIC:6510",
+              "name": "REAL ESTATE OPERATORS (NO DEVELOPERS) & LESSORS",
+              "basis": "explicit",
+              "quote": "The shift in demand from buying to renting is expected to cool overheated home prices."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "dd30c23d9eb7bb152eb17c969da7f201b4b493d307beb6774f7baffec21a252e",
+      "llm_inferred_at": "2026-11-18T23:19:18.570357+00:00",
+      "model_duration_seconds": 8.4349446,
+      "prompt_tokens": 2227,
+      "completion_tokens": 458,
+      "selection": [
+        {
+          "source_id": "8f47343e2a182c08d9f565fc",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "market"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "In today's housing market, renting has become a more attractive option compared to buying.",
+              "rationale": "The article discusses the housing market and the shift from buying to renting, which is directly related to the real estate industry.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "market",
+              "quote": "The shift in demand from buying to renting is expected to cool overheated home prices.",
+              "rationale": "The article discusses the broader market trend of shifting demand from buying to renting, which affects the overall housing market.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6500",
+              "name": "REAL ESTATE",
+              "basis": "explicit",
+              "quote": "In today's housing market, renting has become a more attractive option compared to buying."
+            },
+            {
+              "industry_key": "TRSR:5226954feafeae18",
+              "name": "Real Estate",
+              "basis": "explicit",
+              "quote": "In today's housing market, renting has become a more attractive option compared to buying."
+            },
+            {
+              "industry_key": "SEC-SIC:6531",
+              "name": "REAL ESTATE AGENTS & MANAGERS (FOR OTHERS)",
+              "basis": "explicit",
+              "quote": "In today's housing market, renting has become a more attractive option compared to buying."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T23:19:18.584071+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "3feb4cd2b1ea01498e8bd4675252f58f781e9c0d9c262218f8ae92503c8b1a67",
+    "raw_sha256": null,
+    "date_quote": "article:published_time=2018-09-05T14:26:28+0000",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": null,
+    "useful": true,
+    "reason": "The text discusses trends in the housing market, including the shift from buying to renting, cost comparisons, and factors influencing the market such as home价格",
+    "securities": [
+      {
+        "name": "Realtor.com",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Realtor.com"
+      },
+      {
+        "name": "Florida Atlantic University",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Florida Atlantic University"
+      },
+      {
+        "name": "Florida International University",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Florida International University"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "company_scope_basis": "literal_corporate_entity_mention",
+    "entity_types": {
+      "Realtor.com": "company",
+      "Florida Atlantic University": "organization",
+      "Florida International University": "organization"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "8f47343e2a182c08d9f565fc",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2018_09_05_Real-Estate_Real-Estate_cnbc.json",
+        "sha256": "182b78283242d20a53d4a311baf4933ba66d3237c418caacb798035fe0099ef1",
+        "filename": "2018_09_05_Real-Estate_Real-Estate_cnbc.json"
+      }
+    ],
+    "original_record_hash": "03c1e63efd0cb5226029e708e535a61542abb7c3fafeba0d6e084125679738f1",
+    "input_hash": "81055e3fe6a1be7fc85cf6c94fdeb8a56adce59cd7b181a321621ac7e2db960a",
+    "matching_audit_hash": "608dcf04a0260db471b6d0ffa11edf70a10aa2f5a18651e7e213b02d5da186f8",
+    "legacy_security_evidence": [],
+    "record_hash": "0c31e2b783796bffb71d5bf9baf94d5756ee79a62409334fc88ebd86b21a337e",
+    "outputs": [
+      {
+        "path": "US\\2018_09_05_Real-Estate_Real-Estate_cnbc.json",
+        "sha256": "6a7bd03894ea6075c57f1270530a67d04bd7d54f1227a09802861da60d0f92af"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2018-09-05",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T10:00:43.789064+00:00",
+      "fetched_at": "2026-11-10T12:50:51.876753+00:00",
+      "feature_available_at": "2026-11-10T17:53:21.337637+00:00",
+      "availability_basis": "migration"
+    },
+    "llm_inferred_at": "2026-11-18T23:19:18.570357+00:00",
+    "feature_available_at": "2026-11-18T23:19:18.584071+00:00",
+    "commit_verified_at": "2026-11-12T14:46:05.529656+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact",
+      "market_scope_without_typed_scope"
+    ],
+    "url": "https://www.cnbc.com/2018/09/05/its-better-to-rent-than-to-buy-in-todays-housing-market.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "0c31e2b783796bffb71d5bf9baf94d5756ee79a62409334fc88ebd86b21a337e",
+    "content_hash": "3feb4cd2b1ea01498e8bd4675252f58f781e9c0d9c262218f8ae92503c8b1a67",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T23:19:18.572071+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/8f47343e2a182c08d9f565fc.json",
+      "sha256": "5371cace2b95cfd21792bafe0ef19e8c87cd7bd8cd878a21d1e892ce707b317e",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 66.39100000000326
+}

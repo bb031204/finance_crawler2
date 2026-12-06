@@ -1,0 +1,275 @@
+{
+  "source_id": "caa1f1e653ebd23cdcd80ca5",
+  "status": "completed",
+  "source_record_hash": "69022b6ff92adab25834b8477a0b6e77474bc25a638d4abd3c94f6a293bd8c81",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000275/0001193125-12-040274-index.html",
+    "attempted_at": "2026-11-19T07:48:08.444551+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "918679a8d1ac0124f9137c7a22ed0378ee1962d2773f2cc7b47897ce35e50b28"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/caa1f1e653ebd23cdcd80ca5.json",
+    "sha256": "e7536e3911d02a3346d34c76cdd3922d099274831621432a4e7e31558b8e1f7f",
+    "bundled_path": "legacy_audit/caa1f1e653ebd23cdcd80ca5.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "42317a9b71039478dc2e3dfa6362026ca662fb7ddece1edd5d76684bf2fca7d9",
+      "llm_inferred_at": "2026-11-19T07:48:20.538102+00:00",
+      "model_duration_seconds": 9.5632139,
+      "prompt_tokens": 1986,
+      "completion_tokens": 488,
+      "selection": [
+        {
+          "source_id": "caa1f1e653ebd23cdcd80ca5",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The filing is submitted under Form 40-F, indicating compliance with U.S.",
+              "rationale": "The document is a regulatory filing by the Royal Bank of Canada, which is a financial institution, and the filing is under a U.S. securities regulation, indicating an industry-wide impact on the banking sector.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "The document titled 'Form 6-K' is a regulatory filing by the Royal Bank of Canada, published on February 6, 2012.",
+              "rationale": "The filing is specifically by the Royal Bank of Canada, indicating a company-level impact.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "The filing is submitted under Form 40-F, indicating compliance with U.S."
+            },
+            {
+              "industry_key": "TRSR:4ac441610083c210",
+              "name": "Hospital/Nursing Management",
+              "basis": "explicit",
+              "quote": "The filing is submitted under Form 40-F, indicating compliance with U.S."
+            },
+            {
+              "industry_key": "SEC-SIC:6021",
+              "name": "NATIONAL COMMERCIAL BANKS",
+              "basis": "explicit",
+              "quote": "The filing is submitted under Form 40-F, indicating compliance with U.S."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "ae01d6b47facb66c09dc25938474753589eb8f7c9b8fb9ba94780a4c116397f2",
+      "llm_inferred_at": "2026-11-19T07:48:29.841199+00:00",
+      "model_duration_seconds": 9.2968864,
+      "prompt_tokens": 2030,
+      "completion_tokens": 509,
+      "selection": [
+        {
+          "source_id": "caa1f1e653ebd23cdcd80ca5",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "The document titled 'Form 6-K' is a regulatory filing by the Royal Bank of Canada, published on February 6, 2012.",
+              "rationale": "The Royal Bank of Canada is the subject of the filing, indicating a company-specific event.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "It is a report of a foreign private issuer under the Securities Exchange Act of 1934, specifically for the month of February 2012.",
+              "rationale": "The filing relates to a foreign private issuer, which is part of the broader financial services industry.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "inferred",
+              "quote": "The document titled 'Form 6-K' is a regulatory filing by the Royal Bank of Canada, published on February 6, 2012."
+            },
+            {
+              "industry_key": "TRSR:4ac441610083c210",
+              "name": "Hospital/Nursing Management",
+              "basis": "explicit",
+              "quote": "The filing is submitted under Form 40-F, indicating compliance with U.S."
+            },
+            {
+              "industry_key": "TRSR:0959e9bdd3051a41",
+              "name": "Banks",
+              "basis": "explicit",
+              "quote": "It is a report of a foreign private issuer under the Securities Exchange Act of 1934, specifically for the month of February 2012."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T07:48:29.852248+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "918679a8d1ac0124f9137c7a22ed0378ee1962d2773f2cc7b47897ce35e50b28",
+    "raw_sha256": null,
+    "date_quote": "Published=2012-02-06",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000275/000119312512040274/d257265d6k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Royal Bank of Canada",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Royal Bank of Canada"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:5cb1f4aac7515026",
+        "name": "Commercial Banks",
+        "basis": "inferred",
+        "quote": "The document titled 'Form 6-K' is a regulatory filing by the Royal Bank of Canada, published on February 6, 2012.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "5cb1f4aac7515026",
+        "industry_name_standard": "Commercial Banks",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The document titled 'Form 6-K' is a regulatory filing by the Royal Bank of Canada, published on February 6, 2012."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "caa1f1e653ebd23cdcd80ca5",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2012_02_06_Financial_Banking_sec.json",
+        "sha256": "6b272295a1f0ebd8a9d97f927c53e01f75d25e7dd710cb299d5463f194293db7",
+        "filename": "2012_02_06_Financial_Banking_sec.json"
+      }
+    ],
+    "original_record_hash": "59d5cd7706f42324618b0c92ca03701867449c497544d9c066b03a0ee0ae6cd1",
+    "input_hash": "317aa3c8fcbd4d249a3ba12ca738a52c584ef7bd721c5ea32e7f23662d1491aa",
+    "matching_audit_hash": "8bda5840a1c2ad31c6ff0956b8213c06aefb41088588a5c5ce200635b58c24ba",
+    "legacy_security_evidence": [
+      {
+        "name": "Royal Bank of Canada",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Royal Bank of Canada"
+      }
+    ],
+    "record_hash": "69022b6ff92adab25834b8477a0b6e77474bc25a638d4abd3c94f6a293bd8c81",
+    "outputs": [
+      {
+        "path": "US\\2012_02_06_Financial_Banking_sec.json",
+        "sha256": "aea5f917510212accaf0818160effd0ac069fa79ab504dda2566097482cac16f"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2012-02-06",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:49.194878+00:00",
+      "fetched_at": "2026-11-10T22:42:38.852911+00:00",
+      "feature_available_at": "2026-11-10T22:42:46.234845+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T07:48:29.841199+00:00",
+    "feature_available_at": "2026-11-19T07:48:29.852248+00:00",
+    "commit_verified_at": "2026-11-12T13:52:38.261638+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "The document titled 'Form 6-K' is a regulatory filing by the Royal Bank of Canada, published on February 6, 2012.",
+        "rationale": "The Royal Bank of Canada is the subject of the filing, indicating a company-specific event.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The document titled 'Form 6-K' is a regulatory filing by the Royal Bank of Canada, published on February 6, 2012."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000275/0001193125-12-040274-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "69022b6ff92adab25834b8477a0b6e77474bc25a638d4abd3c94f6a293bd8c81",
+    "content_hash": "918679a8d1ac0124f9137c7a22ed0378ee1962d2773f2cc7b47897ce35e50b28",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T07:48:29.841807+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/caa1f1e653ebd23cdcd80ca5.json",
+      "sha256": "63ccb927d2272f766622788c9daead470a522523b8ed65185874ee353cafef45",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 21.42200000002049
+}

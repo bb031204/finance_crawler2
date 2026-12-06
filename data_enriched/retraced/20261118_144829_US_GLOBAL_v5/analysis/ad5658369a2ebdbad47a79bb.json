@@ -1,0 +1,237 @@
+{
+  "source_id": "ad5658369a2ebdbad47a79bb",
+  "status": "completed",
+  "source_record_hash": "0d1da5459048d92074c799958c96921b402c22ae0241986199005c0d85f507b7",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000623/0001000623-13-000047-index.html",
+    "attempted_at": "2026-11-19T06:19:24.843238+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "7f6746f246d85122a6493aac48c241ed6f6e8c0ec13aac2d221b0dd69ad69abc"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/ad5658369a2ebdbad47a79bb.json",
+    "sha256": "07b5f0607965c47c8d37362cb296b1e82be1f90dc017ba2c4ac329f6f014dd08",
+    "bundled_path": "legacy_audit/ad5658369a2ebdbad47a79bb.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "593c8d7e12c97c2b048368f9901028240bebe90127d538483a3f3d709f6beca0",
+      "llm_inferred_at": "2026-11-19T06:19:35.818221+00:00",
+      "model_duration_seconds": 8.690999,
+      "prompt_tokens": 2148,
+      "completion_tokens": 424,
+      "selection": [
+        {
+          "source_id": "ad5658369a2ebdbad47a79bb",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On March 6, 2013, Schweitzer-Mauduit International, Inc. appointed Stephen Dunmead as Chief Operating Officer. Dunmead, who previously served as Executive Vice President and",
+              "rationale": "The appointment of a new Chief Operating Officer is a company-specific event and does not affect the broader industry or market.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The company awarded him 10,000 shares of restricted stock with a four-year vesting period.",
+              "rationale": "The company operates in the paper industry, and the restricted stock award is part of its internal compensation structure, which is relevant to the industry.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:35045eff549e30b5",
+              "name": "Paper",
+              "basis": "explicit",
+              "quote": "The company awarded him 10,000 shares of restricted stock with a four-year vesting period."
+            },
+            {
+              "industry_key": "SEC-SIC:2621",
+              "name": "PAPER MILLS",
+              "basis": "explicit",
+              "quote": "The company awarded him 10,000 shares of restricted stock with a four-year vesting period."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "dd98560950656935d9875065525e92576e133d97014a477e9abd44e727c49898",
+      "llm_inferred_at": "2026-11-19T06:19:41.897061+00:00",
+      "model_duration_seconds": 6.0717273,
+      "prompt_tokens": 2192,
+      "completion_tokens": 327,
+      "selection": [
+        {
+          "source_id": "ad5658369a2ebdbad47a79bb",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On March 6, 2013, Schweitzer-Mauduit International, Inc. appointed Stephen Dunmead as Chief Operating Officer. Dunmead, who previously served as Executive Vice President and",
+              "rationale": "The article discusses a leadership change within Schweitzer-Mauduit International, Inc., which is a specific company event.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:35045eff549e30b5",
+              "name": "Paper",
+              "basis": "explicit",
+              "quote": "The company awarded him 10,000 shares of restricted stock with a four-year vesting period."
+            },
+            {
+              "industry_key": "SEC-SIC:2621",
+              "name": "PAPER MILLS",
+              "basis": "explicit",
+              "quote": "The company awarded him 10,000 shares of restricted stock with a four-year vesting period."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T06:19:41.910744+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "7f6746f246d85122a6493aac48c241ed6f6e8c0ec13aac2d221b0dd69ad69abc",
+    "raw_sha256": null,
+    "date_quote": "March 6, 2013 Date of Report (Date of earliest event reported)",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000623/000100062313000047/dunmeadform8-k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Schweitzer-Mauduit International, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "SCHWEITZER-MAUDUIT INTERNATIONAL, INC."
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "ad5658369a2ebdbad47a79bb",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2013_03_06_Corporate-Governance_Paper-&-Packaging_sec.json",
+        "sha256": "571d747d862de24dc69b4186f7852561bf6b69dc06ccb040ae3f100934e6604d",
+        "filename": "2013_03_06_Corporate-Governance_Paper-&-Packaging_sec.json"
+      }
+    ],
+    "original_record_hash": "08b420598aba01dd65678c6ab0483f04c8fc219bf5481af0f3cd356ff34c02cb",
+    "input_hash": "46f1776b8745885ed9f89ac60faf5a6fa4ae37aa99152e7668b5c0b822eb96f1",
+    "matching_audit_hash": "5ea310c291f80a6d74e474f37ea76783b01b68a0c2c4faf1b2c49b91cc6bc106",
+    "legacy_security_evidence": [
+      {
+        "name": "Schweitzer-Mauduit International, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "SCHWEITZER-MAUDUIT INTERNATIONAL, INC."
+      }
+    ],
+    "record_hash": "0d1da5459048d92074c799958c96921b402c22ae0241986199005c0d85f507b7",
+    "outputs": [
+      {
+        "path": "US\\2013_03_06_Corporate-Governance_Paper-&-Packaging_sec.json",
+        "sha256": "581b845da0c5653a1b5489412378d7d38d8bc3cb7427a6aab944e290c000a2a2"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2013-03-06",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:53.190893+00:00",
+      "fetched_at": "2026-11-10T23:20:02.850994+00:00",
+      "feature_available_at": "2026-11-10T23:20:27.602926+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T06:19:41.897061+00:00",
+    "feature_available_at": "2026-11-19T06:19:41.910744+00:00",
+    "commit_verified_at": "2026-11-12T13:52:45.450682+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "On March 6, 2013, Schweitzer-Mauduit International, Inc. appointed Stephen Dunmead as Chief Operating Officer. Dunmead, who previously served as Executive Vice President and",
+        "rationale": "The article discusses a leadership change within Schweitzer-Mauduit International, Inc., which is a specific company event.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On March 6, 2013, Schweitzer-Mauduit International, Inc. appointed Stephen Dunmead as Chief Operating Officer. Dunmead, who previously served as Executive Vice President and"
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000623/0001000623-13-000047-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "0d1da5459048d92074c799958c96921b402c22ae0241986199005c0d85f507b7",
+    "content_hash": "7f6746f246d85122a6493aac48c241ed6f6e8c0ec13aac2d221b0dd69ad69abc",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T06:19:41.898136+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/ad5658369a2ebdbad47a79bb.json",
+      "sha256": "72a1906787fe7991ecba25b1b6f2ffa86303dd3007bbea030be0b38c13487477",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 17.07800000003772
+}

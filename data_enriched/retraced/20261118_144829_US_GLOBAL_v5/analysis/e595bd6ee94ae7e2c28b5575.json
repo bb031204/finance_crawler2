@@ -1,0 +1,233 @@
+{
+  "source_id": "e595bd6ee94ae7e2c28b5575",
+  "status": "completed",
+  "source_record_hash": "c6de529fb2a0495f04b19912a3773674bf7b312281ec52ef9c9253f87b12587e",
+  "source_trace": {
+    "requested_url": "https://www.cnbc.com/2022/04/19/netflix-nflx-earnings-q1-2022.html",
+    "attempted_at": "2026-11-19T09:01:50.278781+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "0f0f4fa51c6e227bad21d735a14ec62f3fdf83a2544432dd826d076476dadb8a"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/e595bd6ee94ae7e2c28b5575.json",
+    "sha256": "de12c1e16cd83e3ce89f322487263d360a80dafad783d0fc25b01558893674f3",
+    "bundled_path": "legacy_audit/e595bd6ee94ae7e2c28b5575.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "d51f80f39395bfafeef8698a7321396554379cc019f80ac8ca367caeceb2947f",
+      "llm_inferred_at": "2026-11-19T09:02:00.148163+00:00",
+      "model_duration_seconds": 7.4796431,
+      "prompt_tokens": 1577,
+      "completion_tokens": 382,
+      "selection": [
+        {
+          "source_id": "e595bd6ee94ae7e2c28b5575",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Netflix's shares dropped over 25% following the report, and other streaming stocks like Roku, Spotify, and Disney also fell.",
+              "rationale": "The article indicates that the subscriber loss and share price drop at Netflix had a ripple effect on other streaming stocks, suggesting an industry-wide impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Netflix (NFLX) reported a loss of 200,000 subscribers during the first quarter of 2022, marking its first subscriber decline in over a decade.",
+              "rationale": "The article directly reports on Netflix's subscriber loss and financial performance, indicating a company-specific impact.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:8600",
+              "name": "SERVICES-MEMBERSHIP ORGANIZATIONS",
+              "basis": "explicit",
+              "quote": "Netflix (NFLX) reported a loss of 200,000 subscribers during the first quarter of 2022, marking its first subscriber decline in over a decade."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "6c045209586f6ae8f6482723607249b6d0bbc62b2acbb539ce1c9e9fe8d63669",
+      "llm_inferred_at": "2026-11-19T09:02:06.755229+00:00",
+      "model_duration_seconds": 6.6005381,
+      "prompt_tokens": 1621,
+      "completion_tokens": 366,
+      "selection": [
+        {
+          "source_id": "e595bd6ee94ae7e2c28b5575",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Netflix (NFLX) reported a loss of 200,000 subscribers during the first quarter of 2022, marking its first subscriber decline in over a decade.",
+              "rationale": "The article directly discusses Netflix's subscriber loss and financial performance, which is specific to the company.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The company warned of further subscriber losses, forecasting a global paid subscriber loss of 2 million for the second quarter.",
+              "rationale": "The article mentions the broader impact on the streaming industry, including other streaming stocks like Roku, Spotify, and Disney falling, indicating an industry-wide effect.",
+              "confidence": 0.9
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:8600",
+              "name": "SERVICES-MEMBERSHIP ORGANIZATIONS",
+              "basis": "explicit",
+              "quote": "Netflix (NFLX) reported a loss of 200,000 subscribers during the first quarter of 2022, marking its first subscriber decline in over a decade."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T09:02:06.775944+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "0f0f4fa51c6e227bad21d735a14ec62f3fdf83a2544432dd826d076476dadb8a",
+    "raw_sha256": null,
+    "date_quote": "article:published_time=2022-04-19T19:32:55+0000",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Netflix",
+        "ticker": "NFLX",
+        "exchange": null,
+        "quote": "Netflix (NFLX) earnings Q1 2022"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "e595bd6ee94ae7e2c28b5575",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2022_04_19_stock_Media-&-Entertainment_cnbc.json",
+        "sha256": "a1ebde842a188b761162f65d8ce4cfd3af8d4f3b1982007224671291be72ddc8",
+        "filename": "2022_04_19_stock_Media-&-Entertainment_cnbc.json"
+      }
+    ],
+    "original_record_hash": "1e131276e2d807a84a44a05dfd6fd9d4cf8113dba4a4109e775970b3bdf9dc80",
+    "input_hash": "68a7404a9360c5ae5b90eb6aa2b453a27dd713ef681bcc46ffd7cbe83506262d",
+    "matching_audit_hash": "2f59c9194a08ebbc97209076a9b44856d9c9b48e2e1b465952412b79a64e6860",
+    "legacy_security_evidence": [
+      {
+        "name": "Netflix",
+        "ticker": "NFLX",
+        "exchange": null,
+        "quote": "Netflix (NFLX) earnings Q1 2022"
+      }
+    ],
+    "record_hash": "c6de529fb2a0495f04b19912a3773674bf7b312281ec52ef9c9253f87b12587e",
+    "outputs": [
+      {
+        "path": "US\\2022_04_19_stock_Media-&-Entertainment_cnbc.json",
+        "sha256": "e5375159bc67dea62af4263bf2200598437cfad94d0bf47af131194f1861dc47"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2022-04-19",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:37:19.442325+00:00",
+      "fetched_at": "2026-11-10T20:24:20.770574+00:00",
+      "feature_available_at": "2026-11-10T20:24:52.708144+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T09:02:06.755229+00:00",
+    "feature_available_at": "2026-11-19T09:02:06.775944+00:00",
+    "commit_verified_at": "2026-11-12T13:53:40.848289+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Netflix (NFLX) reported a loss of 200,000 subscribers during the first quarter of 2022, marking its first subscriber decline in over a decade.",
+        "rationale": "The article directly discusses Netflix's subscriber loss and financial performance, which is specific to the company.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Netflix (NFLX) reported a loss of 200,000 subscribers during the first quarter of 2022, marking its first subscriber decline in over a decade."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.cnbc.com/2022/04/19/netflix-nflx-earnings-q1-2022.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "c6de529fb2a0495f04b19912a3773674bf7b312281ec52ef9c9253f87b12587e",
+    "content_hash": "0f0f4fa51c6e227bad21d735a14ec62f3fdf83a2544432dd826d076476dadb8a",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T09:02:06.756919+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/e595bd6ee94ae7e2c28b5575.json",
+      "sha256": "97fa82b3dd63a08f97ffb52f8060cb8f6faab722b8c4cb549702c763340ff450",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 16.51500000001397
+}

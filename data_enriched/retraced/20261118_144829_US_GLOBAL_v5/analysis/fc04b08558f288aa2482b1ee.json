@@ -1,0 +1,322 @@
+{
+  "source_id": "fc04b08558f288aa2482b1ee",
+  "status": "completed",
+  "source_record_hash": "c4619d573f73dafc9a595197818e71fbc60f93858239482b81c3dffddf2474f6",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001082/0001104659-17-005598-index.html",
+    "attempted_at": "2026-11-19T09:56:36.085905+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "883a0d2a8202ffd460035f10433d92174a7204dcd2171f104d63288746760000"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/fc04b08558f288aa2482b1ee.json",
+    "sha256": "229f2c1eaf19694beca4c28e3b2d7407eb9479d4995bda88d67dd150d7cf7df3",
+    "bundled_path": "legacy_audit/fc04b08558f288aa2482b1ee.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "e754b3cc9864f2d03b9127a8a6b3962431ba784e7ba02c71d57bb8fb59889b1b",
+      "llm_inferred_at": "2026-11-19T09:56:47.087157+00:00",
+      "model_duration_seconds": 8.7634802,
+      "prompt_tokens": 2130,
+      "completion_tokens": 440,
+      "selection": [
+        {
+          "source_id": "fc04b08558f288aa2482b1ee",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The transaction involves EchoStar's digital set-top boxes, satellite uplinking, streaming video technology, joint ventures, spectrum licenses, and real estate.",
+              "rationale": "The transaction includes multiple industry-specific assets such as satellite uplinking, streaming video technology, and real estate, which are part of the broader Information Technology and Real Estate industries.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "DISH and EchoStar will also enter into agreements on taxes, employees, IP, and transitional services.",
+              "rationale": "The transaction is a direct agreement between DISH and EchoStar, indicating a company-level impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SP500-SECTOR:222a36f3f602dee0",
+              "name": "Information Technology",
+              "basis": "inferred",
+              "quote": "The transaction involves EchoStar's digital set-top boxes, satellite uplinking, streaming video technology, joint ventures, spectrum licenses, and real estate."
+            },
+            {
+              "industry_key": "SEC-SIC:6500",
+              "name": "REAL ESTATE",
+              "basis": "inferred",
+              "quote": "The transaction involves EchoStar's digital set-top boxes, satellite uplinking, streaming video technology, joint ventures, spectrum licenses, and real estate."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "5c2ddb369ae107b62e0ae2d55c169915662974c4626781c7c05972a95968027b",
+      "llm_inferred_at": "2026-11-19T09:56:56.503459+00:00",
+      "model_duration_seconds": 9.4091524,
+      "prompt_tokens": 2174,
+      "completion_tokens": 518,
+      "selection": [
+        {
+          "source_id": "fc04b08558f288aa2482b1ee",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The transaction involves EchoStar's digital set-top boxes, satellite uplinking, streaming video technology, joint ventures, spectrum licenses, and real estate.",
+              "rationale": "The transaction includes multiple industry-specific assets such as satellite uplinking, streaming video technology, and spectrum licenses, which are part of the broader communications and technology sectors.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "DISH and EchoStar will also enter into agreements on taxes, employees, IP, and transitional services.",
+              "rationale": "The transaction is a direct agreement between DISH and EchoStar, indicating a company-level impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:f85acd7b436ac9c5",
+              "name": "Radio And Television Broadcasting And Communications Equipment",
+              "basis": "explicit",
+              "quote": "The transaction involves EchoStar's digital set-top boxes, satellite uplinking, streaming video technology, joint ventures, spectrum licenses, and real estate."
+            },
+            {
+              "industry_key": "TRSR:4fb8be5e521154e9",
+              "name": "Consumer Electronics/Video Chains",
+              "basis": "explicit",
+              "quote": "The transaction involves EchoStar's digital set-top boxes, satellite uplinking, streaming video technology, joint ventures, spectrum licenses, and real estate."
+            },
+            {
+              "industry_key": "SEC-SIC:6500",
+              "name": "REAL ESTATE",
+              "basis": "explicit",
+              "quote": "The transaction involves EchoStar's digital set-top boxes, satellite uplinking, streaming video technology, joint ventures, spectrum licenses, and real estate."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T09:56:56.517534+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "883a0d2a8202ffd460035f10433d92174a7204dcd2171f104d63288746760000",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2017-02-01",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001082/000110465917005598/a17-3599_18k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "EchoStar Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "EchoStar Corporation"
+      },
+      {
+        "name": "EchoStar",
+        "ticker": null,
+        "exchange": null,
+        "quote": "EchoStar"
+      },
+      {
+        "name": "DISH Network Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "DISH Network Corporation"
+      },
+      {
+        "name": "Hughes Satellite Systems Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Hughes Satellite Systems Corporation"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:4fb8be5e521154e9",
+        "name": "Consumer Electronics/Video Chains",
+        "basis": "inferred",
+        "quote": "The transaction involves EchoStar's digital set-top boxes, satellite uplinking, streaming video technology, joint ventures, spectrum licenses, and real estate.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "4fb8be5e521154e9",
+        "industry_name_standard": "Consumer Electronics/Video Chains",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The transaction involves EchoStar's digital set-top boxes, satellite uplinking, streaming video technology, joint ventures, spectrum licenses, and real estate."
+      },
+      {
+        "industry_key": "SEC-SIC:6500",
+        "name": "REAL ESTATE",
+        "basis": "explicit",
+        "quote": "The transaction involves EchoStar's digital set-top boxes, satellite uplinking, streaming video technology, joint ventures, spectrum licenses, and real estate.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6500",
+        "industry_name_standard": "REAL ESTATE",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The transaction involves EchoStar's digital set-top boxes, satellite uplinking, streaming video technology, joint ventures, spectrum licenses, and real estate."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "fc04b08558f288aa2482b1ee",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2017_02_01_stock_Broadcasting-&-Telecommunications_sec.json",
+        "sha256": "509572651699b955cda55e6a7a0c89d0c2736af1333535307481d527a5945e16",
+        "filename": "2017_02_01_stock_Broadcasting-&-Telecommunications_sec.json"
+      }
+    ],
+    "original_record_hash": "cc8a13b05d6c2c8d66f285c36ee8f7beabe8bb880fb6f18442e8991757a79058",
+    "input_hash": "2c383e169970cf03cfcbca3667b5d32a131ead32a8e6b53307157577b8d919b1",
+    "matching_audit_hash": "2b8b28b5be0b5ada0b4d4844cbd2cec364cf68a83c64d4741583f7845d3e57c8",
+    "legacy_security_evidence": [
+      {
+        "name": "EchoStar Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "EchoStar Corporation"
+      },
+      {
+        "name": "EchoStar",
+        "ticker": null,
+        "exchange": null,
+        "quote": "EchoStar"
+      },
+      {
+        "name": "DISH Network Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "DISH Network Corporation"
+      },
+      {
+        "name": "Hughes Satellite Systems Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Hughes Satellite Systems Corporation"
+      }
+    ],
+    "record_hash": "c4619d573f73dafc9a595197818e71fbc60f93858239482b81c3dffddf2474f6",
+    "outputs": [
+      {
+        "path": "US\\2017_02_01_stock_Broadcasting-&-Telecommunications_sec.json",
+        "sha256": "474bd0d33c9cc5b610b57241d6e2d52798b1e0ad32be3d78b5a8e465cc84622f"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2017-02-01",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:10.447076+00:00",
+      "fetched_at": "2026-11-11T12:22:36.615056+00:00",
+      "feature_available_at": "2026-11-11T12:24:25.607259+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T09:56:56.503459+00:00",
+    "feature_available_at": "2026-11-19T09:56:56.517534+00:00",
+    "commit_verified_at": "2026-11-12T13:53:11.786228+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "DISH and EchoStar will also enter into agreements on taxes, employees, IP, and transitional services.",
+        "rationale": "The transaction is a direct agreement between DISH and EchoStar, indicating a company-level impact.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "DISH and EchoStar will also enter into agreements on taxes, employees, IP, and transitional services."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001082/0001104659-17-005598-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "c4619d573f73dafc9a595197818e71fbc60f93858239482b81c3dffddf2474f6",
+    "content_hash": "883a0d2a8202ffd460035f10433d92174a7204dcd2171f104d63288746760000",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T09:56:56.504781+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/fc04b08558f288aa2482b1ee.json",
+      "sha256": "d65db6d22f0da54ff2d18f6e44d0fc503bcd31ca969039fc99e56bbf6b920fa8",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 20.45300000003772
+}

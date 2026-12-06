@@ -1,0 +1,210 @@
+{
+  "source_id": "f18dc9748fa324ddc09001d6",
+  "status": "completed",
+  "source_record_hash": "3c5c81ae1c254d7fe7bec24592c7546b1d253ba9a5ec975274a99532dbe2ebaf",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000232/0001558370-20-007556-index.html",
+    "attempted_at": "2026-11-19T09:26:53.867239+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "a01fc6252a4ce1be2eea45eb7bd987bea64799106a3b02817941278712fe3f34"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": ".runtime/simple/audit/f18dc9748fa324ddc09001d6.json",
+    "sha256": "9570ea770f90fad084c31c5e97335b1a85ec90267411af4340a78684b697eeba",
+    "bundled_path": "legacy_audit/f18dc9748fa324ddc09001d6.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "fc2c0a9c2ddf287d97775dd8b7d7fe24aa53ef279a965f3520f201d82bac17f1",
+      "llm_inferred_at": "2026-11-19T09:26:59.919614+00:00",
+      "model_duration_seconds": 3.7483203,
+      "prompt_tokens": 851,
+      "completion_tokens": 194,
+      "selection": [
+        {
+          "source_id": "f18dc9748fa324ddc09001d6",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:9995",
+              "name": "NON-OPERATING ESTABLISHMENTS",
+              "basis": "explicit",
+              "quote": "KENTUCKY BANCSHARES INC /KY/ reported a non-binding advisory vote on executive compensation, with 2,946,944 votes for, 235,229 against, and 52,566 abstentions."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T09:26:59.934142+00:00",
+  "audit": {
+    "source_id": "f18dc9748fa324ddc09001d6",
+    "url": "https://www.sec.gov/Archives/edgar/data/1000232/0001558370-20-007556-index.html",
+    "canonical_market": "US",
+    "origin_market": "US",
+    "source_published_at": "2020-06-16",
+    "date_quote": "SEC filing datePublished=2020-06-16",
+    "date_kind": "published",
+    "publication_validation_version": 3,
+    "source_body_hash": "a01fc6252a4ce1be2eea45eb7bd987bea64799106a3b02817941278712fe3f34",
+    "raw_sha256": null,
+    "first_seen_at": "2026-11-11T05:12:00.474770+00:00",
+    "fetched_at": "2026-11-13T00:41:36.407355+00:00",
+    "first_extracted_at": "2026-11-13T00:42:11.577002+00:00",
+    "extracted_at": "2026-11-19T09:26:59.920146+00:00",
+    "feature_available_at": "2026-11-19T09:26:59.934142+00:00",
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "language": "en",
+    "securities": [],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:9995",
+        "name": "NON-OPERATING ESTABLISHMENTS",
+        "basis": "inferred",
+        "quote": "KENTUCKY BANCSHARES INC /KY/ reported a non-binding advisory vote on executive compensation, with 2,946,944 votes for, 235,229 against, and 52,566 abstentions.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "9995",
+        "industry_name_standard": "NON-OPERATING ESTABLISHMENTS",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "KENTUCKY BANCSHARES INC /KY/ reported a non-binding advisory vote on executive compensation, with 2,946,944 votes for, 235,229 against, and 52,566 abstentions."
+      }
+    ],
+    "impact_scope": [],
+    "analysis_schema_version": 1,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "security_cleanup": [],
+    "record_hash": "3c5c81ae1c254d7fe7bec24592c7546b1d253ba9a5ec975274a99532dbe2ebaf",
+    "summary_cleanup": [],
+    "record_paths": [
+      "data\\US\\2020_06_16_corporate-action_Financial-Services_sec.json"
+    ],
+    "raw_deleted": [
+      ".runtime\\simple\\model_cache\\60980134871c8df7006b8ad73bc6d5db19354eb1fe222fa1a0c97d6012a2cf4b.json",
+      ".runtime\\simple\\model_cache\\6cda372545eea48572456b512718cac5c6a75949991edd695586d770567ba1c3.json",
+      ".runtime\\simple\\model_cache\\74224af198918cb454d6af4f021c1b5aead67b0c9ec2093452417450b8c49433.json",
+      ".runtime\\simple\\model_cache\\ad1f3dca09b530ff528ab480cc042b680dedce05f5cea215a650251d3857ccdc.json",
+      ".runtime\\simple\\pages\\f18dc9748fa324ddc09001d6.json"
+    ],
+    "cleanup_errors": [],
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000232/000155837020007556/ktyb-20200616x8k.htm",
+    "source_documents": [
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1000232/000155837020007556/ktyb-20200616x8k.htm",
+        "type": "8-K",
+        "description": "8-K",
+        "raw_sha256": "71f425eb38519802f246ef5fa72e4ba8bcfd7e746f2f21f3d31e6db0e2af6139",
+        "text_sha256": "60290da46d351e12ca18fc49f290cc8a8c5ba15a5f22cba67f74763dce09ff8a",
+        "text_start": 0,
+        "text_end": 5036
+      }
+    ],
+    "sec_document_version": 2,
+    "sec_document_policy": {
+      "include_exhibits": true,
+      "max_exhibits_per_filing": 3
+    },
+    "sec_index_sha256": "c5fa7683f2b367e526c2aa115ea1f6703edaa02e47ed53bbc5074868d91ef479",
+    "sec_unread_exhibits": [],
+    "numeric_evidence_version": "numeric-evidence-1",
+    "request_url": "https://www.sec.gov/Archives/edgar/data/1000232/0001558370-20-007556-index.html",
+    "title": null,
+    "title_origin": "unknown",
+    "article_binding_version": 4,
+    "schema_version": "1.1",
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "llm_inferred_at": "2026-11-19T09:26:59.919614+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "content_hash": "a01fc6252a4ce1be2eea45eb7bd987bea64799106a3b02817941278712fe3f34",
+    "source_type": "sec",
+    "entity_details": [],
+    "events": [
+      {
+        "event_type": "corporate_action",
+        "subject": null,
+        "action": "vote",
+        "object": null,
+        "key_period": null,
+        "key_values": null,
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "Non-binding advisory vote on the compensation paid the Company’s named executive officers"
+      },
+      {
+        "event_type": "corporate_action",
+        "subject": null,
+        "action": "vote",
+        "object": null,
+        "key_period": null,
+        "key_values": null,
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "Non-binding advisory vote on the frequency with which the Company will hold a non-binding advisory shareholder vote to approve the compensation the Company pays its named executive"
+      }
+    ],
+    "industry_impacts": [],
+    "relation_quality_flags": [],
+    "event_cluster_id": null,
+    "extraction_version": "104acb6f78bd534af0996abc2386cc9f49093b5de190cf4dced1c6b5af50b402",
+    "commit_verified_at": "2026-11-13T00:42:11.642423+00:00",
+    "raw_cleanup_status": "deleted",
+    "raw_deleted_at": "2026-11-13T00:42:11.714273+00:00",
+    "raw_deleted_paths": [
+      ".runtime\\simple\\pages\\f18dc9748fa324ddc09001d6.json",
+      ".runtime\\simple\\model_cache\\ad1f3dca09b530ff528ab480cc042b680dedce05f5cea215a650251d3857ccdc.json",
+      ".runtime\\simple\\model_cache\\60980134871c8df7006b8ad73bc6d5db19354eb1fe222fa1a0c97d6012a2cf4b.json",
+      ".runtime\\simple\\model_cache\\74224af198918cb454d6af4f021c1b5aead67b0c9ec2093452417450b8c49433.json",
+      ".runtime\\simple\\model_cache\\6cda372545eea48572456b512718cac5c6a75949991edd695586d770567ba1c3.json"
+    ],
+    "raw_cleanup_errors": [],
+    "raw_cleanup_reason": "success",
+    "raw_policy_version": "raw-transient-1",
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "3c5c81ae1c254d7fe7bec24592c7546b1d253ba9a5ec975274a99532dbe2ebaf",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "classification_contract": "dictionary-scope-replacement-1",
+    "analysis_input": "legacy_summary",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "evidence_pack": {
+      "path": "evidence/f18dc9748fa324ddc09001d6.json",
+      "sha256": "106ef00ae38cc9882e0379738fcf0c310f471105a1d2479c6bef78cb94caabc5",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 6.077999999979511
+}

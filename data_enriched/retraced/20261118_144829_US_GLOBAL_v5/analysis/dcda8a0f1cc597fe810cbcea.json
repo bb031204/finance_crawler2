@@ -1,0 +1,308 @@
+{
+  "source_id": "dcda8a0f1cc597fe810cbcea",
+  "status": "completed",
+  "source_record_hash": "ef96b309d37b331339aafc08c02603943255c4656075e6024fa657a6afbbcad7",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001250/0001104659-20-035404-index.html",
+    "attempted_at": "2026-11-19T08:37:57.335230+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "b33673effa588c1e1db18cf4a4d11935c9b307e92cbdacc71cb6382a5da86913"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/dcda8a0f1cc597fe810cbcea.json",
+    "sha256": "77fa74aa6374c7776c7d9a89b85aa7f9cb8cea57328b6bcfc1c7f9080f65ad5a",
+    "bundled_path": "legacy_audit/dcda8a0f1cc597fe810cbcea.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "0cd09d9de2282f626f0b30e4fad479534919bed5cccd2338637e248b6c816d03",
+      "llm_inferred_at": "2026-11-19T08:38:11.055512+00:00",
+      "model_duration_seconds": 11.4073202,
+      "prompt_tokens": 2027,
+      "completion_tokens": 582,
+      "selection": [
+        {
+          "source_id": "dcda8a0f1cc597fe810cbcea",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The company noted that most retail stores in North America and Europe are now closing, which has affected its business more than initially expected.",
+              "rationale": "The article discusses the impact of the pandemic on retail stores in North America and Europe, which is a sector-wide event affecting the retail industry.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "On March 18, 2020, Fabrizio Freda, President and Chief Executive Officer of The Estée Lauder Companies Inc., stated that the company is withdrawing its previous guidance for the fiscal 2020 second half and full year ending June 30, 2020, due to the broader impact of the COVID-19 pandemic on its global business.",
+              "rationale": "The impact of the pandemic on the global business of The Estée Lauder Companies Inc. is a broad event that affects the US equity market.",
+              "confidence": 0.85
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:5311",
+              "name": "RETAIL-DEPARTMENT STORES",
+              "basis": "explicit",
+              "quote": "The company noted that most retail stores in North America and Europe are now closing, which has affected its business more than initially expected."
+            },
+            {
+              "industry_key": "TRSR:1d7239a1d1bfea11",
+              "name": "Department/Specialty Retail Stores",
+              "basis": "explicit",
+              "quote": "The company noted that most retail stores in North America and Europe are now closing, which has affected its business more than initially expected."
+            },
+            {
+              "industry_key": "SP500-SECTOR:c2ef8c5fb4379b89",
+              "name": "Consumer Discretionary",
+              "basis": "explicit",
+              "quote": "The company noted that most retail stores in North America and Europe are now closing, which has affected its business more than initially expected."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "d28ca1b4bb75f53c9d52d1c7c085764d88cdf455eb3de7702d9e4a02b1cda3d9",
+      "llm_inferred_at": "2026-11-19T08:38:22.545160+00:00",
+      "model_duration_seconds": 11.4833141,
+      "prompt_tokens": 2071,
+      "completion_tokens": 642,
+      "selection": [
+        {
+          "source_id": "dcda8a0f1cc597fe810cbcea",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The company noted that most retail stores in North America and Europe are now closing, which has affected its business more than initially expected.",
+              "rationale": "The article discusses the impact of the closure of retail stores in North America and Europe on the company's business, indicating a sector-wide effect on the retail industry.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "market",
+              "quote": "The company noted that most retail stores in North America and Europe are now closing, which has affected its business more than initially expected.",
+              "rationale": "The closure of retail stores in North America and Europe is a broad event that affects the US equity market, as it impacts a significant portion of the retail sector.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "On March 18, 2020, Fabrizio Freda, President and Chief Executive Officer of The Estée Lauder Companies Inc., stated that the company is withdrawing its previous guidance for the fiscal 2020 second half and full year ending June 30, 2020, due to the broader impact of the COVID-19 pandemic on its global business.",
+              "rationale": "The article discusses the broader impact of the pandemic on the global business, which is a macroeconomic event affecting the US equity market.",
+              "confidence": 0.9
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:5311",
+              "name": "RETAIL-DEPARTMENT STORES",
+              "basis": "explicit",
+              "quote": "The company noted that most retail stores in North America and Europe are now closing, which has affected its business more than initially expected."
+            },
+            {
+              "industry_key": "SEC-SIC:5331",
+              "name": "RETAIL-VARIETY STORES",
+              "basis": "explicit",
+              "quote": "The company noted that most retail stores in North America and Europe are now closing, which has affected its business more than initially expected."
+            },
+            {
+              "industry_key": "SEC-SIC:5400",
+              "name": "RETAIL-FOOD STORES",
+              "basis": "explicit",
+              "quote": "The company noted that most retail stores in North America and Europe are now closing, which has affected its business more than initially expected."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T08:38:22.557328+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "b33673effa588c1e1db18cf4a4d11935c9b307e92cbdacc71cb6382a5da86913",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2020-03-18",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001250/000110465920035404/tm2013056d1_8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "The summary discusses the impact of the COVID-19 pandemic on The Estée Lauder Companies Inc.'s global business, including store closures and the company's plans",
+    "securities": [
+      {
+        "name": "The Estée Lauder Companies Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "The Estée Lauder Companies Inc."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:5311",
+        "name": "RETAIL-DEPARTMENT STORES",
+        "basis": "inferred",
+        "quote": "The company noted that most retail stores in North America and Europe are now closing, which has affected its business more than initially expected.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "5311",
+        "industry_name_standard": "RETAIL-DEPARTMENT STORES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The company noted that most retail stores in North America and Europe are now closing, which has affected its business more than initially expected."
+      },
+      {
+        "industry_key": "SEC-SIC:5331",
+        "name": "RETAIL-VARIETY STORES",
+        "basis": "inferred",
+        "quote": "The company noted that most retail stores in North America and Europe are now closing, which has affected its business more than initially expected.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "5331",
+        "industry_name_standard": "RETAIL-VARIETY STORES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The company noted that most retail stores in North America and Europe are now closing, which has affected its business more than initially expected."
+      },
+      {
+        "industry_key": "SEC-SIC:5400",
+        "name": "RETAIL-FOOD STORES",
+        "basis": "inferred",
+        "quote": "The company noted that most retail stores in North America and Europe are now closing, which has affected its business more than initially expected.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "5400",
+        "industry_name_standard": "RETAIL-FOOD STORES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The company noted that most retail stores in North America and Europe are now closing, which has affected its business more than initially expected."
+      }
+    ],
+    "impact_scope": [],
+    "entity_types": {
+      "The Estée Lauder Companies Inc.": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "dcda8a0f1cc597fe810cbcea",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2020_03_18_Risk_Beauty_sec.json",
+        "sha256": "a3792bedb0269b2b1df91720a3cb85fa8cd428c47512ca87bd863e8173c8ffea",
+        "filename": "2020_03_18_Risk_Beauty_sec.json"
+      }
+    ],
+    "original_record_hash": "8f9eccfe8c30bac6ebcd9a76627030e8f9cbd599d4736fa78b17fc26c84fad16",
+    "input_hash": "9b0928a764cc16faf8144e2d83866b44872a51f46fd10dcbfd31522c58fa9e56",
+    "matching_audit_hash": "bbc2ec41f1469061b3a71a3aa5a63f000efdcc208eab628228b384baacf9eabb",
+    "legacy_security_evidence": [
+      {
+        "name": "ESTEE LAUDER COMPANIES INC",
+        "ticker": null,
+        "exchange": null,
+        "quote": "ESTEE LAUDER COMPANIES INC"
+      }
+    ],
+    "record_hash": "ef96b309d37b331339aafc08c02603943255c4656075e6024fa657a6afbbcad7",
+    "outputs": [
+      {
+        "path": "US\\2020_03_18_Risk_Beauty_sec.json",
+        "sha256": "673ff1ba097feec58c592594fc4fc1d4efd281d2b30421e5aaa19fd353bcf603"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2020-03-18",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:24.201956+00:00",
+      "fetched_at": "2026-11-11T15:27:48.772782+00:00",
+      "feature_available_at": "2026-11-11T15:28:04.781897+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T08:38:22.545160+00:00",
+    "feature_available_at": "2026-11-19T08:38:22.557328+00:00",
+    "commit_verified_at": "2026-11-12T14:52:26.171027+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001250/0001104659-20-035404-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "ef96b309d37b331339aafc08c02603943255c4656075e6024fa657a6afbbcad7",
+    "content_hash": "b33673effa588c1e1db18cf4a4d11935c9b307e92cbdacc71cb6382a5da86913",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T08:38:22.546261+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/dcda8a0f1cc597fe810cbcea.json",
+      "sha256": "c10dde0b2193236de414d7b2dd99d49459da9d4873c40bfe265c77093c89e25e",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 25.23399999999674
+}

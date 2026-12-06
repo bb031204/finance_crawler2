@@ -1,0 +1,317 @@
+{
+  "source_id": "ba87bdaa6cddeb6314b0e45c",
+  "status": "completed",
+  "source_record_hash": "a4685862a381334294e9e8f945b16f5c4ee79fa836d4e3d27d72c79cb6d03022",
+  "source_trace": {
+    "requested_url": "https://www.cnbc.com/2018/07/27/profits-rise-at-cosmetics-giant-loreal-with-strong-sales.html",
+    "attempted_at": "2026-11-19T06:58:01.187844+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "f845ebc1a1837d061a7360e94670c1583cd29aabcb59dc670bfa30a1710fb01f"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/ba87bdaa6cddeb6314b0e45c.json",
+    "sha256": "7d77dab519396b6be6f28bd49c7ddc7015793a67c0caa2ace775cf73ded77d5d",
+    "bundled_path": "legacy_audit/ba87bdaa6cddeb6314b0e45c.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "2b5b5b1cd8e8ac8f7ed950ef3b4b65ee04f349d79446f6bacb8e52936689f687",
+      "llm_inferred_at": "2026-11-19T06:58:24.544855+00:00",
+      "model_duration_seconds": 19.5222347,
+      "prompt_tokens": 2168,
+      "completion_tokens": 1033,
+      "selection": [
+        {
+          "source_id": "ba87bdaa6cddeb6314b0e45c",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "L'Oreal's luxury arm, including brands like Lancome, performed well in China, offering a positive signal for competitors like Estee Lauder.",
+              "rationale": "The article indicates that L'Oreal's performance in the luxury segment, particularly in China, has implications for the broader consumer goods industry, especially for competitors like Estee Lauder.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "company",
+              "quote": "L'Oreal shares fell on Friday as the cosmetics firm struggled to fire up sales of its mass market beauty products like Garnier shampoo and revenues in western Europe faltered.",
+              "rationale": "The article directly mentions L'Oreal's performance and stock price movement, indicating a company-specific impact.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The outlook for the UK, as it prepares to leave the EU, remains uncertain, with Agon noting a decline in consumer sentiment linked to Brexit.",
+              "rationale": "The article discusses the impact of Brexit on consumer sentiment in the UK, which affects the broader consumer goods and retail industries.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:96d696e17495a9bf",
+              "name": "Package Goods/Cosmetics",
+              "basis": "explicit",
+              "quote": "L'Oreal shares fell on Friday as the cosmetics firm struggled to fire up sales of its mass market beauty products like Garnier shampoo and revenues in western Europe faltered."
+            },
+            {
+              "industry_key": "TRSR:580c48ccabbeef7a",
+              "name": "Electric Utilities: Central",
+              "basis": "explicit",
+              "quote": "The outlook for the UK, as it prepares to leave the EU, remains uncertain, with Agon noting a decline in consumer sentiment linked to Brexit."
+            },
+            {
+              "industry_key": "TRSR:5284956237ccaf31",
+              "name": "Forest Products",
+              "basis": "explicit",
+              "quote": "The outlook for the UK, as it prepares to leave the EU, remains uncertain, with Agon noting a decline in consumer sentiment linked to Brexit."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:96d696e17495a9bf",
+              "industry_scope_quote": "and acknowledged the challenging backdrop for mass market products in France, which mirrors the difficulties faced by French supermarket retailers. The outlook for the UK, as it",
+              "industry_name_original": "Package Goods/Cosmetics",
+              "mechanism": "economic transmission",
+              "confidence": 0.85,
+              "quote": "L'Oreal's luxury arm, including brands like Lancome, performed well in China, offering a positive signal for competitors like Estee Lauder."
+            },
+            {
+              "industry_key": "TRSR:580c48ccabbeef7a",
+              "industry_scope_quote": "and acknowledged the challenging backdrop for mass market products in France, which mirrors the difficulties faced by French supermarket retailers. The outlook for the UK, as it",
+              "industry_name_original": "Electric Utilities: Central",
+              "mechanism": "economic transmission",
+              "confidence": 0.75,
+              "quote": "The outlook for the UK, as it prepares to leave the EU, remains uncertain, with Agon noting a decline in consumer sentiment linked to Brexit."
+            },
+            {
+              "industry_key": "TRSR:5284956237ccaf31",
+              "industry_scope_quote": "and acknowledged the challenging backdrop for mass market products in France, which mirrors the difficulties faced by French supermarket retailers. The outlook for the UK, as it",
+              "industry_name_original": "Forest Products",
+              "mechanism": "economic transmission",
+              "confidence": 0.75,
+              "quote": "The outlook for the UK, as it prepares to leave the EU, remains uncertain, with Agon noting a decline in consumer sentiment linked to Brexit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "d9c13a0b549301b9818fdcc8f4cb5caaa14ef90f86e64b4186fbb0b565924195",
+      "llm_inferred_at": "2026-11-19T06:58:36.806829+00:00",
+      "model_duration_seconds": 12.2545914,
+      "prompt_tokens": 2212,
+      "completion_tokens": 679,
+      "selection": [
+        {
+          "source_id": "ba87bdaa6cddeb6314b0e45c",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "L'Oreal's luxury arm, including brands like Lancome, performed well in China, offering a positive signal for competitors like Estee Lauder.",
+              "rationale": "The article indicates that L'Oreal's performance in the luxury segment, particularly in China, has implications for competitors in the same industry, suggesting an industry-wide impact.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "company",
+              "quote": "L'Oreal shares fell on Friday as the cosmetics firm struggled to fire up sales of its mass market beauty products like Garnier shampoo and revenues in western Europe faltered.",
+              "rationale": "The article directly mentions L'Oreal's performance and stock price movement, indicating a company-specific impact.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:96d696e17495a9bf",
+              "name": "Package Goods/Cosmetics",
+              "basis": "explicit",
+              "quote": "L'Oreal shares fell on Friday as the cosmetics firm struggled to fire up sales of its mass market beauty products like Garnier shampoo and revenues in western Europe faltered."
+            },
+            {
+              "industry_key": "TRSR:96d696e17495a9bf",
+              "name": "Package Goods/Cosmetics",
+              "basis": "explicit",
+              "quote": "L'Oreal's luxury arm, including brands like Lancome, performed well in China, offering a positive signal for competitors like Estee Lauder."
+            },
+            {
+              "industry_key": "TRSR:96d696e17495a9bf",
+              "name": "Package Goods/Cosmetics",
+              "basis": "explicit",
+              "quote": "The French company posted higher operating income in the first half of the year, reaching 2.58 billion euros ($3 billion), in line with analyst forecasts."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:96d696e17495a9bf",
+              "industry_scope_quote": "and acknowledged the challenging backdrop for mass market products in France, which mirrors the difficulties faced by French supermarket retailers. The outlook for the UK, as it",
+              "industry_name_original": "Package Goods/Cosmetics",
+              "mechanism": "economic transmission",
+              "confidence": 0.85,
+              "quote": "L'Oreal's luxury arm, including brands like Lancome, performed well in China, offering a positive signal for competitors like Estee Lauder."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T06:58:36.820739+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "f845ebc1a1837d061a7360e94670c1583cd29aabcb59dc670bfa30a1710fb01f",
+    "raw_sha256": null,
+    "date_quote": "article:publisher=https://www.facebook.com/cnbc\narticle:published_time=2018-07-27T05:32:03+0000",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "L'Oreal",
+        "ticker": null,
+        "exchange": null,
+        "quote": "L'Oreal shares fell on Friday as the cosmetics firm struggled to fire up sales of its mass market beauty products like Garnier shampoo and revenues in western Europe faltered."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:96d696e17495a9bf",
+        "name": "Package Goods/Cosmetics",
+        "basis": "inferred",
+        "quote": "L'Oreal shares fell on Friday as the cosmetics firm struggled to fire up sales of its mass market beauty products like Garnier shampoo and revenues in western Europe faltered.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "96d696e17495a9bf",
+        "industry_name_standard": "Package Goods/Cosmetics",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "L'Oreal shares fell on Friday as the cosmetics firm struggled to fire up sales of its mass market beauty products like Garnier shampoo and revenues in western Europe faltered."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "ba87bdaa6cddeb6314b0e45c",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2018_07_27_05_32_Finance_Beauty-and-Personal-Care_cnbc.json",
+        "sha256": "f4a7136dc94f433d114e5f447db829fde46b232e7df8948e4b8d5074d23d4030",
+        "filename": "2018_07_27_05_32_Finance_Beauty-and-Personal-Care_cnbc.json"
+      }
+    ],
+    "original_record_hash": "417cbdd988e3611f1db3c6d70e4ca1cb60975b7ad56bdf5a027bdc5ff65d84c2",
+    "input_hash": "b4410f2bd866cd4af43839ba337f59ed53f6dde45ea1ac613ca7638b95e2523d",
+    "matching_audit_hash": "8f075e60377cf6866907fd12c386c557f0545d41d11ee06751b842696b8c7d75",
+    "legacy_security_evidence": [
+      {
+        "name": "L'Oreal",
+        "ticker": null,
+        "exchange": null,
+        "quote": "L'Oreal shares fell on Friday as the cosmetics firm struggled to fire up sales of its mass market beauty products like Garnier shampoo and revenues in western Europe faltered."
+      }
+    ],
+    "record_hash": "a4685862a381334294e9e8f945b16f5c4ee79fa836d4e3d27d72c79cb6d03022",
+    "outputs": [
+      {
+        "path": "US\\2018_07_27_05_32_Finance_Beauty-and-Personal-Care_cnbc.json",
+        "sha256": "d395f35982b7edb269f68eaaeb65ed2b9a1f3a13b5e35a3084f0ef94cc6475f4"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2018-07-27T05:32:03+00:00",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": "+00:00",
+    "original_time_information": {
+      "publication_precision": "second",
+      "first_seen_at": "2026-11-10T18:37:03.621816+00:00",
+      "fetched_at": "2026-11-10T19:59:08.998163+00:00",
+      "feature_available_at": "2026-11-10T19:59:26.724465+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T06:58:36.806829+00:00",
+    "feature_available_at": "2026-11-19T06:58:36.820739+00:00",
+    "commit_verified_at": "2026-11-12T13:53:22.866461+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "L'Oreal shares fell on Friday as the cosmetics firm struggled to fire up sales of its mass market beauty products like Garnier shampoo and revenues in western Europe faltered.",
+        "rationale": "The article directly mentions L'Oreal's performance and stock price movement, indicating a company-specific impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "L'Oreal shares fell on Friday as the cosmetics firm struggled to fire up sales of its mass market beauty products like Garnier shampoo and revenues in western Europe faltered."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_impact_unverified",
+      "industry_mention_unverified",
+      "industry_rejection_mechanism_label_only",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.cnbc.com/2018/07/27/profits-rise-at-cosmetics-giant-loreal-with-strong-sales.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "a4685862a381334294e9e8f945b16f5c4ee79fa836d4e3d27d72c79cb6d03022",
+    "content_hash": "f845ebc1a1837d061a7360e94670c1583cd29aabcb59dc670bfa30a1710fb01f",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T06:58:36.808734+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/ba87bdaa6cddeb6314b0e45c.json",
+      "sha256": "02489a505b1e909a7170592636c6dac9f22569408d382b5a243435d9667e243c",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 35.64100000000326
+}

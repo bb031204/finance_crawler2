@@ -1,0 +1,203 @@
+{
+  "source_id": "ae82a249232814be310f55bc",
+  "status": "completed",
+  "source_record_hash": "62a951f8e488d171f29e24af676db446e1008c42125367a974ed505fd3f5baed",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000623/0001000623-20-000024-index.html",
+    "attempted_at": "2026-11-19T06:21:42.841283+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "ba2d735a3f3bd6e1ee23a3a0bd950ec7b8bc9d6652a7aa9fe2072f9fdc1de1f9"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/ae82a249232814be310f55bc.json",
+    "sha256": "5a55b0f0b7b1cc1912610019c2bc7e86fd793545ead2472307c540ab0328404a",
+    "bundled_path": "legacy_audit/ae82a249232814be310f55bc.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "692d28f7ba0e7c8bf4164d095c25d3312951703b89d0a3a050072a93755eb953",
+      "llm_inferred_at": "2026-11-19T06:21:53.658560+00:00",
+      "model_duration_seconds": 5.9373175,
+      "prompt_tokens": 2003,
+      "completion_tokens": 273,
+      "selection": [
+        {
+          "source_id": "ae82a249232814be310f55bc",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "The company reported its quarterly earnings for the period ended December 31, 2019, with the filing dated February 20, 2020.",
+              "rationale": "The text specifically refers to the financial performance of a single company, indicating a company-level impact.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "inferred",
+              "quote": "The filing is part of the company's regular disclosure process to the Securities and Exchange Commission (SEC)."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T06:21:53.669853+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "ba2d735a3f3bd6e1ee23a3a0bd950ec7b8bc9d6652a7aa9fe2072f9fdc1de1f9",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2020-02-20",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000623/000100062320000024/q42019form8-kearnings.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "The text contains financial results and disclosure information related to a company's quarterly earnings report, which is part of its regular SEC filing process",
+    "securities": [
+      {
+        "name": "company",
+        "ticker": null,
+        "exchange": null,
+        "quote": "company"
+      },
+      {
+        "name": "Securities and Exchange Commission",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Securities and Exchange Commission (SEC)"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:6200",
+        "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+        "basis": "inferred",
+        "quote": "The filing is part of the company's regular disclosure process to the Securities and Exchange Commission (SEC).",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6200",
+        "industry_name_standard": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The filing is part of the company's regular disclosure process to the Securities and Exchange Commission (SEC)."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "entity_types": {
+      "company": "organization",
+      "Securities and Exchange Commission": "organization"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "ae82a249232814be310f55bc",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2020_02_20_Earnings_Technology_sec.json",
+        "sha256": "b1c5e360f6bdd83ec7731da9a17a2e1875e9e6e2663affaa2036d461f944fa9c",
+        "filename": "2020_02_20_Earnings_Technology_sec.json"
+      }
+    ],
+    "original_record_hash": "4b2f040c2e24d3e4aaa7df4a17bb710edd6234c1b35b6d39c2559f0f3cab99ff",
+    "input_hash": "a1de5c90dd7ea3e8158fb84ccd250b2585743c17c47281334f6ceccf9ec5a01e",
+    "matching_audit_hash": "b1d8cb1b6cdd1c5e6d4a74655af58289d1be23d1e07d9f6567aaf25c30f1cf5f",
+    "legacy_security_evidence": [],
+    "record_hash": "62a951f8e488d171f29e24af676db446e1008c42125367a974ed505fd3f5baed",
+    "outputs": [
+      {
+        "path": "US\\2020_02_20_Earnings_Technology_sec.json",
+        "sha256": "23af1cd0df91bc243eb111dd6ae0edf93614087eb2a49ea0118655756cd9bcea"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2020-02-20",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:24.200963+00:00",
+      "fetched_at": "2026-11-11T15:02:17.574712+00:00",
+      "feature_available_at": "2026-11-11T15:02:35.270962+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T06:21:53.658560+00:00",
+    "feature_available_at": "2026-11-19T06:21:53.669853+00:00",
+    "commit_verified_at": "2026-11-12T14:51:55.582072+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "The company reported its quarterly earnings for the period ended December 31, 2019, with the filing dated February 20, 2020.",
+        "rationale": "The text specifically refers to the financial performance of a single company, indicating a company-level impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The company reported its quarterly earnings for the period ended December 31, 2019, with the filing dated February 20, 2020."
+      }
+    ],
+    "relation_quality_flags": [],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000623/0001000623-20-000024-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "62a951f8e488d171f29e24af676db446e1008c42125367a974ed505fd3f5baed",
+    "content_hash": "ba2d735a3f3bd6e1ee23a3a0bd950ec7b8bc9d6652a7aa9fe2072f9fdc1de1f9",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T06:21:53.659113+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/ae82a249232814be310f55bc.json",
+      "sha256": "26e439b52c5ad841c5ad90c5854768d1af265f33956d814dcb620d7b6653d656",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 10.844000000040978
+}

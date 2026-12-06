@@ -1,0 +1,275 @@
+{
+  "source_id": "8fbe494c69f487fcf559413e",
+  "status": "completed",
+  "source_record_hash": "ebac1ade4a78e00a2005f482c7accfe912fb49833f03f818720ed1b7721abbe1",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/80661/000008066119000038/pgr20190831exhibit99ea.htm",
+    "attempted_at": "2026-11-18T23:24:55.445064+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "f384708a21deecb032fb5120f88c56e893b9a11b97dd87a93f200ce2171dc2a7"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/8fbe494c69f487fcf559413e.json",
+    "sha256": "a91d24ae3969f0ca3394351f107fac3bc8ac3f7d2c114d6c5e23d57f97da03b7",
+    "bundled_path": "legacy_audit/8fbe494c69f487fcf559413e.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "648c0d03038bb81e4636a3a9265e3f1b58db6f0015ea2f65b66f897c7eb76764",
+      "llm_inferred_at": "2026-11-18T23:25:52.193744+00:00",
+      "model_duration_seconds": 11.6965209,
+      "prompt_tokens": 2299,
+      "completion_tokens": 576,
+      "selection": [
+        {
+          "source_id": "8fbe494c69f487fcf559413e",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The report also highlights the impact of actuarial adjustments on the financial results, particularly for the Property business, where the loss/LAE ratio was influenced by",
+              "rationale": "The article discusses the impact of actuarial adjustments on the Property business, which is part of the Property-Casualty Insurers industry. This indicates an industry-wide impact due to the nature of the business and the adjustments affecting financial results.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "The Progressive Corporation (NYSE: PGR) reported its August 2019 results, showing a 13% increase in net premiums written to $2,921.3 million compared to $2,591.3 million in August",
+              "rationale": "The article specifically discusses the financial results of The Progressive Corporation, indicating a company-specific impact.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:7e3652abb196c007",
+              "name": "Property-Casualty Insurers",
+              "basis": "explicit",
+              "quote": "The report also highlights the impact of actuarial adjustments on the financial results, particularly for the Property business, where the loss/LAE ratio was influenced by"
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "The company's combined ratio increased slightly to 93.4 from 92.3."
+            },
+            {
+              "industry_key": "SEC-SIC:7200",
+              "name": "SERVICES-PERSONAL SERVICES",
+              "basis": "explicit",
+              "quote": "The company also reported a 10% increase in companywide total policies in force to 21,935.9."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "c74f2974efe4f95580e23d1dd39cf359d1cb8c8442d9a2a10444de1c6566f058",
+      "llm_inferred_at": "2026-11-18T23:26:02.252753+00:00",
+      "model_duration_seconds": 10.0507548,
+      "prompt_tokens": 2343,
+      "completion_tokens": 552,
+      "selection": [
+        {
+          "source_id": "8fbe494c69f487fcf559413e",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The report also highlights the impact of actuarial adjustments on the financial results, particularly for the Property business, where the loss/LAE ratio was influenced by",
+              "rationale": "The article discusses the impact of actuarial adjustments on the Property business, which is part of the Property-Casualty Insurers industry, indicating an industry-wide impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "The Progressive Corporation (NYSE: PGR) reported its August 2019 results, showing a 13% increase in net premiums written to $2,921.3 million compared to $2,591.3 million in August",
+              "rationale": "The article provides detailed financial results for The Progressive Corporation, indicating a company-specific impact.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:7e3652abb196c007",
+              "name": "Property-Casualty Insurers",
+              "basis": "explicit",
+              "quote": "The report also highlights the impact of actuarial adjustments on the financial results, particularly for the Property business, where the loss/LAE ratio was influenced by"
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "The company's combined ratio increased slightly to 93.4 from 92.3."
+            },
+            {
+              "industry_key": "SEC-SIC:7200",
+              "name": "SERVICES-PERSONAL SERVICES",
+              "basis": "explicit",
+              "quote": "The company also reported a 10% increase in companywide total policies in force to 21,935.9."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T23:26:02.264494+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "f384708a21deecb032fb5120f88c56e893b9a11b97dd87a93f200ce2171dc2a7",
+    "raw_sha256": null,
+    "date_quote": "MAYFIELD VILLAGE, OHIO -- September 13, 2019 --",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": null,
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "The Progressive Corporation",
+        "ticker": "PGR",
+        "exchange": null,
+        "quote": "The Common Shares of The Progressive Corporation, the Mayfield Village, Ohio-based holding company, trade publicly at NYSE:PGR."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:7e3652abb196c007",
+        "name": "Property-Casualty Insurers",
+        "basis": "inferred",
+        "quote": "The report also highlights the impact of actuarial adjustments on the financial results, particularly for the Property business, where the loss/LAE ratio was influenced by",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "7e3652abb196c007",
+        "industry_name_standard": "Property-Casualty Insurers",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The report also highlights the impact of actuarial adjustments on the financial results, particularly for the Property business, where the loss/LAE ratio was influenced by"
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "8fbe494c69f487fcf559413e",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2019_09_13_Finance_Insurance_sec.json",
+        "sha256": "e3213b3b2f836fa6e50918239abee822ef26ae09cf99eed205f7108e36f443fc",
+        "filename": "2019_09_13_Finance_Insurance_sec.json"
+      }
+    ],
+    "original_record_hash": "83db78772b8499431f37846e9363ea7ebec884abf4aac2a79bef88e778088f60",
+    "input_hash": "e6ed71ccaa67ebe874d48936df8e83e418a5961cbe1e930b995474d4a397d8ef",
+    "matching_audit_hash": "6ce35448f0645b031b98eff9292299a4e3369f3960478ca7fa16ca10cd2b1974",
+    "legacy_security_evidence": [
+      {
+        "name": "The Progressive Corporation",
+        "ticker": "PGR",
+        "exchange": null,
+        "quote": "The Common Shares of The Progressive Corporation, the Mayfield Village, Ohio-based holding company, trade publicly at NYSE:PGR."
+      }
+    ],
+    "record_hash": "ebac1ade4a78e00a2005f482c7accfe912fb49833f03f818720ed1b7721abbe1",
+    "outputs": [
+      {
+        "path": "US\\2019_09_13_Finance_Insurance_sec.json",
+        "sha256": "aa617222008f5e54e5ed4c2416721c3ac97c9c33bd6de58b02bf34d3b51a3ca9"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2019-09-13",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T09:59:09.964325+00:00",
+      "fetched_at": "2026-11-10T11:56:47.321678+00:00",
+      "feature_available_at": "2026-11-10T17:53:22.921275+00:00",
+      "availability_basis": "migration"
+    },
+    "llm_inferred_at": "2026-11-18T23:26:02.252753+00:00",
+    "feature_available_at": "2026-11-18T23:26:02.264494+00:00",
+    "commit_verified_at": "2026-11-12T13:53:29.727020+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "The Progressive Corporation (NYSE: PGR) reported its August 2019 results, showing a 13% increase in net premiums written to $2,921.3 million compared to $2,591.3 million in August",
+        "rationale": "The article provides detailed financial results for The Progressive Corporation, indicating a company-specific impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The Progressive Corporation (NYSE: PGR) reported its August 2019 results, showing a 13% increase in net premiums written to $2,921.3 million compared to $2,591.3 million in August"
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066119000038/pgr20190831exhibit99ea.htm",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "ebac1ade4a78e00a2005f482c7accfe912fb49833f03f818720ed1b7721abbe1",
+    "content_hash": "f384708a21deecb032fb5120f88c56e893b9a11b97dd87a93f200ce2171dc2a7",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T23:26:02.253880+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/8fbe494c69f487fcf559413e.json",
+      "sha256": "e50af6bae9df370b07bb8957029a8ac4990bc88ca0aed5956a0429752f0eb13e",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 66.82799999997951
+}

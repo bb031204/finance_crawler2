@@ -1,0 +1,251 @@
+{
+  "source_id": "dca18c8252f766b1fe362925",
+  "status": "completed",
+  "source_record_hash": "2db65000b0522ad51aed6fa5f4d1423067715350d3a619bb7cb5c8737cd29180",
+  "source_trace": {
+    "requested_url": "https://www.cnbc.com/2022/01/10/johnson-johnson-spin-off-consumer-division.html",
+    "attempted_at": "2026-11-19T08:37:18.686516+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "34c50498eda41f196fb15b926c773fdde2b9b41a801201af5bafe8a7e96f60f3"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/dca18c8252f766b1fe362925.json",
+    "sha256": "5bd874ebe53f69556ab365bf1d1b96c52bcdb122cd6698a83245789cc9a61ad7",
+    "bundled_path": "legacy_audit/dca18c8252f766b1fe362925.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "c1cc48dbfbacf23f6a5fae1167a588fced87ab469ede4f1249fdab9041d2d3a0",
+      "llm_inferred_at": "2026-11-19T08:37:29.674499+00:00",
+      "model_duration_seconds": 8.7286974,
+      "prompt_tokens": 2043,
+      "completion_tokens": 445,
+      "selection": [
+        {
+          "source_id": "dca18c8252f766b1fe362925",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The company, the largest U.S.",
+              "rationale": "The article discusses the spinoff of Johnson & Johnson's consumer business, which is part of the pharmaceutical industry, and the impact is on the broader pharmaceutical sector.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Johnson & Johnson announced in November 2022 that it plans to spin off its consumer business into a new publicly traded company by November 2023.",
+              "rationale": "The spinoff is a direct action by Johnson & Johnson, affecting its own operations and stock price.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:222c6919ed899305",
+              "name": "Major Pharmaceuticals",
+              "basis": "explicit",
+              "quote": "The company, the largest U.S."
+            },
+            {
+              "industry_key": "SEC-SIC:2834",
+              "name": "PHARMACEUTICAL PREPARATIONS",
+              "basis": "explicit",
+              "quote": "The company, the largest U.S."
+            },
+            {
+              "industry_key": "TRSR:6c1ac3059fe0b03e",
+              "name": "Consumer Specialties",
+              "basis": "explicit",
+              "quote": "The company, the largest U.S."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "2b67668ba1c6250d028c999578c89c617278acbd25e7ca8e182e36c1394a8b08",
+      "llm_inferred_at": "2026-11-19T08:37:36.576709+00:00",
+      "model_duration_seconds": 6.8937943,
+      "prompt_tokens": 2087,
+      "completion_tokens": 380,
+      "selection": [
+        {
+          "source_id": "dca18c8252f766b1fe362925",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Johnson & Johnson announced in November 2022 that it plans to spin off its consumer business into a new publicly traded company by November 2023.",
+              "rationale": "The spinoff is a specific action by Johnson & Johnson, indicating a company-level impact.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The company, the largest U.S.",
+              "rationale": "The article discusses the spinoff of a major pharmaceutical company, which is part of the pharmaceutical industry, and the potential impact on the industry's structure and market dynamics.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:222c6919ed899305",
+              "name": "Major Pharmaceuticals",
+              "basis": "explicit",
+              "quote": "The company, the largest U.S."
+            },
+            {
+              "industry_key": "SEC-SIC:2834",
+              "name": "PHARMACEUTICAL PREPARATIONS",
+              "basis": "explicit",
+              "quote": "The company, the largest U.S."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T08:37:36.588354+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "34c50498eda41f196fb15b926c773fdde2b9b41a801201af5bafe8a7e96f60f3",
+    "raw_sha256": null,
+    "date_quote": "article:published_time=2022-01-10T14:52:19+0000",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Johnson & Johnson",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Johnson & Johnson"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "dca18c8252f766b1fe362925",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2022_01_10_14_52_Corporate-Restructuring_Pharmaceuticals_cnbc.json",
+        "sha256": "b1006102adcdd5840361f7b380348b11f6c92c9689c0981042453b65779ee618",
+        "filename": "2022_01_10_14_52_Corporate-Restructuring_Pharmaceuticals_cnbc.json"
+      }
+    ],
+    "original_record_hash": "f4f08b149332504e604328443fb91fce572f3578db46d5e9d1d757f26367a655",
+    "input_hash": "606ed3b4d9aa57a698aca3260f622b4e8a0322c5ebd6b96ed03c9ab00f478ed0",
+    "matching_audit_hash": "e2169facbbaa383cc694caa310448ff9711148e791c542e692a5accde72820b2",
+    "legacy_security_evidence": [
+      {
+        "name": "Johnson & Johnson",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Johnson & Johnson"
+      }
+    ],
+    "record_hash": "2db65000b0522ad51aed6fa5f4d1423067715350d3a619bb7cb5c8737cd29180",
+    "outputs": [
+      {
+        "path": "US\\2022_01_10_14_52_Corporate-Restructuring_Pharmaceuticals_cnbc.json",
+        "sha256": "69a93465afe9e18afb5bd909ff1835f7335b8d301ccf05b08203ddf92793b27e"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2022-01-10T14:52:19+00:00",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": "+00:00",
+    "original_time_information": {
+      "publication_precision": "second",
+      "first_seen_at": "2026-11-10T18:38:01.991764+00:00",
+      "fetched_at": "2026-11-10T20:58:39.581797+00:00",
+      "feature_available_at": "2026-11-11T07:38:28.318859+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T08:37:36.576709+00:00",
+    "feature_available_at": "2026-11-19T08:37:36.588354+00:00",
+    "commit_verified_at": "2026-11-12T13:53:39.291351+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Johnson & Johnson announced in November 2022 that it plans to spin off its consumer business into a new publicly traded company by November 2023.",
+        "rationale": "The spinoff is a specific action by Johnson & Johnson, indicating a company-level impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Johnson & Johnson announced in November 2022 that it plans to spin off its consumer business into a new publicly traded company by November 2023."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.cnbc.com/2022/01/10/johnson-johnson-spin-off-consumer-division.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "2db65000b0522ad51aed6fa5f4d1423067715350d3a619bb7cb5c8737cd29180",
+    "content_hash": "34c50498eda41f196fb15b926c773fdde2b9b41a801201af5bafe8a7e96f60f3",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T08:37:36.577505+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/dca18c8252f766b1fe362925.json",
+      "sha256": "d2f5ac9a6f0f974e8615c49b44e7f0cba4689b39e735b9431b6fc196a15c99ca",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 17.92199999996228
+}

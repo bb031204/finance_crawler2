@@ -58,8 +58,8 @@ def walk(value, path="page"):
 
 
 def drop_secondary_sections(tree):
-    """Drop explicitly marked comments/related widgets, never arbitrary financial prose."""
-    pattern=re.compile(r'(?:^|[\s_-])(?:comments?|commentlist|related-news|related-articles|related-posts|recommended|recommendations|disqus_thread)(?:$|[\s_-])',re.I)
+    """Drop explicitly marked comments/related widgets and USWDS .gov banners, never arbitrary financial prose."""
+    pattern=re.compile(r'(?:^|[\s_-])(?:comments?|commentlist|related-news|related-articles|related-posts|recommended|recommendations|disqus_thread|usa-banner|usa-skipnav)(?:$|[\s_-])',re.I)
     for node in list(tree.xpath('//*[@id or @class]')):
         if node.getparent() is not None and pattern.search((node.get('id','')+' '+node.get('class','')).strip()):
             node.drop_tree()
@@ -191,14 +191,43 @@ def read_html(raw, url, use_crawl4ai=True, content_type=""):
         elif re.search(r'datePublished|publish|pubdate|发布|发表|刊发',label,re.I):key='datePublished'
         else:key='article_time_datetime'
         clues.append(key+'='+node.get('datetime')+' | '+label.strip())
-    # Fed press releases expose a visible publisher-specific date outside generic meta tags.
-    # Bind only this known publication node in the main document; never borrow a footer date.
+    # Publisher-specific visible publication dates outside generic meta tags.
+    # Bind only known publication nodes in the main document; never borrow a footer or last-updated date.
     host=(urlsplit(url).hostname or '').lower()
+    full_en_date=r'[A-Za-z]+\.?\s+\d{1,2},?\s+\d{4}'
     if host=='federalreserve.gov' or host.endswith('.federalreserve.gov'):
         dates=[node for node in tree.iter() if 'article__time' in (node.get('class') or '').split()]
         if len(dates)==1:
             value=' '.join(dates[0].itertext()).strip()
-            if re.fullmatch(r'[A-Za-z]+\s+\d{1,2},?\s+\d{4}',value):clues.insert(0,'datePublished='+value)
+            if re.fullmatch(full_en_date,value):clues.insert(0,'datePublished='+value)
+        else:
+            for node in main_article_node(tree).xpath('.//p|.//div|.//span|.//h2|.//h3'):
+                snippet=' '.join(node.itertext()).strip()
+                if len(snippet)>120:continue
+                m=re.fullmatch(r'Release\s+Date\s*:\s*('+full_en_date+r')',snippet,re.I)
+                if m:clues.insert(0,'datePublished='+m[1]);break
+    elif host in {'ustr.gov','www.ustr.gov'}:
+        for xpath in [".//*[contains(concat(' ',normalize-space(@class),' '),' date-display-single ')]",
+                      ".//*[contains(concat(' ',normalize-space(@class),' '),' field--name-field-date ')]"]:
+            nodes=main_article_node(tree).xpath(xpath)
+            if len(nodes)==1:
+                value=' '.join(nodes[0].itertext()).strip()
+                if re.fullmatch(full_en_date,value) or re.fullmatch(r'\d{2}/\d{2}/\d{4}',value):
+                    clues.insert(0,'datePublished='+value);break
+    elif host=='home.treasury.gov':
+        for xpath in [".//*[contains(concat(' ',normalize-space(@class),' '),' date-format ')]",
+                      ".//*[contains(concat(' ',normalize-space(@class),' '),' field--name-field-news-publication-date ')]"]:
+            nodes=main_article_node(tree).xpath(xpath)
+            if len(nodes)==1:
+                value=' '.join(nodes[0].itertext()).strip()
+                if re.fullmatch(full_en_date,value):
+                    clues.insert(0,'datePublished='+value);break
+    elif host in {'bls.gov','www.bls.gov'}:
+        for node in main_article_node(tree).xpath('.//p|.//div|.//span'):
+            snippet=' '.join(node.itertext()).strip()
+            if len(snippet)>160:continue
+            m=re.search(r'(?:For\s+release|Release\s+Date)\s*:?\s*[^A-Za-z0-9]{0,20}(?:\d{1,2}:\d{2}\s*(?:a\.m\.|p\.m\.)[^A-Za-z]{0,20})?(?:(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+)?('+full_en_date+r')',snippet,re.I)
+            if m:clues.insert(0,'datePublished='+m[1]);break
     for prefix, payload in data:
         for path, item in [(prefix, payload)]:
             for key, value in item.items():
@@ -222,7 +251,10 @@ def read_html(raw, url, use_crawl4ai=True, content_type=""):
     for match in list(re.finditer(r"\d{4}[-/年]\d{1,2}[-/月]\d{1,2}日?(?:[ T]\d{1,2}:\d{2}(?::\d{2})?)?", original_visible[:1800]))[:3]:
         clues.append(original_visible[max(0, match.start()-30):match.end()+30])
     cleaning = "lxml"
-    if use_crawl4ai and not publisher_binding:
+    is_sec_doc = (host=='sec.gov' or host.endswith('.sec.gov')) and '/Archives/edgar/' in urlsplit(url).path
+    # Skip redundant Crawl4AI scraping for SEC EDGAR filings (already cleaned by lxml + iXBRL stripping)
+    # and when bound embedded JSON already supplies the complete article body.
+    if use_crawl4ai and not publisher_binding and not is_sec_doc and not (primary and embedded):
         try:
             from crawl4ai.content_scraping_strategy import LXMLWebScrapingStrategy
             result = LXMLWebScrapingStrategy().scrap(url, text, word_count_threshold=1,
@@ -443,6 +475,14 @@ class Sources:
         else:
             if urlsplit(url).path.lower().endswith(".pdf"):
                 raise ValueError("PDF链接返回的内容并非PDF")
+            ctype = (content_type or "").split(";", 1)[0].strip().lower()
+            if ctype and (ctype.startswith(("image/", "audio/", "video/")) or ctype in {
+                "application/octet-stream", "application/zip", "application/x-gzip",
+                "application/vnd.ms-excel", "application/msword", "application/vnd.ms-powerpoint",
+                "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            }):
+                raise ValueError(f"非文本响应类型（{ctype}），跳过HTML解析")
             try:
                 result = read_html(raw, url, self.cfg.fetch.use_crawl4ai, content_type)
             except (etree.ParserError, etree.XMLSyntaxError, UnicodeError):

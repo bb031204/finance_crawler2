@@ -1,0 +1,221 @@
+{
+  "source_id": "ec5f89853a480e301b7423ce",
+  "status": "needs_review",
+  "source_record_hash": "228b5e0bf375c276ceaba0ed336cb78af48eb1794419d7de4fca78ce4f255e46",
+  "source_trace": {
+    "requested_url": "https://www.bea.gov/news/blog/2020-07-07/gross-domestic-product-state-1st-quarter-2020",
+    "attempted_at": "2026-11-19T10:14:16.486199+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "0a4dad09e87fa5466c352b65820739bf4608b02432a481cf6b1bfe004fc4e861"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": ".runtime/simple/audit/ec5f89853a480e301b7423ce.json",
+    "sha256": "c0071ebeeca2911d82915060c08599e30ea25424decb46a6eb44362bb6e070ce",
+    "bundled_path": "legacy_audit/ec5f89853a480e301b7423ce.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "848548e8cfdfccda09404a2139fb8373b7edbadea30770b7aaa4f0ba8329a4b7",
+      "llm_inferred_at": "2026-11-19T10:14:29.805913+00:00",
+      "model_duration_seconds": 11.1828664,
+      "prompt_tokens": 1966,
+      "completion_tokens": 583,
+      "selection": [
+        {
+          "source_id": "ec5f89853a480e301b7423ce",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "industry",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Accommodation and food services was the leading contributor to the decrease in Nevada, the state with the largest decrease.",
+              "rationale": "The article states that the accommodation and food services sector was the leading contributor to the decrease in real GDP in Nevada, indicating a significant industry-wide impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Finance and insurance was the leading contributor to the decrease in New York, the state with the second largest decrease.",
+              "rationale": "The article indicates that the finance and insurance sector was the leading contributor to the decrease in real GDP in New York, showing a significant industry-wide impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Accommodation and food services was the leading contributor to the decrease in Nevada, the state with the largest decrease.",
+              "rationale": "The article states that the accommodation and food services sector was the leading contributor to the decrease in real GDP nationally, indicating a significant industry-wide impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:2000",
+              "name": "FOOD AND KINDRED PRODUCTS",
+              "basis": "explicit",
+              "quote": "Accommodation and food services was the leading contributor to the decrease in Nevada, the state with the largest decrease."
+            },
+            {
+              "industry_key": "SEC-SIC:3089",
+              "name": "PLASTICS PRODUCTS, NEC",
+              "basis": "explicit",
+              "quote": "Finance and insurance was the leading contributor to the decrease in New York, the state with the second largest decrease."
+            },
+            {
+              "industry_key": "SEC-SIC:2000",
+              "name": "FOOD AND KINDRED PRODUCTS",
+              "basis": "explicit",
+              "quote": "Accommodation and food services was the leading contributor to the decrease in Nevada, the state with the largest decrease."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "error_type": "ValueError",
+  "error_code": "impact_scope_invalid",
+  "error_fingerprint": "b24cc4fbf9e3579e0e62080727ba0ab38dc55899e02663ed6222db8f02c2f790",
+  "feature_available_at": "2026-11-19T10:14:29.817091+00:00",
+  "audit": {
+    "source_id": "ec5f89853a480e301b7423ce",
+    "url": "https://www.bea.gov/news/blog/2020-07-07/gross-domestic-product-state-1st-quarter-2020",
+    "canonical_market": "US",
+    "origin_market": "US",
+    "source_published_at": "2020-07-07",
+    "date_quote": "July 7, 2020",
+    "date_kind": "published",
+    "publication_validation_version": 3,
+    "source_body_hash": "0a4dad09e87fa5466c352b65820739bf4608b02432a481cf6b1bfe004fc4e861",
+    "raw_sha256": null,
+    "first_seen_at": "2026-11-12T17:08:55.785012+00:00",
+    "fetched_at": "2026-11-14T00:35:47.624685+00:00",
+    "first_extracted_at": "2026-11-14T00:36:19.452126+00:00",
+    "extracted_at": "2026-11-19T10:14:29.807093+00:00",
+    "feature_available_at": "2026-11-19T10:14:29.817091+00:00",
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "language": "en",
+    "securities": [],
+    "industries": [],
+    "impact_scope": [],
+    "analysis_schema_version": 1,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "security_cleanup": [],
+    "record_hash": "228b5e0bf375c276ceaba0ed336cb78af48eb1794419d7de4fca78ce4f255e46",
+    "summary_cleanup": [],
+    "record_paths": [
+      "data\\US\\2020_07_07_macro-economy_Accommodation-and-food-services;-finance_bea.json"
+    ],
+    "raw_deleted": [
+      ".runtime\\simple\\model_cache\\569821197cf5548880d7f3358e839d8272214a79c70e746c6efd7bcf2bc1d2c9.json",
+      ".runtime\\simple\\model_cache\\b0059ab9b7e2d1f0065952cbb14d463f278ab0e10f5436273d4824ce9a7897bc.json",
+      ".runtime\\simple\\model_cache\\f02f2b15175b32476d5c5681497d8b8e58feb49ce3ee637703591b3f7e74b1ee.json",
+      ".runtime\\simple\\pages\\ec5f89853a480e301b7423ce.json"
+    ],
+    "cleanup_errors": [],
+    "numeric_evidence_version": "numeric-evidence-1",
+    "request_url": "https://www.bea.gov/news/blog/2020-07-07/gross-domestic-product-state-1st-quarter-2020",
+    "title": "Gross Domestic Product by State, 1st Quarter 2020",
+    "title_origin": "heading",
+    "article_binding_version": 4,
+    "schema_version": "1.1",
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "extraction_fingerprint": "1dd9c1a50898339b04fd290dd9ce55233dcc4bad7e205251823c6819bf82d2d9",
+    "llm_inferred_at": "2026-11-19T10:14:29.805913+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "content_hash": "0a4dad09e87fa5466c352b65820739bf4608b02432a481cf6b1bfe004fc4e861",
+    "source_type": "web",
+    "entity_details": [],
+    "events": [
+      {
+        "event_type": "macro_economy",
+        "subject": null,
+        "action": null,
+        "object": null,
+        "key_period": null,
+        "key_values": null,
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "Real gross domestic product (GDP) decreased in all 50 states and the District of Columbia in the first quarter of 2020."
+      },
+      {
+        "event_type": "macro_economy",
+        "subject": null,
+        "action": null,
+        "object": null,
+        "key_period": null,
+        "key_values": null,
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "The percent change in real GDP in the first quarter ranged from –1.3 percent in Nebraska to –8.2 percent in New York and Nevada."
+      },
+      {
+        "event_type": "industry_supply_demand",
+        "subject": null,
+        "action": null,
+        "object": null,
+        "key_period": null,
+        "key_values": "Accommodation and food services was the leading contributor to the decrease in Nevada",
+        "conditions": null,
+        "evidence_type": "explicit",
+        "quote": "Accommodation and food services was the leading contributor to the decrease in Nevada, the state with the largest decrease."
+      }
+    ],
+    "industry_impacts": [],
+    "relation_quality_flags": [],
+    "event_cluster_id": null,
+    "extraction_version": "9c5c359d499e318d86d0d967eeb7efa1b424d4813fb0c46044d004af49af07cc",
+    "commit_verified_at": "2026-11-14T00:36:19.471676+00:00",
+    "raw_cleanup_status": "deleted",
+    "raw_deleted_at": "2026-11-14T00:36:19.536927+00:00",
+    "raw_deleted_paths": [
+      ".runtime\\simple\\pages\\ec5f89853a480e301b7423ce.json",
+      ".runtime\\simple\\model_cache\\569821197cf5548880d7f3358e839d8272214a79c70e746c6efd7bcf2bc1d2c9.json",
+      ".runtime\\simple\\model_cache\\b0059ab9b7e2d1f0065952cbb14d463f278ab0e10f5436273d4824ce9a7897bc.json",
+      ".runtime\\simple\\model_cache\\f02f2b15175b32476d5c5681497d8b8e58feb49ce3ee637703591b3f7e74b1ee.json"
+    ],
+    "raw_cleanup_errors": [],
+    "raw_cleanup_reason": "success",
+    "raw_policy_version": "raw-transient-1",
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "228b5e0bf375c276ceaba0ed336cb78af48eb1794419d7de4fca78ce4f255e46",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "classification_contract": "dictionary-scope-replacement-1",
+    "analysis_input": "legacy_summary",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "evidence_pack": {
+      "path": "evidence/ec5f89853a480e301b7423ce.json",
+      "sha256": "6e62d6bed6a827fb774e4689efb8cf3fe141922d86a03639a93579cfe9a976b3",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 13.327999999979511
+}

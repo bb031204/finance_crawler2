@@ -1,0 +1,204 @@
+{
+  "source_id": "a670630fe18e0a40f88ce997",
+  "status": "completed",
+  "source_record_hash": "a00059c1281fb88febddc6fe63e5c13d64a1dd1cbe261c8e41eed590f5970656",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000229/0001000229-16-000140-index.html",
+    "attempted_at": "2026-11-19T05:53:38.263020+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "dc0e285d50b49129480c696e9b1ab5685852d5686ef7435cd72df6d74a191db2"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/a670630fe18e0a40f88ce997.json",
+    "sha256": "0e8bd02ecf2536eb980f33010e3a3898b686c36bcf006afeb18546ac7dcc5190",
+    "bundled_path": "legacy_audit/a670630fe18e0a40f88ce997.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "e27c060d61edbc2aaf323d564a072305201baf2c58bbf182a02b37eb4588221c",
+      "llm_inferred_at": "2026-11-19T05:53:46.696174+00:00",
+      "model_duration_seconds": 6.1963657,
+      "prompt_tokens": 1538,
+      "completion_tokens": 306,
+      "selection": [
+        {
+          "source_id": "a670630fe18e0a40f88ce997",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Core Laboratories N.V. announced a quarterly cash dividend of $0.55 per share of common stock for shareholders of record on January 22, 2016, with the dividend payable on February",
+              "rationale": "The announcement of a dividend is a company-specific event and does not affect the broader industry or market.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:7384",
+              "name": "SERVICES-PHOTOFINISHING LABORATORIES",
+              "basis": "explicit",
+              "quote": "Core Laboratories N.V. announced a quarterly cash dividend of $0.55 per share of common stock for shareholders of record on January 22, 2016, with the dividend payable on February"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T05:53:46.709410+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "dc0e285d50b49129480c696e9b1ab5685852d5686ef7435cd72df6d74a191db2",
+    "raw_sha256": null,
+    "date_quote": "Date of report (date of earliest event reported): January 11, 2016",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000229/000100022916000140/clb-8k_dividend1q2016.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": true,
+    "reason": "The summary contains information about a dividend announcement, which is a financial event with implications for shareholders and the company's financial status",
+    "securities": [
+      {
+        "name": "Core Laboratories N.V.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Core Laboratories N.V."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:7384",
+        "name": "SERVICES-PHOTOFINISHING LABORATORIES",
+        "basis": "inferred",
+        "quote": "Core Laboratories N.V. announced a quarterly cash dividend of $0.55 per share of common stock for shareholders of record on January 22, 2016, with the dividend payable on February",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "7384",
+        "industry_name_standard": "SERVICES-PHOTOFINISHING LABORATORIES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Core Laboratories N.V. announced a quarterly cash dividend of $0.55 per share of common stock for shareholders of record on January 22, 2016, with the dividend payable on February"
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "entity_types": {
+      "Core Laboratories N.V.": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "a670630fe18e0a40f88ce997",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2016_01_11_Financial_Energy-Services_sec.json",
+        "sha256": "3b0b178f5ca02252be9b5311d7cf55829b36879ac09804eedc0b94e915bd1a29",
+        "filename": "2016_01_11_Financial_Energy-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "e7fdf874d5ccb87007eef8c80f59474528a7dd255d340a8e5df2eaf1090ad561",
+    "input_hash": "4988d7df30497eb3946bc508c2ed8b71a1ce51ed04a0f1496d4cb8a74962a42f",
+    "matching_audit_hash": "40729bfdc45de854bf0c44de38b64695168aef22ded682c4345dcf1f2756d715",
+    "legacy_security_evidence": [
+      {
+        "name": "Core Laboratories N.V.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Core Laboratories N.V. issued a press release announcing a quarterly cash dividend of $0.55 per share of common stock for shareholders of record on January 22, 2016 and payable February 19, 2016."
+      }
+    ],
+    "record_hash": "a00059c1281fb88febddc6fe63e5c13d64a1dd1cbe261c8e41eed590f5970656",
+    "outputs": [
+      {
+        "path": "US\\2016_01_11_Financial_Energy-Services_sec.json",
+        "sha256": "da5faf7e7e40df71a836895db5df0bad71c1a548663bf6fe86fc6e20ffdf8538"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2016-01-11",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:04.847323+00:00",
+      "fetched_at": "2026-11-11T00:59:31.257769+00:00",
+      "feature_available_at": "2026-11-11T00:59:41.892427+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T05:53:46.696174+00:00",
+    "feature_available_at": "2026-11-19T05:53:46.709410+00:00",
+    "commit_verified_at": "2026-11-12T14:29:54.589119+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "industry_unknown",
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Core Laboratories N.V. announced a quarterly cash dividend of $0.55 per share of common stock for shareholders of record on January 22, 2016, with the dividend payable on February",
+        "rationale": "The announcement of a dividend is a company-specific event and does not affect the broader industry or market.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Core Laboratories N.V. announced a quarterly cash dividend of $0.55 per share of common stock for shareholders of record on January 22, 2016, with the dividend payable on February"
+      }
+    ],
+    "relation_quality_flags": [],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000229/0001000229-16-000140-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "a00059c1281fb88febddc6fe63e5c13d64a1dd1cbe261c8e41eed590f5970656",
+    "content_hash": "dc0e285d50b49129480c696e9b1ab5685852d5686ef7435cd72df6d74a191db2",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T05:53:46.696646+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/a670630fe18e0a40f88ce997.json",
+      "sha256": "4721a9ab612d7ce586b65b605e7a30cfccc05a0eb3a7e95b64bdfb5081620457",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 8.46899999998277
+}

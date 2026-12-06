@@ -1,0 +1,269 @@
+{
+  "source_id": "f861a46f7030049f088aafd8",
+  "status": "completed",
+  "source_record_hash": "db1a6f34d36431a633efbd1135562e3222312000e9cb7bfb680e4b32966f4e29",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000275/0001214659-12-001013-index.html",
+    "attempted_at": "2026-11-19T09:47:09.441502+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "033c17e483b039a614c5400b9e75885b63942e4b2d41507b7c88037f589cc3c1"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/f861a46f7030049f088aafd8.json",
+    "sha256": "0e75a3630293abf00f679eb6ec5e9bb01fad480b124772e8a0d4e96fb10d6c3d",
+    "bundled_path": "legacy_audit/f861a46f7030049f088aafd8.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "569a44dfcdd09f853cf135f30b4c50bfc5eb27bfe0dcc031f513ec15eaa27b6f",
+      "llm_inferred_at": "2026-11-19T09:47:22.412734+00:00",
+      "model_duration_seconds": 10.6717606,
+      "prompt_tokens": 1584,
+      "completion_tokens": 566,
+      "selection": [
+        {
+          "source_id": "f861a46f7030049f088aafd8",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The filing includes information about the issuance of Senior Global Medium-Term Notes, Series E, with a principal amount of $5,000,000.",
+              "rationale": "The issuance of notes is a financial activity that relates to the banking and financial services industry, as it involves the creation of debt instruments and legal opinions on their validity.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "company",
+              "quote": "The document is a Form 6-K filing by Royal Bank of Canada, which is a report of a foreign private issuer under the Securities Exchange Act of 1934.",
+              "rationale": "The document is directly related to Royal Bank of Canada, a specific company, and its filing under the Securities Exchange Act of 1934.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "The document is a Form 6-K filing by Royal Bank of Canada, which is a report of a foreign private issuer under the Securities Exchange Act of 1934."
+            },
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "The filing includes information about the issuance of Senior Global Medium-Term Notes, Series E, with a principal amount of $5,000,000."
+            },
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "The filing includes information about the issuance of Senior Global Medium-Term Notes, Series E, with a principal amount of $5,000,000."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "eac51f91afbd09a6c8d18ae9cb1783bb81a50d62e53c446696ebdee84c2a5bbd",
+      "llm_inferred_at": "2026-11-19T09:47:30.613693+00:00",
+      "model_duration_seconds": 8.1961478,
+      "prompt_tokens": 1628,
+      "completion_tokens": 454,
+      "selection": [
+        {
+          "source_id": "f861a46f7030049f088aafd8",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "The document is a Form 6-K filing by Royal Bank of Canada, which is a report of a foreign private issuer under the Securities Exchange Act of 1934.",
+              "rationale": "The filing is specifically attributed to Royal Bank of Canada, indicating a company-level event.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The filing includes information about the issuance of Senior Global Medium-Term Notes, Series E, with a principal amount of $5,000,000.",
+              "rationale": "The issuance of notes is a financial activity that can have an impact on the broader banking and financial services industry.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "inferred",
+              "quote": "The document is a Form 6-K filing by Royal Bank of Canada, which is a report of a foreign private issuer under the Securities Exchange Act of 1934."
+            },
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "inferred",
+              "quote": "The filing includes information about the issuance of Senior Global Medium-Term Notes, Series E, with a principal amount of $5,000,000."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T09:47:30.626406+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "033c17e483b039a614c5400b9e75885b63942e4b2d41507b7c88037f589cc3c1",
+    "raw_sha256": null,
+    "date_quote": "Published=2012-03-06",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000275/000121465912001013/f361206k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Royal Bank of Canada",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Royal Bank of Canada"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:5cb1f4aac7515026",
+        "name": "Commercial Banks",
+        "basis": "inferred",
+        "quote": "The document is a Form 6-K filing by Royal Bank of Canada, which is a report of a foreign private issuer under the Securities Exchange Act of 1934.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "5cb1f4aac7515026",
+        "industry_name_standard": "Commercial Banks",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The document is a Form 6-K filing by Royal Bank of Canada, which is a report of a foreign private issuer under the Securities Exchange Act of 1934."
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "f861a46f7030049f088aafd8",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2012_03_06_Financial_Banking_sec.json",
+        "sha256": "76d3e09f8e043f660aedabe027de664ddb3f7e86b1d1fb6c51c21d2450ade317",
+        "filename": "2012_03_06_Financial_Banking_sec.json"
+      }
+    ],
+    "original_record_hash": "7efd3e22d0c1ea973f8cd2c169b904fede1e457d39dd1a81430fb810a1b5065e",
+    "input_hash": "c6730e562340553db8c435e6f7892b9741baf50d5db22069d7b2bd6d0893129a",
+    "matching_audit_hash": "747ca721846ac4b55f200a93d2f7ac54f1edd26ac5b59ccbf2c71d1bc7afe77c",
+    "legacy_security_evidence": [
+      {
+        "name": "Royal Bank of Canada",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Royal Bank of Canada"
+      }
+    ],
+    "record_hash": "db1a6f34d36431a633efbd1135562e3222312000e9cb7bfb680e4b32966f4e29",
+    "outputs": [
+      {
+        "path": "US\\2012_03_06_Financial_Banking_sec.json",
+        "sha256": "2319848dccbddef8d069470c8e832dc5885c87292f16c6b3edbd325a021fecf3"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2012-03-06",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:49.195879+00:00",
+      "fetched_at": "2026-11-10T22:45:44.702095+00:00",
+      "feature_available_at": "2026-11-10T22:45:52.295834+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T09:47:30.613693+00:00",
+    "feature_available_at": "2026-11-19T09:47:30.626406+00:00",
+    "commit_verified_at": "2026-11-12T13:52:39.562789+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "The document is a Form 6-K filing by Royal Bank of Canada, which is a report of a foreign private issuer under the Securities Exchange Act of 1934.",
+        "rationale": "The filing is specifically attributed to Royal Bank of Canada, indicating a company-level event.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The document is a Form 6-K filing by Royal Bank of Canada, which is a report of a foreign private issuer under the Securities Exchange Act of 1934."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000275/0001214659-12-001013-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "db1a6f34d36431a633efbd1135562e3222312000e9cb7bfb680e4b32966f4e29",
+    "content_hash": "033c17e483b039a614c5400b9e75885b63942e4b2d41507b7c88037f589cc3c1",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T09:47:30.614819+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/f861a46f7030049f088aafd8.json",
+      "sha256": "70aa0c7989bcad251f21b35e0ef9dc8aa478494a446ec2c07fe9a3488e5eafe1",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 21.21899999998277
+}

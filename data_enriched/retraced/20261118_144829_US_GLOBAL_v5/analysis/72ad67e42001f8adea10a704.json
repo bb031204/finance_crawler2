@@ -1,0 +1,181 @@
+{
+  "source_id": "72ad67e42001f8adea10a704",
+  "status": "completed",
+  "source_record_hash": "a58220cb7bf9574c4c2ce269da8298ed419c0e33bc48d639fb122c17942fa191",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000229/0001000229-14-000063-index.html",
+    "attempted_at": "2026-11-18T19:21:03.998149+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "1daa4063b4268e47acc306f962795a894dbab6ab4933e237466c45e4d50c30fc"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": ".runtime/simple/audit/72ad67e42001f8adea10a704.json",
+    "sha256": "94b261c22b8ff110c65b0e13b6aedda8495f9f05ec9d5db18ccc9c180ad754a4",
+    "bundled_path": "legacy_audit/72ad67e42001f8adea10a704.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "bf21ddd6aae30ab5f386e8ddbf239fb4d0652ad590f9faf11af1c5750dd484b5",
+      "llm_inferred_at": "2026-11-18T19:21:53.120895+00:00",
+      "model_duration_seconds": 4.0803807,
+      "prompt_tokens": 1010,
+      "completion_tokens": 186,
+      "selection": [
+        {
+          "source_id": "72ad67e42001f8adea10a704",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:8734",
+              "name": "SERVICES-TESTING LABORATORIES",
+              "basis": "explicit",
+              "quote": "On April 14, 2014, Core Laboratories N.V. issued a press release announcing a quarterly cash dividend of $0.50 per share of common stock for shareholders of record on April 25,"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T19:21:53.132131+00:00",
+  "audit": {
+    "source_id": "72ad67e42001f8adea10a704",
+    "url": "https://www.sec.gov/Archives/edgar/data/1000229/0001000229-14-000063-index.html",
+    "canonical_market": "US",
+    "origin_market": "US",
+    "source_published_at": "2014-04-14",
+    "date_quote": "SEC filing datePublished=2014-04-14",
+    "date_kind": "published",
+    "publication_validation_version": 3,
+    "source_body_hash": "1daa4063b4268e47acc306f962795a894dbab6ab4933e237466c45e4d50c30fc",
+    "raw_sha256": null,
+    "first_seen_at": "2026-11-11T04:56:11.457107+00:00",
+    "fetched_at": "2026-11-12T13:15:45.938335+00:00",
+    "first_extracted_at": "2026-11-12T13:15:58.027983+00:00",
+    "extracted_at": "2026-11-18T19:21:53.121471+00:00",
+    "feature_available_at": "2026-11-18T19:21:53.132131+00:00",
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "language": "en",
+    "securities": [
+      {
+        "name": "Core Laboratories N.V.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Core Laboratories N.V. issued a press release announcing a quarterly cash dividend of $0.50 per share of common stock for shareholders of record on April 25, 2014 and payable May 23, 2014."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:8734",
+        "name": "SERVICES-TESTING LABORATORIES",
+        "basis": "inferred",
+        "quote": "On April 14, 2014, Core Laboratories N.V. issued a press release announcing a quarterly cash dividend of $0.50 per share of common stock for shareholders of record on April 25,",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "8734",
+        "industry_name_standard": "SERVICES-TESTING LABORATORIES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On April 14, 2014, Core Laboratories N.V. issued a press release announcing a quarterly cash dividend of $0.50 per share of common stock for shareholders of record on April 25,"
+      }
+    ],
+    "impact_scope": [],
+    "analysis_schema_version": 1,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "security_cleanup": [],
+    "record_hash": "a58220cb7bf9574c4c2ce269da8298ed419c0e33bc48d639fb122c17942fa191",
+    "summary_cleanup": [],
+    "record_paths": [
+      "data\\US\\2014_04_14_dividends_Oil-&-Gas-Services_sec.json"
+    ],
+    "raw_deleted": [
+      ".runtime\\simple\\model_cache\\95d443672b6ee441f7ecbe3363a9b63501c3bcf453eb9caee8a799848ca20592.json",
+      ".runtime\\simple\\model_cache\\fdd23cc77a449954c0c7e1bb532db266954db2635d2e345a9203fa8109e6c7df.json",
+      ".runtime\\simple\\pages\\72ad67e42001f8adea10a704.json"
+    ],
+    "cleanup_errors": [],
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000229/000100022914000063/clb-8k_dividend2q2014.htm",
+    "request_url": "https://www.sec.gov/Archives/edgar/data/1000229/0001000229-14-000063-index.html",
+    "title": null,
+    "title_origin": "unknown",
+    "article_binding_version": 4,
+    "schema_version": "1.1",
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "llm_inferred_at": "2026-11-18T19:21:53.120895+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "content_hash": "1daa4063b4268e47acc306f962795a894dbab6ab4933e237466c45e4d50c30fc",
+    "source_type": "sec",
+    "entity_details": [
+      {
+        "name": "Core Laboratories N.V.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Core Laboratories N.V. issued a press release announcing a quarterly cash dividend of $0.50 per share of common stock for shareholders of record on April 25, 2014 and payable May 23, 2014.",
+        "entity_type": "unknown",
+        "entity_role": "unknown",
+        "role_quote": null
+      }
+    ],
+    "events": [],
+    "industry_impacts": [],
+    "relation_quality_flags": [],
+    "event_cluster_id": null,
+    "extraction_version": "8383bf76e4b45dccc09d4f6f606935117fa9b480df679be7da0c1be37b6c4bf9",
+    "commit_verified_at": "2026-11-12T13:15:58.048764+00:00",
+    "raw_cleanup_status": "deleted",
+    "raw_deleted_at": "2026-11-12T13:15:58.081607+00:00",
+    "raw_deleted_paths": [
+      ".runtime\\simple\\pages\\72ad67e42001f8adea10a704.json",
+      ".runtime\\simple\\model_cache\\95d443672b6ee441f7ecbe3363a9b63501c3bcf453eb9caee8a799848ca20592.json",
+      ".runtime\\simple\\model_cache\\fdd23cc77a449954c0c7e1bb532db266954db2635d2e345a9203fa8109e6c7df.json"
+    ],
+    "raw_cleanup_errors": [],
+    "raw_cleanup_reason": "success",
+    "raw_policy_version": "raw-transient-1",
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "a58220cb7bf9574c4c2ce269da8298ed419c0e33bc48d639fb122c17942fa191",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "classification_contract": "dictionary-scope-replacement-1",
+    "analysis_input": "legacy_summary",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "evidence_pack": {
+      "path": "evidence/72ad67e42001f8adea10a704.json",
+      "sha256": "04e513b54ca90149ffe679dc9cf05ce6f0e7c43a3250a3dc9e8181881d10ebf4",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 49.14100000000326
+}

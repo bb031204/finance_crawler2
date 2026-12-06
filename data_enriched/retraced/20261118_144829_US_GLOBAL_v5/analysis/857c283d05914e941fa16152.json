@@ -1,0 +1,233 @@
+{
+  "source_id": "857c283d05914e941fa16152",
+  "status": "completed",
+  "source_record_hash": "c8ed7c25da091ed3ad32841332012d1281c28dd0e0256cdc1680f5e2969bd11d",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001085/0001102624-16-001971-index.html",
+    "attempted_at": "2026-11-18T21:51:18.868707+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "04780b3d293beda9537f6e1fc7d0700a7df963358455faa8790634b2219bc569",
+    "summary_sha256": "23b469647b527bd9119736ea6067db4dbf51ccf64de27f08b6f330e68a43d1a9"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/857c283d05914e941fa16152.json",
+    "sha256": "5d627cc6bc9566b6c6f2cf8855df59be5841f9731a9a4aed1cfa120a1c821155",
+    "bundled_path": "legacy_audit/857c283d05914e941fa16152.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "2d2e7759ff9049806bbd811f0f07b1e9e74e59a1bd4a475211ac426c90be3138",
+      "llm_inferred_at": "2026-11-18T21:52:13.414475+00:00",
+      "model_duration_seconds": 9.4977685,
+      "prompt_tokens": 1975,
+      "completion_tokens": 364,
+      "selection": [
+        {
+          "source_id": "857c283d05914e941fa16152",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "This document is a Form 6-K filing by Brookfield Asset Management Inc.",
+              "rationale": "The document is a filing by Brookfield Asset Management Inc., indicating company-specific reporting obligations.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The company is based in Toronto, Canada, and its principal executive offices are located at Suite 300, Brookfield Place, 181 Bay Street, P.O.",
+              "rationale": "The company's location and operations are described, which are part of the broader financial services industry.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "inferred",
+              "quote": "The company is based in Toronto, Canada, and its principal executive offices are located at Suite 300, Brookfield Place, 181 Bay Street, P.O."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "7f8a0561ba4b0ed6999e2695b0a73953cbb931e048491d91c7735b50f11bb898",
+      "llm_inferred_at": "2026-11-18T21:52:19.007036+00:00",
+      "model_duration_seconds": 5.5866167,
+      "prompt_tokens": 2019,
+      "completion_tokens": 308,
+      "selection": [
+        {
+          "source_id": "857c283d05914e941fa16152",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "explicit",
+              "quote": "This document is a Form 6-K filing by Brookfield Asset Management Inc."
+            },
+            {
+              "industry_key": "SEC-SIC:6189",
+              "name": "ASSET-BACKED SECURITIES",
+              "basis": "explicit",
+              "quote": "The filing is submitted to the Securities and Exchange Commission (SEC) and includes an exhibit index."
+            },
+            {
+              "industry_key": "SEC-SIC:8741",
+              "name": "SERVICES-MANAGEMENT SERVICES",
+              "basis": "explicit",
+              "quote": "The company is based in Toronto, Canada, and its principal executive offices are located at Suite 300, Brookfield Place, 181 Bay Street, P.O."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-18T21:52:19.018725+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "23b469647b527bd9119736ea6067db4dbf51ccf64de27f08b6f330e68a43d1a9",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2016-01-20",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001085/000110262416001971/brookfieldasset6k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Brookfield Asset Management Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Brookfield Asset Management Inc."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:6189",
+        "name": "ASSET-BACKED SECURITIES",
+        "basis": "inferred",
+        "quote": "The filing is submitted to the Securities and Exchange Commission (SEC) and includes an exhibit index.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6189",
+        "industry_name_standard": "ASSET-BACKED SECURITIES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The filing is submitted to the Securities and Exchange Commission (SEC) and includes an exhibit index."
+      }
+    ],
+    "impact_scope": [],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "857c283d05914e941fa16152",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2016_01_20_Financial_Financial-Services_sec.json",
+        "sha256": "b428e9c3f54ce1cabfe6f3ba25f793352bb948178a2adf534aa265a243474479",
+        "filename": "2016_01_20_Financial_Financial-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "322744f2452ebf18aa71167ce2c0abe0228c9848a234132d36eb920bda642052",
+    "input_hash": "05a064f5ace75cfd21a77d8ef4807f6e3f8545195fa0a0832440bd8c91d0a97f",
+    "matching_audit_hash": "55907249e5630cef94b4aed3f2dd201795d0e79f0ee8615ac87ccfc3d2fd4feb",
+    "legacy_security_evidence": [
+      {
+        "name": "Brookfield Asset Management Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Brookfield Asset Management Inc."
+      }
+    ],
+    "record_hash": "c8ed7c25da091ed3ad32841332012d1281c28dd0e0256cdc1680f5e2969bd11d",
+    "outputs": [
+      {
+        "path": "US\\2016_01_20_Financial_Financial-Services_sec.json",
+        "sha256": "6f682b5152c80acd46f261e9fe27b3d53c69a8e28c168e86f61fb16ab94c74be"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2016-01-20",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:04.849469+00:00",
+      "fetched_at": "2026-11-11T01:22:45.350129+00:00",
+      "feature_available_at": "2026-11-11T01:22:53.467657+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-18T21:52:19.007036+00:00",
+    "feature_available_at": "2026-11-18T21:52:19.018725+00:00",
+    "commit_verified_at": "2026-11-12T13:53:03.460160+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001085/0001102624-16-001971-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "c8ed7c25da091ed3ad32841332012d1281c28dd0e0256cdc1680f5e2969bd11d",
+    "content_hash": "23b469647b527bd9119736ea6067db4dbf51ccf64de27f08b6f330e68a43d1a9",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-18T21:52:19.008166+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/857c283d05914e941fa16152.json",
+      "sha256": "86612feb54fa1f26b20c909d12ff86f36f44dc51c0b9a436eb8ae4d562f58606",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 60.15700000000652
+}

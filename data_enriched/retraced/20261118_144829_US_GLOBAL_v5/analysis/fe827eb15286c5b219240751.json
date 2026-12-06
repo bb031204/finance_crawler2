@@ -1,0 +1,193 @@
+{
+  "source_id": "fe827eb15286c5b219240751",
+  "status": "completed",
+  "source_record_hash": "56cda24ad9e4063854062d52d9dfd45dfe6c544771d2dc4acaf78bb8f6ee8015",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001115/0001193125-16-449323-index.html",
+    "attempted_at": "2026-11-19T10:07:00.044190+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "3d60f2ddd621bf73e8b3fcbc68c191674b56030eb6677b3e94defee753c0e929"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/fe827eb15286c5b219240751.json",
+    "sha256": "07667cd4147b93e1b35a66d37b0b658882defcae2f5ecf4f8c866cc48ba1e5b6",
+    "bundled_path": "legacy_audit/fe827eb15286c5b219240751.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "0b349c0e847143f7ef9745dd4b2a0cef2c40e1df6dea12466f2e696616e4d320",
+      "llm_inferred_at": "2026-11-19T10:07:07.151533+00:00",
+      "model_duration_seconds": 4.8435937,
+      "prompt_tokens": 1139,
+      "completion_tokens": 253,
+      "selection": [
+        {
+          "source_id": "fe827eb15286c5b219240751",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:2761",
+              "name": "MANIFOLD BUSINESS FORMS",
+              "basis": "explicit",
+              "quote": "On February 3, 2016, Geospace Technologies Corporation issued a press release regarding its operating results for the first fiscal quarter of 2016."
+            },
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "explicit",
+              "quote": "The company also filed the Form 8-K with the Securities and Exchange Commission, which includes the press release as an exhibit."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "488b22d4b68cfe740d9accaea999d7d220a2f6b372ccbfcf880df7f4b3072652",
+      "llm_inferred_at": "2026-11-19T10:07:10.346537+00:00",
+      "model_duration_seconds": 3.1903244,
+      "prompt_tokens": 1183,
+      "completion_tokens": 170,
+      "selection": [
+        {
+          "source_id": "fe827eb15286c5b219240751",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:2761",
+              "name": "MANIFOLD BUSINESS FORMS",
+              "basis": "explicit",
+              "quote": "On February 3, 2016, Geospace Technologies Corporation issued a press release regarding its operating results for the first fiscal quarter of 2016."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T10:07:10.357459+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "3d60f2ddd621bf73e8b3fcbc68c191674b56030eb6677b3e94defee753c0e929",
+    "raw_sha256": null,
+    "date_quote": "Date of Report (Date of earliest event reported): February 3, 2016",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001115/000119312516449323/d86413d8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Geospace Technologies Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "GEOSPACE TECHNOLOGIES CORPORATION"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "fe827eb15286c5b219240751",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2016_02_03_Financial-Report_Technology_sec.json",
+        "sha256": "261af895ff57b50b5261f36f767208a0cfeee21a934c44e64c1dd3afc2ca03b6",
+        "filename": "2016_02_03_Financial-Report_Technology_sec.json"
+      }
+    ],
+    "original_record_hash": "3b196547c5ed5064044894fe0dce99ecf7b67003264565168697084ed2420258",
+    "input_hash": "b5a746d2e78588fd820eee4e6b60414d852e93e25a3229bc0d9968f6dda92cbb",
+    "matching_audit_hash": "d2d319038fd119f7be566bb6f07004463605f779441fc8a411ec681d4f2b2fb9",
+    "legacy_security_evidence": [
+      {
+        "name": "Geospace Technologies Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "GEOSPACE TECHNOLOGIES CORPORATION"
+      }
+    ],
+    "record_hash": "56cda24ad9e4063854062d52d9dfd45dfe6c544771d2dc4acaf78bb8f6ee8015",
+    "outputs": [
+      {
+        "path": "US\\2016_02_03_Financial-Report_Technology_sec.json",
+        "sha256": "888478f1575389e23166e1c2a7c21e039a532d9998aa4a6a6207b3712251ac42"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2016-02-03",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:04.849469+00:00",
+      "fetched_at": "2026-11-11T01:24:48.382701+00:00",
+      "feature_available_at": "2026-11-11T01:24:58.439931+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T10:07:10.346537+00:00",
+    "feature_available_at": "2026-11-19T10:07:10.357459+00:00",
+    "commit_verified_at": "2026-11-12T13:53:04.751793+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001115/0001193125-16-449323-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "56cda24ad9e4063854062d52d9dfd45dfe6c544771d2dc4acaf78bb8f6ee8015",
+    "content_hash": "3d60f2ddd621bf73e8b3fcbc68c191674b56030eb6677b3e94defee753c0e929",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T10:07:10.346537+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/fe827eb15286c5b219240751.json",
+      "sha256": "9665a3877f4c91d397b6ff0ba1206de7e65887b0737bcdb659b0ddb061ac92a2",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 10.327999999979511
+}

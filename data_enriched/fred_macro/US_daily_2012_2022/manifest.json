@@ -1,0 +1,91 @@
+{
+  "schema_version": "fred_macro_shocks_v1",
+  "collector_version": "phase2_macro_enricher_v1",
+  "code_sha256": "f83a0c4fdbb73750fceb42672d3c9660ad8ef6f3f905a99a17efb9b057faf404",
+  "created_at": "2026-12-04T17:10:24.767663+00:00",
+  "window": [
+    "2012-01-01",
+    "2022-05-31"
+  ],
+  "zscore_window_days": 60,
+  "zscore_causality": "strictly_past_[t-W, t-1]",
+  "total_observation_dates": 2635,
+  "series": {
+    "treasury_2y": {
+      "fred_id": "DGS2",
+      "kind": "rate_diff",
+      "observations": 2605,
+      "zscore_valid": 2594,
+      "first_date": "2012-01-03",
+      "last_date": "2022-05-31",
+      "from_cache": true
+    },
+    "treasury_10y": {
+      "fred_id": "DGS10",
+      "kind": "rate_diff",
+      "observations": 2605,
+      "zscore_valid": 2594,
+      "first_date": "2012-01-03",
+      "last_date": "2022-05-31",
+      "from_cache": true
+    },
+    "yield_curve_10y2y": {
+      "fred_id": "T10Y2Y",
+      "kind": "rate_diff",
+      "observations": 2605,
+      "zscore_valid": 2594,
+      "first_date": "2012-01-03",
+      "last_date": "2022-05-31",
+      "from_cache": true
+    },
+    "breakeven_inflation_10y": {
+      "fred_id": "T10YIE",
+      "kind": "rate_diff",
+      "observations": 2605,
+      "zscore_valid": 2594,
+      "first_date": "2012-01-03",
+      "last_date": "2022-05-31",
+      "from_cache": true
+    },
+    "baa_credit_spread_10y": {
+      "fred_id": "BAA10Y",
+      "kind": "rate_diff",
+      "observations": 2602,
+      "zscore_valid": 2591,
+      "first_date": "2012-01-03",
+      "last_date": "2022-05-31",
+      "from_cache": false
+    },
+    "vix_close": {
+      "fred_id": "VIXCLS",
+      "kind": "log_diff",
+      "observations": 2621,
+      "zscore_valid": 2610,
+      "first_date": "2012-01-03",
+      "last_date": "2022-05-31",
+      "from_cache": true
+    },
+    "wti_crude": {
+      "fred_id": "DCOILWTICO",
+      "kind": "log_diff",
+      "observations": 2601,
+      "zscore_valid": 2588,
+      "first_date": "2012-01-03",
+      "last_date": "2022-05-31",
+      "from_cache": true
+    },
+    "usd_broad_index": {
+      "fred_id": "DTWEXBGS",
+      "kind": "log_diff",
+      "observations": 2589,
+      "zscore_valid": 2578,
+      "first_date": "2012-01-03",
+      "last_date": "2022-05-31",
+      "from_cache": true
+    }
+  },
+  "files": {
+    "fred_macro_daily.jsonl": "5f71f1572e8ecbca4bb616892530e91d9513999c472e59fa2b925ccfe3166177",
+    "fred_macro_daily.csv": "fc0cf5451053a5d9aeeec1ee7603d66060e41051029e7409cef00e49267ec96b"
+  }
+}

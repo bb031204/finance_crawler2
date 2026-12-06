@@ -1,0 +1,239 @@
+{
+  "source_id": "c6ddffefd99eed4cd8e9e596",
+  "status": "completed",
+  "source_record_hash": "793e663ba1e43596e2e7b552daba2b8dfefa604ded9256c6e5c178e9bfc02933",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000623/0001104659-22-026861-index.html",
+    "attempted_at": "2026-11-19T07:34:38.117551+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "6c5bdd41be89746d8c12b70c4dafe56b6788149bfc053399ded9450077e50b8c"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": ".runtime/simple/audit/c6ddffefd99eed4cd8e9e596.json",
+    "sha256": "ab2eb8b2ad0d02b5b9e80ad49c6717f0a71222af4ef344525fc276134430e6b4",
+    "bundled_path": "legacy_audit/c6ddffefd99eed4cd8e9e596.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "47e3d06f09967a0a2c2f89a5f0537946186b90045f81c1e2f0017c6cba61d42e",
+      "llm_inferred_at": "2026-11-19T07:34:48.306404+00:00",
+      "model_duration_seconds": 8.1245002,
+      "prompt_tokens": 1588,
+      "completion_tokens": 423,
+      "selection": [
+        {
+          "source_id": "c6ddffefd99eed4cd8e9e596",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The description is subject to the full text of the Fourth Amendment attached as Exhibit 10.1.",
+              "rationale": "The amendment modifies terms of the credit facilities, which is a financial activity affecting the financial services industry.",
+              "confidence": 0.9
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "The Fourth Amendment amends the original Credit Agreement to, among other things, adjust the maximum Net Debt to EBITDA Ratio financial covenant to specific ratios for various fiscal quarters.",
+              "rationale": "The amendment involves financial covenant adjustments, which are relevant to the broader US equity and financial markets.",
+              "confidence": 0.8
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The description is subject to the full text of the Fourth Amendment attached as Exhibit 10.1."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "The description is subject to the full text of the Fourth Amendment attached as Exhibit 10.1."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "13d09b3ba1f5446eff5ab6cdd92fc297018ba5c07ac8f4e359306cf2e282ada0",
+      "llm_inferred_at": "2026-11-19T07:34:55.191866+00:00",
+      "model_duration_seconds": 6.8795892,
+      "prompt_tokens": 1632,
+      "completion_tokens": 372,
+      "selection": [
+        {
+          "source_id": "c6ddffefd99eed4cd8e9e596",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On February 22, 2022, Schweitzer-Mauduit International, Inc. and SWM Luxembourg entered into the Fourth Amendment to the Credit Agreement, modifying terms of the Revolving Credit",
+              "rationale": "The event is specific to Schweitzer-Mauduit International, Inc. and SWM Luxembourg, indicating a company-level impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "The Fourth Amendment amends the original Credit Agreement to, among other things, adjust the maximum Net Debt to EBITDA Ratio financial covenant to specific ratios for various fiscal quarters.",
+              "rationale": "The amendment involves financial covenant adjustments, which are relevant to the broader US equity market as they affect financial conditions and credit terms.",
+              "confidence": 0.85
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6153",
+              "name": "SHORT-TERM BUSINESS CREDIT INSTITUTIONS",
+              "basis": "explicit",
+              "quote": "The description is subject to the full text of the Fourth Amendment attached as Exhibit 10.1."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T07:34:55.203936+00:00",
+  "audit": {
+    "source_id": "c6ddffefd99eed4cd8e9e596",
+    "url": "https://www.sec.gov/Archives/edgar/data/1000623/0001104659-22-026861-index.html",
+    "canonical_market": "US",
+    "origin_market": "US",
+    "source_published_at": "2022-02-25",
+    "date_quote": "SEC filing datePublished=2022-02-25",
+    "date_kind": "published",
+    "publication_validation_version": 3,
+    "source_body_hash": "6c5bdd41be89746d8c12b70c4dafe56b6788149bfc053399ded9450077e50b8c",
+    "raw_sha256": null,
+    "first_seen_at": "2026-11-11T04:55:59.000366+00:00",
+    "fetched_at": "2026-11-12T06:55:39.893001+00:00",
+    "first_extracted_at": "2026-11-12T06:56:15.434111+00:00",
+    "extracted_at": "2026-11-19T07:34:55.191866+00:00",
+    "feature_available_at": "2026-11-19T07:34:55.203936+00:00",
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "language": "en",
+    "securities": [],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "analysis_schema_version": 1,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "security_cleanup": [
+      {
+        "code": "SWM",
+        "reason": "unsupported_company_code_label_removed"
+      }
+    ],
+    "record_hash": "793e663ba1e43596e2e7b552daba2b8dfefa604ded9256c6e5c178e9bfc02933",
+    "summary_cleanup": [],
+    "record_paths": [
+      "data\\US\\2022_02_25_Finance_Textiles_sec.json"
+    ],
+    "raw_deleted": [
+      ".runtime\\simple\\model_cache\\1ac60a58a7c8f59b3a52c94f5f0d710606f2e43c231eca898dbd05f860df4ac8.json",
+      ".runtime\\simple\\model_cache\\2d46b7aca40d1cefba83e95ff954f9cde2d3def7861a763e924d32ade3827992.json",
+      ".runtime\\simple\\model_cache\\6164335f32b6004adb71e7871e5e97ca042ea4d29c9eb80897f1b2e1ae7ae452.json",
+      ".runtime\\simple\\model_cache\\6adee2ad678e0bf1d109ed811086c081e4d657e72f8152874167b1f2cce389a7.json",
+      ".runtime\\simple\\model_cache\\efd5aaaaf74fae9af81f67d64c196f63d59ed4e1bdaa404c5e22c85d022c194e.json",
+      ".runtime\\simple\\pages\\c6ddffefd99eed4cd8e9e596.json"
+    ],
+    "cleanup_errors": [],
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000623/000110465922026861/tm227667d1_8k.htm",
+    "request_url": "https://www.sec.gov/Archives/edgar/data/1000623/0001104659-22-026861-index.html",
+    "title": null,
+    "title_origin": "unknown",
+    "article_binding_version": 4,
+    "schema_version": "1.1",
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "llm_inferred_at": "2026-11-19T07:34:55.191866+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "content_hash": "6c5bdd41be89746d8c12b70c4dafe56b6788149bfc053399ded9450077e50b8c",
+    "source_type": "sec",
+    "entity_details": [],
+    "events": [],
+    "industry_impacts": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "event_cluster_id": null,
+    "extraction_version": "86b156d337a441bf6140c83a8f37448bdde87d39a8488f72a327871516a5b590",
+    "commit_verified_at": "2026-11-12T06:56:15.485116+00:00",
+    "raw_cleanup_status": "deleted",
+    "raw_deleted_at": "2026-11-12T06:56:15.592977+00:00",
+    "raw_deleted_paths": [
+      ".runtime\\simple\\pages\\c6ddffefd99eed4cd8e9e596.json",
+      ".runtime\\simple\\model_cache\\6adee2ad678e0bf1d109ed811086c081e4d657e72f8152874167b1f2cce389a7.json",
+      ".runtime\\simple\\model_cache\\2d46b7aca40d1cefba83e95ff954f9cde2d3def7861a763e924d32ade3827992.json",
+      ".runtime\\simple\\model_cache\\6164335f32b6004adb71e7871e5e97ca042ea4d29c9eb80897f1b2e1ae7ae452.json",
+      ".runtime\\simple\\model_cache\\efd5aaaaf74fae9af81f67d64c196f63d59ed4e1bdaa404c5e22c85d022c194e.json",
+      ".runtime\\simple\\model_cache\\1ac60a58a7c8f59b3a52c94f5f0d710606f2e43c231eca898dbd05f860df4ac8.json"
+    ],
+    "raw_cleanup_errors": [],
+    "raw_cleanup_reason": "success",
+    "raw_policy_version": "raw-transient-1",
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "On February 22, 2022, Schweitzer-Mauduit International, Inc. and SWM Luxembourg entered into the Fourth Amendment to the Credit Agreement, modifying terms of the Revolving Credit",
+        "rationale": "The event is specific to Schweitzer-Mauduit International, Inc. and SWM Luxembourg, indicating a company-level impact.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On February 22, 2022, Schweitzer-Mauduit International, Inc. and SWM Luxembourg entered into the Fourth Amendment to the Credit Agreement, modifying terms of the Revolving Credit"
+      }
+    ],
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "793e663ba1e43596e2e7b552daba2b8dfefa604ded9256c6e5c178e9bfc02933",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "classification_contract": "dictionary-scope-replacement-1",
+    "analysis_input": "legacy_summary",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "evidence_pack": {
+      "path": "evidence/c6ddffefd99eed4cd8e9e596.json",
+      "sha256": "b9787b1dd68ee6ec90d86b11b44fac62f1f74378f332caa5587cdfe2c627b40d",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 17.09399999998277
+}

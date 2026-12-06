@@ -1,0 +1,296 @@
+{
+  "source_id": "db1bfb8f9626472a254314a9",
+  "status": "completed",
+  "source_record_hash": "2ee7a6f1e5e51954f9d6f1e401e89353267655aed04b93c3bbdf7bb6c0804604",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000209/0001193125-19-086063-index.html",
+    "attempted_at": "2026-11-19T08:30:31.780369+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "8a7bc52ae749ffda7dc7dcaacdeb08ed6e4724f992f9c8eef6db88ca16d9e099"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/db1bfb8f9626472a254314a9.json",
+    "sha256": "338c15e897d763d13169f5cf08c6f667b277e528a345fabe0851bff3a7dd811d",
+    "bundled_path": "legacy_audit/db1bfb8f9626472a254314a9.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "d7cb1b0dfd80c445f071e6e708de19aced3f2475814e1dfc85d483f9f88344f0",
+      "llm_inferred_at": "2026-11-19T08:30:42.385801+00:00",
+      "model_duration_seconds": 8.3749922,
+      "prompt_tokens": 1899,
+      "completion_tokens": 438,
+      "selection": [
+        {
+          "source_id": "db1bfb8f9626472a254314a9",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On March 22, 2019, Medallion Financial Corp. entered into several Note Purchase Agreements with institutional investors relating to the private placement of its $30 million",
+              "rationale": "The event is specific to Medallion Financial Corp. and involves a private placement of notes, which is a company-level financial activity.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "The Notes are unsecured and unsubordinated, ranking pari passu with the Company's existing and future unsecured and unsubordinated indebtedness."
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "The Notes are unsecured and unsubordinated, ranking pari passu with the Company's existing and future unsecured and unsubordinated indebtedness."
+            },
+            {
+              "industry_key": "TRSR:b77d150d2b7cc6d3",
+              "name": "Finance/Investors Services",
+              "basis": "explicit",
+              "quote": "The Notes are unsecured and unsubordinated, ranking pari passu with the Company's existing and future unsecured and unsubordinated indebtedness."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "2b47ca7fec65e613c67df9bad9f504e0197240a24ce77f2e9a4f2ae10efd8554",
+      "llm_inferred_at": "2026-11-19T08:30:50.487975+00:00",
+      "model_duration_seconds": 8.0962502,
+      "prompt_tokens": 1943,
+      "completion_tokens": 459,
+      "selection": [
+        {
+          "source_id": "db1bfb8f9626472a254314a9",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On March 22, 2019, Medallion Financial Corp. entered into several Note Purchase Agreements with institutional investors relating to the private placement of its $30 million",
+              "rationale": "The event is specific to Medallion Financial Corp. and does not affect the broader industry or market.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "explicit",
+              "quote": "On March 22, 2019, Medallion Financial Corp. entered into several Note Purchase Agreements with institutional investors relating to the private placement of its $30 million"
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "On March 22, 2019, Medallion Financial Corp. entered into several Note Purchase Agreements with institutional investors relating to the private placement of its $30 million"
+            },
+            {
+              "industry_key": "TRSR:b77d150d2b7cc6d3",
+              "name": "Finance/Investors Services",
+              "basis": "explicit",
+              "quote": "On March 22, 2019, Medallion Financial Corp. entered into several Note Purchase Agreements with institutional investors relating to the private placement of its $30 million"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T08:30:50.499619+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "8a7bc52ae749ffda7dc7dcaacdeb08ed6e4724f992f9c8eef6db88ca16d9e099",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2019-03-26",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000209/000119312519086063/d724547d8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "The summary details a debt financing transaction involving Medallion Financial Corp., including the terms of the notes, interest rate, maturity, and use of net,",
+    "securities": [
+      {
+        "name": "Medallion Financial Corp.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Medallion Financial Corp."
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:7d8172e8794ecf56",
+        "name": "Diversified Financial Services",
+        "basis": "inferred",
+        "quote": "On March 22, 2019, Medallion Financial Corp. entered into several Note Purchase Agreements with institutional investors relating to the private placement of its $30 million",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "7d8172e8794ecf56",
+        "industry_name_standard": "Diversified Financial Services",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On March 22, 2019, Medallion Financial Corp. entered into several Note Purchase Agreements with institutional investors relating to the private placement of its $30 million"
+      },
+      {
+        "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+        "name": "Financials",
+        "basis": "inferred",
+        "quote": "On March 22, 2019, Medallion Financial Corp. entered into several Note Purchase Agreements with institutional investors relating to the private placement of its $30 million",
+        "industry_standard": "SP500-SECTOR",
+        "industry_version": "released-reference-v1",
+        "industry_code": "4e4f1565fb7c9f2a",
+        "industry_name_standard": "Financials",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On March 22, 2019, Medallion Financial Corp. entered into several Note Purchase Agreements with institutional investors relating to the private placement of its $30 million"
+      },
+      {
+        "industry_key": "TRSR:b77d150d2b7cc6d3",
+        "name": "Finance/Investors Services",
+        "basis": "inferred",
+        "quote": "On March 22, 2019, Medallion Financial Corp. entered into several Note Purchase Agreements with institutional investors relating to the private placement of its $30 million",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "b77d150d2b7cc6d3",
+        "industry_name_standard": "Finance/Investors Services",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On March 22, 2019, Medallion Financial Corp. entered into several Note Purchase Agreements with institutional investors relating to the private placement of its $30 million"
+      }
+    ],
+    "impact_scope": [
+      "company"
+    ],
+    "entity_types": {
+      "Medallion Financial Corp.": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "db1bfb8f9626472a254314a9",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2019_03_26_Debt-Financing_Financial-Services_sec.json",
+        "sha256": "1e059812f91d6ed2a9d7835b0602f50ec704937731be6e19885dc98d096715dd",
+        "filename": "2019_03_26_Debt-Financing_Financial-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "b45eb5038e85dbd2392979ef57fcfe574bea9e89ddf924e31e1f781541b913fb",
+    "input_hash": "56f23bbb4d91b8ac5cbb2b5a4c68c9d28548ecfa021a9eaaaee5cca674a0f3d0",
+    "matching_audit_hash": "03804b2096f1fb70a11da2b3a5d515182c1bf638b421f7205d4502aa77262402",
+    "legacy_security_evidence": [
+      {
+        "name": "8.25% Senior Notes due March 22, 2024",
+        "ticker": null,
+        "exchange": null,
+        "quote": "8.25% Senior Notes due March 22, 2024"
+      }
+    ],
+    "record_hash": "2ee7a6f1e5e51954f9d6f1e401e89353267655aed04b93c3bbdf7bb6c0804604",
+    "outputs": [
+      {
+        "path": "US\\2019_03_26_Debt-Financing_Financial-Services_sec.json",
+        "sha256": "0bdf837a19a48ea86156e5a7945ae86dd4c322ea3ff12e59b8bb52e50030da0f"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2019-03-26",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:19.616617+00:00",
+      "fetched_at": "2026-11-11T13:36:48.242227+00:00",
+      "feature_available_at": "2026-11-11T13:37:02.822553+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T08:30:50.487975+00:00",
+    "feature_available_at": "2026-11-19T08:30:50.499619+00:00",
+    "commit_verified_at": "2026-11-12T14:48:26.856453+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "industry_unknown",
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "On March 22, 2019, Medallion Financial Corp. entered into several Note Purchase Agreements with institutional investors relating to the private placement of its $30 million",
+        "rationale": "The event is specific to Medallion Financial Corp. and does not affect the broader industry or market.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On March 22, 2019, Medallion Financial Corp. entered into several Note Purchase Agreements with institutional investors relating to the private placement of its $30 million"
+      }
+    ],
+    "relation_quality_flags": [],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000209/0001193125-19-086063-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "2ee7a6f1e5e51954f9d6f1e401e89353267655aed04b93c3bbdf7bb6c0804604",
+    "content_hash": "8a7bc52ae749ffda7dc7dcaacdeb08ed6e4724f992f9c8eef6db88ca16d9e099",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T08:30:50.489048+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/db1bfb8f9626472a254314a9.json",
+      "sha256": "3f48f1eaac1dcb2962dfb3faeeba1f10b58ba772bb8760d82f7d42386689c902",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 18.73499999998603
+}

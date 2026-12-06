@@ -1,0 +1,208 @@
+{
+  "source_id": "fd1ca027dbe4f2deba717e0e",
+  "status": "completed",
+  "source_record_hash": "55c86365e8869b3e0c6389d8defab356c5fba68cddb2748e373cef9f01736622",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001250/0001104659-13-007337-index.html",
+    "attempted_at": "2026-11-19T10:01:14.741074+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "1f53e64304f9bb062fbdf4f834a025c23d3237c0a2b1844123449a5490e0faf5"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/fd1ca027dbe4f2deba717e0e.json",
+    "sha256": "9dec334bfbe291c458e8de346b1cade8f89df1ac873f8ab6246dbb1199d7205b",
+    "bundled_path": "legacy_audit/fd1ca027dbe4f2deba717e0e.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "91814f0ec7afefb2021d61c427c366e496f2f87a6d3eac3172e42966bcd1ae04",
+      "llm_inferred_at": "2026-11-19T10:01:22.702042+00:00",
+      "model_duration_seconds": 5.9026631,
+      "prompt_tokens": 1642,
+      "completion_tokens": 296,
+      "selection": [
+        {
+          "source_id": "fd1ca027dbe4f2deba717e0e",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On February 5, 2013, Estée Lauder Companies Inc. issued a press release announcing its financial results for the fiscal quarter ended December 31, 2012. The release included the",
+              "rationale": "The text specifically mentions Estée Lauder Companies Inc. and its financial results and dividend announcement, which are company-specific events.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:5621",
+              "name": "RETAIL-WOMEN'S CLOTHING STORES",
+              "basis": "explicit",
+              "quote": "On February 5, 2013, Estée Lauder Companies Inc. issued a press release announcing its financial results for the fiscal quarter ended December 31, 2012. The release included the"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "9a481e83313ab1af752880cf5bb94a7f91767d26f81b71b7dfcdf10c4caace37",
+      "llm_inferred_at": "2026-11-19T10:01:29.741682+00:00",
+      "model_duration_seconds": 7.0342545,
+      "prompt_tokens": 1686,
+      "completion_tokens": 392,
+      "selection": [
+        {
+          "source_id": "fd1ca027dbe4f2deba717e0e",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:5735",
+              "name": "RETAIL-RECORD & PRERECORDED TAPE STORES",
+              "basis": "explicit",
+              "quote": "On February 5, 2013, Estée Lauder Companies Inc. issued a press release announcing its financial results for the fiscal quarter ended December 31, 2012. The release included the"
+            },
+            {
+              "industry_key": "SEC-SIC:5621",
+              "name": "RETAIL-WOMEN'S CLOTHING STORES",
+              "basis": "explicit",
+              "quote": "On February 5, 2013, Estée Lauder Companies Inc. issued a press release announcing its financial results for the fiscal quarter ended December 31, 2012. The release included the"
+            },
+            {
+              "industry_key": "SEC-SIC:2330",
+              "name": "WOMEN'S, MISSES', AND JUNIORS OUTERWEAR",
+              "basis": "explicit",
+              "quote": "On February 5, 2013, Estée Lauder Companies Inc. issued a press release announcing its financial results for the fiscal quarter ended December 31, 2012. The release included the"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T10:01:29.753669+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "1f53e64304f9bb062fbdf4f834a025c23d3237c0a2b1844123449a5490e0faf5",
+    "raw_sha256": null,
+    "date_quote": "Date of Report (Date of earliest event reported) February 5, 2013",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001250/000110465913007337/a13-4327_18k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Estée Lauder Companies Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "The Estée Lauder Companies Inc."
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "fd1ca027dbe4f2deba717e0e",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2013_02_05_Finance_Beauty_sec.json",
+        "sha256": "3c29d34c3171c331a648c32a5cf684a508610b91fbc906b66da97838e546f1fa",
+        "filename": "2013_02_05_Finance_Beauty_sec.json"
+      }
+    ],
+    "original_record_hash": "18d3e616d37b5999f3d3cbb9f50669dc8e22bb62834b80a9d4f1f0103419f477",
+    "input_hash": "8939ac7432cbb69f70a7ac20a31245944236a5349574dc43b8acb9ae0e78e2cf",
+    "matching_audit_hash": "ca25da8cc6920d8e0ad84628cbf6d23b4cea9ea2355553c5c557f917b3baf363",
+    "legacy_security_evidence": [
+      {
+        "name": "Estée Lauder Companies Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "The Estée Lauder Companies Inc."
+      }
+    ],
+    "record_hash": "55c86365e8869b3e0c6389d8defab356c5fba68cddb2748e373cef9f01736622",
+    "outputs": [
+      {
+        "path": "US\\2013_02_05_Finance_Beauty_sec.json",
+        "sha256": "eed7b86e70786a20eec652c2ee298cb6399c31de97b26e26176e92f466482386"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2013-02-05",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:53.191892+00:00",
+      "fetched_at": "2026-11-10T23:41:11.315041+00:00",
+      "feature_available_at": "2026-11-10T23:41:19.093692+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T10:01:29.741682+00:00",
+    "feature_available_at": "2026-11-19T10:01:29.753669+00:00",
+    "commit_verified_at": "2026-11-12T13:52:44.179532+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001250/0001104659-13-007337-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "55c86365e8869b3e0c6389d8defab356c5fba68cddb2748e373cef9f01736622",
+    "content_hash": "1f53e64304f9bb062fbdf4f834a025c23d3237c0a2b1844123449a5490e0faf5",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T10:01:29.742195+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/fd1ca027dbe4f2deba717e0e.json",
+      "sha256": "2a3a082eab873b6d4cac91a4dedfcf14aedf16154338f28bfe55f30bf32b2d8f",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 15.03200000000652
+}

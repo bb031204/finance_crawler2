@@ -1,0 +1,174 @@
+{
+  "source_id": "ca024a90996dcccc53455207",
+  "status": "completed",
+  "source_record_hash": "4dfb6503c1bf03845ecdb1733b3a306f6e299e40ada0bbb14fb98664021ad30d",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000683/0001213900-19-000210-index.html",
+    "attempted_at": "2026-11-19T07:46:20.212602+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "faf78227ee081450cf033e08096b9712cf58553494d2c306c5dbb3ad66865c12"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/ca024a90996dcccc53455207.json",
+    "sha256": "189620c599af6a82ea0ac241dd0f6e9f3658cd7f0f5ec03ae1741a69385ba9a7",
+    "bundled_path": "legacy_audit/ca024a90996dcccc53455207.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "086e66ffa268daec5896f5570d31fd49e04e269b7934e6e8bfa6d0b068c5a1ad",
+      "llm_inferred_at": "2026-11-19T07:46:27.015892+00:00",
+      "model_duration_seconds": 4.5076944,
+      "prompt_tokens": 2088,
+      "completion_tokens": 193,
+      "selection": [
+        {
+          "source_id": "ca024a90996dcccc53455207",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:7384",
+              "name": "SERVICES-PHOTOFINISHING LABORATORIES",
+              "basis": "explicit",
+              "quote": "On January 2, 2019, the Buyer of BLONDER TONGUE LABORATORIES INC provided notice to the Seller that it is exercising its right to extend the closing date for up to an additional 20"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T07:46:27.027695+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "faf78227ee081450cf033e08096b9712cf58553494d2c306c5dbb3ad66865c12",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2019-01-04",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000683/000121390019000210/f8k010219_blondertongue.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "The summary details a transaction extension, including the payment of an extension deposit and the new closing date, which are substantive financial actions.",
+    "securities": [
+      {
+        "name": "BLONDER TONGUE LABORATORIES INC",
+        "ticker": null,
+        "exchange": null,
+        "quote": "BLONDER TONGUE LABORATORIES INC"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "SEC-SIC:7384",
+        "name": "SERVICES-PHOTOFINISHING LABORATORIES",
+        "basis": "inferred",
+        "quote": "On January 2, 2019, the Buyer of BLONDER TONGUE LABORATORIES INC provided notice to the Seller that it is exercising its right to extend the closing date for up to an additional 20",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "7384",
+        "industry_name_standard": "SERVICES-PHOTOFINISHING LABORATORIES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "On January 2, 2019, the Buyer of BLONDER TONGUE LABORATORIES INC provided notice to the Seller that it is exercising its right to extend the closing date for up to an additional 20"
+      }
+    ],
+    "impact_scope": [],
+    "entity_types": {
+      "BLONDER TONGUE LABORATORIES INC": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "ca024a90996dcccc53455207",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2019_01_04_Transaction-Extension_Technology_sec.json",
+        "sha256": "ad94f3b314121ea211c2d8096b9be0b05e3c1ca83429b9c366a97ad64be342f8",
+        "filename": "2019_01_04_Transaction-Extension_Technology_sec.json"
+      }
+    ],
+    "original_record_hash": "a3a377b58cd1e61eb05a4fc290cb6778c2da45ad4a68ae6cec551c54ea11024c",
+    "input_hash": "5003bb3bef500ed5c579e2d423d46d37faf75276f05f23f052ebcfa3081bd7b2",
+    "matching_audit_hash": "5697d2eef4fbc30ea01d9050f299d00389aae036876bf025d8570e55058cb6b1",
+    "legacy_security_evidence": [],
+    "record_hash": "4dfb6503c1bf03845ecdb1733b3a306f6e299e40ada0bbb14fb98664021ad30d",
+    "outputs": [
+      {
+        "path": "US\\2019_01_04_Transaction-Extension_Technology_sec.json",
+        "sha256": "3f42c2f5ba1f97ab1e983f31a0c3a57c9925882ec2d8a8c0d6db28341af13dc3"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2019-01-04",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:19.617623+00:00",
+      "fetched_at": "2026-11-11T13:51:31.480872+00:00",
+      "feature_available_at": "2026-11-11T13:51:46.499515+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T07:46:27.015892+00:00",
+    "feature_available_at": "2026-11-19T07:46:27.027695+00:00",
+    "commit_verified_at": "2026-11-12T14:47:03.216447+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000683/0001213900-19-000210-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "4dfb6503c1bf03845ecdb1733b3a306f6e299e40ada0bbb14fb98664021ad30d",
+    "content_hash": "faf78227ee081450cf033e08096b9712cf58553494d2c306c5dbb3ad66865c12",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T07:46:27.015892+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/ca024a90996dcccc53455207.json",
+      "sha256": "096520fe9b058750dacc0e46322cf9244d18769ccdb126f83ae34757bb0b3fea",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 6.828000000037719
+}

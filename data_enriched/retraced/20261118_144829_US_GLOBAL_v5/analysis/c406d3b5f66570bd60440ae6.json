@@ -1,0 +1,240 @@
+{
+  "source_id": "c406d3b5f66570bd60440ae6",
+  "status": "completed",
+  "source_record_hash": "f45be5c4300d08b70391dbce5b5343c80b9a5264a18071e0efe696338eba51d6",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000623/0001000623-15-000037-index.html",
+    "attempted_at": "2026-11-19T07:26:58.082792+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "8b33af6e86cf9b0d5438e140927015b741b6b9c043c558675b12e6ea82340cf9"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/c406d3b5f66570bd60440ae6.json",
+    "sha256": "40280c5336fa2f42bcb59f1c0b9dbd543724765a9b873782ce731ee3d7957fd0",
+    "bundled_path": "legacy_audit/c406d3b5f66570bd60440ae6.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "13f63d15d00bc91625b00fee3bd6faa81f98626966fe63d3b78dc4157bdfccab",
+      "llm_inferred_at": "2026-11-19T07:27:08.629753+00:00",
+      "model_duration_seconds": 8.2674907,
+      "prompt_tokens": 2058,
+      "completion_tokens": 422,
+      "selection": [
+        {
+          "source_id": "c406d3b5f66570bd60440ae6",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On March 13, 2015, Jeffrey A. Cook, Executive Vice President, Chief Financial Officer, and Treasurer of Schweitzer-Mauduit International, Inc., notified the company of his",
+              "rationale": "The article discusses internal management changes at Schweitzer-Mauduit International, Inc., which is a specific company. The changes involve senior management resignations and replacements, which are company-specific events.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "company",
+              "quote": "Additionally, Stephen Dunmead, Chief Operating Officer of the company, notified the company of his intention to resign effective April 15, 2015.",
+              "rationale": "This sentence confirms that Stephen Dunmead, another senior executive, is resigning from the company, which is a company-specific event.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "company",
+              "quote": "There are no immediate plans to find a permanent replacement for Dunmead.",
+              "rationale": "This statement indicates that the company is not planning to replace Dunmead immediately, which is a company-specific decision.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:8741",
+              "name": "SERVICES-MANAGEMENT SERVICES",
+              "basis": "inferred",
+              "quote": "Robert J."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "e68bc3ffe9582e9b152404dbcf4ec42a91ecf0fc40fa0687af7c35a18ee6299c",
+      "llm_inferred_at": "2026-11-19T07:27:14.698087+00:00",
+      "model_duration_seconds": 6.0617852,
+      "prompt_tokens": 2102,
+      "completion_tokens": 333,
+      "selection": [
+        {
+          "source_id": "c406d3b5f66570bd60440ae6",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "On March 13, 2015, Jeffrey A. Cook, Executive Vice President, Chief Financial Officer, and Treasurer of Schweitzer-Mauduit International, Inc., notified the company of his",
+              "rationale": "The article discusses internal management changes at Schweitzer-Mauduit International, Inc., which is a specific company, and does not reference broader industry or market impacts.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "company",
+              "quote": "Additionally, Stephen Dunmead, Chief Operating Officer of the company, notified the company of his intention to resign effective April 15, 2015.",
+              "rationale": "This sentence confirms that the resignations are internal company events and not related to industry or market-wide impacts.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:8741",
+              "name": "SERVICES-MANAGEMENT SERVICES",
+              "basis": "inferred",
+              "quote": "Robert J."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T07:27:14.711615+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "8b33af6e86cf9b0d5438e140927015b741b6b9c043c558675b12e6ea82340cf9",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2015-03-18",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000623/000100062315000037/cookdunmead8-k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "The summary details management changes within Schweitzer-Mauduit International, Inc., including retirements and resignations of senior executives, and the roles",
+    "securities": [
+      {
+        "name": "Schweitzer-Mauduit International, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Schweitzer-Mauduit International, Inc."
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "entity_types": {
+      "Schweitzer-Mauduit International, Inc.": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "c406d3b5f66570bd60440ae6",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2015_03_18_management-changes_Textiles_sec.json",
+        "sha256": "ad47d85d46519a2852ffa4bcebee766853a7170971d16ae00a32f40a57f8ea4c",
+        "filename": "2015_03_18_management-changes_Textiles_sec.json"
+      }
+    ],
+    "original_record_hash": "1e52886d999956f0987570e58794c798bc869ac351c1a19d75ac7ef6ffe3b6ea",
+    "input_hash": "045e22658ee71d175708b2407a900de2796b7c3fd5b1f62e7c68d15d97f63747",
+    "matching_audit_hash": "0ac9983300a93297f315cc57030d7133c27bb2f28b07e8c3bfc21b514eda0fb6",
+    "legacy_security_evidence": [
+      {
+        "name": "Schweitzer-Mauduit International, Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Schweitzer-Mauduit International, Inc."
+      }
+    ],
+    "record_hash": "f45be5c4300d08b70391dbce5b5343c80b9a5264a18071e0efe696338eba51d6",
+    "outputs": [
+      {
+        "path": "US\\2015_03_18_management-changes_Textiles_sec.json",
+        "sha256": "56ef3ace4aeae464085c34bcd9b84d4f3a5667318dfd4b6cb09e9a33cc0ad065"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2015-03-18",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:00.824285+00:00",
+      "fetched_at": "2026-11-11T00:25:09.456348+00:00",
+      "feature_available_at": "2026-11-11T10:37:26.525470+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T07:27:14.698087+00:00",
+    "feature_available_at": "2026-11-19T07:27:14.711615+00:00",
+    "commit_verified_at": "2026-11-12T14:24:27.414623+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "industry_unknown",
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Additionally, Stephen Dunmead, Chief Operating Officer of the company, notified the company of his intention to resign effective April 15, 2015.",
+        "rationale": "This sentence confirms that the resignations are internal company events and not related to industry or market-wide impacts.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Additionally, Stephen Dunmead, Chief Operating Officer of the company, notified the company of his intention to resign effective April 15, 2015."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000623/0001000623-15-000037-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "f45be5c4300d08b70391dbce5b5343c80b9a5264a18071e0efe696338eba51d6",
+    "content_hash": "8b33af6e86cf9b0d5438e140927015b741b6b9c043c558675b12e6ea82340cf9",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T07:27:14.698598+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/c406d3b5f66570bd60440ae6.json",
+      "sha256": "b80602b9971776722f52c06793708ea3c2d038b391cd89e121379d13edbe4781",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 16.64100000000326
+}

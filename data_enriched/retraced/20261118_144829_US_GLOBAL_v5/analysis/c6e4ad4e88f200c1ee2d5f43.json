@@ -1,0 +1,319 @@
+{
+  "source_id": "c6e4ad4e88f200c1ee2d5f43",
+  "status": "completed",
+  "source_record_hash": "b75a01a595f92eccc18005f3bb1ab929b435bcd88c2e6a19df06cbe53d474635",
+  "source_trace": {
+    "requested_url": "https://home.treasury.gov/news/press-releases/tg1792",
+    "attempted_at": "2026-11-19T07:35:03.277847+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "0c759989186e60bd489134bd89fc5f4cb4819392dc10b182ef46c872e57c2e8c"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/c6e4ad4e88f200c1ee2d5f43.json",
+    "sha256": "dffdb9cc2152c935cf73cddf7a6456536e4172324b9f8bdeb20ed6d8e7274abf",
+    "bundled_path": "legacy_audit/c6e4ad4e88f200c1ee2d5f43.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "e6e854996abac2e4fb77c4dc8315650a93497cc642f7e88b3aac358145063469",
+      "llm_inferred_at": "2026-11-19T07:35:25.089925+00:00",
+      "model_duration_seconds": 19.3065416,
+      "prompt_tokens": 2064,
+      "completion_tokens": 1023,
+      "selection": [
+        {
+          "source_id": "c6e4ad4e88f200c1ee2d5f43",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "SCB is required to implement policies to prevent future violations and provide OFAC with compliance reviews.",
+              "rationale": "The settlement involves a major bank (Standard Chartered Bank) and addresses its practices that interfered with U.S. economic sanctions, which is an industry-wide issue affecting the banking sector.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The agreement addresses SCB’s London and Dubai offices for their involvement in practices that interfered with U.S.",
+              "rationale": "The actions of SCB, a major bank, impacted the banking industry by violating U.S. sanctions regulations, which are industry-wide policies.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "market",
+              "quote": "This settlement is part of a combined $327 million resolution with federal and local government partners.",
+              "rationale": "The settlement involves a significant amount of money and federal government partners, indicating a broad impact on the U.S. financial market.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "On December 10, 2012, the U.S. Department of the Treasury’s Office of Foreign Assets Control (OFAC) announced a $132 million settlement with Standard Chartered Bank (SCB) for apparent violations of U.S. sanctions programs. This settlement is part of a combined $327 million resolution with federal and local government partners. The agreement",
+              "rationale": "The settlement involves a major bank and federal government partners, indicating a broad impact on the U.S. financial market.",
+              "confidence": 0.85
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "SCB is required to implement policies to prevent future violations and provide OFAC with compliance reviews."
+            },
+            {
+              "industry_key": "TRSR:8fb987d55323ad3b",
+              "name": "Major Banks",
+              "basis": "explicit",
+              "quote": "The agreement addresses SCB’s London and Dubai offices for their involvement in practices that interfered with U.S."
+            },
+            {
+              "industry_key": "TRSR:2510232a8915045a",
+              "name": "Fluid Controls",
+              "basis": "explicit",
+              "quote": "The agreement addresses SCB’s London and Dubai offices for their involvement in practices that interfered with U.S."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "industry_scope_quote": "actions led to millions of dollars in payments being routed through U.S. banks for sanctioned entities. SCB is required to implement policies to prevent future violations and",
+              "industry_name_original": "Commercial Banks",
+              "mechanism": "The settlement involves a major bank (Standard Chartered Bank) and addresses its practices that interfered with U.S. economic sanctions, which is an industry-wide issue affecting the banking sector.",
+              "confidence": 0.95,
+              "quote": "SCB is required to implement policies to prevent future violations and provide OFAC with compliance reviews."
+            },
+            {
+              "industry_key": "TRSR:8fb987d55323ad3b",
+              "industry_scope_quote": "actions led to millions of dollars in payments being routed through U.S. banks for sanctioned entities. SCB is required to implement policies to prevent future violations and",
+              "industry_name_original": "Major Banks",
+              "mechanism": "The actions of SCB, a major bank, impacted the banking industry by violating U.S. sanctions regulations, which are industry-wide policies.",
+              "confidence": 0.9,
+              "quote": "The agreement addresses SCB’s London and Dubai offices for their involvement in practices that interfered with U.S."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "41c65d540de074e049803e3ad08c8b63431a483c5d8afd0dd7ba5a0d141d5d4c",
+      "llm_inferred_at": "2026-11-19T07:35:44.473656+00:00",
+      "model_duration_seconds": 19.3765846,
+      "prompt_tokens": 2108,
+      "completion_tokens": 1065,
+      "selection": [
+        {
+          "source_id": "c6e4ad4e88f200c1ee2d5f43",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "This settlement is part of a combined $327 million resolution with federal and local government partners.",
+              "rationale": "The settlement involves U.S. federal and local government partners, indicating a broader industry impact on financial institutions and regulatory compliance.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "industry",
+              "quote": "SCB is required to implement policies to prevent future violations and provide OFAC with compliance reviews.",
+              "rationale": "The requirement for compliance reviews indicates an industry-wide impact on banking and financial institutions.",
+              "confidence": 0.85
+            },
+            {
+              "scope": "market",
+              "quote": "This settlement is part of a combined $327 million resolution with federal and local government partners.",
+              "rationale": "The settlement involves federal and local government partners, which suggests a broader impact on the U.S. financial market.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "On December 10, 2012, the U.S. Department of the Treasury’s Office of Foreign Assets Control (OFAC) announced a $132 million settlement with Standard Chartered Bank (SCB) for apparent violations of U.S. sanctions programs. This settlement is part of a combined $327 million resolution with federal and local government partners. The agreement",
+              "rationale": "The settlement involves U.S. federal and local government partners, which indicates a broader impact on the U.S. financial market.",
+              "confidence": 0.8
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "name": "Commercial Banks",
+              "basis": "explicit",
+              "quote": "SCB is required to implement policies to prevent future violations and provide OFAC with compliance reviews."
+            },
+            {
+              "industry_key": "TRSR:8fb987d55323ad3b",
+              "name": "Major Banks",
+              "basis": "explicit",
+              "quote": "SCB is required to implement policies to prevent future violations and provide OFAC with compliance reviews."
+            },
+            {
+              "industry_key": "SEC-SIC:6021",
+              "name": "NATIONAL COMMERCIAL BANKS",
+              "basis": "explicit",
+              "quote": "SCB is required to implement policies to prevent future violations and provide OFAC with compliance reviews."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:5cb1f4aac7515026",
+              "industry_scope_quote": "actions led to millions of dollars in payments being routed through U.S. banks for sanctioned entities. SCB is required to implement policies to prevent future violations and",
+              "industry_name_original": "Commercial Banks",
+              "mechanism": "regulatory compliance",
+              "confidence": 0.85,
+              "quote": "actions led to millions of dollars in payments being routed through U.S. banks for sanctioned entities. SCB is required to implement policies to prevent future violations and"
+            },
+            {
+              "industry_key": "TRSR:8fb987d55323ad3b",
+              "industry_scope_quote": "actions led to millions of dollars in payments being routed through U.S. banks for sanctioned entities. SCB is required to implement policies to prevent future violations and",
+              "industry_name_original": "Major Banks",
+              "mechanism": "regulatory compliance",
+              "confidence": 0.85,
+              "quote": "actions led to millions of dollars in payments being routed through U.S. banks for sanctioned entities. SCB is required to implement policies to prevent future violations and"
+            },
+            {
+              "industry_key": "SEC-SIC:6021",
+              "industry_scope_quote": "actions led to millions of dollars in payments being routed through U.S. banks for sanctioned entities. SCB is required to implement policies to prevent future violations and",
+              "industry_name_original": "NATIONAL COMMERCIAL BANKS",
+              "mechanism": "regulatory compliance",
+              "confidence": 0.85,
+              "quote": "actions led to millions of dollars in payments being routed through U.S. banks for sanctioned entities. SCB is required to implement policies to prevent future violations and"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T07:35:44.485864+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "0c759989186e60bd489134bd89fc5f4cb4819392dc10b182ef46c872e57c2e8c",
+    "raw_sha256": null,
+    "date_quote": "December 10, 2012 (Archived Content)",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": null,
+    "useful": true,
+    "reason": "The summary details a settlement involving Standard Chartered Bank (SCB) for sanctions violations, including specific regulations and financial penalties.",
+    "securities": [
+      {
+        "name": "Standard Chartered Bank",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Standard Chartered Bank (SCB)"
+      },
+      {
+        "name": "U.S. Department of the Treasury’s Office of Foreign Assets Control (OFAC)",
+        "ticker": null,
+        "exchange": null,
+        "quote": "U.S. Department of the Treasury’s Office of Foreign Assets Control (OFAC)"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "entity_types": {
+      "Standard Chartered Bank": "company",
+      "U.S. Department of the Treasury’s Office of Foreign Assets Control (OFAC)": "organization"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "c6e4ad4e88f200c1ee2d5f43",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2012_12_10_Banking_Financial-Services_treasury.json",
+        "sha256": "4ad6156ace433ead52ec63c1569d128597399582299bee0a5eb9f09f7ad387e0",
+        "filename": "2012_12_10_Banking_Financial-Services_treasury.json"
+      }
+    ],
+    "original_record_hash": "25b02fc6d74241851e7da4622d43c891ae8972597533d7ed5b2b6d5ad0aa8f70",
+    "input_hash": "491b582ad0d6950641599b6b00b5a36b17f5a78e2066ef56e2982897ece7a25d",
+    "matching_audit_hash": "cdcb0948b5fbc475ded608ba39e6d786fdf4436638bfd0e2394fd326a5b1e7cd",
+    "legacy_security_evidence": [],
+    "record_hash": "b75a01a595f92eccc18005f3bb1ab929b435bcd88c2e6a19df06cbe53d474635",
+    "outputs": [
+      {
+        "path": "US\\2012_12_10_Banking_Financial-Services_treasury.json",
+        "sha256": "2b7e6b3c9341dfee729904a68226fc5af509b82f39cd0bf733bcca3bb50ea10b"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2012-12-10",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T13:34:44.471087+00:00",
+      "fetched_at": "2026-11-10T14:33:44.885100+00:00",
+      "feature_available_at": "2026-11-10T17:53:13.398361+00:00",
+      "availability_basis": "migration"
+    },
+    "llm_inferred_at": "2026-11-19T07:35:44.473656+00:00",
+    "feature_available_at": "2026-11-19T07:35:44.485864+00:00",
+    "commit_verified_at": "2026-11-12T13:59:30.430740+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_impact_unverified",
+      "industry_mention_unverified",
+      "industry_rejection_mechanism_label_only",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://home.treasury.gov/news/press-releases/tg1792",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "b75a01a595f92eccc18005f3bb1ab929b435bcd88c2e6a19df06cbe53d474635",
+    "content_hash": "0c759989186e60bd489134bd89fc5f4cb4819392dc10b182ef46c872e57c2e8c",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T07:35:44.474397+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/c6e4ad4e88f200c1ee2d5f43.json",
+      "sha256": "73e0579415168f061bbe9376177fa9a764d846c2cec3ffa39153c77c60f0acd9",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 41.23399999999674
+}

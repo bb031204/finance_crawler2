@@ -1,0 +1,233 @@
+{
+  "source_id": "d4767b878500ebb75e04f5da",
+  "status": "completed",
+  "source_record_hash": "c650a9942b864dda9993e2e7a4fde9739b63fcfc7536f189ef862f7c09dd3439",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001082/0001104659-17-015950-index.html",
+    "attempted_at": "2026-11-19T08:13:55.662246+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "f4c043bb0b9c9a8ebfb52c6f505b66d31deafa8f7e9e5661046dc6c20f832f76"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/d4767b878500ebb75e04f5da.json",
+    "sha256": "63fc4ab1bda615d4397c749d709e1bafeacca721e388625424d2eae68b9560e3",
+    "bundled_path": "legacy_audit/d4767b878500ebb75e04f5da.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "bd958ed151afbeec89f0857b83edb1db75158ff622e1a485f7f8cca0cb6b6dab",
+      "llm_inferred_at": "2026-11-19T08:14:05.791224+00:00",
+      "model_duration_seconds": 7.0729634,
+      "prompt_tokens": 2067,
+      "completion_tokens": 353,
+      "selection": [
+        {
+          "source_id": "d4767b878500ebb75e04f5da",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "DISH Network Corporation issued $1 billion in 2.375% Convertible Notes due 2024 to institutional accredited investors.",
+              "rationale": "The event is specific to DISH Network Corporation, a single company, and involves its issuance of convertible notes.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The Notes are issued in a private placement under Section 4(a)(2) of the Securities Act.",
+              "rationale": "The issuance of convertible notes is a financial activity that falls under the broader finance/investors services industry, as it involves securities and capital markets.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:b77d150d2b7cc6d3",
+              "name": "Finance/Investors Services",
+              "basis": "inferred",
+              "quote": "The Notes are issued in a private placement under Section 4(a)(2) of the Securities Act."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "903921adbd9ea88d4f1fdc25246b303da090cc56da10af75ecdc5c9ef44dd502",
+      "llm_inferred_at": "2026-11-19T08:14:12.322684+00:00",
+      "model_duration_seconds": 6.5251871,
+      "prompt_tokens": 2111,
+      "completion_tokens": 355,
+      "selection": [
+        {
+          "source_id": "d4767b878500ebb75e04f5da",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "DISH Network Corporation issued $1 billion in 2.375% Convertible Notes due 2024 to institutional accredited investors.",
+              "rationale": "The event is specific to DISH Network Corporation, a single company, and does not imply broader industry or market impact.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "The Notes are issued in a private placement under Section 4(a)(2) of the Securities Act.",
+              "rationale": "The issuance of convertible notes is a financial activity that falls under the broader finance/investors services industry, as it involves securities and capital raising.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:b77d150d2b7cc6d3",
+              "name": "Finance/Investors Services",
+              "basis": "inferred",
+              "quote": "The Notes are issued in a private placement under Section 4(a)(2) of the Securities Act."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T08:14:12.362173+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "f4c043bb0b9c9a8ebfb52c6f505b66d31deafa8f7e9e5661046dc6c20f832f76",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2017-03-13",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001082/000110465917015950/a17-8131_28k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "DISH Network Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "DISH Network Corporation"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "d4767b878500ebb75e04f5da",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2017_03_13_securities_telecommunications_sec.json",
+        "sha256": "1650ca526e4c8324134322c34204d6c0cce1a5731b714b541e8d21c312a6f494",
+        "filename": "2017_03_13_securities_telecommunications_sec.json"
+      }
+    ],
+    "original_record_hash": "853998a88fe842f9ab21ff3106d2a95bb732e0d975a0f11f1fd0a6285c7a3250",
+    "input_hash": "f3f4d9f7bc3bacbf1a4407655b74330ee12583c827eba7d6f653384a8d6eb00c",
+    "matching_audit_hash": "b68cd63004d300346778576b9a0b57d37e3bbb5567737db9f71217cd4e144310",
+    "legacy_security_evidence": [
+      {
+        "name": "DISH Network Corporation",
+        "ticker": null,
+        "exchange": null,
+        "quote": "DISH Network Corporation"
+      }
+    ],
+    "record_hash": "c650a9942b864dda9993e2e7a4fde9739b63fcfc7536f189ef862f7c09dd3439",
+    "outputs": [
+      {
+        "path": "US\\2017_03_13_securities_telecommunications_sec.json",
+        "sha256": "5e2f01cdb445c7e8fc78fdfce72f909d3116a9700ea53d3bc275d0faeffd7a8f"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2017-03-13",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:10.447076+00:00",
+      "fetched_at": "2026-11-11T12:24:40.498677+00:00",
+      "feature_available_at": "2026-11-11T12:25:05.417898+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T08:14:12.322684+00:00",
+    "feature_available_at": "2026-11-19T08:14:12.362173+00:00",
+    "commit_verified_at": "2026-11-12T13:53:13.945315+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "DISH Network Corporation issued $1 billion in 2.375% Convertible Notes due 2024 to institutional accredited investors.",
+        "rationale": "The event is specific to DISH Network Corporation, a single company, and does not imply broader industry or market impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "DISH Network Corporation issued $1 billion in 2.375% Convertible Notes due 2024 to institutional accredited investors."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001082/0001104659-17-015950-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "c650a9942b864dda9993e2e7a4fde9739b63fcfc7536f189ef862f7c09dd3439",
+    "content_hash": "f4c043bb0b9c9a8ebfb52c6f505b66d31deafa8f7e9e5661046dc6c20f832f76",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T08:14:12.323201+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/d4767b878500ebb75e04f5da.json",
+      "sha256": "601ff98551f9d8fc27c301f68928143ce9ffbb910b2788d6cd7e03198850408c",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 16.71899999998277
+}

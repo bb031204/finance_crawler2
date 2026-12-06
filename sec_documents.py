@@ -55,7 +55,9 @@ def filing_documents(tree, expected_form=None):
         document = FilingDocument(int(sequence), kind, description, links[0])
         if EXHIBIT_TYPE.fullmatch(kind):
             path = urlsplit(links[0]).path.lower()
-            if not path.endswith(('.jpg', '.jpeg', '.gif', '.png', '.xml', '.xsd', '.zip')):
+            if not path.endswith(('.jpg', '.jpeg', '.gif', '.png', '.xml', '.xsd', '.zip',
+                                  '.xls', '.xlsx', '.doc', '.docx', '.ppt', '.pptx',
+                                  '.bin', '.dat', '.tar', '.gz', '.swf', '.mp4', '.mp3', '.wav', '.avi', '.mov')):
                 exhibits.append(document)
         elif (kind == expected_form if expected_form else bool(re.fullmatch(r'(?:\d+-[A-Z]+|[A-Z]+)(?:/A)?', kind))):
             main.append(document)

@@ -1,0 +1,249 @@
+{
+  "source_id": "aab04d7a00d2c3249ce768a1",
+  "status": "completed",
+  "source_record_hash": "073b06f5c6f7ae91259e3cbb41f79fd64c94ef79fe6d774fc37d22d0fcb693ae",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000045/0001193125-12-035754-index.html",
+    "attempted_at": "2026-11-19T06:11:38.489651+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "1679606aa994cbd85dc21664538c7cbef52d238cd10faf174edfbaa4dab38a1c"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/aab04d7a00d2c3249ce768a1.json",
+    "sha256": "ee3dc6fa957ee3415cbf9862ae908bb9b37a9a73f2e4a687c9d042b42f6f03de",
+    "bundled_path": "legacy_audit/aab04d7a00d2c3249ce768a1.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "823247a5fc0a63a16e7741d02c95cebf8336ad9cf9ef9e83ed17c91067546008",
+      "llm_inferred_at": "2026-11-19T06:11:52.630864+00:00",
+      "model_duration_seconds": 11.6218579,
+      "prompt_tokens": 1928,
+      "completion_tokens": 601,
+      "selection": [
+        {
+          "source_id": "aab04d7a00d2c3249ce768a1",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Nicholas Financial, Inc. (NASDAQ: NICK) reported its results for the three months ended December 31, 2011. The company announced that net earnings increased by 20% to $5,363,000",
+              "rationale": "The company's financial results are directly reported, indicating a company-specific impact.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "industry",
+              "quote": "Diluted net earnings per share rose by 18% to $0.45, up from $0.38 in the prior year period.",
+              "rationale": "The financial performance of Nicholas Financial, Inc. is part of the financial services industry, and its performance can have an impact on the broader industry.",
+              "confidence": 0.8
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:e6342b6ec276df75",
+              "name": "Auto Parts:O.E.M.",
+              "basis": "explicit",
+              "quote": "Diluted net earnings per share rose by 18% to $0.45, up from $0.38 in the prior year period."
+            },
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "explicit",
+              "quote": "Nicholas Financial, Inc. (NASDAQ: NICK) reported its results for the three months ended December 31, 2011. The company announced that net earnings increased by 20% to $5,363,000"
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "explicit",
+              "quote": "Diluted net earnings per share rose by 18% to $0.45, up from $0.38 in the prior year period."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "e3718c3c05cd3a3b73b963a32b477868537793fc5c2ecbf46e8f385d52acda1f",
+      "llm_inferred_at": "2026-11-19T06:12:01.255461+00:00",
+      "model_duration_seconds": 8.6186781,
+      "prompt_tokens": 1972,
+      "completion_tokens": 483,
+      "selection": [
+        {
+          "source_id": "aab04d7a00d2c3249ce768a1",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Nicholas Financial, Inc. (NASDAQ: NICK) reported its results for the three months ended December 31, 2011. The company announced that net earnings increased by 20% to $5,363,000",
+              "rationale": "The report details the financial performance of Nicholas Financial, Inc., indicating a company-specific event.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "company",
+              "quote": "Diluted net earnings per share rose by 18% to $0.45, up from $0.38 in the prior year period.",
+              "rationale": "This is a direct financial performance metric for the company, indicating a company-specific impact.",
+              "confidence": 1.0
+            },
+            {
+              "scope": "company",
+              "quote": "Revenue also increased by 7% to $17,140,000, compared to $15,995,000 in the same period of 2010.",
+              "rationale": "This is a company-specific revenue increase, indicating a company-level impact.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:6200",
+              "name": "SECURITY & COMMODITY BROKERS, DEALERS, EXCHANGES & SERVICES",
+              "basis": "explicit",
+              "quote": "Nicholas Financial, Inc. (NASDAQ: NICK) reported its results for the three months ended December 31, 2011. The company announced that net earnings increased by 20% to $5,363,000"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T06:12:01.267551+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "1679606aa994cbd85dc21664538c7cbef52d238cd10faf174edfbaa4dab38a1c",
+    "raw_sha256": null,
+    "date_quote": "Date of Report (Date of earliest event reported) February 2, 2012",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000045/000119312512035754/d293072d8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Nicholas Financial, Inc.",
+        "ticker": "NICK",
+        "exchange": null,
+        "quote": "Nicholas Financial, Inc. (NASDAQ: NICK)"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "aab04d7a00d2c3249ce768a1",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2012_02_02_Financial-Services_Financial-Services_sec.json",
+        "sha256": "03111e0755f261f5bd77fb06092956db807a77bfa9b7dfe1a56e842aa3c07dee",
+        "filename": "2012_02_02_Financial-Services_Financial-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "94703ed8be11bc04ae4e6b027ae2f69b3f1a01203ec675723b32ea2f81393547",
+    "input_hash": "a6d56f5e0d2d8e5a36aae6f761dafb0900225594c67fda56fb7e7a647f3287de",
+    "matching_audit_hash": "b942b74b2d37f922c7d7b5e6a5e299f8b030ddb39c22f3405d391aeb2fecc103",
+    "legacy_security_evidence": [
+      {
+        "name": "Nicholas Financial, Inc.",
+        "ticker": "NICK",
+        "exchange": null,
+        "quote": "Nicholas Financial, Inc. (NASDAQ: NICK)"
+      }
+    ],
+    "record_hash": "073b06f5c6f7ae91259e3cbb41f79fd64c94ef79fe6d774fc37d22d0fcb693ae",
+    "outputs": [
+      {
+        "path": "US\\2012_02_02_Financial-Services_Financial-Services_sec.json",
+        "sha256": "89e603db272fd943ace209b6e0c0c34464ce9a0a9e728c51b810df8866952e60"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2012-02-02",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:49.192879+00:00",
+      "fetched_at": "2026-11-10T22:24:36.187091+00:00",
+      "feature_available_at": "2026-11-10T22:24:45.175372+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T06:12:01.255461+00:00",
+    "feature_available_at": "2026-11-19T06:12:01.267551+00:00",
+    "commit_verified_at": "2026-11-12T13:52:38.153438+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Diluted net earnings per share rose by 18% to $0.45, up from $0.38 in the prior year period.",
+        "rationale": "This is a direct financial performance metric for the company, indicating a company-specific impact.",
+        "confidence": 1.0,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Diluted net earnings per share rose by 18% to $0.45, up from $0.38 in the prior year period."
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000045/0001193125-12-035754-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "073b06f5c6f7ae91259e3cbb41f79fd64c94ef79fe6d774fc37d22d0fcb693ae",
+    "content_hash": "1679606aa994cbd85dc21664538c7cbef52d238cd10faf174edfbaa4dab38a1c",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T06:12:01.256467+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/aab04d7a00d2c3249ce768a1.json",
+      "sha256": "7d19d73fdcf4171f3198e3dc4959ae987c09536e69e2f5661fc8be88c30f1438",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 22.81200000003446
+}

@@ -1,0 +1,196 @@
+{
+  "source_id": "a277a384387a07374978dcf2",
+  "status": "completed",
+  "source_record_hash": "1954b4c0bfd9a1400f588009c19c7820ea3fc91470f2af9beaf8d983d1245ca5",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1001233/0001193125-20-038600-index.html",
+    "attempted_at": "2026-11-19T05:43:10.139999+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "6b78f37230f0e0b731c5483858f5aad15f111f1449ca483a354dacbfe032fd34"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/a277a384387a07374978dcf2.json",
+    "sha256": "9af5c7c6dabb0f4186fe3d4c46492340977c74346be97bbb5e0a4add49cd6b28",
+    "bundled_path": "legacy_audit/a277a384387a07374978dcf2.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "9f3815a6454ab43794f7a259d2dfbffafbc050a4d3e264180229d5ebb3460fee",
+      "llm_inferred_at": "2026-11-19T05:43:18.176424+00:00",
+      "model_duration_seconds": 5.7520648,
+      "prompt_tokens": 1701,
+      "completion_tokens": 249,
+      "selection": [
+        {
+          "source_id": "a277a384387a07374978dcf2",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "The Company’s common stock is traded under the ticker symbol SGMO on the Nasdaq Global Select Market.",
+              "rationale": "The article specifically mentions the company's stock ticker and exchange, indicating a company-level impact.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:9995",
+              "name": "NON-OPERATING ESTABLISHMENTS",
+              "basis": "explicit",
+              "quote": "The Company’s common stock is traded under the ticker symbol SGMO on the Nasdaq Global Select Market."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "0582b91c6c75fd4aae3e9aa79ca08a5dbbf4fb5e1817e2f444f15fa225d30ac2",
+      "llm_inferred_at": "2026-11-19T05:43:21.405114+00:00",
+      "model_duration_seconds": 3.222424,
+      "prompt_tokens": 1745,
+      "completion_tokens": 160,
+      "selection": [
+        {
+          "source_id": "a277a384387a07374978dcf2",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:9995",
+              "name": "NON-OPERATING ESTABLISHMENTS",
+              "basis": "explicit",
+              "quote": "The Company’s common stock is traded under the ticker symbol SGMO on the Nasdaq Global Select Market."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T05:43:21.416123+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "6b78f37230f0e0b731c5483858f5aad15f111f1449ca483a354dacbfe032fd34",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2020-02-14",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1001233/000119312520038600/d891664d8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": null,
+    "reason": "Recovered from unchanged legacy record and matching audit",
+    "securities": [
+      {
+        "name": "Common Stock",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Common Stock"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "method": "verified_legacy_metadata",
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "source_id": "a277a384387a07374978dcf2",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2020_02_14_Corporate-Governance_Biotechnology_sec.json",
+        "sha256": "d6499f427d0354ffde9b9f9f3b3d19b307e1f38e094740288363860e38a5dc6c",
+        "filename": "2020_02_14_Corporate-Governance_Biotechnology_sec.json"
+      }
+    ],
+    "original_record_hash": "8321e02e98f0670aa689b5a748ec932a09ccf42945fb22d2d5cd04e7713f8870",
+    "input_hash": "82819322b4f51124eb08cbdd056eda858f6befb509d74ad2e8f28a6100ef7808",
+    "matching_audit_hash": "1c0ac91c223bd72ab5831222c1ac9cfb7d286e76e8375c944884e8cc7d7beb72",
+    "legacy_security_evidence": [
+      {
+        "name": "Common Stock",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Common Stock"
+      }
+    ],
+    "record_hash": "1954b4c0bfd9a1400f588009c19c7820ea3fc91470f2af9beaf8d983d1245ca5",
+    "outputs": [
+      {
+        "path": "US\\2020_02_14_Corporate-Governance_Biotechnology_sec.json",
+        "sha256": "f8309e9b024a85af418c74cbbcb18c6ce72c68c80b2194bd96989d4ba1b685f3"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2020-02-14",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:32:24.201956+00:00",
+      "fetched_at": "2026-11-11T15:24:24.631026+00:00",
+      "feature_available_at": "2026-11-11T15:24:43.732336+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T05:43:21.405114+00:00",
+    "feature_available_at": "2026-11-19T05:43:21.416123+00:00",
+    "commit_verified_at": "2026-11-12T13:53:32.071607+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1001233/0001193125-20-038600-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "1954b4c0bfd9a1400f588009c19c7820ea3fc91470f2af9beaf8d983d1245ca5",
+    "content_hash": "6b78f37230f0e0b731c5483858f5aad15f111f1449ca483a354dacbfe032fd34",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T05:43:21.405114+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/a277a384387a07374978dcf2.json",
+      "sha256": "412e37e27c6e48f24d1b3a11ec4e01063add4a5eabb7144c942ae3e9285e9e5c",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 11.297000000020489
+}

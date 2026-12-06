@@ -1,0 +1,212 @@
+{
+  "source_id": "d936148e8cfa5ba42f438470",
+  "status": "completed",
+  "source_record_hash": "9c22d9d54c6cdbde027c17956cace66253ced9d718d7512a715f89244ab73a3f",
+  "source_trace": {
+    "requested_url": "https://www.sec.gov/Archives/edgar/data/1000209/0001193125-15-056327-index.html",
+    "attempted_at": "2026-11-19T08:26:06.182865+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "fb9d366c29f57732d61d64147904ff5fbbf107cdf18e2f3b4135bd0c7af2125d"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/d936148e8cfa5ba42f438470.json",
+    "sha256": "d6421546d015e0e682cff56e88df84ee6304e7a8e8640367cf3673932e43ad1a",
+    "bundled_path": "legacy_audit/d936148e8cfa5ba42f438470.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "789e04bc4cbc5a9d6c1dc180430a0053549cfcdecd878c4aa283b4960b2f39d1",
+      "llm_inferred_at": "2026-11-19T08:26:18.345059+00:00",
+      "model_duration_seconds": 9.8523631,
+      "prompt_tokens": 2106,
+      "completion_tokens": 512,
+      "selection": [
+        {
+          "source_id": "d936148e8cfa5ba42f438470",
+          "market_scope": [],
+          "impact_scope": [
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Medallion Financial Corp. issued a press release announcing its results for the quarter ended December 31, 2014 and the year ended December 31, 2014. The Compensation Committee of",
+              "rationale": "The article discusses specific actions taken by Medallion Financial Corp.'s Compensation Committee, including bonuses and salary increases for executives, which are company-specific events.",
+              "confidence": 1.0
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:96d696e17495a9bf",
+              "name": "Package Goods/Cosmetics",
+              "basis": "inferred",
+              "quote": "Medallion Financial Corp. issued a press release announcing its results for the quarter ended December 31, 2014 and the year ended December 31, 2014. The Compensation Committee of"
+            },
+            {
+              "industry_key": "TRSR:7d8172e8794ecf56",
+              "name": "Diversified Financial Services",
+              "basis": "inferred",
+              "quote": "Medallion Financial Corp. issued a press release announcing its results for the quarter ended December 31, 2014 and the year ended December 31, 2014. The Compensation Committee of"
+            },
+            {
+              "industry_key": "SP500-SECTOR:4e4f1565fb7c9f2a",
+              "name": "Financials",
+              "basis": "inferred",
+              "quote": "Medallion Financial Corp. issued a press release announcing its results for the quarter ended December 31, 2014 and the year ended December 31, 2014. The Compensation Committee of"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "2482de656c2ff1cc6332fcd3bd1da8e0178341ffe93cc7d2a9db7788806b99ba",
+      "llm_inferred_at": "2026-11-19T08:26:22.034579+00:00",
+      "model_duration_seconds": 3.6824558,
+      "prompt_tokens": 2150,
+      "completion_tokens": 191,
+      "selection": [
+        {
+          "source_id": "d936148e8cfa5ba42f438470",
+          "market_scope": [],
+          "impact_scope": [],
+          "impact_scope_evidence": [],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:96d696e17495a9bf",
+              "name": "Package Goods/Cosmetics",
+              "basis": "inferred",
+              "quote": "Medallion Financial Corp. issued a press release announcing its results for the quarter ended December 31, 2014 and the year ended December 31, 2014. The Compensation Committee of"
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T08:26:22.047923+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "fb9d366c29f57732d61d64147904ff5fbbf107cdf18e2f3b4135bd0c7af2125d",
+    "raw_sha256": null,
+    "date_quote": "SEC filing datePublished=2015-02-20",
+    "date_kind": "published",
+    "source_document_url": "https://www.sec.gov/Archives/edgar/data/1000209/000119312515056327/d877870d8k.htm",
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "The summary includes information about executive compensation and company performance, which is relevant for financial analysis.",
+    "securities": [
+      {
+        "name": "Medallion Financial Corp.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Medallion Financial Corp."
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "entity_types": {
+      "Medallion Financial Corp.": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "d936148e8cfa5ba42f438470",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2015_02_20_financial-condition_Financial-Services_sec.json",
+        "sha256": "3fbd593f1abfa49de119cec98722ad1285e55efa01765d918c2c14b376369c3d",
+        "filename": "2015_02_20_financial-condition_Financial-Services_sec.json"
+      }
+    ],
+    "original_record_hash": "2a01cec00fff0ede81a3a6bf209a3827899955349d1269e8256820327579a5a9",
+    "input_hash": "ebf9d8ecd2a8d53cb2558fde7358d230ce79d706aa01e3ead3870adc96acc5d3",
+    "matching_audit_hash": "5d1a8eeaf26a8ff3be03ed7da1fe26aa30ba6bb722a224f3c1da80154a4761d6",
+    "legacy_security_evidence": [
+      {
+        "name": "Medallion Financial Corp.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Medallion Financial Corp."
+      }
+    ],
+    "record_hash": "9c22d9d54c6cdbde027c17956cace66253ced9d718d7512a715f89244ab73a3f",
+    "outputs": [
+      {
+        "path": "US\\2015_02_20_financial-condition_Financial-Services_sec.json",
+        "sha256": "4c10dcbf5becd22d1dd63efb4a38fb4eefe8847749f1c152c89faa16e0a7f099"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2015-02-20",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:42:00.823285+00:00",
+      "fetched_at": "2026-11-11T00:18:50.114268+00:00",
+      "feature_available_at": "2026-11-11T10:30:38.074895+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T08:26:22.034579+00:00",
+    "feature_available_at": "2026-11-19T08:26:22.047923+00:00",
+    "commit_verified_at": "2026-11-12T14:21:35.118554+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "industry_unknown",
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_mention_unverified"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1000209/0001193125-15-056327-index.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "9c22d9d54c6cdbde027c17956cace66253ced9d718d7512a715f89244ab73a3f",
+    "content_hash": "fb9d366c29f57732d61d64147904ff5fbbf107cdf18e2f3b4135bd0c7af2125d",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T08:26:22.035235+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/d936148e8cfa5ba42f438470.json",
+      "sha256": "cebbaa089083aadd1cf308c29a237d3938b7aa0eadb0c418da5e30d0d8d3e10d",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 15.889999999955762
+}

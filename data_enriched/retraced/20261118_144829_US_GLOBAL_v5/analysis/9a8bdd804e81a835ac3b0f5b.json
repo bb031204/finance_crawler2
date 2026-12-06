@@ -1,0 +1,274 @@
+{
+  "source_id": "9a8bdd804e81a835ac3b0f5b",
+  "status": "completed",
+  "source_record_hash": "910254104907af79230eddf007c937d92c123a87b81c6f97d3bd4081fe1beca8",
+  "source_trace": {
+    "requested_url": "https://www.cnbc.com/2018/08/27/noble-group-shareholders-approve-3point5-billion-debt-restructuring.html",
+    "attempted_at": "2026-11-19T05:20:16.104510+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "9cc326d3fad3ab2f748f42e22198c7b5e7f5fb8d6f40e3158068a8d1fc482c62"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/9a8bdd804e81a835ac3b0f5b.json",
+    "sha256": "f848a53f8594a1dbaa7d96e150f65901546a2ac1267c41ea3938e6736719b6d0",
+    "bundled_path": "legacy_audit/9a8bdd804e81a835ac3b0f5b.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "3f1efd4759d3a063e8a0641be0f25bc80503e9e831b2ee320e671855c5792c4d",
+      "llm_inferred_at": "2026-11-19T05:20:29.031749+00:00",
+      "model_duration_seconds": 10.6688299,
+      "prompt_tokens": 2067,
+      "completion_tokens": 507,
+      "selection": [
+        {
+          "source_id": "9a8bdd804e81a835ac3b0f5b",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The restructuring plan aims to halve the company's debt and provide access to trade finance and hedging facilities.",
+              "rationale": "The restructuring plan involves trade finance and hedging facilities, which are industry-wide financial services impacting the finance industry.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Noble Group shareholders approved a $3.5 billion debt restructuring plan, which will result in them retaining only 20% ownership of the company, while granting majority control to",
+              "rationale": "The restructuring plan directly affects Noble Group's ownership structure and financial position, indicating a company-specific impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:b77d150d2b7cc6d3",
+              "name": "Finance/Investors Services",
+              "basis": "explicit",
+              "quote": "The restructuring plan aims to halve the company's debt and provide access to trade finance and hedging facilities."
+            },
+            {
+              "industry_key": "SEC-SIC:6141",
+              "name": "PERSONAL CREDIT INSTITUTIONS",
+              "basis": "explicit",
+              "quote": "Noble's shareholders include China Investment Corp, Goldilocks Investment Co Ltd, and Eastspring Investments."
+            },
+            {
+              "industry_key": "TRSR:6967f78a678a5536",
+              "name": "Investment Bankers/Brokers/Service",
+              "basis": "explicit",
+              "quote": "The restructuring plan aims to halve the company's debt and provide access to trade finance and hedging facilities."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "37d55c640010238d6c7359ff26871079a85d82bfbd257428fdb11199b7ce77fd",
+      "llm_inferred_at": "2026-11-19T05:20:38.638262+00:00",
+      "model_duration_seconds": 9.5997627,
+      "prompt_tokens": 2111,
+      "completion_tokens": 508,
+      "selection": [
+        {
+          "source_id": "9a8bdd804e81a835ac3b0f5b",
+          "market_scope": [],
+          "impact_scope": [
+            "company",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "company",
+              "quote": "Noble Group shareholders approved a $3.5 billion debt restructuring plan, which will result in them retaining only 20% ownership of the company, while granting majority control to",
+              "rationale": "The restructuring plan directly affects Noble Group's ownership structure and financial position, indicating a company-specific impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The restructuring plan aims to halve the company's debt and provide access to trade finance and hedging facilities.",
+              "rationale": "The plan involves trade finance and hedging, which are industry-wide financial mechanisms that affect the broader finance and investment services sector.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:b77d150d2b7cc6d3",
+              "name": "Finance/Investors Services",
+              "basis": "explicit",
+              "quote": "Noble Group shareholders approved a $3.5 billion debt restructuring plan, which will result in them retaining only 20% ownership of the company, while granting majority control to"
+            },
+            {
+              "industry_key": "TRSR:6967f78a678a5536",
+              "name": "Investment Bankers/Brokers/Service",
+              "basis": "explicit",
+              "quote": "The restructuring plan aims to halve the company's debt and provide access to trade finance and hedging facilities."
+            },
+            {
+              "industry_key": "SEC-SIC:6141",
+              "name": "PERSONAL CREDIT INSTITUTIONS",
+              "basis": "explicit",
+              "quote": "Noble's shareholders include China Investment Corp, Goldilocks Investment Co Ltd, and Eastspring Investments."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T05:20:38.660846+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "9cc326d3fad3ab2f748f42e22198c7b5e7f5fb8d6f40e3158068a8d1fc482c62",
+    "raw_sha256": null,
+    "date_quote": "article:published_time=2018-08-27T09:19:11+0000",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": null,
+    "useful": true,
+    "reason": "The summary contains information about debt restructuring, ownership changes, and financial performance of Noble Group.",
+    "securities": [
+      {
+        "name": "Noble Group",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Noble Group"
+      },
+      {
+        "name": "China Investment Corp",
+        "ticker": null,
+        "exchange": null,
+        "quote": "China Investment Corp"
+      },
+      {
+        "name": "Goldilocks Investment Co Ltd",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Goldilocks Investment Co Ltd"
+      },
+      {
+        "name": "Eastspring Investments",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Eastspring Investments"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [
+      "company"
+    ],
+    "entity_types": {
+      "Noble Group": "company",
+      "China Investment Corp": "company",
+      "Goldilocks Investment Co Ltd": "company",
+      "Eastspring Investments": "company"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "9a8bdd804e81a835ac3b0f5b",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2018_08_27_09_19_Finance_Commodities-Trading_cnbc.json",
+        "sha256": "cedce1301901374b91e23fd3d15513c0cc489eaa330014af9414b6e794c1b31d",
+        "filename": "2018_08_27_09_19_Finance_Commodities-Trading_cnbc.json"
+      }
+    ],
+    "original_record_hash": "e8ff494f0760cf7886b5a5e1fbf582afc390a417bab3851a98f3864dd7f7fa6e",
+    "input_hash": "ff81cc6d34816ca489ee8c5cf4bec7fed8e295d7251e310e9be4ec43e17f9ca8",
+    "matching_audit_hash": "ce42bc77b4c2e54c0a7f4aebee8eaef5df6c36e242a0ebeadcd8664c7f73eb3f",
+    "legacy_security_evidence": [],
+    "record_hash": "910254104907af79230eddf007c937d92c123a87b81c6f97d3bd4081fe1beca8",
+    "outputs": [
+      {
+        "path": "US\\2018_08_27_09_19_Finance_Commodities-Trading_cnbc.json",
+        "sha256": "1fdb2d93b64076d97872143f244f2a40ffb48975e809b611645df26db4a9109b"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2018-08-27T09:19:11+00:00",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": "+00:00",
+    "original_time_information": {
+      "publication_precision": "second",
+      "first_seen_at": "2026-11-10T13:33:39.669939+00:00",
+      "fetched_at": "2026-11-10T13:49:57.862752+00:00",
+      "feature_available_at": "2026-11-10T17:53:21.150248+00:00",
+      "availability_basis": "migration"
+    },
+    "llm_inferred_at": "2026-11-19T05:20:38.638262+00:00",
+    "feature_available_at": "2026-11-19T05:20:38.660846+00:00",
+    "commit_verified_at": "2026-11-12T14:45:50.297721+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Noble Group shareholders approved a $3.5 billion debt restructuring plan, which will result in them retaining only 20% ownership of the company, while granting majority control to",
+        "rationale": "The restructuring plan directly affects Noble Group's ownership structure and financial position, indicating a company-specific impact.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Noble Group shareholders approved a $3.5 billion debt restructuring plan, which will result in them retaining only 20% ownership of the company, while granting majority control to"
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_mention_unverified",
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://www.cnbc.com/2018/08/27/noble-group-shareholders-approve-3point5-billion-debt-restructuring.html",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "910254104907af79230eddf007c937d92c123a87b81c6f97d3bd4081fe1beca8",
+    "content_hash": "9cc326d3fad3ab2f748f42e22198c7b5e7f5fb8d6f40e3158068a8d1fc482c62",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T05:20:38.639922+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/9a8bdd804e81a835ac3b0f5b.json",
+      "sha256": "ad8002503dc96424e3a051bae23199f8940a9788e22e19b9724be55f2b921f7c",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 22.57800000003772
+}

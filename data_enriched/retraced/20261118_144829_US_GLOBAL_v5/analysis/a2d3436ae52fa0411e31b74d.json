@@ -1,0 +1,459 @@
+{
+  "source_id": "a2d3436ae52fa0411e31b74d",
+  "status": "completed",
+  "source_record_hash": "8300bb708e94d5d1669001eddff8cbda83cb62914576997313016b5cc1387e45",
+  "source_trace": {
+    "requested_url": "https://www.bloomberg.com/opinion/articles/2021-06-08/katerra-bankruptcy-how-softbank-s-american-house-of-cards-collapsed",
+    "attempted_at": "2026-11-19T05:43:58.324742+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "9e65be340974cbd107fe0d119bff5cbd2f7b8705511caeecf75ca4623eaa57e6"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": ".runtime/simple/audit/a2d3436ae52fa0411e31b74d.json",
+    "sha256": "3461d5b88340d262e7c383f72d4a1aff5bc9d16d1f1d2640c1dfc78ddca135f3",
+    "bundled_path": "legacy_audit/a2d3436ae52fa0411e31b74d.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "3f82c8c91df355a77df29d1b95697990ea72e83e3b46c9723770a6bf1bc692c2",
+      "llm_inferred_at": "2026-11-19T05:44:20.730970+00:00",
+      "model_duration_seconds": 20.3319443,
+      "prompt_tokens": 1890,
+      "completion_tokens": 1045,
+      "selection": [
+        {
+          "source_id": "a2d3436ae52fa0411e31b74d",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The firm relied heavily on Greensill for financing, and Greensill’s insolvency led to Katerra’s downfall.",
+              "rationale": "The collapse of Greensill Capital and Katerra Inc. indicates a sector-wide impact on the construction and finance industries due to the interdependence of financing and construction projects.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Katerra Inc., a U.S. construction startup, filed for bankruptcy three months after Greensill Capital’s collapse. The firm relied heavily on Greensill for financing, and Greensill’s",
+              "rationale": "Katerra Inc. is a specific company that filed for bankruptcy due to its reliance on Greensill Capital, which directly impacted its financial stability.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Credit Suisse Group AG has cut ties with SoftBank and is considering suing the Japanese company to recover $440 million in client funds lent to Katerra by Greensill.",
+              "rationale": "The financial implications of Greensill’s insolvency and Katerra’s bankruptcy affect the broader finance and investment services industry, particularly in terms of trust and recovery of funds.",
+              "confidence": 0.9
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:6eb1c8f1ea586d37",
+              "name": "Engineering & Construction",
+              "basis": "explicit",
+              "quote": "Katerra Inc., a U.S. construction startup, filed for bankruptcy three months after Greensill Capital’s collapse. The firm relied heavily on Greensill for financing, and Greensill’s"
+            },
+            {
+              "industry_key": "TRSR:b77d150d2b7cc6d3",
+              "name": "Finance/Investors Services",
+              "basis": "explicit",
+              "quote": "Credit Suisse Group AG has cut ties with SoftBank and is considering suing the Japanese company to recover $440 million in client funds lent to Katerra by Greensill."
+            },
+            {
+              "industry_key": "TRSR:65a449675b434031",
+              "name": "Construction/Ag Equipment/Trucks",
+              "basis": "explicit",
+              "quote": "The firm relied heavily on Greensill for financing, and Greensill’s insolvency led to Katerra’s downfall."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:6eb1c8f1ea586d37",
+              "industry_scope_quote": "The collapse of both firms has cost SoftBank investors about $4 billion.",
+              "industry_name_original": "Engineering & Construction",
+              "mechanism": "Financial instability in the construction industry due to reliance on financing from Greensill Capital, leading to bankruptcy and significant losses for investors.",
+              "confidence": 0.95,
+              "quote": "The collapse of both firms has cost SoftBank investors about $4 billion."
+            },
+            {
+              "industry_key": "TRSR:b77d150d2b7cc6d3",
+              "industry_scope_quote": "The collapse of both firms has cost SoftBank investors about $4 billion.",
+              "industry_name_original": "Finance/Investors Services",
+              "mechanism": "The financial collapse of Greensill Capital and Katerra Inc. has led to significant losses for investors, impacting the finance and investment services industry.",
+              "confidence": 0.95,
+              "quote": "The collapse of both firms has cost SoftBank investors about $4 billion."
+            },
+            {
+              "industry_key": "TRSR:65a449675b434031",
+              "industry_scope_quote": "The collapse of both firms has cost SoftBank investors about $4 billion.",
+              "industry_name_original": "Construction/Ag Equipment/Trucks",
+              "mechanism": "The financial instability of Greensill Capital and its impact on Katerra Inc. has affected the construction and equipment industry, leading to significant financial losses.",
+              "confidence": 0.95,
+              "quote": "The collapse of both firms has cost SoftBank investors about $4 billion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "cace1c3aebe0ec004f1e9c4f94a7775626e27f9b42099bc327220b3722f00db3",
+      "llm_inferred_at": "2026-11-19T05:44:37.852297+00:00",
+      "model_duration_seconds": 17.1147301,
+      "prompt_tokens": 1934,
+      "completion_tokens": 912,
+      "selection": [
+        {
+          "source_id": "a2d3436ae52fa0411e31b74d",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "company"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The firm relied heavily on Greensill for financing, and Greensill’s insolvency led to Katerra’s downfall.",
+              "rationale": "The collapse of Greensill Capital and Katerra Inc. indicates a sector-wide impact on the finance and construction industries due to the interdependence of financing and construction projects.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Katerra Inc., a U.S. construction startup, filed for bankruptcy three months after Greensill Capital’s collapse. The firm relied heavily on Greensill for financing, and Greensill’s",
+              "rationale": "Katerra Inc. is directly impacted by the collapse of Greensill Capital, which led to its bankruptcy.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "company",
+              "quote": "Credit Suisse Group AG has cut ties with SoftBank and is considering suing the Japanese company to recover $440 million in client funds lent to Katerra by Greensill.",
+              "rationale": "Credit Suisse Group AG is directly impacted by the financial losses and legal actions related to the collapse of Greensill Capital and Katerra Inc.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "TRSR:6eb1c8f1ea586d37",
+              "name": "Engineering & Construction",
+              "basis": "explicit",
+              "quote": "Katerra Inc., a U.S. construction startup, filed for bankruptcy three months after Greensill Capital’s collapse. The firm relied heavily on Greensill for financing, and Greensill’s"
+            },
+            {
+              "industry_key": "TRSR:b77d150d2b7cc6d3",
+              "name": "Finance/Investors Services",
+              "basis": "explicit",
+              "quote": "The firm relied heavily on Greensill for financing, and Greensill’s insolvency led to Katerra’s downfall."
+            },
+            {
+              "industry_key": "SEC-SIC:6111",
+              "name": "FEDERAL & FEDERALLY-SPONSORED CREDIT AGENCIES",
+              "basis": "explicit",
+              "quote": "Credit Suisse Group AG has cut ties with SoftBank and is considering suing the Japanese company to recover $440 million in client funds lent to Katerra by Greensill."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:6eb1c8f1ea586d37",
+              "industry_scope_quote": "The collapse of both firms has cost SoftBank investors about $4 billion.",
+              "industry_name_original": "Engineering & Construction",
+              "mechanism": "The collapse of Greensill Capital and Katerra Inc. has had a sector-wide impact on the construction industry due to the interdependence of financing and construction projects.",
+              "confidence": 0.95,
+              "quote": "The collapse of both firms has cost SoftBank investors about $4 billion."
+            },
+            {
+              "industry_key": "TRSR:b77d150d2b7cc6d3",
+              "industry_scope_quote": "The collapse of both firms has cost SoftBank investors about $4 billion.",
+              "industry_name_original": "Finance/Investors Services",
+              "mechanism": "The collapse of Greensill Capital and Katerra Inc. has had a sector-wide impact on the finance and investors services industry due to the interdependence of financing and construction projects.",
+              "confidence": 0.95,
+              "quote": "The collapse of both firms has cost SoftBank investors about $4 billion."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T05:44:37.876860+00:00",
+  "audit": {
+    "source_id": "a2d3436ae52fa0411e31b74d",
+    "url": "https://www.bloomberg.com/opinion/articles/2021-06-08/katerra-bankruptcy-how-softbank-s-american-house-of-cards-collapsed",
+    "canonical_market": "US",
+    "origin_market": "US",
+    "source_published_at": "2021-06-08T09:15:13.603000+00:00",
+    "date_quote": "article_time_datetime=2021-06-08T09:15:13.603Z | June 8, 2021 at 9:15 AM UTC",
+    "date_kind": "published",
+    "publication_validation_version": 3,
+    "source_body_hash": "9e65be340974cbd107fe0d119bff5cbd2f7b8705511caeecf75ca4623eaa57e6",
+    "raw_sha256": null,
+    "first_seen_at": "2026-11-11T05:10:14.078810+00:00",
+    "fetched_at": "2026-11-12T18:44:34.636527+00:00",
+    "first_extracted_at": "2026-11-12T18:44:46.194598+00:00",
+    "extracted_at": "2026-11-19T05:44:37.853885+00:00",
+    "feature_available_at": "2026-11-19T05:44:37.876860+00:00",
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "language": "en",
+    "securities": [
+      {
+        "name": "Katerra Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Katerra Inc., has filed for bankruptcy."
+      },
+      {
+        "name": "SoftBank Group Corp.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "SoftBank Group Corp. Vision Fund unicorn"
+      },
+      {
+        "name": "Greensill Capital",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Greensill Capital, a second SoftBank Group Corp. Vision Fund unicorn"
+      },
+      {
+        "name": "Credit Suisse Group AG",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Credit Suisse Group AG has cut ties with SoftBank"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:6eb1c8f1ea586d37",
+        "name": "Engineering & Construction",
+        "basis": "inferred",
+        "quote": "Katerra Inc., a U.S. construction startup, filed for bankruptcy three months after Greensill Capital’s collapse. The firm relied heavily on Greensill for financing, and Greensill’s",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "6eb1c8f1ea586d37",
+        "industry_name_standard": "Engineering & Construction",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Katerra Inc., a U.S. construction startup, filed for bankruptcy three months after Greensill Capital’s collapse. The firm relied heavily on Greensill for financing, and Greensill’s"
+      },
+      {
+        "industry_key": "SEC-SIC:6111",
+        "name": "FEDERAL & FEDERALLY-SPONSORED CREDIT AGENCIES",
+        "basis": "inferred",
+        "quote": "Credit Suisse Group AG has cut ties with SoftBank and is considering suing the Japanese company to recover $440 million in client funds lent to Katerra by Greensill.",
+        "industry_standard": "SEC-SIC",
+        "industry_version": "EDGAR-SIC",
+        "industry_code": "6111",
+        "industry_name_standard": "FEDERAL & FEDERALLY-SPONSORED CREDIT AGENCIES",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Credit Suisse Group AG has cut ties with SoftBank and is considering suing the Japanese company to recover $440 million in client funds lent to Katerra by Greensill."
+      },
+      {
+        "industry_key": "TRSR:b77d150d2b7cc6d3",
+        "industry_scope_quote": "The collapse of both firms has cost SoftBank investors about $4 billion.",
+        "industry_name_original": "Finance/Investors Services",
+        "event_index": null,
+        "impact_role": "unknown",
+        "direction": "uncertain",
+        "mechanism": "The collapse of Greensill Capital and Katerra Inc. has had a sector-wide impact on the finance and investors services industry due to the interdependence of financing and construction projects.",
+        "horizon": "unknown",
+        "evidence_type": "inferred",
+        "confidence": 0.95,
+        "quote": "The collapse of both firms has cost SoftBank investors about $4 billion.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "b77d150d2b7cc6d3",
+        "industry_name_standard": "Finance/Investors Services",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "original_evidence_quote": null,
+        "original_evidence_verified": false,
+        "evidence_basis": "stored_summary_only",
+        "summary_evidence_quote": "The collapse of both firms has cost SoftBank investors about $4 billion.",
+        "industry_scope_status": "automated_evidence_gate_passed_not_human_reviewed",
+        "propagation_approved": true,
+        "name": "Finance/Investors Services",
+        "basis": "inferred",
+        "mapping_status": "dictionary_selected_not_stock_membership"
+      }
+    ],
+    "impact_scope": [
+      "company",
+      "industry"
+    ],
+    "analysis_schema_version": 1,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "security_cleanup": [],
+    "record_hash": "8300bb708e94d5d1669001eddff8cbda83cb62914576997313016b5cc1387e45",
+    "summary_cleanup": [],
+    "record_paths": [
+      "data\\US\\2021_06_08_09_15_regulation-policy_Construction_bloomberg.json"
+    ],
+    "raw_deleted": [
+      ".runtime\\simple\\model_cache\\55273330af4980dae93a6c078ccdf7542d9a3a8e5f65673bf67f02bbbc0dcafa.json",
+      ".runtime\\simple\\model_cache\\7a5eb3ae649bf6662d0bf27ce623b4e88935417760980783072a0747dbba7b91.json",
+      ".runtime\\simple\\pages\\a2d3436ae52fa0411e31b74d.json"
+    ],
+    "cleanup_errors": [],
+    "numeric_evidence_version": "numeric-evidence-1",
+    "request_url": "https://www.bloomberg.com/opinion/articles/2021-06-08/katerra-bankruptcy-how-softbank-s-american-house-of-cards-collapsed",
+    "title": "How SoftBank's American House of Cards Collapsed",
+    "title_origin": "heading",
+    "article_binding_version": 4,
+    "schema_version": "1.1",
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "llm_inferred_at": "2026-11-19T05:44:37.852297+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "content_hash": "9e65be340974cbd107fe0d119bff5cbd2f7b8705511caeecf75ca4623eaa57e6",
+    "source_type": "web",
+    "entity_details": [
+      {
+        "name": "Katerra Inc.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Katerra Inc., has filed for bankruptcy.",
+        "entity_type": "unknown",
+        "entity_role": "unknown",
+        "role_quote": null
+      },
+      {
+        "name": "SoftBank Group Corp.",
+        "ticker": null,
+        "exchange": null,
+        "quote": "SoftBank Group Corp. Vision Fund unicorn",
+        "entity_type": "unknown",
+        "entity_role": "unknown",
+        "role_quote": null
+      },
+      {
+        "name": "Greensill Capital",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Greensill Capital, a second SoftBank Group Corp. Vision Fund unicorn",
+        "entity_type": "unknown",
+        "entity_role": "unknown",
+        "role_quote": null
+      },
+      {
+        "name": "Credit Suisse Group AG",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Credit Suisse Group AG has cut ties with SoftBank",
+        "entity_type": "unknown",
+        "entity_role": "unknown",
+        "role_quote": null
+      }
+    ],
+    "events": [],
+    "industry_impacts": [
+      {
+        "industry_key": "TRSR:b77d150d2b7cc6d3",
+        "industry_scope_quote": "The collapse of both firms has cost SoftBank investors about $4 billion.",
+        "industry_name_original": "Finance/Investors Services",
+        "event_index": null,
+        "impact_role": "unknown",
+        "direction": "uncertain",
+        "mechanism": "The collapse of Greensill Capital and Katerra Inc. has had a sector-wide impact on the finance and investors services industry due to the interdependence of financing and construction projects.",
+        "horizon": "unknown",
+        "evidence_type": "inferred",
+        "confidence": 0.95,
+        "quote": "The collapse of both firms has cost SoftBank investors about $4 billion.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "b77d150d2b7cc6d3",
+        "industry_name_standard": "Finance/Investors Services",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "original_evidence_quote": null,
+        "original_evidence_verified": false,
+        "evidence_basis": "stored_summary_only",
+        "summary_evidence_quote": "The collapse of both firms has cost SoftBank investors about $4 billion.",
+        "industry_scope_status": "automated_evidence_gate_passed_not_human_reviewed",
+        "propagation_approved": true
+      }
+    ],
+    "relation_quality_flags": [
+      "industry_dictionary_code_quote_conflict",
+      "industry_mention_unverified"
+    ],
+    "event_cluster_id": null,
+    "extraction_version": "830ce4336187da0d443cb48c51f1a8f052819597275548f35e6162f2d5e919e9",
+    "commit_verified_at": "2026-11-12T18:44:46.286381+00:00",
+    "raw_cleanup_status": "deleted",
+    "raw_deleted_at": "2026-11-12T18:44:46.425132+00:00",
+    "raw_deleted_paths": [
+      ".runtime\\simple\\pages\\a2d3436ae52fa0411e31b74d.json",
+      ".runtime\\simple\\model_cache\\55273330af4980dae93a6c078ccdf7542d9a3a8e5f65673bf67f02bbbc0dcafa.json",
+      ".runtime\\simple\\model_cache\\7a5eb3ae649bf6662d0bf27ce623b4e88935417760980783072a0747dbba7b91.json"
+    ],
+    "raw_cleanup_errors": [],
+    "raw_cleanup_reason": "success",
+    "raw_policy_version": "raw-transient-1",
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [
+      {
+        "scope": "company",
+        "quote": "Credit Suisse Group AG has cut ties with SoftBank and is considering suing the Japanese company to recover $440 million in client funds lent to Katerra by Greensill.",
+        "rationale": "Credit Suisse Group AG is directly impacted by the financial losses and legal actions related to the collapse of Greensill Capital and Katerra Inc.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "Credit Suisse Group AG has cut ties with SoftBank and is considering suing the Japanese company to recover $440 million in client funds lent to Katerra by Greensill."
+      },
+      {
+        "scope": "industry",
+        "quote": "The firm relied heavily on Greensill for financing, and Greensill’s insolvency led to Katerra’s downfall.",
+        "rationale": "The collapse of Greensill Capital and Katerra Inc. indicates a sector-wide impact on the finance and construction industries due to the interdependence of financing and construction projects.",
+        "confidence": 0.95,
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The firm relied heavily on Greensill for financing, and Greensill’s insolvency led to Katerra’s downfall."
+      }
+    ],
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "8300bb708e94d5d1669001eddff8cbda83cb62914576997313016b5cc1387e45",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "classification_contract": "dictionary-scope-replacement-1",
+    "analysis_input": "legacy_summary",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "evidence_pack": {
+      "path": "evidence/a2d3436ae52fa0411e31b74d.json",
+      "sha256": "f6e60bd61fa7df16af00d39f6c8c95582712543296aae8f464c4891274866498",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 39.56300000002375
+}

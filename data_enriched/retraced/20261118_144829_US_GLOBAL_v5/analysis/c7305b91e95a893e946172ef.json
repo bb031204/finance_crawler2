@@ -1,0 +1,303 @@
+{
+  "source_id": "c7305b91e95a893e946172ef",
+  "status": "needs_review",
+  "source_record_hash": "ef4f090774b8ac9461d2a398afccfcf7f0ecf66e86222d5b648a567d8db42b00",
+  "source_trace": {
+    "requested_url": "https://www.bea.gov/news/2019/gross-domestic-product-industry-fourth-quarter-and-annual-2018",
+    "attempted_at": "2026-11-19T10:13:15.536904+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "e1f91742196f14c2e337fd6607649e34edc655fbc9e133dab685b54caa90bca7"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/c7305b91e95a893e946172ef.json",
+    "sha256": "bf4e0b7bf17980f483077b8cef5417c226e24198f5ad6e5e388160665c675a51",
+    "bundled_path": "legacy_audit/c7305b91e95a893e946172ef.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "459ecdad9adad438c47c42cddc6fb7c1d194c586e26c49a9254af187085732fd",
+      "llm_inferred_at": "2026-11-19T10:13:37.803788+00:00",
+      "model_duration_seconds": 19.6620553,
+      "prompt_tokens": 2266,
+      "completion_tokens": 1052,
+      "selection": [
+        {
+          "source_id": "c7305b91e95a893e946172ef",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "market"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Real GDP increased by 2.2 percent in the fourth quarter, with 15 of 22 industry groups contributing to the growth.",
+              "rationale": "The article highlights that multiple industry groups contributed to GDP growth, indicating a broad-based economic expansion across various sectors.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Information services also grew by 8.9 percent.",
+              "rationale": "The article explicitly states that information services experienced significant growth, which is a clear industry-level impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Professional, scientific, and technical services also saw a significant rise of 5.5 percent, the largest since 2008.",
+              "rationale": "This indicates a notable industry-level performance in professional and technical services, showing a sector-wide impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:5000",
+              "name": "WHOLESALE-DURABLE GOODS",
+              "basis": "explicit",
+              "quote": "Wholesale trade saw a 9.1 percent increase in real value added, while mining experienced a 38.0 percent rise, the largest since 2008, primarily due to oil and gas extraction."
+            },
+            {
+              "industry_key": "TRSR:19801e128f3455fa",
+              "name": "Oil & Gas Production",
+              "basis": "explicit",
+              "quote": "Wholesale trade saw a 9.1 percent increase in real value added, while mining experienced a 38.0 percent rise, the largest since 2008, primarily due to oil and gas extraction."
+            },
+            {
+              "industry_key": "SP500-SECTOR:222a36f3f602dee0",
+              "name": "Information Technology",
+              "basis": "explicit",
+              "quote": "Information services led the growth with an 8.5 percent increase in real value added, reflecting strong performance in data processing and internet publishing."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "TRSR:19801e128f3455fa",
+              "industry_scope_quote": "The U.S. Bureau of Economic Analysis (BEA) released data showing that the fourth quarter and annual 2018 GDP by industry growth was driven by wholesale trade, mining, and",
+              "industry_name_original": "Oil & Gas Production",
+              "mechanism": "supply/demand",
+              "confidence": 0.95,
+              "quote": "Wholesale trade saw a 9.1 percent increase in real value added, while mining experienced a 38.0 percent rise, the largest since 2008, primarily due to oil and gas extraction."
+            },
+            {
+              "industry_key": "SP500-SECTOR:222a36f3f602dee0",
+              "industry_scope_quote": "The U.S. Bureau of Economic Analysis (BEA) released data showing that the fourth quarter and annual 2018 GDP by industry growth was driven by wholesale trade, mining, and",
+              "industry_name_original": "Information Technology",
+              "mechanism": "supply/demand",
+              "confidence": 0.95,
+              "quote": "Information services led the growth with an 8.5 percent increase in real value added, reflecting strong performance in data processing and internet publishing."
+            },
+            {
+              "industry_key": "TRSR:26c81739396ded64",
+              "industry_scope_quote": "The U.S. Bureau of Economic Analysis (BEA) released data showing that the fourth quarter and annual 2018 GDP by industry growth was driven by wholesale trade, mining, and",
+              "industry_name_original": "Publishing",
+              "mechanism": "supply/demand",
+              "confidence": 0.95,
+              "quote": "Information services led the growth with an 8.5 percent increase in real value added, reflecting strong performance in data processing and internet publishing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "response_sha256": "a2e3a9814bea606e010230dc0e43f0199a8aed907c15a086671a45145374e5c4",
+      "llm_inferred_at": "2026-11-19T10:13:55.938412+00:00",
+      "model_duration_seconds": 18.1255261,
+      "prompt_tokens": 2310,
+      "completion_tokens": 1018,
+      "selection": [
+        {
+          "source_id": "c7305b91e95a893e946172ef",
+          "market_scope": [],
+          "impact_scope": [
+            "industry",
+            "industry",
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "Real GDP increased by 2.2 percent in the fourth quarter, with 15 of 22 industry groups contributing to the growth.",
+              "rationale": "The article explicitly states that 15 of 22 industry groups contributed to the GDP growth, indicating an industry-wide impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Wholesale trade saw a 9.1 percent increase in real value added, while mining experienced a 38.0 percent rise, the largest since 2008, primarily due to oil and gas extraction.",
+              "rationale": "The article provides specific growth figures for the wholesale trade and mining industries, indicating a sector-specific impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "Information services also grew by 8.9 percent.",
+              "rationale": "The article directly states that the information services industry experienced growth, indicating an industry-wide impact.",
+              "confidence": 0.95
+            }
+          ],
+          "scope_evidence": [],
+          "industries": [
+            {
+              "industry_key": "SEC-SIC:5000",
+              "name": "WHOLESALE-DURABLE GOODS",
+              "basis": "explicit",
+              "quote": "Wholesale trade saw a 9.1 percent increase in real value added, while mining experienced a 38.0 percent rise, the largest since 2008, primarily due to oil and gas extraction."
+            },
+            {
+              "industry_key": "TRSR:19801e128f3455fa",
+              "name": "Oil & Gas Production",
+              "basis": "explicit",
+              "quote": "Wholesale trade saw a 9.1 percent increase in real value added, while mining experienced a 38.0 percent rise, the largest since 2008, primarily due to oil and gas extraction."
+            },
+            {
+              "industry_key": "SP500-SECTOR:222a36f3f602dee0",
+              "name": "Information Technology",
+              "basis": "explicit",
+              "quote": "Information services also grew by 8.9 percent."
+            }
+          ],
+          "industry_impacts": [
+            {
+              "industry_key": "SEC-SIC:5000",
+              "industry_scope_quote": "Real GDP increased by 2.2 percent in the fourth quarter, with 15 of 22 industry groups contributing to the growth.",
+              "industry_name_original": "WHOLESALE-DURABLE GOODS",
+              "mechanism": "GDP growth driven by industry-wide performance",
+              "confidence": 0.95,
+              "quote": "Real GDP increased by 2.2 percent in the fourth quarter, with 15 of 22 industry groups contributing to the growth."
+            },
+            {
+              "industry_key": "TRSR:19801e128f3455fa",
+              "industry_scope_quote": "Real GDP increased by 2.2 percent in the fourth quarter, with 15 of 22 industry groups contributing to the growth.",
+              "industry_name_original": "Oil & Gas Production",
+              "mechanism": "GDP growth driven by industry-wide performance",
+              "confidence": 0.95,
+              "quote": "Real GDP increased by 2.2 percent in the fourth quarter, with 15 of 22 industry groups contributing to the growth."
+            },
+            {
+              "industry_key": "SP500-SECTOR:222a36f3f602dee0",
+              "industry_scope_quote": "Real GDP increased by 2.2 percent in the fourth quarter, with 15 of 22 industry groups contributing to the growth.",
+              "industry_name_original": "Information Technology",
+              "mechanism": "GDP growth driven by industry-wide performance",
+              "confidence": 0.95,
+              "quote": "Real GDP increased by 2.2 percent in the fourth quarter, with 15 of 22 industry groups contributing to the growth."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "error_type": "ValueError",
+  "error_code": "impact_scope_invalid",
+  "error_fingerprint": "b24cc4fbf9e3579e0e62080727ba0ab38dc55899e02663ed6222db8f02c2f790",
+  "feature_available_at": "2026-11-19T10:13:55.953066+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "e1f91742196f14c2e337fd6607649e34edc655fbc9e133dab685b54caa90bca7",
+    "raw_sha256": null,
+    "date_quote": "EMBARGOED UNTIL RELEASE AT 8:30 A.M. EDT, FRIDAY, April 19, 2019",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v2",
+    "useful": true,
+    "reason": "The text provides detailed industry-specific GDP growth data, including contributions from various sectors and highlights key performance areas.",
+    "securities": [
+      {
+        "name": "U.S. Bureau of Economic Analysis (BEA)",
+        "ticker": null,
+        "exchange": null,
+        "quote": "U.S. Bureau of Economic Analysis (BEA)"
+      }
+    ],
+    "industries": [],
+    "impact_scope": [],
+    "entity_types": {
+      "U.S. Bureau of Economic Analysis (BEA)": "organization"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "c7305b91e95a893e946172ef",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2019_04_19_Economic-Report_Wholesale-Trade,-Mining,-Information-Ser_bea.json",
+        "sha256": "b82b0b9519b515a7e8449c30273b0da106a881e0c1852da11777c1e6ed021f91",
+        "filename": "2019_04_19_Economic-Report_Wholesale-Trade,-Mining,-Information-Ser_bea.json"
+      }
+    ],
+    "original_record_hash": "775d5920b3f4420727d1c0cff495c2d48c031738ba41d50957e9cdcdf8760c3f",
+    "input_hash": "6fdf20df24e8f466a8a2ac3cd442e276dae447a79c0f05109a3ba38f0163771b",
+    "matching_audit_hash": "a3643a21946769138fe3b424b822e6993e980362563acdd5971a9338fcfc22f9",
+    "legacy_security_evidence": [],
+    "record_hash": "ef4f090774b8ac9461d2a398afccfcf7f0ecf66e86222d5b648a567d8db42b00",
+    "outputs": [
+      {
+        "path": "US\\2019_04_19_Economic-Report_Wholesale-Trade,-Mining,-Information-Ser_bea.json",
+        "sha256": "3f2722f9f282e8d259da71269a6bb8420ccc40817ec46ef0460a88ba7c9b95f6"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2019-04-19",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-11T01:28:22.410213+00:00",
+      "fetched_at": "2026-11-11T03:58:46.557998+00:00",
+      "feature_available_at": "2026-11-11T04:00:09.704387+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T10:13:55.938412+00:00",
+    "feature_available_at": "2026-11-19T10:13:55.953066+00:00",
+    "commit_verified_at": "2026-11-12T14:49:05.353930+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [],
+    "url": "https://www.bea.gov/news/2019/gross-domestic-product-industry-fourth-quarter-and-annual-2018",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "ef4f090774b8ac9461d2a398afccfcf7f0ecf66e86222d5b648a567d8db42b00",
+    "content_hash": "e1f91742196f14c2e337fd6607649e34edc655fbc9e133dab685b54caa90bca7",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T10:13:55.940576+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/c7305b91e95a893e946172ef.json",
+      "sha256": "955f3b3821267f9b83e43e56619ca8d4f0646e106c64bfdecb8a99304b354ba3",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 40.42199999996228
+}

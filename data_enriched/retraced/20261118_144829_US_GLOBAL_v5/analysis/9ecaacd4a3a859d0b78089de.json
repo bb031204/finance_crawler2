@@ -1,0 +1,455 @@
+{
+  "source_id": "9ecaacd4a3a859d0b78089de",
+  "status": "completed",
+  "source_record_hash": "18a57c7bd8c518ea757e19416ee0bbe366638d86797ea448b288ee7adde78776",
+  "source_trace": {
+    "requested_url": "https://home.treasury.gov/news/press-releases/tg1718",
+    "attempted_at": "2026-11-19T05:31:29.189291+00:00",
+    "status": "summary_only",
+    "reason": "fetch_failed_or_access_restricted",
+    "original_hash_matches_previous": null,
+    "date_reverified": false,
+    "error_type": "FetchError",
+    "error_fingerprint": "3c977ab21e18875f09f43d7d124ae85e5ad6b192b88db4be3bfb8a442eeeba8f",
+    "summary_sha256": "8de44990ab36507678340e27d56291ebd83380da46b9f397dbbb4d8c824b54ff"
+  },
+  "fingerprint": "0129139fb5b41fcff7a7c06dd982915bd74f0fddf8dd388ab0bc1174b9294f5c",
+  "old_audit": {
+    "path": "data_enriched/analysis/9ecaacd4a3a859d0b78089de.json",
+    "sha256": "04a1b85b9bdfbb53b134811c501ef03871760639e70171da1ac4662ce83814cb",
+    "bundled_path": "legacy_audit/9ecaacd4a3a859d0b78089de.json"
+  },
+  "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "model": "qwen3:8b",
+  "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+  "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+  "responses": [
+    {
+      "response_sha256": "aed83ff3b8054103da781affbd0219725404c1718d97b1e1e1f6b7ec7aaee2f1",
+      "llm_inferred_at": "2026-11-19T05:31:48.453111+00:00",
+      "model_duration_seconds": 14.9125755,
+      "prompt_tokens": 2121,
+      "completion_tokens": 743,
+      "selection": [
+        {
+          "source_id": "9ecaacd4a3a859d0b78089de",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The IRGC is described as Iran’s most powerful economic actor, dominating sectors such as energy, construction, and banking.",
+              "rationale": "The report explicitly states that the IRGC dominates sectors like energy, construction, and banking, indicating an industry-wide impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "industry",
+              "quote": "The IRGC has been sanctioned for activities related to Iran’s nuclear program, support for terrorism, and human rights abuses.",
+              "rationale": "The sanctions and activities mentioned affect the entire energy and banking sectors, which are part of the industry-wide impact.",
+              "confidence": 0.9
+            },
+            {
+              "scope": "industry",
+              "quote": "The report also noted that there is insufficient information to determine whether the National Iranian Tanker Company (NITC) is an agent or affiliate of the IRGC.",
+              "rationale": "The uncertainty around NITC's affiliation with the IRGC highlights the broader impact on the energy and transportation sectors.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "The U.S. Department of the Treasury submitted a report to Congress on September 24, 2012, under the Iran Threat Reduction and Syria Human Rights Act of 2012 (ITRSHRA). The report determined that the National Iranian Oil Company (NIOC) is an agent or affiliate of Iran’s Islamic Revolutionary Guard Corps (IRGC). The report also noted that there is",
+              "rationale": "The report is a U.S. government document that affects U.S. equity markets by imposing sanctions on entities linked to the IRGC, which has implications for U.S. financial markets.",
+              "confidence": 0.8
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "TRSR:6eb1c8f1ea586d37",
+              "name": "Engineering & Construction",
+              "basis": "explicit",
+              "quote": "The IRGC is described as Iran’s most powerful economic actor, dominating sectors such as energy, construction, and banking."
+            },
+            {
+              "industry_key": "SP500-SECTOR:f2fcd3f7dccadd19",
+              "name": "Energy",
+              "basis": "explicit",
+              "quote": "The IRGC is described as Iran’s most powerful economic actor, dominating sectors such as energy, construction, and banking."
+            },
+            {
+              "industry_key": "TRSR:19801e128f3455fa",
+              "name": "Oil & Gas Production",
+              "basis": "explicit",
+              "quote": "The report also noted that there is insufficient information to determine whether the National Iranian Tanker Company (NITC) is an agent or affiliate of the IRGC."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    },
+    {
+      "response_sha256": "52987cfd52b0179286bda9a8fbf43be194d864477895b1efa9e7c15933b460d5",
+      "llm_inferred_at": "2026-11-19T05:32:00.513316+00:00",
+      "model_duration_seconds": 12.051895,
+      "prompt_tokens": 2165,
+      "completion_tokens": 640,
+      "selection": [
+        {
+          "source_id": "9ecaacd4a3a859d0b78089de",
+          "market_scope": [
+            "US_EQUITY"
+          ],
+          "impact_scope": [
+            "industry"
+          ],
+          "impact_scope_evidence": [
+            {
+              "scope": "industry",
+              "quote": "The IRGC is described as Iran’s most powerful economic actor, dominating sectors such as energy, construction, and banking.",
+              "rationale": "The report explicitly states that the IRGC dominates sectors like energy, construction, and banking, indicating an industry-wide impact.",
+              "confidence": 0.95
+            },
+            {
+              "scope": "market",
+              "quote": "The IRGC has been sanctioned for activities related to Iran’s nuclear program, support for terrorism, and human rights abuses.",
+              "rationale": "The sanctions and activities mentioned are broad enough to affect the U.S. financial market, particularly in relation to Iran's economic actors.",
+              "confidence": 0.85
+            }
+          ],
+          "scope_evidence": [
+            {
+              "scope": "US_EQUITY",
+              "evidence_quote": "The U.S. Department of the Treasury submitted a report to Congress on September 24, 2012, under the Iran Threat Reduction and Syria Human Rights Act of 2012 (ITRSHRA). The report determined that the National Iranian Oil Company (NIOC) is an agent or affiliate of Iran’s Islamic Revolutionary Guard Corps (IRGC). The report also noted that there is",
+              "rationale": "The report's submission to Congress under a U.S. law indicates a direct impact on U.S. financial and economic policies, which affects the U.S. equity market.",
+              "confidence": 0.9
+            }
+          ],
+          "industries": [
+            {
+              "industry_key": "TRSR:6eb1c8f1ea586d37",
+              "name": "Engineering & Construction",
+              "basis": "explicit",
+              "quote": "The IRGC is described as Iran’s most powerful economic actor, dominating sectors such as energy, construction, and banking."
+            },
+            {
+              "industry_key": "SP500-SECTOR:f2fcd3f7dccadd19",
+              "name": "Energy",
+              "basis": "explicit",
+              "quote": "The IRGC is described as Iran’s most powerful economic actor, dominating sectors such as energy, construction, and banking."
+            },
+            {
+              "industry_key": "TRSR:17c0779058f2abbe",
+              "name": "Multi-Sector Companies",
+              "basis": "explicit",
+              "quote": "The IRGC is described as Iran’s most powerful economic actor, dominating sectors such as energy, construction, and banking."
+            }
+          ],
+          "industry_impacts": []
+        }
+      ]
+    }
+  ],
+  "feature_available_at": "2026-11-19T05:32:00.526094+00:00",
+  "audit": {
+    "model": "qwen3:8b",
+    "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "source_body_hash": "8de44990ab36507678340e27d56291ebd83380da46b9f397dbbb4d8c824b54ff",
+    "raw_sha256": null,
+    "date_quote": "Press Releases Treasury Submits Report To Congress On NIOC And NITC September 24, 2012 (Archived Content) *Report Announces Determination that the National Iranian Oil Company *Is",
+    "date_kind": "published",
+    "source_document_url": null,
+    "publication_validation_version": 3,
+    "security_validation_version": "security_grounding_v3_optional_codes",
+    "useful": true,
+    "reason": "Report identifies IRGC's economic influence and sanctions implications",
+    "securities": [
+      {
+        "name": "U.S. Department of the Treasury",
+        "ticker": null,
+        "exchange": null,
+        "quote": "The U.S. Department of the Treasury submitted a report to Congress"
+      },
+      {
+        "name": "National Iranian Oil Company (NIOC)",
+        "ticker": null,
+        "exchange": null,
+        "quote": "The report determined that the National Iranian Oil Company (NIOC) is an agent or affiliate of Iran’s Islamic Revolutionary Guard Corps (IRGC)"
+      },
+      {
+        "name": "National Iranian Tanker Company (NITC)",
+        "ticker": null,
+        "exchange": null,
+        "quote": "there is insufficient information to determine whether the National Iranian Tanker Company (NITC) is an agent or affiliate of the IRGC"
+      },
+      {
+        "name": "Iran’s Islamic Revolutionary Guard Corps (IRGC)",
+        "ticker": null,
+        "exchange": null,
+        "quote": "Iran’s Islamic Revolutionary Guard Corps (IRGC)"
+      },
+      {
+        "name": "Rostam Qasemi",
+        "ticker": null,
+        "exchange": null,
+        "quote": "the appointment of Rostam Qasemi, a Brigadier General in the IRGC, as Minister of Petroleum"
+      }
+    ],
+    "industries": [
+      {
+        "industry_key": "TRSR:6eb1c8f1ea586d37",
+        "name": "Engineering & Construction",
+        "basis": "inferred",
+        "quote": "The IRGC is described as Iran’s most powerful economic actor, dominating sectors such as energy, construction, and banking.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "6eb1c8f1ea586d37",
+        "industry_name_standard": "Engineering & Construction",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The IRGC is described as Iran’s most powerful economic actor, dominating sectors such as energy, construction, and banking."
+      },
+      {
+        "industry_key": "SP500-SECTOR:f2fcd3f7dccadd19",
+        "name": "Energy",
+        "basis": "explicit",
+        "quote": "The IRGC is described as Iran’s most powerful economic actor, dominating sectors such as energy, construction, and banking.",
+        "industry_standard": "SP500-SECTOR",
+        "industry_version": "released-reference-v1",
+        "industry_code": "f2fcd3f7dccadd19",
+        "industry_name_standard": "Energy",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The IRGC is described as Iran’s most powerful economic actor, dominating sectors such as energy, construction, and banking."
+      },
+      {
+        "industry_key": "TRSR:17c0779058f2abbe",
+        "name": "Multi-Sector Companies",
+        "basis": "inferred",
+        "quote": "The IRGC is described as Iran’s most powerful economic actor, dominating sectors such as energy, construction, and banking.",
+        "industry_standard": "TRSR-INDUSTRY",
+        "industry_version": "released-reference-v1",
+        "industry_code": "17c0779058f2abbe",
+        "industry_name_standard": "Multi-Sector Companies",
+        "dictionary_sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+        "dictionary_version": "20261117_v1",
+        "mapping_status": "dictionary_selected_not_stock_membership",
+        "evidence_basis": "stored_summary_only",
+        "original_evidence_verified": false,
+        "original_evidence_quote": null,
+        "summary_evidence_quote": "The IRGC is described as Iran’s most powerful economic actor, dominating sectors such as energy, construction, and banking."
+      }
+    ],
+    "impact_scope": [],
+    "entity_types": {
+      "U.S. Department of the Treasury": "organization",
+      "National Iranian Oil Company (NIOC)": "organization",
+      "National Iranian Tanker Company (NITC)": "organization",
+      "Iran’s Islamic Revolutionary Guard Corps (IRGC)": "organization",
+      "Rostam Qasemi": "organization"
+    },
+    "method": "local_qwen_legacy_summary",
+    "source_id": "9ecaacd4a3a859d0b78089de",
+    "status": "completed",
+    "schema_version": "1.1",
+    "original_files": [
+      {
+        "market": "US",
+        "path": "data\\US_original\\US\\2012_09_24_Regulatory_Energy_treasury.json",
+        "sha256": "1095b71c681fc0209c53d45a7bd2dc28523ff6306c2bc53b126062e9bf66abd9",
+        "filename": "2012_09_24_Regulatory_Energy_treasury.json"
+      }
+    ],
+    "original_record_hash": "76567489f9143a6b1aa75594e8d5e7486fec22d2d6c75fb212a1732ebe91f5c4",
+    "input_hash": "d9dab296f9c4f6da99ed8b8bc0be5e35e406dccf29af137488fccdb6aa15a9cd",
+    "matching_audit_hash": "12c89af00d7428d84ff117fd51ce700384c453b1fa13a04142f6242f196cbf3a",
+    "legacy_security_evidence": [
+      {
+        "name": "National Iranian Oil Company (NIOC)",
+        "ticker": null,
+        "exchange": null,
+        "quote": "National Iranian Oil Company (NIOC)"
+      },
+      {
+        "name": "National Iranian Tanker Company (NITC)",
+        "ticker": null,
+        "exchange": null,
+        "quote": "National Iranian Tanker Company (NITC)"
+      }
+    ],
+    "record_hash": "18a57c7bd8c518ea757e19416ee0bbe366638d86797ea448b288ee7adde78776",
+    "outputs": [
+      {
+        "path": "US\\2012_09_24_Regulatory_Energy_treasury.json",
+        "sha256": "acceaeb4141a616cdf7079ae703c487f4891c86d1164c5533ebaccf57d6f4d87"
+      }
+    ],
+    "analysis_input": "legacy_summary",
+    "source_verification": "stored_summary_only_original_unavailable",
+    "published_at": "2012-09-24",
+    "evidence_sources": {
+      "legacy_entities": "pinned_legacy_audit",
+      "new_relations": "stored_summary_only"
+    },
+    "publication_basis": "unchanged_legacy_record",
+    "timezone": null,
+    "original_time_information": {
+      "publication_precision": "date",
+      "first_seen_at": "2026-11-10T18:41:15.523963+00:00",
+      "fetched_at": "2026-11-10T22:10:37.880736+00:00",
+      "feature_available_at": "2026-11-11T09:20:42.117906+00:00",
+      "availability_basis": "extraction"
+    },
+    "llm_inferred_at": "2026-11-19T05:32:00.513316+00:00",
+    "feature_available_at": "2026-11-19T05:32:00.526094+00:00",
+    "commit_verified_at": "2026-11-12T15:16:34.044239+00:00",
+    "prompt_version": "1c90c016a30be81dec9b030d3e76b97955581643a0ce8047118abdd1606dc581",
+    "code_version": "0a234d248a65de3d9fb8ed4e55016ae35c52a13292cc298b3dab8d94095e84ad",
+    "economic_direction_is_not_return_label": true,
+    "quality_flags": [
+      "title_unavailable_offline"
+    ],
+    "event_and_economic_inference": "local_qwen_current_retrace",
+    "canonical_market": "US",
+    "refinement": {
+      "status": "completed",
+      "at": "2026-11-12T15:16:34.063784+00:00",
+      "code_version": "8cfb36cfeff19aabd7ac4f95f6043dd099faa42b07aff6d093c69c07630ec9b7",
+      "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+      "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+      "model": "qwen3:8b",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "llm_inferred_at": "2026-11-12T14:59:58.349421+00:00",
+      "prior_analysis": {
+        "useful": true,
+        "reason": "Report identifies IRGC's economic influence and sanctions implications",
+        "securities": [
+          {
+            "name": "U.S. Department of the Treasury",
+            "ticker": null,
+            "exchange": null,
+            "quote": "The U.S. Department of the Treasury submitted a report to Congress"
+          },
+          {
+            "name": "National Iranian Oil Company (NIOC)",
+            "ticker": null,
+            "exchange": null,
+            "quote": "The report determined that the National Iranian Oil Company (NIOC) is an agent or affiliate of Iran’s Islamic Revolutionary Guard Corps (IRGC)"
+          },
+          {
+            "name": "National Iranian Tanker Company (NITC)",
+            "ticker": null,
+            "exchange": null,
+            "quote": "there is insufficient information to determine whether the National Iranian Tanker Company (NITC) is an agent or affiliate of the IRGC"
+          },
+          {
+            "name": "Iran’s Islamic Revolutionary Guard Corps (IRGC)",
+            "ticker": null,
+            "exchange": null,
+            "quote": "Iran’s Islamic Revolutionary Guard Corps (IRGC)"
+          },
+          {
+            "name": "Rostam Qasemi",
+            "ticker": null,
+            "exchange": null,
+            "quote": "the appointment of Rostam Qasemi, a Brigadier General in the IRGC, as Minister of Petroleum"
+          }
+        ],
+        "industries": [
+          {
+            "name": "energy",
+            "basis": "explicit",
+            "quote": "dominating sectors such as energy, construction, and banking"
+          },
+          {
+            "name": "banking",
+            "basis": "explicit",
+            "quote": "dominating sectors such as energy, construction, and banking"
+          },
+          {
+            "name": "construction",
+            "basis": "explicit",
+            "quote": "dominating sectors such as energy, construction, and banking"
+          }
+        ],
+        "impact_scope": [
+          "company",
+          "industry",
+          "market"
+        ],
+        "entity_types": {
+          "U.S. Department of the Treasury": "organization",
+          "National Iranian Oil Company (NIOC)": "organization",
+          "National Iranian Tanker Company (NITC)": "organization",
+          "Iran’s Islamic Revolutionary Guard Corps (IRGC)": "organization",
+          "Rostam Qasemi": "organization"
+        },
+        "method": "local_qwen_legacy_summary"
+      },
+      "prior_feature_available_at": "2026-11-12T14:59:58.376700+00:00",
+      "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+      "chunks": 1,
+      "prior_refinement": {
+        "status": "completed",
+        "at": "2026-11-12T14:59:58.387432+00:00",
+        "code_version": "2654bf09be7d3f02aac3cfd2f2014a1551d6a59fc6c085afa85f00dd9315e7b4",
+        "prompt_version": "ea21fce7cb63371810ff129fa53d601eca4c751c7e696c0fd94576c06202798f",
+        "schema_hash": "5ad0500549a23cbec05b366ac59503a030ccac3ae7b73fc8213ce3a37cb904f7",
+        "model": "qwen3:8b",
+        "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "llm_inferred_at": "2026-11-12T14:59:58.366720+00:00",
+        "prior_analysis": {
+          "useful": true,
+          "reason": "The text discusses the classification of entities under sanctions acts and their affiliations with the IRGC, providing information on economic influence and the",
+          "securities": [],
+          "industries": [],
+          "impact_scope": [],
+          "entity_types": {},
+          "method": "local_qwen_legacy_summary"
+        },
+        "prior_feature_available_at": "2026-11-12T13:58:20.918544+00:00",
+        "prior_prompt_version": "0e124369f02f5d2003a0feb16cbcd71d14aee459f05f471835532ca34550efcc",
+        "chunks": 1
+      }
+    },
+    "industry_impacts": [],
+    "market_scope": [],
+    "scope_evidence": [],
+    "impact_scope_evidence": [],
+    "relation_quality_flags": [
+      "industry_scope_without_approved_impact"
+    ],
+    "url": "https://home.treasury.gov/news/press-releases/tg1718",
+    "market_scope_version": "market-proof-1",
+    "analysis_basis": "stored_summary_only",
+    "retrace_source_record_hash": "18a57c7bd8c518ea757e19416ee0bbe366638d86797ea448b288ee7adde78776",
+    "content_hash": "8de44990ab36507678340e27d56291ebd83380da46b9f397dbbb4d8c824b54ff",
+    "industry_dictionary": {
+      "schema_version": "industry_dictionary_v1",
+      "sha256": "0a2ff3ea0ccfcc93c928c40a72f59d11f8d096204bcea7db6eba6abf60272758",
+      "version": "20261117_v1",
+      "selection_method": "qwen_source_retrace"
+    },
+    "extraction_logic_version": "source-retrace-replacement-2",
+    "classification_contract": "dictionary-scope-replacement-1",
+    "extracted_at": "2026-11-19T05:32:00.514408+00:00",
+    "language": "en",
+    "evidence_pack": {
+      "path": "evidence/9ecaacd4a3a859d0b78089de.json",
+      "sha256": "22d61db0c614911e27dd579432e56aa034c5817b2721af6dba0296a1746c459a",
+      "schema_version": "market-proof-1"
+    }
+  },
+  "seconds": 31.35899999999674
+}
